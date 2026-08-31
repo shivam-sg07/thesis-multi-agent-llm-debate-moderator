@@ -415,7 +415,11 @@ async function save(item){
 
 document.getElementById('nextBtn').onclick=async()=>{
   const item=ITEMS[IDX];
-  const msg = item.type==='turn' ? validateTurn(item) : (item.type==='mcq' ? validateMcq() : validateRound(item));
+  let msg = null;
+  if(item.type==='turn') msg=validateTurn(item);
+  else if(item.type==='mcq') msg=validateMcq();
+  else if(item.type==='round_end') msg=validateRound(item);
+  // topic_intro (and any other non-scored page) -> nothing to validate
   if(msg){ err.textContent=msg; window.scrollTo({top:document.body.scrollHeight}); return; }
   const btn=document.getElementById('nextBtn'); btn.disabled=true;
   const ok=await save(item);

@@ -76,6 +76,19 @@ DEBATE PRINCIPLES (follow these yourself throughout -- no moderator will correct
 - Do not state correlation as causation, and do not present only two options when more exist.
 """
 
+# Injected into every debater prompt (opening, continue, repair). Keeps the
+# language accessible without dumbing the substance down -- readability only.
+PLAIN_LANGUAGE_GUIDE = """
+HOW TO WRITE IT -- keep the language plain and accessible:
+- Write like a sharp person explaining their point to a smart friend, not like an
+  academic paper or a think-tank memo. Semi-formal, natural, direct.
+- Prefer short everyday words over jargon. If you must use a technical or policy
+  term, add a few plain words saying what it means.
+- Keep sentences short and clear; avoid long, clause-stacked sentences.
+- This is about being READABLE, not simplistic or childish: keep every argument,
+  number, source, and qualifier intact -- just say it in plainer English.
+"""
+
 
 def _active(state) -> list:
     """The agents actually participating in THIS debate. Defaults to the full
@@ -856,6 +869,7 @@ Provide your opening position ON THIS DEBATE QUESTION with 2-3 key arguments and
 Be specific and data-driven, and ground your claims in the reference material where relevant.
 No generic pleasantries—dive straight into substance.
 Respond in 80-120 words.
+{PLAIN_LANGUAGE_GUIDE}
 """
     elif pending_critique:
         # Epistemic-repair protocol: this turn is dedicated entirely to
@@ -909,6 +923,7 @@ Do NOT introduce any new argument in this turn -- only resolve the issue(s).
 For any DEFEND or REVISE, respond with enough precision -- naming your source,
 qualifying the claim -- staying within about 120 words total.
 For a RETRACT, a short, direct withdrawal is enough -- do not pad it.
+{PLAIN_LANGUAGE_GUIDE}
 """
     else:
 
@@ -928,6 +943,7 @@ For a RETRACT, a short, direct withdrawal is enough -- do not pad it.
 - Cite data, studies, or real-world examples -- ground claims in the reference material where relevant
 - Respond in 80-120 words, using the extra length to properly hedge or source
   your claim rather than piling on more distinct claims
+{PLAIN_LANGUAGE_GUIDE}
 """
 
     response = invoke_with_adaptive_context(agent, state, prompt_builder)

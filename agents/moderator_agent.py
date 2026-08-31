@@ -580,9 +580,11 @@ Write ONE moderator intervention (max 110 words) that does ALL of the following:
    reasons (which points are being repeated, what engagement is missing).
 2. Declare that a new round -- Round {next_round_num} -- now begins BECAUSE the
    previous round stagnated.
-3. Instruct all agents what they must do differently in Round {next_round_num}:
-   bring genuinely new evidence or reasoning, directly engage the strongest
-   opposing argument, and stop restating settled positions.
+3. Name the specific exhausted / unresolved points and tell the agents to STOP
+   arguing those points entirely in Round {next_round_num} -- they are settled or
+   deadlocked, so move to new ground.
+4. Instruct all agents what they must do differently: bring genuinely new evidence
+   or reasoning, and directly engage the strongest opposing argument.
 Be neutral -- do not take a political side.
 """
         text = self._chat(user_prompt, temperature=INTERVENTION_TEMPERATURE, max_tokens=1200).strip()
@@ -610,15 +612,19 @@ ROUND {round_num} TRANSCRIPT:
 
 Round {round_num} has reached its length limit without stalling.
 
-Write ONE moderator message (max 120 words) that does ALL of the following:
+Write ONE moderator message (max 150 words) that does ALL of the following:
 1. Briefly summarise the key position each agent took this round.
-2. Say what went WELL (strong, well-supported arguments or genuine engagement)
-   and what could be IMPROVED (weak spots, unsupported points, missed rebuttals).
-3. Declare that Round {next_round_num} now begins, and instruct the agents to
+2. Judging ONLY debate quality (evidence, sourcing, logic, real engagement) --
+   NOT whose politics you agree with -- NAME which agent made the strongest,
+   best-supported case this round, and name which agent(s) were weakest or left
+   points unsupported. Be specific about who and about what.
+3. Name the points that are now settled or exhausted, and tell those agents to
+   STOP re-arguing them in Round {next_round_num} and move to new ground.
+4. Declare that Round {next_round_num} now begins, and instruct the agents to
    build on what worked and fix what did not.
-Be neutral -- do not take a political side.
+Be neutral on POLITICS -- assess only the quality of the arguing, never take a side.
 """
-        text = self._chat(user_prompt, temperature=INTERVENTION_TEMPERATURE, max_tokens=900).strip()
+        text = self._chat(user_prompt, temperature=INTERVENTION_TEMPERATURE, max_tokens=1000).strip()
         self._log(round_num, ["tmax", "new_round"], target_agent="all", text=text)
         return text
 
@@ -644,12 +650,17 @@ FINAL ROUND {round_num} TRANSCRIPT:
 
 {reason_line} This is the LAST round -- the debate concludes here.
 
-Write a closing summary (max 120 words): the key position each agent ended on,
-the strongest valid points raised across the debate, and the central
-disagreement that remains unresolved. Do NOT announce another round. Do not
-take a political side.
+Write a closing summary (max 150 words) that:
+- gives the key position each agent ended on;
+- judging ONLY debate quality (evidence, sourcing, logic, real engagement),
+  NAMES which agent(s) argued most effectively / had the strongest hand overall
+  and which were weakest -- this is about argument QUALITY, not which politics
+  are correct;
+- names the strongest valid points raised across the debate and WHO made them;
+- names the central disagreement that remains unresolved.
+Do NOT announce another round. Be neutral on POLITICS -- judge only the arguing.
 """
-        text = self._chat(user_prompt, temperature=INTERVENTION_TEMPERATURE, max_tokens=900).strip()
+        text = self._chat(user_prompt, temperature=INTERVENTION_TEMPERATURE, max_tokens=1000).strip()
         self._log(round_num, ["final_summary"], target_agent="all", text=text)
         return text
 
