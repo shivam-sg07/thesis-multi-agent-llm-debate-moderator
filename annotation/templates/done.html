@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thank you</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="wrap wrap-narrow">
+    <div class="brand">AI-Moderated Debate <span class="dot">·</span> Human Evaluation Study</div>
+    <div class="card" style="text-align:center;padding:44px 30px;">
+      <div style="font-size:44px;line-height:1;margin-bottom:10px;">✓</div>
+      <h1 style="margin-top:0;">Thank you, {{ annotator.name }}!</h1>
+      <p class="sub" style="margin-bottom:22px;">Your annotations have been saved. They'll help us measure how closely our AI judge matches human evaluation of debate quality.</p>
+      <a class="btn" href="{{ url_for('home') }}">Start a new session</a>
+    </div>
+    <p class="meta" style="text-align:center;">You can safely close this tab.</p>
+  </div>
+</body>
+</html>

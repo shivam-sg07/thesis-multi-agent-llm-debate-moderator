@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI-Moderated Political Debate</title>
+<style>
+  :root { --bg:#0e1014; --panel:#181b22; --panel2:#20242e; --ink:#f2f3f5; --muted:#9aa1ac; --accent:#5b8cff; --border:#2c313c;
+          --glass: rgba(255,255,255,.045); --glass2: rgba(255,255,255,.07);
+          --glassbrd: rgba(255,255,255,.10); --glassbrd-hi: rgba(255,255,255,.20);
+          --cta1:#5145e0; --cta2:#8b34c9; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui,-apple-system,"Segoe UI",sans-serif; color:var(--ink);
+         background:
+           radial-gradient(1100px 560px at 82% -8%, rgba(120,80,230,.12), transparent 60%),
+           radial-gradient(900px 480px at -5% 2%, rgba(60,120,255,.08), transparent 55%),
+           var(--bg); }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 48px 24px 90px; }
+  h1 { font-size: 32px; margin: 0 0 6px; letter-spacing:-.5px; }
+  .sub { color: var(--muted); margin: 0 0 34px; }
+  .section-label { font-size:12.5px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); margin: 30px 0 12px; }
+  /* shared glass surface for cards + fields */
+  .card, .bcard, .field { background:var(--glass); border:1px solid var(--glassbrd); border-radius:16px;
+          -webkit-backdrop-filter:blur(14px); backdrop-filter:blur(14px);
+          box-shadow: inset 0 1px 0 rgba(255,255,255,.05), 0 10px 26px rgba(0,0,0,.28); }
+  /* topic cards */
+  .cards { display:grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .card { aspect-ratio: 1 / 1; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px;
+          cursor:pointer; transition: all .15s ease; padding:16px; text-align:center; }
+  .card:hover { border-color:var(--glassbrd-hi); transform: translateY(-2px); }
+  .card.selected { border-color:var(--accent); background:rgba(91,140,255,.10);
+                   box-shadow: 0 0 0 3px rgba(91,140,255,.22), 0 10px 26px rgba(0,0,0,.28); }
+  .card .emoji { font-size:42px; }
+  .card .name { font-size:16.5px; font-weight:600; }
+  .card .desc { font-size:12px; color:var(--muted); line-height:1.35; }
+  /* baseline cards */
+  .baselines { display:grid; grid-template-columns: repeat(2, 1fr); gap:12px; }
+  .bcard { padding:15px 16px; cursor:pointer; transition:all .15s ease; }
+  .bcard:hover { border-color:var(--glassbrd-hi); transform:translateY(-1px); }
+  .bcard.selected { border-color:var(--accent); background:rgba(91,140,255,.10);
+                    box-shadow:0 0 0 3px rgba(91,140,255,.22), 0 10px 26px rgba(0,0,0,.28); }
+  .bhead { display:flex; align-items:center; justify-content:space-between; gap:8px; }
+  .bname { font-size:15px; font-weight:700; }
+  .btag { font-size:10.5px; font-weight:800; letter-spacing:.03em; color:#cbd8ff;
+          background:rgba(120,150,255,.14); border:1px solid rgba(150,175,255,.30);
+          -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px);
+          padding:3px 10px; border-radius:999px; white-space:nowrap; }
+  .bcard.selected .btag { background:rgba(120,150,255,.24); border-color:rgba(165,190,255,.5); color:#eaf0ff; }
+  .bhint { font-size:12px; color:var(--muted); margin-top:6px; line-height:1.4; }
+  @media (max-width:640px){ .baselines{ grid-template-columns:1fr; } .cards{ grid-template-columns:1fr; } }
+  /* controls */
+  .controls { display:grid; grid-template-columns: repeat(2, 1fr); gap:18px; margin-top:8px; }
+  .field { padding:18px 20px; }
+  .field label { display:block; font-size:14px; font-weight:600; margin-bottom:12px; }
+  .field .hint { font-size:12px; color:var(--muted); margin-top:10px; line-height:1.45; }
+  select { width:100%; background:var(--glass2); color:var(--ink); border:1px solid var(--glassbrd);
+           border-radius:11px; padding:13px 15px; font-size:15px; font-weight:600;
+           -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px);
+           appearance:none; -webkit-appearance:none;
+           background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%239aa1ac' stroke-width='2.2'><path d='M6 9l6 6 6-6'/></svg>");
+           background-repeat:no-repeat; background-position:right 14px center; }
+  select:focus { outline:none; border-color:var(--accent); box-shadow:0 0 0 3px rgba(91,140,255,.18); }
+  /* toggle */
+  .toggle-row { display:flex; align-items:center; gap:12px; }
+  .switch { position:relative; width:52px; height:28px; flex:0 0 auto; }
+  .switch input { opacity:0; width:0; height:0; }
+  .slider { position:absolute; inset:0; background:#3a4150; border-radius:999px; transition:.2s; cursor:pointer; }
+  .slider:before { content:""; position:absolute; height:22px; width:22px; left:3px; top:3px; background:#fff; border-radius:50%; transition:.2s; }
+  .switch input:checked + .slider { background:var(--accent); }
+  .switch input:checked + .slider:before { transform: translateX(24px); }
+  .toggle-state { font-size:14px; color:var(--muted); }
+  /* agent preview chips (glassy, colored per party) */
+  .chips { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
+  .chip { font-size:12.5px; padding:6px 13px; border-radius:999px; border:1px solid; font-weight:700;
+          background:rgba(255,255,255,.05); -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px); }
+  /* start */
+  .start { margin-top:34px; }
+  button.start-btn { width:100%; padding:17px; font-size:17px; font-weight:800; color:#fff; letter-spacing:.2px;
+                     background:linear-gradient(90deg, var(--cta1), var(--cta2));
+                     border:none; border-radius:14px; cursor:pointer; transition:.15s;
+                     box-shadow: 0 10px 30px rgba(120,70,220,.35); }
+  button.start-btn:hover { filter:brightness(1.08); transform:translateY(-1px); }
+  button.start-btn:disabled { background:#262b36; color:#6b7280; cursor:not-allowed; box-shadow:none; filter:none; transform:none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>AI-Moderated Political Debate</h1>
+  <p class="sub">Configure a multi-agent debate, then watch it run turn by turn with live evaluation.</p>
+
+  <div class="section-label">1 · Choose a topic</div>
+  <div class="cards" id="cards">
+    {% set emojis = {"immigration":"🛂","climate_energy":"🌍","economy":"💵"} %}
+    {% for t in topics %}
+    <div class="card" data-slug="{{ t.slug }}">
+      <div class="emoji">{{ emojis.get(t.slug, "🗳️") }}</div>
+      <div class="name">{{ t.name }}</div>
+      <div class="desc">{{ t.slug.replace("_"," ") }}</div>
+    </div>
+    {% endfor %}
+  </div>
+
+  <div class="section-label">2 · Choose a baseline (moderation condition)</div>
+  <div class="baselines" id="baselines">
+    {% for b in baselines %}
+    <div class="bcard" data-baseline="{{ b.id }}">
+      <div class="bhead"><span class="bname">{{ b.label }}</span><span class="btag">Baseline {{ b.id }}</span></div>
+      <div class="bhint">{{ b.hint }}</div>
+    </div>
+    {% endfor %}
+  </div>
+
+  <div class="section-label">3 · Settings</div>
+  <div class="controls">
+    <div class="field">
+      <label for="num_agents">Number of agents</label>
+      <select id="num_agents">
+        <option value="2" selected>2 agents</option>
+        <option value="3">3 agents</option>
+        <option value="4">4 agents</option>
+        <option value="5">5 agents</option>
+      </select>
+      <div class="chips" id="agentChips"></div>
+    </div>
+
+    <div class="field">
+      <label for="total_rounds">Number of rounds</label>
+      <select id="total_rounds">
+        <option value="1">1 round</option>
+        <option value="2">2 rounds</option>
+        <option value="3" selected>3 rounds</option>
+      </select>
+      <div class="hint">Rounds turn over on stagnation (or the turn cap) in Baseline 4.</div>
+    </div>
+
+    <div class="field">
+      <label>RAG grounding</label>
+      <div class="toggle-row">
+        <label class="switch"><input type="checkbox" id="use_rag" checked><span class="slider"></span></label>
+        <span class="toggle-state" id="ragState">On — agents retrieve evidence</span>
+      </div>
+    </div>
+
+    <div class="field">
+      <label>Live metrics</label>
+      <div class="hint" style="margin-top:2px;">Always on — every turn is scored by the LLM judge.</div>
+    </div>
+  </div>
+
+  <div class="start">
+    <button class="start-btn" id="startBtn" disabled>Select a topic to start</button>
+  </div>
+</div>
+
+<script>
+  const AGENT_ORDER = {{ agent_order|tojson }};
+  const COLORS = {{ colors|tojson }};
+  let selectedSlug = null;
+  let selectedBaseline = 4;  // default to the primary experimental condition
+
+  function refreshStart() {
+    const btn = document.getElementById("startBtn");
+    btn.disabled = !selectedSlug;
+    btn.textContent = selectedSlug ? "Start debate" : "Select a topic to start";
+  }
+
+  // topic card selection
+  document.querySelectorAll(".card").forEach(card => {
+    card.addEventListener("click", () => {
+      document.querySelectorAll(".card").forEach(c => c.classList.remove("selected"));
+      card.classList.add("selected");
+      selectedSlug = card.dataset.slug;
+      refreshStart();
+    });
+  });
+
+  // baseline selection (Baseline 4 preselected)
+  document.querySelectorAll(".bcard").forEach(card => {
+    if (parseInt(card.dataset.baseline, 10) === selectedBaseline) card.classList.add("selected");
+    card.addEventListener("click", () => {
+      document.querySelectorAll(".bcard").forEach(c => c.classList.remove("selected"));
+      card.classList.add("selected");
+      selectedBaseline = parseInt(card.dataset.baseline, 10);
+    });
+  });
+
+  // agent chips preview
+  function renderChips() {
+    const n = parseInt(document.getElementById("num_agents").value, 10);
+    const box = document.getElementById("agentChips");
+    box.innerHTML = "";
+    AGENT_ORDER.slice(0, n).forEach(a => {
+      const c = document.createElement("span");
+      c.className = "chip";
+      c.textContent = a;
+      c.style.borderColor = COLORS[a] || "#888";
+      c.style.color = COLORS[a] || "#ccc";
+      box.appendChild(c);
+    });
+  }
+  document.getElementById("num_agents").addEventListener("change", renderChips);
+  renderChips();
+
+  // toggle labels
+  const bind = (id, on, off, el) => {
+    const cb = document.getElementById(id);
+    cb.addEventListener("change", () => document.getElementById(el).textContent = cb.checked ? on : off);
+  };
+  bind("use_rag", "On — agents retrieve evidence", "Off — no retrieval", "ragState");
+
+  // start
+  document.getElementById("startBtn").addEventListener("click", async () => {
+    if (!selectedSlug) return;
+    const btn = document.getElementById("startBtn");
+    btn.disabled = true; btn.textContent = "Starting…";
+    const payload = {
+      topic_slug: selectedSlug,
+      num_agents: parseInt(document.getElementById("num_agents").value, 10),
+      baseline: selectedBaseline,
+      total_rounds: parseInt(document.getElementById("total_rounds").value, 10),
+      use_rag: document.getElementById("use_rag").checked,
+    };
+    const res = await fetch("/api/start", {
+      method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(payload)
+    });
+    const data = await res.json();
+    if (data.debate_id) window.location.href = "/debate/" + data.debate_id;
+    else { btn.textContent = "Error — try again"; btn.disabled = false; }
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Debate · {{ config.topic }}</title>
+<style>
+  :root { --bg:#0e1014; --panel:#181b22; --ink:#f2f3f5; --muted:#9aa1ac; --border:#2c313c; --accent:#5b8cff;
+          --glass: rgba(255,255,255,.045); --glass2: rgba(255,255,255,.07);
+          --glassbrd: rgba(255,255,255,.10); --glassbrd-hi: rgba(255,255,255,.20); }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: system-ui,-apple-system,"Segoe UI",sans-serif; color:var(--ink);
+         background:
+           radial-gradient(1100px 560px at 85% -6%, rgba(120,80,230,.10), transparent 60%),
+           radial-gradient(900px 480px at -5% 2%, rgba(60,120,255,.06), transparent 55%),
+           var(--bg); }
+  .wrap { max-width: 1360px; margin:0 auto; padding: 8px 20px 120px; }
+  .topbar { display:flex; align-items:flex-start; justify-content:space-between; gap:16px; flex-wrap:wrap;
+            position:sticky; top:0; background:rgba(14,16,20,.72); -webkit-backdrop-filter:blur(12px); backdrop-filter:blur(12px);
+            padding:14px 0; border-bottom:1px solid var(--glassbrd); z-index:5; }
+  .topbar h1 { font-size:21px; margin:0; letter-spacing:-.3px; }
+  .meta { color:var(--muted); font-size:13px; margin-top:5px; }
+  .meta b { color:#cfd4dc; }
+  .status { font-size:12.5px; font-weight:700; padding:6px 13px; border-radius:999px; border:1px solid var(--glassbrd);
+            background:var(--glass); -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px); }
+  .status.running { color:#8fd0ff; } .status.done { color:#7fe0a0; } .status.error { color:#ff8a8a; }
+  a.back { color:var(--muted); font-size:13px; text-decoration:none; padding:8px 14px; border-radius:9px;
+           border:1px solid var(--glassbrd); background:var(--glass); }
+  a.back:hover { color:#fff; border-color:var(--glassbrd-hi); }
+
+  /* response boxes (glass) */
+  .turns { margin-top:8px; display:flex; flex-direction:column; gap:16px; }
+  .box { border:1px solid var(--glassbrd); border-radius:16px; overflow:hidden; background:var(--glass);
+         -webkit-backdrop-filter:blur(14px); backdrop-filter:blur(14px);
+         box-shadow: inset 0 1px 0 rgba(255,255,255,.04), 0 10px 26px rgba(0,0,0,.28); }
+  .box .head { display:flex; align-items:center; gap:11px; padding:13px 16px 11px; }
+  .box .head .avatar { width:27px; height:27px; border-radius:8px; display:inline-flex; align-items:center; justify-content:center;
+                       font-size:13px; font-weight:800; color:#fff; flex-shrink:0; }
+  .box .head .who { font-weight:700; font-size:15.5px; }
+  .box .head .turnno { margin-left:auto; font-size:12px; color:var(--muted); font-weight:600; }
+  .box .body { padding:2px 16px 14px; font-size:15px; line-height:1.62; }
+  .box .body p { margin:0 0 11px; }
+  .box .body p:last-child { margin-bottom:0; }
+  .box .body strong { color:#fff; font-weight:700; }
+  .box .body em { color:#dbe0e8; font-style:italic; }
+  .box .body ul { margin:7px 0 11px; padding-left:20px; }
+  .box .body li { margin:4px 0; }
+  /* metric stat-cells */
+  .metrics { padding:12px 14px 14px; display:flex; flex-wrap:wrap; gap:8px; }
+  .metric { display:flex; align-items:center; gap:9px; background:var(--glass2); border:1px solid var(--glassbrd);
+            border-radius:11px; padding:7px 12px; -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px); }
+  .metric .mi { font-size:15px; line-height:1; opacity:.92; }
+  .metric .mt { display:flex; flex-direction:column; line-height:1.15; }
+  .metric .ml { font-size:9.5px; letter-spacing:.03em; color:var(--muted); text-transform:uppercase; font-weight:700; }
+  .metric .v { font-size:13.5px; font-weight:800; color:#eef1f5; font-variant-numeric:tabular-nums; margin-top:2px; }
+  .metric .v.bad { color:#ff9d9d; } .metric .v.good { color:#87e0a5; }
+  .scoring { font-size:12px; color:var(--muted); }
+
+  /* round divider (glass pill) */
+  .round-divider { display:flex; align-items:center; gap:14px; margin:12px 2px 6px; }
+  .round-divider::before, .round-divider::after { content:""; flex:1; height:1px; background:var(--glassbrd); }
+  .round-divider span { font-size:11.5px; font-weight:800; letter-spacing:.16em; text-transform:uppercase; color:#c3cbd8;
+                        background:var(--glass2); border:1px solid var(--glassbrd); border-radius:999px; padding:6px 18px;
+                        -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px); }
+
+  /* moderator box: purple-tinted glass */
+  .box.mod { background:rgba(150,120,220,.06); border-color:rgba(150,120,220,.30); }
+  .badge { font-size:11px; font-weight:800; letter-spacing:.04em; text-transform:uppercase; padding:5px 12px; border-radius:999px;
+           border:1px solid rgba(150,130,225,.35); color:#cdbdf0; background:rgba(140,110,220,.14);
+           -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px); }
+
+  /* three-column layout: round rail + debate stream + metric guide panel */
+  .layout { display:flex; gap:24px; align-items:flex-start; margin-top:16px; }
+  .main { flex:1; min-width:0; }
+
+  /* left rail: dynamic round-progress stepper (glass) */
+  .railleft { width:172px; flex-shrink:0; position:sticky; top:92px;
+              background:var(--glass); border:1px solid var(--glassbrd); border-radius:16px; padding:16px 16px 18px;
+              -webkit-backdrop-filter:blur(14px); backdrop-filter:blur(14px);
+              box-shadow: inset 0 1px 0 rgba(255,255,255,.04), 0 10px 26px rgba(0,0,0,.28); }
+  .railleft h4 { font-size:11px; text-transform:uppercase; letter-spacing:.09em; color:#8b93a0; margin:0 0 16px; }
+  .stepper { position:relative; }
+  .step { display:flex; align-items:flex-start; gap:11px; position:relative; padding-bottom:22px; }
+  .step:last-child { padding-bottom:0; }
+  .step:not(:last-child)::before { content:""; position:absolute; left:6px; top:15px; bottom:-1px; width:2px; background:var(--glassbrd); }
+  .step.done:not(:last-child)::before { background:var(--accent); }
+  .step .dot { width:14px; height:14px; border-radius:50%; border:2px solid var(--glassbrd-hi); background:transparent;
+               flex-shrink:0; margin-top:1px; z-index:1; transition:.2s; }
+  .step .rlabel { font-size:13.5px; font-weight:600; color:var(--muted); transition:.2s; }
+  .step.done .dot { background:var(--accent); border-color:var(--accent); }
+  .step.done .rlabel { color:#cfd6e2; }
+  .step.active .dot { border-color:var(--accent); background:var(--accent);
+                      box-shadow:0 0 0 4px rgba(91,140,255,.22); animation:pulse 1.6s ease-in-out infinite; }
+  .step.active .rlabel { color:#fff; font-weight:700; }
+  @keyframes pulse { 0%,100%{ box-shadow:0 0 0 3px rgba(91,140,255,.28);} 50%{ box-shadow:0 0 0 6px rgba(91,140,255,.10);} }
+  .railmeta { margin-top:18px; font-size:11.5px; color:#7f8b9c; line-height:1.5; border-top:1px solid var(--glassbrd); padding-top:14px; }
+  @media (max-width: 1180px) { .railleft { display:none; } }
+
+  /* right rubric panel (glass) */
+  .guide { width:344px; flex-shrink:0; position:sticky; top:92px; max-height:calc(100vh - 112px); overflow:auto;
+           background:var(--glass); border:1px solid var(--glassbrd); border-radius:16px; padding:16px 18px 18px;
+           -webkit-backdrop-filter:blur(14px); backdrop-filter:blur(14px);
+           box-shadow: inset 0 1px 0 rgba(255,255,255,.04), 0 10px 26px rgba(0,0,0,.28); }
+  .guide h2 { font-size:15px; margin:2px 0 3px; }
+  .guide .gsub { color:var(--muted); font-size:11.5px; margin:0 0 6px; line-height:1.45; }
+  .guide h3 { font-size:10.5px; text-transform:uppercase; letter-spacing:.07em; color:#7f8b9c;
+              margin:18px 0 11px; padding-bottom:6px; border-bottom:1px solid var(--glassbrd); }
+  .gm { margin:0 0 14px; }
+  .gm-top { display:flex; align-items:center; gap:9px; }
+  .gm-emoji { font-size:14px; line-height:1; width:26px; height:26px; border-radius:8px; flex-shrink:0;
+              background:var(--glass2); border:1px solid var(--glassbrd); display:inline-flex; align-items:center; justify-content:center; }
+  .gm-name { font-weight:700; font-size:13px; color:#eef1f5; }
+  .gm-note { font-size:10px; color:#7f8b9c; font-style:italic; }
+  .blbadges { margin-left:auto; display:inline-flex; gap:4px; flex-shrink:0; }
+  .blp { font-size:9.5px; font-weight:800; letter-spacing:.02em; padding:2px 7px; border-radius:7px;
+         border:1px solid var(--glassbrd); color:#7f8b9c; background:var(--glass2); }
+  .blp.on { color:#bcd3ff; border-color:rgba(120,160,255,.5); background:rgba(90,120,220,.18); }
+  .gm.inactive { opacity:.4; }
+  .gm-blurb { color:var(--muted); font-size:12px; margin:5px 0 0 35px; line-height:1.4; }
+  /* rubric detail (sub-check chips / fallacy list) hidden until "View full rubric" */
+  .chips, .ftypes { display:none; }
+  .guide.show-rubric .chips { display:flex; flex-wrap:wrap; gap:5px; margin:7px 0 0 35px; }
+  .guide.show-rubric .ftypes { display:flex; flex-direction:column; gap:5px; margin:7px 0 0 35px; }
+  .chip { font-size:10.5px; color:#b7c0cd; background:var(--glass2); border:1px solid var(--glassbrd);
+          border-radius:999px; padding:2px 8px; }
+  .ft { font-size:11.5px; line-height:1.35; color:var(--muted); }
+  .ft b { color:#ffb0ac; font-weight:700; text-transform:capitalize; }
+  .rubric-toggle { margin-top:6px; width:100%; text-align:center; font-size:12.5px; font-weight:700; color:#bcd3ff;
+                   background:var(--glass2); border:1px solid var(--glassbrd); border-radius:11px; padding:11px; cursor:pointer;
+                   -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px); }
+  .rubric-toggle:hover { border-color:var(--glassbrd-hi); }
+  @media (max-width: 1000px) {
+    .layout { flex-direction:column; }
+    .guide { width:auto; position:static; max-height:none; order:-1; }
+  }
+
+  .empty { color:var(--muted); text-align:center; padding:60px 0; }
+  .spinner { display:inline-block; width:14px; height:14px; border:2px solid #4a505c; border-top-color:#8fd0ff;
+             border-radius:50%; animation:spin .8s linear infinite; vertical-align:-2px; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .pdfbtn { font-size:13px; font-weight:700; padding:8px 14px; border-radius:9px; border:1px solid var(--glassbrd);
+            background:var(--glass); color:#8a919c; cursor:not-allowed; transition:.15s; }
+  .pdfbtn.ready { color:#fff; background:linear-gradient(90deg,#2f8f57,#2f7d4f); border-color:transparent; cursor:pointer; }
+  .pdfbtn.ready:hover { filter:brightness(1.08); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <div>
+      <h1>{{ config.topic }}</h1>
+      <div class="meta">
+        <b>{{ config.baseline_label }}</b> (Baseline {{ config.baseline }}) ·
+        <b>{{ config.num_agents }}</b> agents ·
+        <b>{{ config.total_rounds }}</b> rounds ·
+        RAG <b>{{ "On" if config.use_rag else "Off" }}</b>
+      </div>
+    </div>
+    <div style="text-align:right">
+      <div class="status running" id="statusPill"><span class="spinner"></span> Running</div>
+      <div style="margin-top:8px; display:flex; gap:10px; justify-content:flex-end; align-items:center;">
+        <button id="pdfBtn" class="pdfbtn" disabled title="available once the debate finishes or stops">Save transcript (PDF)</button>
+        <a class="back" href="/">&larr; New debate</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="layout">
+    <aside class="railleft">
+      <h4>Debate Rounds</h4>
+      <div class="stepper" id="stepper">
+        {% for r in range(1, config.total_rounds + 1) %}
+        <div class="step" data-round="{{ r }}"><span class="dot"></span><span class="rlabel">Round {{ r }}</span></div>
+        {% endfor %}
+      </div>
+      <div class="railmeta" id="railmeta">Waiting to start…</div>
+    </aside>
+
+    <div class="main">
+      <div class="turns" id="turns">
+        <div class="empty" id="empty"><span class="spinner"></span> &nbsp;Warming up the first agent… (the first response can take a little while)</div>
+      </div>
+    </div>
+
+    {% set cur = config.baseline %}
+    {% macro blbadge(bls) %}
+      {% if bls|length == 4 %}<span class="blbadges"><span class="blp all">every run</span></span>
+      {% else %}<span class="blbadges">{% for b in bls %}<span class="blp {% if b == cur %}on{% endif %}">B{{ b }}</span>{% endfor %}</span>{% endif %}
+    {% endmacro %}
+    <aside class="guide">
+      <h2>📋 Metric cheat-sheet</h2>
+      <p class="gsub">Badges show which baseline produces each metric — <b>B{{ cur }}</b> is highlighted for this run; dimmed rows aren't checked here. <em>Hover a chip</em> for the exact question.</p>
+
+      <h3>🗣️ Every turn · judge scores</h3>
+      {% for m in metric_guide.turn %}
+      <div class="gm {% if cur not in m.baselines %}inactive{% endif %}">
+        <div class="gm-top"><span class="gm-emoji">{{ m.emoji }}</span><span class="gm-name">{{ m.label }}</span>{{ blbadge(m.baselines) }}</div>
+        <div class="gm-blurb">{{ m.blurb }}{% if m.note %} <span class="gm-note">({{ m.note }})</span>{% endif %}</div>
+        {% if m.chips %}<div class="chips">{% for c in m.chips %}<span class="chip" title="{{ c.f }}">{{ c.s }}</span>{% endfor %}</div>{% endif %}
+      </div>
+      {% endfor %}
+
+      <h3>🚩 Moderator flags on a claim</h3>
+      <div class="gm {% if cur not in metric_guide.issues.factual_error.baselines %}inactive{% endif %}">
+        <div class="gm-top"><span class="gm-emoji">{{ metric_guide.issues.factual_error.emoji }}</span><span class="gm-name">Factual error</span>{{ blbadge(metric_guide.issues.factual_error.baselines) }}</div>
+        <div class="gm-blurb">{{ metric_guide.issues.factual_error.blurb }}</div>
+      </div>
+      <div class="gm {% if cur not in metric_guide.issues.fallacy.baselines %}inactive{% endif %}">
+        <div class="gm-top"><span class="gm-emoji">{{ metric_guide.issues.fallacy.emoji }}</span><span class="gm-name">Fallacy</span>{{ blbadge(metric_guide.issues.fallacy.baselines) }}</div>
+        <div class="gm-blurb">{{ metric_guide.issues.fallacy.blurb }}</div>
+        <div class="ftypes">
+          {% for f in metric_guide.issues.fallacy.types %}
+          <div class="ft"><b>{{ f.name }}</b> — {{ f.desc }}</div>
+          {% endfor %}
+        </div>
+      </div>
+      <div class="gm {% if cur not in metric_guide.issues.unsupported_claim.baselines %}inactive{% endif %}">
+        <div class="gm-top"><span class="gm-emoji">{{ metric_guide.issues.unsupported_claim.emoji }}</span><span class="gm-name">Unsupported claim</span>{{ blbadge(metric_guide.issues.unsupported_claim.baselines) }}</div>
+        <div class="gm-blurb">{{ metric_guide.issues.unsupported_claim.blurb }}</div>
+      </div>
+
+      <h3>🏁 At each round's end</h3>
+      {% for m in metric_guide.round %}
+      <div class="gm {% if cur not in m.baselines %}inactive{% endif %}">
+        <div class="gm-top"><span class="gm-emoji">{{ m.emoji }}</span><span class="gm-name">{{ m.label }}</span>{{ blbadge(m.baselines) }}</div>
+        <div class="gm-blurb">{{ m.blurb }}</div>
+        {% if m.chips %}<div class="chips">{% for c in m.chips %}<span class="chip" title="{{ c.f }}">{{ c.s }}</span>{% endfor %}</div>{% endif %}
+      </div>
+      {% endfor %}
+
+      <button class="rubric-toggle" id="rubricToggle">View full rubric &rarr;</button>
+    </aside>
+  </div>
+</div>
+
+<script>
+  const DEBATE_ID = {{ debate_id|tojson }};
+  const COLORS = {{ colors|tojson }};
+  const LIVE_METRICS = {{ config.live_metrics|tojson }};
+  const TOTAL_ROUNDS = {{ config.total_rounds|tojson }};
+  let lastCount = -1;
+  let lastSig = "";
+
+  // dynamic round-progress stepper (left rail)
+  function updateStepper(turns, status) {
+    const cur = turns.reduce((m, t) => Math.max(m, t.round || 1), turns.length ? 1 : 0);
+    document.querySelectorAll("#stepper .step").forEach(s => {
+      const r = parseInt(s.dataset.round, 10);
+      s.classList.remove("done", "active");
+      if (status === "done" || (cur && r < cur)) s.classList.add("done");
+      else if (r === cur) s.classList.add("active");
+    });
+    const meta = document.getElementById("railmeta");
+    if (status === "done") meta.textContent = "✓ All " + TOTAL_ROUNDS + " rounds complete.";
+    else if (status === "error") meta.textContent = "Stopped early.";
+    else if (!cur) meta.textContent = "Warming up…";
+    else meta.textContent = "In progress — Round " + cur + " of " + TOTAL_ROUNDS + ".";
+  }
+
+  // one glass stat-cell: icon + small label + bold value (cls: '', 'good', 'bad')
+  function cell(icon, label, value, cls) {
+    return `<span class="metric"><span class="mi">${icon}</span><span class="mt">`
+         + `<span class="ml">${label}</span><span class="v ${cls||''}">${value}</span></span></span>`;
+  }
+
+  function debaterMetrics(t) {
+    if (t.metrics_status === "pending") return `<div class="metrics"><span class="scoring"><span class="spinner"></span> scoring…</span></div>`;
+    if (t.metrics_status === "error") return `<div class="metrics"><span class="scoring">metrics unavailable</span></div>`;
+    const m = t.metrics || {};
+    const gb = v => parseFloat(v) >= 4 ? "good" : (parseFloat(v) < 2.5 ? "bad" : "");
+    const parts = [];
+    if (m.argument_quality != null) parts.push(cell("🎯", "Argument Quality", m.argument_quality + "/5", gb(m.argument_quality)));
+    if (m.factual_grounding != null) parts.push(cell("📊", "Factual Grounding", m.factual_grounding + "/5", gb(m.factual_grounding)));
+    if ("responsiveness" in m) {
+      parts.push(m.responsiveness == null
+        ? cell("↔️", "Responsiveness", "N/A", "")
+        : cell("↔️", "Responsiveness", m.responsiveness + "/5", gb(m.responsiveness)));
+    }
+    // issues -- from the moderator's own diagnosis when on (matches the moderator box),
+    // else an independent judge fallacy count. Only the checks this baseline ran appear.
+    if (m.issue_source === "moderator") {
+      const checked = m.checked || ["fallacy", "unsupported"];
+      if (checked.includes("fallacy"))
+        parts.push(cell("⚠️", "Fallacy", m.fallacy ? escapeHtml(String(m.fallacy).replace(/_/g," ")) : "None", m.fallacy ? "bad" : "good"));
+      if (checked.includes("unsupported"))
+        parts.push(cell("❓", "Unsupported Claim", m.unsupported_claim ? "Yes" : "No", m.unsupported_claim ? "bad" : "good"));
+      if (checked.includes("factual"))
+        parts.push(cell("🔎", "Factual Error", m.factual_error ? "Yes" : "No", m.factual_error ? "bad" : "good"));
+    } else if (m.issue_source === "judge") {
+      parts.push(cell("⚠️", "Fallacies", (m.fallacy_count ?? 0), (parseInt(m.fallacy_count) > 0 ? "bad" : "good")));
+    } else if (m.issue_source === "resolution") {
+      parts.push(cell("🔧", "Repair Turn", "Yes", ""));
+    }
+    if (m.sources_cited != null)
+      parts.push(cell("🔖", "Sources Cited", m.sources_cited, (m.sources_cited > 0 ? "good" : "")));
+    return `<div class="metrics">${parts.join("")}</div>`;
+  }
+
+  function moderatorMetrics(t) {
+    const m = t.metrics || {};
+    let label = "Moderator";
+    if (m.kind === "intervention") {
+      label = (m.type || "intervention").replace(/_/g," ") + (m.level ? " · L" + m.level : "") + (m.target && m.target!=="all" ? " → " + m.target : "");
+    } else if (m.kind === "summary") label = "Round summary";
+    else if (m.kind === "self_assessment") label = "Self-assessment";
+    return `<div class="metrics"><span class="badge">${escapeHtml(label)}</span></div>`;
+  }
+
+  function render(turns) {
+    const box = document.getElementById("turns");
+    box.innerHTML = "";
+    if (turns.length === 0) {
+      box.innerHTML = `<div class="empty"><span class="spinner"></span> &nbsp;Warming up the first agent…</div>`;
+      return;
+    }
+    let shownRound = null;
+    turns.forEach(t => {
+      // insert a "Round N" divider whenever the round changes
+      if (t.round && t.round !== shownRound) {
+        shownRound = t.round;
+        const rd = document.createElement("div");
+        rd.className = "round-divider";
+        rd.innerHTML = `<span>Round ${t.round}</span>`;
+        box.appendChild(rd);
+      }
+      const div = document.createElement("div");
+      const color = COLORS[t.agent_name] || "#888";
+      const turnno = t.turn_number ? `<span class="turnno">#${t.turn_number}</span>` : "";
+      if (t.is_moderator) {
+        div.className = "box mod";
+        div.innerHTML =
+          `<div class="head"><span class="avatar" style="background:#6b5bd0">🎙️</span>`
+          + `<span class="who" style="color:#c9b8ef">Moderator</span>${turnno}</div>`
+          + `<div class="body">${renderMarkdown(t.content)}</div>${moderatorMetrics(t)}`;
+      } else {
+        const initial = (t.agent_name || "?").charAt(0).toUpperCase();
+        div.className = "box";
+        div.style.borderColor = color;
+        div.innerHTML =
+          `<div class="head"><span class="avatar" style="background:${color}">${initial}</span>`
+          + `<span class="who" style="color:${color}">${t.agent_name}</span>${turnno}</div>`
+          + `<div class="body">${renderMarkdown(t.content)}</div>${debaterMetrics(t)}`;
+      }
+      box.appendChild(div);
+    });
+  }
+
+  function escapeHtml(s){ return (s||"").replace(/[&<>]/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c])); }
+
+  // "View full rubric" — expands the per-metric sub-check chips in the side panel
+  (function(){
+    const btn = document.getElementById("rubricToggle");
+    const guide = document.querySelector(".guide");
+    if (btn && guide) btn.addEventListener("click", () => {
+      const open = guide.classList.toggle("show-rubric");
+      btn.innerHTML = open ? "Hide full rubric &uarr;" : "View full rubric &rarr;";
+    });
+  })();
+
+  // Render a debater/moderator turn as clean HTML. HTML is escaped FIRST (so this
+  // is XSS-safe), then a small, deliberate markdown subset is applied: **bold**,
+  // *italic*, "- " / "* " bullet lists, and blank-line paragraphs. This turns the
+  // raw "**DEFEND**"-style text into a proper-looking dialogue.
+  function renderMarkdown(s){
+    let h = escapeHtml(s || "").replace(/\r\n/g, "\n").trim();
+    h = h.replace(/\*\*([^*]+?)\*\*/g, "<strong>$1</strong>");           // bold
+    h = h.replace(/(^|[^*])\*(?!\s)([^*\n]+?)\*/g, "$1<em>$2</em>");     // italic
+    const blocks = h.split(/\n{2,}/);
+    return blocks.map(b => {
+      const lines = b.split(/\n/).map(l => l.trim()).filter(Boolean);
+      if (lines.length && lines.every(l => /^[-*•]\s+/.test(l))) {
+        return "<ul>" + lines.map(l => "<li>" + l.replace(/^[-*•]\s+/, "") + "</li>").join("") + "</ul>";
+      }
+      return "<p>" + lines.join("<br>") + "</p>";
+    }).join("");
+  }
+
+  function setStatus(status, turnCount){
+    const p = document.getElementById("statusPill");
+    p.className = "status " + status;
+    p.innerHTML = status === "running" ? '<span class="spinner"></span> Running'
+                : status === "done" ? "✓ Complete" : "⚠ Error";
+    // enable the PDF download once the debate has finished OR stopped early --
+    // an interrupted debate can still be saved, as long as it produced any turns.
+    const btn = document.getElementById("pdfBtn");
+    const canSave = (status === "done" || status === "error") && (turnCount || 0) > 0;
+    if (canSave) {
+      btn.disabled = false;
+      btn.classList.add("ready");
+      if (status === "error") {
+        btn.textContent = "Save partial PDF";
+        btn.title = "download what was captured before the debate stopped";
+      } else {
+        btn.title = "download the full transcript";
+      }
+    }
+  }
+
+  document.getElementById("pdfBtn").addEventListener("click", () => {
+    if (document.getElementById("pdfBtn").disabled) return;
+    window.location.href = "/api/transcript/" + DEBATE_ID;
+  });
+
+  async function poll() {
+    try {
+      const res = await fetch("/api/status/" + DEBATE_ID);
+      const data = await res.json();
+      // re-render only when something changed (count or metrics signature)
+      const sig = JSON.stringify(data.turns.map(t => [t.turn_number, t.metrics_status]));
+      if (sig !== lastSig) { render(data.turns); lastSig = sig; }
+      setStatus(data.status, data.turns.length);
+      updateStepper(data.turns, data.status);
+      if (data.status === "running") setTimeout(poll, 1500);
+      else if (data.status === "error") {
+        const box = document.getElementById("turns");
+        const d = document.createElement("div");
+        d.className = "box"; d.style.borderColor = "#ff8a8a";
+        d.innerHTML = `<div class="head" style="color:#ff8a8a">Error</div><div class="body">${escapeHtml(data.error||"unknown")}</div>`;
+        box.appendChild(d);
+      }
+    } catch (e) { setTimeout(poll, 2500); }
+  }
+  poll();
+</script>
+</body>
+</html>

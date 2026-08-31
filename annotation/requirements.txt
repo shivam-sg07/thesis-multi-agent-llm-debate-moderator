@@ -1,0 +1,7 @@
+# Minimal deps for the standalone annotation web app ONLY.
+# (Deliberately excludes the debate-engine stack -- no torch/qdrant/LLM libs --
+#  so the deploy is small and fast.)
+Flask>=3.0,<4
+SQLAlchemy>=2.0,<3
+psycopg2-binary>=2.9      # Postgres driver (Supabase) -- unused locally on SQLite
+gunicorn>=21             # production WSGI server

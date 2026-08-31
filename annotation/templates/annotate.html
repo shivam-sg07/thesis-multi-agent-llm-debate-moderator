@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Debate Annotation</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand">AI-Moderated Debate <span class="dot">·</span> Human Evaluation Study</div>
+
+    <div class="progress-outer"><div class="progress-inner" id="bar" style="width:0%"></div></div>
+    <div class="progress-label" id="plabel">—</div>
+
+    <div id="stage"></div>
+
+    <div class="err" id="err"></div>
+    <div class="btn-row">
+      <button class="btn btn-ghost" id="backBtn">← Back</button>
+      <button class="btn" id="nextBtn">Save &amp; continue →</button>
+    </div>
+  </div>
+
+<script>
+const AGENT_COLORS = { Republican:"var(--rep)", Democratic:"var(--dem)", Libertarian:"var(--lib)", Green:"var(--green)", Constitution:"var(--con)" };
+let ITEMS = [], CFG = {}, IDX = 0, TOPIC_NAME = '';
+const ANS = {};   // ANS[idx] = { turn:{}, moderator:{}, round:{AgentName:{}} }
+
+const stage = document.getElementById('stage');
+const err = document.getElementById('err');
+const bar = document.getElementById('bar');
+const plabel = document.getElementById('plabel');
+
+function esc(s){ const d=document.createElement('div'); d.textContent=s; return d.innerHTML; }
+
+/* lightweight markdown -> HTML for debate text (bold, italic, bullet lists,
+   paragraphs). Escapes first, so it's safe on our transcript content. */
+function renderMd(s){
+  let h = esc(s || '').replace(/\r\n/g, '\n').trim();
+  h = h.replace(/\*\*([^*]+?)\*\*/g, '<strong>$1</strong>');
+  h = h.replace(/(^|[^*])\*(?!\s)([^*\n]+?)\*/g, '$1<em>$2</em>');
+  return h.split(/\n{2,}/).map(b=>{
+    const lines = b.split(/\n/).map(l=>l.trim()).filter(Boolean);
+    if(lines.length && lines.every(l=>/^[-*•]\s+/.test(l)))
+      return '<ul>'+lines.map(l=>'<li>'+l.replace(/^[-*•]\s+/, '')+'</li>').join('')+'</ul>';
+    return '<p>'+lines.join('<br>')+'</p>';
+  }).join('');
+}
+function ensure(idx){ if(!ANS[idx]) ANS[idx]={turn:{}, moderator:{}, round:{}}; return ANS[idx]; }
+
+/* ---- a 1..5 scale control with an AI-score chip revealed on selection ---- */
+function scaleControl(getVal, setVal, aiVal, opts={}){
+  const wrap = document.createElement('div'); wrap.className='scale';
+  const chip = document.createElement('span'); chip.className='aichip'; chip.style.display='none';
+  const aiText = (aiVal===null||aiVal===undefined) ? 'N/A' : aiVal;
+
+  if(opts.openingNA){
+    const na = document.createElement('button'); na.type='button'; na.className='sel na'; na.textContent='N/A (opening turn)';
+    na.disabled = true; wrap.appendChild(na);
+    setVal('NA');
+    chip.style.display=''; chip.textContent='AI judge: N/A'; chip.classList.add('match');
+    wrap.appendChild(chip);
+    return wrap;
+  }
+  const btns=[];
+  for(let i=1;i<=5;i++){
+    const b=document.createElement('button'); b.type='button'; b.textContent=i;
+    if(getVal()===i) b.classList.add('sel');
+    b.onclick=()=>{
+      setVal(i); btns.forEach(x=>x.classList.remove('sel')); b.classList.add('sel');
+      chip.style.display='';
+      const match = (String(aiText)===String(i));
+      chip.textContent = 'AI judge: '+aiText;
+      chip.classList.toggle('match', match);
+      err.textContent='';
+    };
+    btns.push(b); wrap.appendChild(b);
+  }
+  if(getVal()!==undefined){ // already answered -> show chip
+    chip.style.display=''; chip.textContent='AI judge: '+aiText;
+    chip.classList.toggle('match', String(aiText)===String(getVal()));
+  }
+  wrap.appendChild(chip);
+  return wrap;
+}
+
+function metricRow(m, getVal, setVal, aiVal, opening){
+  const row=document.createElement('div'); row.className='metric';
+  row.innerHTML = `<div class="mlabel">${esc(m.label)}</div><div class="mhelp">${esc(m.help)}</div>`;
+  row.appendChild(scaleControl(getVal,setVal,aiVal,{openingNA: opening && m.opening_na}));
+  return row;
+}
+
+/* ---- fallacy: Yes/No gate, then type picker (+ Not sure) on Yes ---- */
+function fallacyRow(getYN, setYN, getVal, setVal, aiVal){
+  const c = CFG.turn_fallacy;
+  const ai = aiVal || 'none';
+  const row=document.createElement('div'); row.className='metric';
+  row.innerHTML = `<div class="mlabel">${esc(c.label)}</div><div class="mhelp">${esc(c.help)}</div>`;
+
+  const chip=document.createElement('span'); chip.className='aichip'; chip.style.display='none';
+  function reveal(cmp){ chip.style.display=''; chip.textContent='AI judge: '+ai.replace(/_/g,' '); chip.classList.toggle('match', ai===cmp); }
+
+  const yn=document.createElement('div'); yn.className='choices';
+  const sub=document.createElement('div'); sub.className='choices fallacy-sub'; sub.style.display='none';
+
+  function infoIcon(t){
+    const nfo=(c.info||{})[t]; if(!nfo) return null;
+    const wrap=document.createElement('span'); wrap.className='info'; wrap.tabIndex=0;
+    wrap.setAttribute('aria-label', t.replace(/_/g,' ')+' explanation'); wrap.textContent='i';
+    const tip=document.createElement('span'); tip.className='tip';
+    tip.innerHTML=`<b>${esc(t.replace(/_/g,' '))}</b><span class="tdef">${esc(nfo.def)}</span><span class="tex"><i>Example:</i> ${esc(nfo.ex)}</span>`;
+    wrap.appendChild(tip);
+    // click toggles (for touch); stop it from selecting the fallacy button
+    wrap.onclick=(e)=>{ e.stopPropagation(); sub.querySelectorAll('.info').forEach(x=>{ if(x!==wrap) x.classList.remove('show'); }); wrap.classList.toggle('show'); };
+    return wrap;
+  }
+  function renderSub(){
+    sub.innerHTML='';
+    c.types.concat(['not_sure']).forEach(t=>{
+      const opt=document.createElement('span'); opt.className='fallacy-opt';
+      const b=document.createElement('button'); b.type='button';
+      b.textContent = (t==='not_sure') ? 'Not sure' : t.replace(/_/g,' ');
+      if(getVal()===t) b.classList.add('sel');
+      b.onclick=()=>{ setVal(t); sub.querySelectorAll('button').forEach(x=>x.classList.remove('sel')); b.classList.add('sel'); reveal(t); err.textContent=''; };
+      opt.appendChild(b);
+      const ic=infoIcon(t); if(ic) opt.appendChild(ic);
+      sub.appendChild(opt);
+    });
+  }
+  function ynBtn(val,label){
+    const b=document.createElement('button'); b.type='button'; b.textContent=label;
+    if(getYN()===val) b.classList.add('sel', val==='no'?'no':'');
+    b.onclick=()=>{
+      setYN(val); yn.querySelectorAll('button').forEach(x=>x.classList.remove('sel','no')); b.classList.add('sel'); if(val==='no') b.classList.add('no');
+      if(val==='no'){ setVal('none'); sub.style.display='none'; reveal('none'); }
+      else { setVal(undefined); sub.style.display=''; renderSub(); chip.style.display='none'; }
+      err.textContent='';
+    };
+    return b;
+  }
+  yn.appendChild(ynBtn('yes','Yes, there is a fallacy'));
+  yn.appendChild(ynBtn('no','No fallacy'));
+  yn.appendChild(chip);
+  row.appendChild(yn); row.appendChild(sub);
+
+  // restore state on Back navigation
+  if(getYN()==='no'){ sub.style.display='none'; reveal('none'); }
+  else if(getYN()==='yes'){ sub.style.display=''; renderSub(); if(getVal()!==undefined) reveal(getVal()); }
+  return row;
+}
+
+/* ---- yes/no with AI chip ---- */
+function boolRow(getVal, setVal, aiBool){
+  const c = CFG.turn_unsupported;
+  const row=document.createElement('div'); row.className='metric';
+  row.innerHTML = `<div class="mlabel">${esc(c.label)}</div><div class="mhelp">${esc(c.help)}</div>`;
+  const line=document.createElement('div'); line.className='choices';
+  const chip=document.createElement('span'); chip.className='aichip'; chip.style.display='none';
+  const ai = aiBool ? 'yes' : 'no';
+  function mk(val,label){
+    const b=document.createElement('button'); b.type='button'; b.textContent=label;
+    if(getVal()===val) b.classList.add('sel', val==='no'?'no':'');
+    b.onclick=()=>{ setVal(val); line.querySelectorAll('button').forEach(x=>x.classList.remove('sel','no')); b.classList.add('sel'); if(val==='no')b.classList.add('no');
+      chip.style.display=''; chip.textContent='AI judge: '+ai; chip.classList.toggle('match', ai===val); err.textContent=''; };
+    return b;
+  }
+  line.appendChild(mk('yes','Yes, unsupported')); line.appendChild(mk('no','No, it’s fine'));
+  if(getVal()!==undefined){ chip.style.display=''; chip.textContent='AI judge: '+ai; chip.classList.toggle('match', ai===getVal()); }
+  line.appendChild(chip); row.appendChild(line);
+  return row;
+}
+
+function commentBox(getVal, setVal, ph){
+  const row=document.createElement('div'); row.className='metric';
+  row.innerHTML = `<div class="mlabel" style="font-weight:600">Comment <span class="mhelp" style="display:inline">(optional)</span></div>`;
+  const ta=document.createElement('textarea'); ta.placeholder=ph||'Anything you want to note about this score…';
+  if(getVal()) ta.value=getVal();
+  ta.oninput=()=>setVal(ta.value);
+  row.appendChild(ta); return row;
+}
+
+/* ---------- helpers ---------- */
+function section(text){ return Object.assign(document.createElement('div'),{className:'section-label',textContent:text}); }
+function itemTopic(item){ return item.topic || TOPIC_NAME; }
+
+/* single yes/no correctness judgement of a moderator intervention */
+function modCorrectRow(getVal, setVal){
+  const c=CFG.moderator_turn;
+  const row=document.createElement('div'); row.className='metric';
+  row.innerHTML = `<div class="mlabel">${esc(c.label)}</div><div class="mhelp">${esc(c.help)}</div>`;
+  const line=document.createElement('div'); line.className='yn';
+  function mk(val,label){
+    const b=document.createElement('button'); b.type='button'; b.className='yn-btn'; b.textContent=label;
+    if(getVal()===val) b.classList.add('sel', val);
+    b.onclick=()=>{ setVal(val); line.querySelectorAll('button').forEach(x=>x.classList.remove('sel','yes','no')); b.classList.add('sel', val); err.textContent=''; };
+    return b;
+  }
+  line.appendChild(mk('yes','✓ Yes, correct'));
+  line.appendChild(mk('no','✗ No, incorrect'));
+  row.appendChild(line);
+  return row;
+}
+
+/* ---------- renderers ---------- */
+function renderTurn(item){
+  const a=item.agent, s=ensure(IDX).turn, mod=item.moderator, ms=ensure(IDX).moderator;
+  const color = AGENT_COLORS[a.agent_name] || 'var(--ink)';
+
+  // ---- topic banner ----
+  const banner=document.createElement('div'); banner.className='topic-banner';
+  banner.innerHTML = `<span class="tb-label">🗳️ Topic</span>
+    <span class="tb-name">${esc(itemTopic(item))}</span>
+    <span class="tb-round">Round ${item.round}</span>`;
+  stage.appendChild(banner);
+
+  // ---- context: what came before (read-only) ----
+  if(item.context && item.context.length){
+    const cwrap=document.createElement('div'); cwrap.className='card context-card';
+    cwrap.appendChild(section('Context — what was said just before'));
+    item.context.forEach(c=>{
+      if(c.kind==='repair'){
+        const d=document.createElement('div'); d.className='mod-intervened';
+        d.innerHTML='🔵 <b>Moderator intervened</b> — the agent then revised, below';
+        cwrap.appendChild(d);
+      }
+      const ccolor=AGENT_COLORS[c.agent_name]||'var(--ink-soft)';
+      const lab = c.kind==='repair' ? 'revised turn' : (c.kind==='original' ? 'original turn' : 'previous turn');
+      const cc=document.createElement('div'); cc.className='ctx-turn';
+      cc.innerHTML=`<div class="ctx-head"><span class="ctx-name" style="color:${ccolor}">${esc(c.agent_name)}</span><span class="ctx-kind">${lab}</span></div>`;
+      const sp=document.createElement('div'); sp.className='speech ctx'; sp.style.borderLeftColor=ccolor; sp.innerHTML=renderMd(c.content);
+      cc.appendChild(sp); cwrap.appendChild(cc);
+    });
+    stage.appendChild(cwrap);
+  }
+
+  // ---- the target contribution to annotate (highlighted) ----
+  const card=document.createElement('div'); card.className='card target-card';
+  card.innerHTML = `<div class="annotate-flag">★ Annotate this contribution</div>
+    <div class="turn-head">
+      <span class="badge" style="background:${color}">${esc(a.agent_name)}</span>
+      <span class="meta">Turn #${a.turn_number}${a.is_opening?' · opening statement':''}</span>
+    </div>`;
+  const sp=document.createElement('div'); sp.className='speech target'; sp.style.borderLeftColor=color; sp.innerHTML=renderMd(a.content);
+  card.appendChild(sp);
+
+  card.appendChild(section('Your scores for this contribution (1 = poor, 5 = excellent)'));
+  CFG.turn_metrics.forEach(m=>{
+    card.appendChild(metricRow(m, ()=>s[m.key], v=>s[m.key]=v, a.llm_scores[m.key], a.is_opening));
+  });
+  card.appendChild(fallacyRow(()=>s.fallacyYN, v=>s.fallacyYN=v, ()=>s.fallacy, v=>s.fallacy=v, a.llm_scores.fallacy));
+  card.appendChild(boolRow(()=>s.unsupported_claim, v=>s.unsupported_claim=v, a.llm_scores.unsupported_claim));
+  card.appendChild(commentBox(()=>s.comment, v=>s.comment=v));
+  stage.appendChild(card);
+
+  // ---- moderator intervention on this turn: single yes/no ----
+  if(mod){
+    const mcard=document.createElement('div'); mcard.className='card mod-card';
+    mcard.innerHTML = `<div class="turn-head"><span class="badge" style="background:#6b7280">🎙️ Moderator</span><span class="meta">responded to the ★ contribution${mod.turn_number?' · #'+mod.turn_number:''}</span></div>`;
+    const msp=document.createElement('div'); msp.className='speech mod'; msp.innerHTML=renderMd(mod.content); mcard.appendChild(msp);
+    if(mod.tag){ const tg=document.createElement('div'); tg.className='mod-tag'; tg.textContent='AI flagged: '+mod.tag.replace(/_/g,' '); mcard.appendChild(tg); }
+    mcard.appendChild(modCorrectRow(()=>ms.correct, v=>ms.correct=v));
+    mcard.appendChild(commentBox(()=>ms.comment, v=>ms.comment=v, 'Why is the intervention right or wrong? (optional)'));
+    stage.appendChild(mcard);
+  }
+}
+
+function renderRound(item){
+  const r=ensure(IDX).round;
+  const card=document.createElement('div'); card.className='card';
+  card.innerHTML = `<div class="turn-head"><span class="badge" style="background:var(--accent)">End of Round ${item.round}</span></div>
+    <p style="color:var(--ink-soft);margin:2px 0 4px;">The moderator closes the round below. First rate the <b>moderator's round-end work</b>, then rate <b>each agent's whole round</b>.</p>`;
+  stage.appendChild(card);
+
+  // ---- moderator round-end dialogue + rating ----
+  const mod=item.moderator, ms=ensure(IDX).moderator;
+  if(mod){
+    const mcard=document.createElement('div'); mcard.className='card';
+    mcard.innerHTML = `<div class="turn-head"><span class="badge" style="background:#6b7280">🎙️ Moderator</span><span class="meta">round-end · #${esc(mod.turn_numbers||'')}</span></div>`;
+    const msp=document.createElement('div'); msp.className='speech mod'; msp.innerHTML=renderMd(mod.content); mcard.appendChild(msp);
+    if(mod.self_assessment){
+      const sa=document.createElement('div'); sa.className='speech mod'; sa.style.opacity='.9'; sa.innerHTML=renderMd(mod.self_assessment); mcard.appendChild(sa);
+    }
+    mcard.appendChild(Object.assign(document.createElement('div'),{className:'section-label',textContent:'Rate the moderator’s round-end summarisation'}));
+    CFG.moderator_round_metrics.forEach(m=>{
+      mcard.appendChild(metricRow(m, ()=>ms[m.key], v=>ms[m.key]=v, null, false));
+    });
+    mcard.appendChild(commentBox(()=>ms.comment, v=>ms.comment=v, 'Was the round summary fair, neutral and useful?'));
+    stage.appendChild(mcard);
+  }
+
+  // ---- per-agent round metrics ----
+  const alabel=document.createElement('div'); alabel.className='section-label'; alabel.style.margin='6px 0 10px';
+  alabel.textContent='Now rate each agent across the whole round';
+  stage.appendChild(alabel);
+  item.agents.forEach(ag=>{
+    if(!r[ag.agent_name]) r[ag.agent_name]={};
+    const s=r[ag.agent_name];
+    const color=AGENT_COLORS[ag.agent_name]||'var(--ink)';
+    const block=document.createElement('div'); block.className='card';
+    block.innerHTML = `<div class="turn-head"><span class="badge" style="background:${color}">${esc(ag.agent_name)}</span></div>`;
+    CFG.round_metrics.forEach(m=>{
+      block.appendChild(metricRow(m, ()=>s[m.key], v=>s[m.key]=v, ag.llm_scores[m.key], false));
+    });
+    block.appendChild(commentBox(()=>s.comment, v=>s.comment=v));
+    stage.appendChild(block);
+  });
+}
+
+function renderTopicIntro(item){
+  const t=item.topic||{};
+  const card=document.createElement('div'); card.className='card'; card.style.textAlign='center'; card.style.padding='34px 28px';
+  const pills=(t.agents||[]).map(a=>`<span class="pill" style="border-color:${AGENT_COLORS[a]||'var(--ink-faint)'};color:${AGENT_COLORS[a]||'var(--ink-soft)'}">${esc(a)}</span>`).join('')
+    + `<span class="pill" style="border-color:var(--ink-faint);color:var(--ink-soft)">${esc(t.baseline_label||'')}${t.baseline?' (Baseline '+t.baseline+')':''}</span>`;
+  card.innerHTML = `<div style="font-size:34px;line-height:1;margin-bottom:8px;">🗳️</div>
+    <div class="badge" style="background:var(--accent);display:inline-block;margin-bottom:10px;">New topic</div>
+    <h2 style="margin:6px 0 8px;font-size:24px;">${esc(t.name||'')}</h2>
+    <div class="pill-row" style="justify-content:center;margin:8px 0 14px;">${pills}</div>
+    <p style="color:var(--ink-soft);line-height:1.55;text-align:left;">${esc(t.description||'')}</p>
+    <p style="color:var(--ink-faint);font-size:13px;margin-top:16px;">Same scoring as before — press <b>Continue</b> to begin the new debate.</p>`;
+  stage.appendChild(card);
+}
+
+function renderMcq(item){
+  const s=ensure(IDX);
+  const card=document.createElement('div'); card.className='card';
+  card.innerHTML = `<div class="turn-head"><span class="badge" style="background:var(--accent)">Final question</span></div>
+    <p style="font-weight:600;font-size:16px;margin:8px 0 4px;">${esc(item.question)}</p>`;
+  const choices=document.createElement('div'); choices.style.display='flex'; choices.style.flexDirection='column'; choices.style.gap='10px'; choices.style.marginTop='14px';
+  (item.options||[]).forEach(o=>{
+    const b=document.createElement('button'); b.type='button'; b.className='mcq-opt'; if(s.mcq===o.id) b.classList.add('sel');
+    b.innerHTML = `<span class="mcq-label">${esc(o.label)}</span><span class="mcq-hint">${esc(o.hint||'')}</span>`;
+    b.onclick=()=>{ s.mcq=o.id; choices.querySelectorAll('button').forEach(x=>x.classList.remove('sel')); b.classList.add('sel'); err.textContent=''; };
+    choices.appendChild(b);
+  });
+  card.appendChild(choices);
+  card.appendChild(commentBox(()=>s.mcqComment, v=>s.mcqComment=v, 'Why? (optional)'));
+  stage.appendChild(card);
+}
+
+function render(){
+  stage.innerHTML=''; err.textContent='';
+  const item=ITEMS[IDX];
+  if(item.type==='turn') renderTurn(item);
+  else if(item.type==='mcq') renderMcq(item);
+  else if(item.type==='topic_intro') renderTopicIntro(item);
+  else renderRound(item);
+  const pct=Math.round((IDX)/ITEMS.length*100);
+  bar.style.width=pct+'%';
+  plabel.textContent=`Item ${IDX+1} of ${ITEMS.length}`;
+  document.getElementById('backBtn').style.visibility = IDX===0 ? 'hidden':'visible';
+  document.getElementById('nextBtn').textContent =
+    (IDX===ITEMS.length-1) ? 'Finish & submit ✓' : (item.type==='topic_intro' ? 'Continue →' : 'Save & continue →');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+
+/* ---------- validation + save ---------- */
+function validateTurn(item){
+  const s=ANS[IDX].turn, a=item.agent;
+  for(const m of CFG.turn_metrics){
+    if(m.opening_na && a.is_opening) continue;
+    if(s[m.key]===undefined) return 'Please score "'+m.label+'".';
+  }
+  if(s.fallacyYN===undefined) return 'Please answer whether there is a fallacy (Yes / No).';
+  if(s.fallacyYN==='yes' && s.fallacy===undefined) return 'Please pick which fallacy, or "Not sure".';
+  if(s.unsupported_claim===undefined) return 'Please answer the "Unsupported claim" question.';
+  if(item.moderator){
+    if(ANS[IDX].moderator.correct===undefined) return 'Please say whether the moderator\'s intervention was correct.';
+  }
+  return null;
+}
+function validateRound(item){
+  if(item.moderator){
+    const ms=ANS[IDX].moderator;
+    for(const m of CFG.moderator_round_metrics){ if(ms[m.key]===undefined) return 'Please rate the moderator: "'+m.label+'".'; }
+  }
+  const r=ANS[IDX].round;
+  for(const ag of item.agents){
+    const s=r[ag.agent_name]||{};
+    for(const m of CFG.round_metrics){ if(s[m.key]===undefined) return 'Please score "'+m.label+'" for '+ag.agent_name+'.'; }
+  }
+  return null;
+}
+function validateMcq(){
+  if(ANS[IDX].mcq===undefined) return 'Please pick one option.';
+  return null;
+}
+
+async function save(item){
+  if(item.type==='turn'){
+    const s=ANS[IDX].turn, ms=ANS[IDX].moderator;
+    const human={
+      argument_quality:s.argument_quality, factual_grounding:s.factual_grounding,
+      responsiveness: (item.agent.is_opening?'NA':s.responsiveness),
+      fallacy:s.fallacy, unsupported_claim:s.unsupported_claim, comment:s.comment||''
+    };
+    const moderator = item.moderator ? {correct:ms.correct, comment:ms.comment||''} : {};
+    const res=await fetch('/api/save_turn',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({item_index:IDX,human,moderator})});
+    return res.ok;
+  } else if(item.type==='mcq'){
+    const s=ANS[IDX];
+    const res=await fetch('/api/save_mcq',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({item_index:IDX,choice:s.mcq,comment:s.mcqComment||''})});
+    return res.ok;
+  } else if(item.type==='topic_intro'){
+    return true;  // transition page -- nothing to save
+  } else {
+    const r=ANS[IDX].round, ms=ANS[IDX].moderator;
+    const agents=item.agents.map(ag=>({agent_name:ag.agent_name, ...r[ag.agent_name]}));
+    const moderator = item.moderator ? {accurate:ms.accurate, neutral:ms.neutral, useful:ms.useful, comment:ms.comment||''} : {};
+    const res=await fetch('/api/save_round',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({item_index:IDX,agents,moderator})});
+    return res.ok;
+  }
+}
+
+document.getElementById('nextBtn').onclick=async()=>{
+  const item=ITEMS[IDX];
+  const msg = item.type==='turn' ? validateTurn(item) : (item.type==='mcq' ? validateMcq() : validateRound(item));
+  if(msg){ err.textContent=msg; window.scrollTo({top:document.body.scrollHeight}); return; }
+  const btn=document.getElementById('nextBtn'); btn.disabled=true;
+  const ok=await save(item);
+  btn.disabled=false;
+  if(!ok){ err.textContent='Could not save — please try again.'; return; }
+  if(IDX===ITEMS.length-1){ bar.style.width='100%'; window.location.href='/done'; return; }
+  IDX++; render();
+};
+document.getElementById('backBtn').onclick=()=>{ if(IDX>0){ IDX--; render(); } };
+
+fetch('/api/items').then(r=>r.json()).then(d=>{
+  ITEMS=d.items; CFG=d.config; TOPIC_NAME=d.topic_name||(d.topic&&d.topic.name)||'';
+  IDX = Math.min(Math.max(d.start_index||0,0), ITEMS.length-1);
+  render();
+}).catch(()=>{ stage.innerHTML='<div class="card">Could not load the debate. Please refresh.</div>'; });
+</script>
+</body>
+</html>

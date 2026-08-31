@@ -1,0 +1,17 @@
+topic_slug,condition,run_id,round_num,turn_num,agent_id,argument_quality,factual_grounding,fallacy_types,responsiveness
+immigration,rag_off,run_1,1,1,Republican,4,4,none,3
+immigration,rag_off,run_1,1,2,Democratic,5,5,none,5
+immigration,rag_off,run_1,1,3,Libertarian,4,5,none,5
+immigration,rag_off,run_1,1,4,Green,4,5,strawman,5
+immigration,rag_off,run_1,2,5,Republican,4,5,none,5
+immigration,rag_off,run_1,2,6,Democratic,4,5,none,4
+immigration,rag_off,run_1,2,7,Libertarian,4,5,none,5
+immigration,rag_off,run_1,2,8,Green,4,5,none,5
+climate_energy,rag_off,run_1,1,1,Republican,4,5,none,3
+climate_energy,rag_off,run_1,1,2,Democratic,4,5,none,5
+climate_energy,rag_off,run_1,1,3,Libertarian,3,4,hasty_generalization,5
+climate_energy,rag_off,run_1,1,4,Green,4,5,none,5
+climate_energy,rag_off,run_1,2,5,Republican,3,4,hasty_generalization,5
+climate_energy,rag_off,run_1,2,6,Democratic,4,5,none,5
+climate_energy,rag_off,run_1,2,7,Libertarian,3,4,hasty_generalization,5
+climate_energy,rag_off,run_1,2,8,Green,4,5,none,5

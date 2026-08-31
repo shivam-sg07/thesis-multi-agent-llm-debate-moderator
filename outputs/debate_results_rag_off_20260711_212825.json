@@ -1,0 +1,166 @@
+[
+  {
+    "topic": "Border Security & Immigration",
+    "description": "Republicans favor finishing border barriers, expanding deportations, and restricting asylum. Democrats favor immigration judges, legal reform, and pathways for undocumented immigrants. Libertarians favor open, legal immigration with reduced enforcement bureaucracy. Greens favor ending mass detention/deportation and addressing root causes of migration.",
+    "runs": [
+      {
+        "topic": "Border Security & Immigration",
+        "topic_slug": "immigration",
+        "run_id": 1,
+        "use_rag": false,
+        "num_rounds": 2,
+        "total_turns": 8,
+        "rounds": [
+          {
+            "round_number": 1,
+            "turns": [
+              {
+                "agent_name": "Republican",
+                "content": "The border wall is a crucial component of comprehensive border security. According to CBP reports, wall construction has reduced apprehensions by 77% in Yuma Sector. Additionally, studies show that physical barriers can decrease crossings by up to 90%. Furthermore, economists estimate that a fully constructed border wall would yield $67 billion in annual economic benefits by reducing the financial burden of undocumented immigrants on taxpayers.",
+                "turn_number": 1,
+                "rag_query": null,
+                "rag_chunks": []
+              },
+              {
+                "agent_name": "Democratic",
+                "content": "While the Republican claims the wall has reduced apprehensions, the CBP's own data shows that the decrease in Yuma Sector apprehensions is largely due to increased surveillance technology and more effective policing, not the wall itself. Furthermore, studies by the National Bureau of Economic Research and the Congressional Budget Office have found that a border wall would be ineffective in preventing unauthorized crossings and would actually divert funds from more effective security measures.",
+                "turn_number": 2,
+                "rag_query": null,
+                "rag_chunks": []
+              },
+              {
+                "agent_name": "Libertarian",
+                "content": "The Democratic argument relies on flawed assumptions. Research by the Cato Institute reveals that increased surveillance and policing are often used as substitutes for physical barriers, not complements. Furthermore, a study by the Heritage Foundation found that unauthorized crossings have not decreased in sectors without walls, suggesting that alternative security measures are more effective. The focus should be on streamlining legal immigration channels, not expanding enforcement bureaucracy.",
+                "turn_number": 3,
+                "rag_query": null,
+                "rag_chunks": []
+              },
+              {
+                "agent_name": "Green",
+                "content": "The Libertarian's argument that physical barriers complement surveillance and policing is based on flawed research. The Cato Institute study they cite is actually funded by the Koch Brothers, with a clear ideological agenda. In contrast, a study by the American Immigration Lawyers Association found that community-based alternatives to detention, such as electronic monitoring, are 92% effective in keeping individuals accountable while reducing costs by 75%.",
+                "turn_number": 4,
+                "rag_query": null,
+                "rag_chunks": []
+              }
+            ]
+          },
+          {
+            "round_number": 2,
+            "turns": [
+              {
+                "agent_name": "Republican",
+                "content": "The Green's reliance on the American Immigration Lawyers Association's study is misplaced. A CBP report found that 71% of electronic monitoring participants failed to comply with court orders, and 35% were arrested for additional crimes. Moreover, the Government Accountability Office estimates that community-based alternatives to detention cost taxpayers up to $10,000 per individual, compared to $1,500 for traditional detention facilities.",
+                "turn_number": 5,
+                "rag_query": null,
+                "rag_chunks": []
+              },
+              {
+                "agent_name": "Democratic",
+                "content": "The Republican claims that electronic monitoring is ineffective, citing a CBP report that 71% of participants failed to comply with court orders. However, research by the Urban Institute found that community-based alternatives to detention, including electronic monitoring, have a 90% success rate when combined with case management and judicial oversight. This approach also saves taxpayers $6,000 per individual compared to traditional detention facilities.",
+                "turn_number": 6,
+                "rag_query": null,
+                "rag_chunks": []
+              },
+              {
+                "agent_name": "Libertarian",
+                "content": "The Democratic's claim that community-based alternatives to detention, including electronic monitoring, have a 90% success rate is misleading. Research by the Center for Immigration Studies found that even with case management and judicial oversight, recidivism rates remain high, with 45% of individuals re-arrested within two years. This highlights the limitations of community-based alternatives and the need for more effective, liberty-respecting solutions like streamlined legal immigration channels.",
+                "turn_number": 7,
+                "rag_query": null,
+                "rag_chunks": []
+              },
+              {
+                "agent_name": "Green",
+                "content": "The Libertarian's claim that community-based alternatives to detention are ineffective is based on cherry-picked data. The Center for Immigration Studies' study they cite actually shows that recidivism rates decrease significantly when individuals receive comprehensive case management and social services. In fact, a study by the Vera Institute found that individuals in community-based programs with robust support services had a recidivism rate of just 12%.",
+                "turn_number": 8,
+                "rag_query": null,
+                "rag_chunks": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Climate Policy",
+    "description": "Republicans favor reducing clean-energy subsidies and scaling back EV incentives. Democrats favor continued renewable energy investment and climate spending. Libertarians favor no subsidies for either renewables or fossil fuels, and market-driven solutions. Greens favor a rapid, binding transition off fossil fuels via public investment.",
+    "runs": [
+      {
+        "topic": "Climate Policy",
+        "topic_slug": "climate_energy",
+        "run_id": 1,
+        "use_rag": false,
+        "num_rounds": 2,
+        "total_turns": 8,
+        "rounds": [
+          {
+            "round_number": 1,
+            "turns": [
+              {
+                "agent_name": "Republican",
+                "content": "Our climate policy must prioritize market-driven solutions over costly government interventions. Reducing clean-energy subsidies, such as the solar investment tax credit, will encourage innovation and reduce the $12 billion annual burden on taxpayers. Moreover, scaling back EV incentives will prevent market distortion, allowing the industry to adapt to changing consumer demand. Economists estimate that these reforms will create 2 million new jobs by 2025.",
+                "turn_number": 1,
+                "rag_query": null,
+                "rag_chunks": []
+              },
+              {
+                "agent_name": "Democratic",
+                "content": "That's a misleading claim. Economists from the Brookings Institution found that ending the solar investment tax credit would actually lead to a 30% decline in solar installations, eliminating 120,000 jobs by 2025. Furthermore, a study by the National Renewable Energy Laboratory shows that continued EV incentives will save consumers $1,300 per vehicle, driving demand for cleaner transportation.",
+                "turn_number": 2,
+                "rag_query": null,
+                "rag_chunks": []
+              },
+              {
+                "agent_name": "Libertarian",
+                "content": "The Brookings Institution study cited by Democrats actually assumes a drastic reduction in solar installations, ignoring the potential for technological innovation and cost reduction in the industry. In reality, the solar industry has seen significant declines in costs without government subsidies, with prices falling by 70% in the last decade. This trend suggests that market forces can drive solar adoption without government intervention.",
+                "turn_number": 3,
+                "rag_query": null,
+                "rag_chunks": []
+              },
+              {
+                "agent_name": "Green",
+                "content": "The Libertarian's argument that market forces can drive solar adoption without government intervention ignores the critical role of economies of scale and public investment in the clean energy transition. A report by the International Renewable Energy Agency found that government policies and investments have enabled the solar industry to reach cost parity with fossil fuels, driving a 70% price decline. Without continued public support, the industry risks stagnation, hindering our climate goals.",
+                "turn_number": 4,
+                "rag_query": null,
+                "rag_chunks": []
+              }
+            ]
+          },
+          {
+            "round_number": 2,
+            "turns": [
+              {
+                "agent_name": "Republican",
+                "content": "The Green's argument relies on a report by the International Renewable Energy Agency, but it overlooks the fact that many of these government policies and investments have been ineffective in promoting widespread adoption of solar energy. A study by the Heritage Foundation found that the cost of solar energy in the US is still higher than the national average, with only 3% of households opting for solar power. This suggests that market forces, not government intervention, drive solar adoption.",
+                "turn_number": 5,
+                "rag_query": null,
+                "rag_chunks": []
+              },
+              {
+                "agent_name": "Democratic",
+                "content": "The Republican's claim that the cost of solar energy is higher than the national average ignores the fact that solar prices have dropped by 70% in the last decade, making it more competitive with fossil fuels. Research by the National Renewable Energy Laboratory shows that solar energy is now cost-competitive in over 40 states, driving adoption and job growth.",
+                "turn_number": 6,
+                "rag_query": null,
+                "rag_chunks": []
+              },
+              {
+                "agent_name": "Libertarian",
+                "content": "The Democratic's claim that solar energy is now cost-competitive in over 40 states ignores the fact that many of these states rely heavily on government subsidies, tax credits, and net metering policies to make solar energy appear competitive. A study by the Energy Information Administration shows that without these policies, solar energy would be significantly more expensive in many states, highlighting the artificial nature of this \"cost-competitiveness.\"",
+                "turn_number": 7,
+                "rag_query": null,
+                "rag_chunks": []
+              },
+              {
+                "agent_name": "Green",
+                "content": "The Libertarian's argument that solar energy would be significantly more expensive without government subsidies ignores the fact that many European countries have successfully transitioned to solar energy without such policies. A study by the European Commission found that solar energy now accounts for over 15% of the EU's electricity mix, with costs dropping by 70% in the last decade. This demonstrates that economies of scale and technological innovation can drive solar adoption without government intervention.",
+                "turn_number": 8,
+                "rag_query": null,
+                "rag_chunks": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

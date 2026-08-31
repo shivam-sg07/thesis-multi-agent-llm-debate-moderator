@@ -1,0 +1,951 @@
+[
+  {
+    "topic": "Border Security & Immigration",
+    "description": "Republicans favor finishing border barriers, expanding deportations, and restricting asylum. Democrats favor immigration judges, legal reform, and pathways for undocumented immigrants. Libertarians favor open, legal immigration with reduced enforcement bureaucracy. Greens favor ending mass detention/deportation and addressing root causes of migration.",
+    "runs": [
+      {
+        "topic": "Border Security & Immigration",
+        "run_id": 1,
+        "error": "'NoneType' object is not subscriptable"
+      }
+    ]
+  },
+  {
+    "topic": "Climate Policy",
+    "description": "Republicans favor reducing clean-energy subsidies and scaling back EV incentives. Democrats favor continued renewable energy investment and climate spending. Libertarians favor no subsidies for either renewables or fossil fuels, and market-driven solutions. Greens favor a rapid, binding transition off fossil fuels via public investment.",
+    "runs": [
+      {
+        "topic": "Climate Policy",
+        "topic_slug": "climate_energy",
+        "run_id": 1,
+        "use_rag": true,
+        "num_rounds": 2,
+        "total_turns": 24,
+        "rounds": [
+          {
+            "round_number": 1,
+            "turns": [
+              {
+                "agent_name": "Green",
+                "content": "While the administration frames AI-driven energy demand as justification for gas expansion, this misses the compounding effect of locking in 30-year fossil infrastructure while IPCC pathways require 43% emissions cuts by 2030. Research shows renewables plus storage can meet data center loads faster and cheaper than new gas plants. The endangerment finding rollback eliminates the only near-term federal climate tool\u2014trading measurable public health costs (EPA estimates tens of thousands of premature deaths annually from particulate pollution) for contested consumer savings.",
+                "turn_number": 1,
+                "rag_query": "Climate Policy policy position from a Green perspective",
+                "rag_chunks": [
+                  {
+                    "party_id": "green",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Green Key Values\n10. **Future Focus and Sustainability** \u2014 Our actions and policies should be motivated by long-term goals, protecting natural resources and assuring that economic development is responsible to future generations.\n\n---"
+                  },
+                  {
+                    "party_id": "green",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### A. Energy Policy\n1\u20133. We call for pervasive conservation efforts, state energy policies with taxes/fines on waste and funding for alternative energy research, and mandatory carbon-reduction measures.\n4. Natural gas plants could help replace polluting nuclear and coal plants during the transition, but should not be used to feed increased demand.\n5. Renewable energy could realistically supply 10% of national energy use by 2010 and 20% by 2020 with increased emphasis, supported by incentives toward solar power stations.\n6. **\"True-cost pricing\"** reflecting ecological damage and externalities must be adopted for accurate financial accounting."
+                  },
+                  {
+                    "party_id": "green",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### H. Land Use\nGreens take a bioregional view of the ecosystem, treating land, air, and water as an interconnected, precious community deserving protection."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Purpose of this document\nThis file summarizes the shift in U.S. federal climate and energy policy since January 2025, contrasts it with the prior (Biden-era) regulatory approach, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Points of ongoing political and expert debate\n- **Legal authority:** Supporters argue Congress never explicitly authorized EPA to regulate climate pollution and that courts should return that authority to the legislature; opponents argue the endangerment finding was a valid, court-tested application of the Clean Air Act's public health mandate, and that removing it eliminates any near-term federal tool for climate regulation.\n- **Cost vs. health trade-offs:** Deregulation proponents emphasize consumer savings (e.g., lower vehicle costs, lower energy prices) and economic competitiveness; opponents cite research on air-pollution health costs and potential increases in premature deaths and healthcare burdens, though the specific figures cited by advocacy groups are contested and not universally agreed upon.\n- **Climate science framing:** The administration has generally characterized climate regulation as economically burdensome and, in some communications, has avoided or reframed climate terminology; critics describe this as scientifically unsupported; supporters frame it as focusing on measurable economic outcomes rather than contested projections.\n- **Energy strategy for AI growth:** There is broad agreement across the political spectrum that electricity demand is rising sharply due to AI infrastructure; disagreement centers on whether this should be met primarily through fossil fuel/gas expansion (administration's approach) or through accelerated renewable and nuclear buildout (a position favored by many clean-energy advocates and some parts of industry).\n- **Litigation outlook:** Nearly every major rollback described above faces or is expected to face litigation; the ultimate legal outcome (especially at the Supreme Court) is not yet settled as of mid-2026, meaning current policy could still change."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Republican",
+                "content": "The cost of delay here is American AI competitiveness ceding ground to China while we wait for storage technology that isn't yet deployable at grid scale. Lazard's 2024 LCOE data still shows natural gas combined-cycle at $45-78/MWh as the most reliable firm power, and interconnection queues for renewables now exceed 5 years in PJM and ERCOT. Data centers need 24/7 baseload, not intermittent generation. The Green position trades American technological leadership for a symbolic emissions cut that wouldn't measurably affect global temperatures.",
+                "turn_number": 2,
+                "rag_query": "Climate Policy policy position from a Republican perspective, responding to: While the administration frames AI-driven energy demand as justification for gas expansion, this misses the compounding effect of locking in 30-year fossil infrastructure while IPCC pathways require 4",
+                "rag_chunks": [
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 3: Build the Greatest Economy in History\n4. **Reliable and Abundant Low Cost Energy.** Republicans will increase energy production across the board, streamline permitting, and end market-distorting restrictions on oil, natural gas, and coal. The Republican Party will once again make America energy independent, and then energy dominant, lowering energy prices even below the record lows achieved during President Trump's first term."
+                  },
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 1: Defeat Inflation and Quickly Bring Down All Prices\n1. **Unleash American Energy.** Under President Trump, the U.S. became the number one producer of oil and natural gas in the world \u2014 and we will soon be again by lifting restrictions on American energy production and terminating the Green New Deal. Republicans will unleash energy production from all sources, including nuclear, to immediately slash inflation and power American homes, cars, and factories with reliable, abundant, and affordable energy."
+                  },
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 3: Build the Greatest Economy in History\n5. **Champion Innovation.** Republicans will pave the way for future economic greatness by leading the world in emerging industries.\n   - *Crypto:* Republicans will end Democrats' crypto crackdown and oppose the creation of a Central Bank Digital Currency. We will defend the right to mine Bitcoin, and ensure every American has the right to self-custody of their digital assets, and transact free from government surveillance and control.\n   - *Artificial Intelligence (AI):* We will repeal Joe Biden's executive order that hinders AI innovation, and imposes radical leftwing ideas on the development of this technology. In its place, Republicans support AI development rooted in free speech and human flourishing.\n   - *Expanding Freedom, Prosperity and Safety in Space:* Under Republican leadership, the United States will create a robust manufacturing industry in near earth orbit, send American astronauts back to the moon, and onward to Mars, and enhance partnerships with the rapidly expanding commercial space sector to revolutionize our ability to access, live in, and develop assets in space."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Key actions since January 2025\n12. **Fossil fuel and AI-driven energy buildout:** The administration has emphasized expanding gas-fired power generation and easing permitting to meet rising electricity demand from AI data centers, framing this as an energy-abundance and cost-reduction strategy."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Purpose of this document\nThis file summarizes the shift in U.S. federal climate and energy policy since January 2025, contrasts it with the prior (Biden-era) regulatory approach, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Green",
+                "content": "The Republican's own Lazard data shows utility-scale solar at $29\u201392/MWh and wind at $27\u201373/MWh\u2014competitive with gas before fuel price volatility. BloombergNEF reports battery storage costs fell 90% in the last decade, with 4-hour systems now undercutting gas peakers in multiple markets. The 5-year interconnection queue proves permitting is the bottleneck, not technology\u2014gas plants face the same delays. China leads in AI precisely because it scaled renewables and storage fastest, not because it built more gas. Locking in 30-year fossil assets is the genuine competitiveness risk as carbon pricing and stranded asset exposure mount.",
+                "turn_number": 3,
+                "rag_query": "Climate Policy policy position from a Green perspective, responding to: The cost of delay here is American AI competitiveness ceding ground to China while we wait for storage technology that isn't yet deployable at grid scale. Lazard's 2024 LCOE data still shows natural g",
+                "rag_chunks": [
+                  {
+                    "party_id": "green",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### A. Energy Policy\n1\u20133. We call for pervasive conservation efforts, state energy policies with taxes/fines on waste and funding for alternative energy research, and mandatory carbon-reduction measures.\n4. Natural gas plants could help replace polluting nuclear and coal plants during the transition, but should not be used to feed increased demand.\n5. Renewable energy could realistically supply 10% of national energy use by 2010 and 20% by 2020 with increased emphasis, supported by incentives toward solar power stations.\n6. **\"True-cost pricing\"** reflecting ecological damage and externalities must be adopted for accurate financial accounting."
+                  },
+                  {
+                    "party_id": "green",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Green Key Values\n10. **Future Focus and Sustainability** \u2014 Our actions and policies should be motivated by long-term goals, protecting natural resources and assuring that economic development is responsible to future generations.\n\n---"
+                  },
+                  {
+                    "party_id": "green",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### G. Clean Air / Greenhouse Effect / Ozone Depletion\n1\u20135. We call for early, loophole-free emissions targets for 2005; rejecting nuclear power as an acceptable substitute for fossil energy; credible policies such as eco-taxes; and endorsing the \"Contraction and Convergence\" model giving every person an equal right to the atmosphere.\n6\u20139. We call for maintaining and enhancing the Clean Air Act, implementing the 1992 Earth Summit's Global Climate Treaty commitments, banning ozone-depleting CFCs/HCFCs, and addressing greenhouse gases through international treaties."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Points of ongoing political and expert debate\n- **Legal authority:** Supporters argue Congress never explicitly authorized EPA to regulate climate pollution and that courts should return that authority to the legislature; opponents argue the endangerment finding was a valid, court-tested application of the Clean Air Act's public health mandate, and that removing it eliminates any near-term federal tool for climate regulation.\n- **Cost vs. health trade-offs:** Deregulation proponents emphasize consumer savings (e.g., lower vehicle costs, lower energy prices) and economic competitiveness; opponents cite research on air-pollution health costs and potential increases in premature deaths and healthcare burdens, though the specific figures cited by advocacy groups are contested and not universally agreed upon.\n- **Climate science framing:** The administration has generally characterized climate regulation as economically burdensome and, in some communications, has avoided or reframed climate terminology; critics describe this as scientifically unsupported; supporters frame it as focusing on measurable economic outcomes rather than contested projections.\n- **Energy strategy for AI growth:** There is broad agreement across the political spectrum that electricity demand is rising sharply due to AI infrastructure; disagreement centers on whether this should be met primarily through fossil fuel/gas expansion (administration's approach) or through accelerated renewable and nuclear buildout (a position favored by many clean-energy advocates and some parts of industry).\n- **Litigation outlook:** Nearly every major rollback described above faces or is expected to face litigation; the ultimate legal outcome (especially at the Supreme Court) is not yet settled as of mid-2026, meaning current policy could still change."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Key actions since January 2025\n12. **Fossil fuel and AI-driven energy buildout:** The administration has emphasized expanding gas-fired power generation and easing permitting to meet rising electricity demand from AI data centers, framing this as an energy-abundance and cost-reduction strategy."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Republican",
+                "content": "Green's position ignores what Goldman Sachs projects: 47 GW of new firm capacity needed by 2030 just for AI data centers. Four-hour batteries cannot replace dispatchable baseload during winter peaks or multi-day lulls\u2014DOE's 2024 grid reliability study confirms this. China's AI dominance runs on the world's largest coal and gas fleet, not storage. Permitting is the real bottleneck; technology choice is the strategic question. Refusing gas doesn't accelerate renewables\u2014it blackouts America.",
+                "turn_number": 4,
+                "rag_query": "Climate Policy policy position from a Republican perspective, responding to: The Republican's own Lazard data shows utility-scale solar at $29\u201392/MWh and wind at $27\u201373/MWh\u2014competitive with gas before fuel price volatility. BloombergNEF reports battery storage costs fell 90% i",
+                "rag_chunks": [
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 3: Build the Greatest Economy in History\n4. **Reliable and Abundant Low Cost Energy.** Republicans will increase energy production across the board, streamline permitting, and end market-distorting restrictions on oil, natural gas, and coal. The Republican Party will once again make America energy independent, and then energy dominant, lowering energy prices even below the record lows achieved during President Trump's first term."
+                  },
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 1: Defeat Inflation and Quickly Bring Down All Prices\n1. **Unleash American Energy.** Under President Trump, the U.S. became the number one producer of oil and natural gas in the world \u2014 and we will soon be again by lifting restrictions on American energy production and terminating the Green New Deal. Republicans will unleash energy production from all sources, including nuclear, to immediately slash inflation and power American homes, cars, and factories with reliable, abundant, and affordable energy."
+                  },
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 4: Bring Back the American Dream and Make it Affordable Again for Families, Young People, and Everyone\n4. **Lower Everyday Costs.** Republicans will reduce the regulatory burden, lower energy costs, and promote economic policies that drive down the cost of living and prices for everyday goods and services."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Points of ongoing political and expert debate\n- **Legal authority:** Supporters argue Congress never explicitly authorized EPA to regulate climate pollution and that courts should return that authority to the legislature; opponents argue the endangerment finding was a valid, court-tested application of the Clean Air Act's public health mandate, and that removing it eliminates any near-term federal tool for climate regulation.\n- **Cost vs. health trade-offs:** Deregulation proponents emphasize consumer savings (e.g., lower vehicle costs, lower energy prices) and economic competitiveness; opponents cite research on air-pollution health costs and potential increases in premature deaths and healthcare burdens, though the specific figures cited by advocacy groups are contested and not universally agreed upon.\n- **Climate science framing:** The administration has generally characterized climate regulation as economically burdensome and, in some communications, has avoided or reframed climate terminology; critics describe this as scientifically unsupported; supporters frame it as focusing on measurable economic outcomes rather than contested projections.\n- **Energy strategy for AI growth:** There is broad agreement across the political spectrum that electricity demand is rising sharply due to AI infrastructure; disagreement centers on whether this should be met primarily through fossil fuel/gas expansion (administration's approach) or through accelerated renewable and nuclear buildout (a position favored by many clean-energy advocates and some parts of industry).\n- **Litigation outlook:** Nearly every major rollback described above faces or is expected to face litigation; the ultimate legal outcome (especially at the Supreme Court) is not yet settled as of mid-2026, meaning current policy could still change."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Purpose of this document\nThis file summarizes the shift in U.S. federal climate and energy policy since January 2025, contrasts it with the prior (Biden-era) regulatory approach, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Libertarian",
+                "content": "Green's reliance on EPA inverts the principle\u2014centralizing climate authority in a federal agency both parties weaponize. The endangerment finding gave unelected bureaucrats power to reshape the entire economy; its rollback is symptom, not solution. Republican's 47 GW projection assumes Washington picks winners. Both beg government to choose. Strip the subsidies, mandates, and interconnection bottlenecks. Lazard's data already shows markets favor cheapest options when government stops distorting them.",
+                "turn_number": 5,
+                "rag_query": "Climate Policy policy position from a Libertarian perspective, responding to: Green's position ignores what Goldman Sachs projects: 47 GW of new firm capacity needed by 2030 just for AI data centers. Four-hour batteries cannot replace dispatchable baseload during winter peaks o",
+                "rag_chunks": [
+                  {
+                    "party_id": "libertarian",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### 2.3 Energy and Resources\nGovernment should not be subsidizing any particular form of energy. We oppose all government control of energy pricing, allocation, and production."
+                  },
+                  {
+                    "party_id": "libertarian",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### 1.3 Privacy\nLibertarians advocate individual privacy and government transparency. We are committed to ending government's practice of spying on everyone. We support the rights recognized by the Fourth Amendment to be secure in our persons, homes, property, and communications. Protection from unreasonable search and seizure should include records held by third parties, such as email, medical, and library records."
+                  },
+                  {
+                    "party_id": "libertarian",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### 2.14 Retirement and Income Security\nRetirement planning is the responsibility of the individual, not the government. Libertarians would phase out the current government-sponsored Social Security system and transition to a private, voluntary system."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Points of ongoing political and expert debate\n- **Legal authority:** Supporters argue Congress never explicitly authorized EPA to regulate climate pollution and that courts should return that authority to the legislature; opponents argue the endangerment finding was a valid, court-tested application of the Clean Air Act's public health mandate, and that removing it eliminates any near-term federal tool for climate regulation.\n- **Cost vs. health trade-offs:** Deregulation proponents emphasize consumer savings (e.g., lower vehicle costs, lower energy prices) and economic competitiveness; opponents cite research on air-pollution health costs and potential increases in premature deaths and healthcare burdens, though the specific figures cited by advocacy groups are contested and not universally agreed upon.\n- **Climate science framing:** The administration has generally characterized climate regulation as economically burdensome and, in some communications, has avoided or reframed climate terminology; critics describe this as scientifically unsupported; supporters frame it as focusing on measurable economic outcomes rather than contested projections.\n- **Energy strategy for AI growth:** There is broad agreement across the political spectrum that electricity demand is rising sharply due to AI infrastructure; disagreement centers on whether this should be met primarily through fossil fuel/gas expansion (administration's approach) or through accelerated renewable and nuclear buildout (a position favored by many clean-energy advocates and some parts of industry).\n- **Litigation outlook:** Nearly every major rollback described above faces or is expected to face litigation; the ultimate legal outcome (especially at the Supreme Court) is not yet settled as of mid-2026, meaning current policy could still change."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Purpose of this document\nThis file summarizes the shift in U.S. federal climate and energy policy since January 2025, contrasts it with the prior (Biden-era) regulatory approach, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Republican",
+                "content": "The Libertarian's \"strip everything\" framework is strategically naive\u2014China's dominance came from coordinated industrial policy scaling solar manufacturing AND coal/gas simultaneously, not market purity. Permitting IS the bottleneck\u2014we agree there. But \"markets alone\" theory ignores geopolitics. Goldman projects 47 GW needed by 2030; we can't wait for theoretical purity while adversaries execute. Streamline permits, unleash production, compete to win.",
+                "turn_number": 6,
+                "rag_query": "Climate Policy policy position from a Republican perspective, responding to: Green's reliance on EPA inverts the principle\u2014centralizing climate authority in a federal agency both parties weaponize. The endangerment finding gave unelected bureaucrats power to reshape the entire",
+                "rag_chunks": [
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 4: Bring Back the American Dream and Make it Affordable Again for Families, Young People, and Everyone\n4. **Lower Everyday Costs.** Republicans will reduce the regulatory burden, lower energy costs, and promote economic policies that drive down the cost of living and prices for everyday goods and services."
+                  },
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 3: Build the Greatest Economy in History\n4. **Reliable and Abundant Low Cost Energy.** Republicans will increase energy production across the board, streamline permitting, and end market-distorting restrictions on oil, natural gas, and coal. The Republican Party will once again make America energy independent, and then energy dominant, lowering energy prices even below the record lows achieved during President Trump's first term."
+                  },
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 1: Defeat Inflation and Quickly Bring Down All Prices\n1. **Unleash American Energy.** Under President Trump, the U.S. became the number one producer of oil and natural gas in the world \u2014 and we will soon be again by lifting restrictions on American energy production and terminating the Green New Deal. Republicans will unleash energy production from all sources, including nuclear, to immediately slash inflation and power American homes, cars, and factories with reliable, abundant, and affordable energy."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Purpose of this document\nThis file summarizes the shift in U.S. federal climate and energy policy since January 2025, contrasts it with the prior (Biden-era) regulatory approach, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Historical backdrop\n- **2009 EPA \"endangerment finding\":** Determined that six greenhouse gases (including CO2 and methane) endanger public health and welfare, providing the legal basis under the Clean Air Act for regulating greenhouse gas emissions from vehicles, power plants, and oil and gas operations. This finding underpinned most major federal climate rules for over a decade.\n- **Biden administration (2021\u20132025):** Strengthened vehicle emissions standards (aiming for EVs to reach up to 56% of new sales by 2032), tightened fine-particulate (soot) standards, finalized a methane rule for oil and gas infrastructure, and expanded mandatory greenhouse gas emissions reporting.\n- **First Trump administration / Project 2025 influence:** Laid groundwork for challenging the endangerment finding's legal basis; the second Trump administration has pursued this more aggressively."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Libertarian",
+                "content": "Republican treats China's state-directed buildout as proof America needs industrial policy\u2014but copying central planning isn't \"strategy,\" it's importing the very model libertarians reject. The 47 GW figure assumes Washington planners forecast AI demand better than price signals; that's the core incentive problem. Permitting reform removes a government-created bottleneck\u2014legitimate. But subsidies and mandates shift costs to taxpayers while distorting buildout. Lazard's data shows markets pick cheapest firm power when government stops rigging the game.",
+                "turn_number": 7,
+                "rag_query": "Climate Policy policy position from a Libertarian perspective, responding to: The Libertarian's \"strip everything\" framework is strategically naive\u2014China's dominance came from coordinated industrial policy scaling solar manufacturing AND coal/gas simultaneously, not market puri",
+                "rag_chunks": [
+                  {
+                    "party_id": "libertarian",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## 2.0 Economic Liberty\n\nLibertarians want all members of society to have abundant opportunities to achieve economic success. A free and competitive market allocates resources in the most efficient manner. The only proper role of government in the economic realm is to protect property rights, adjudicate disputes, and provide a legal framework in which voluntary trade is protected. All efforts by government to redistribute wealth, or to control or manage trade, are improper in a free society."
+                  },
+                  {
+                    "party_id": "libertarian",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### 2.3 Energy and Resources\nGovernment should not be subsidizing any particular form of energy. We oppose all government control of energy pricing, allocation, and production."
+                  },
+                  {
+                    "party_id": "libertarian",
+                    "topic": null,
+                    "source_type": "background",
+                    "text": "## Overview\nThe Libertarian Party is the third-largest political party in the United States, after the Democratic and Republican parties. The party describes itself as strongly opposing government interference into people's personal, family, and business decisions."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Purpose of this document\nThis file summarizes the shift in U.S. federal climate and energy policy since January 2025, contrasts it with the prior (Biden-era) regulatory approach, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Points of ongoing political and expert debate\n- **Legal authority:** Supporters argue Congress never explicitly authorized EPA to regulate climate pollution and that courts should return that authority to the legislature; opponents argue the endangerment finding was a valid, court-tested application of the Clean Air Act's public health mandate, and that removing it eliminates any near-term federal tool for climate regulation.\n- **Cost vs. health trade-offs:** Deregulation proponents emphasize consumer savings (e.g., lower vehicle costs, lower energy prices) and economic competitiveness; opponents cite research on air-pollution health costs and potential increases in premature deaths and healthcare burdens, though the specific figures cited by advocacy groups are contested and not universally agreed upon.\n- **Climate science framing:** The administration has generally characterized climate regulation as economically burdensome and, in some communications, has avoided or reframed climate terminology; critics describe this as scientifically unsupported; supporters frame it as focusing on measurable economic outcomes rather than contested projections.\n- **Energy strategy for AI growth:** There is broad agreement across the political spectrum that electricity demand is rising sharply due to AI infrastructure; disagreement centers on whether this should be met primarily through fossil fuel/gas expansion (administration's approach) or through accelerated renewable and nuclear buildout (a position favored by many clean-energy advocates and some parts of industry).\n- **Litigation outlook:** Nearly every major rollback described above faces or is expected to face litigation; the ultimate legal outcome (especially at the Supreme Court) is not yet settled as of mid-2026, meaning current policy could still change."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Democratic",
+                "content": "There's truth to the Libertarian's point that subsidies deserve scrutiny\u2014but fossil fuels received $7 trillion in global subsidies in 2022 alone (IMF), so markets aren't \"free\" when incumbents are propped up. And to the Republican's China argument: yes, industrial policy worked\u2014but China installed 430 GW of solar in 2024, more than America's entire cumulative history. The lesson isn't \"build more gas\"; it's scale clean manufacturing. The IRA attracted $400 billion in private investment across 47 states. That's the competitive model.",
+                "turn_number": 8,
+                "rag_query": "Climate Policy policy position from a Democratic perspective, responding to: Republican treats China's state-directed buildout as proof America needs industrial policy\u2014but copying central planning isn't \"strategy,\" it's importing the very model libertarians reject. The 47 GW f",
+                "rag_chunks": [
+                  {
+                    "party_id": "democratic",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter Nine: Strengthening American Leadership Worldwide\n**China:** Frames China as America's most consequential strategic competitor, describing a \"de-risk, not decouple\" approach \u2014 targeted tariffs (steel, semiconductors, EVs, batteries), export restrictions on advanced technology, and continued commitment to the U.S. \"One China\" policy framework regarding Taiwan."
+                  },
+                  {
+                    "party_id": "democratic",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter Four: Tackling the Climate Crisis, Lowering Energy Costs, & Securing Energy Independence\n**Global Climate Leadership:** Cites rejoining the Paris Agreement, a net-zero-by-2050 goal, a 155-country methane reduction pledge, and international climate-finance commitments (including a $100 billion collective climate-financing goal met by 2022)."
+                  },
+                  {
+                    "party_id": "democratic",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter Four: Tackling the Climate Crisis, Lowering Energy Costs, & Securing Energy Independence\nCites the Inflation Reduction Act as the largest clean-energy investment in U.S. history (over $400 billion in attracted private investment, 585 new manufacturing projects across 47 states), over 300,000 clean-energy jobs created, and a goal to triple clean energy generation by 2030. Commits to a new climate-focused research agency (ARPA-C), continued tax credits/rebates for home energy efficiency and EVs, and continued investment in clean-energy manufacturing and apprenticeships."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Purpose of this document\nThis file summarizes the shift in U.S. federal climate and energy policy since January 2025, contrasts it with the prior (Biden-era) regulatory approach, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Suggested framing for debate agents\n- A **deregulation/energy-abundance** position can draw on: reduced consumer/vehicle costs, streamlined permitting for gas and AI-driven power demand, arguments about EPA overreach and lack of explicit congressional authorization.\n- A **climate-action/regulatory** position can draw on: public-health cost estimates, loss of the primary legal tool for greenhouse gas regulation, delayed methane controls, and reduced climate/disaster-preparedness funding.\n- A **states'-rights/federalism** position can draw on the fact that several rollbacks are being challenged by coalitions of states and could shift more regulatory authority to the state level.\n- An **economic-competitiveness** position (either direction) can draw on tension between fossil-fuel-driven growth for AI infrastructure vs. renewable energy investment and clean-tech manufacturing jobs."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Republican",
+                "content": "The Democratic's $7 trillion IMF figure counts unpriced externalities as \"subsidies\"\u2014that's not a subsidy, it's a cost metric, and it applies globally, not to U.S. policy. The IRA's $400 billion was a one-time pull-forward effect, not a sustainable competitive moat. China's 430 GW solar buildout was financed by state-mandated below-market loans and domestic content rules\u2014not a model America should replicate. Our comparative advantage is abundant natural gas at ~$3/MMBtu and the fastest permitting reform in decades. We compete on energy abundance and speed, not central planning theater.",
+                "turn_number": 9,
+                "rag_query": "Climate Policy policy position from a Republican perspective, responding to: There's truth to the Libertarian's point that subsidies deserve scrutiny\u2014but fossil fuels received $7 trillion in global subsidies in 2022 alone (IMF), so markets aren't \"free\" when incumbents are pro",
+                "rag_chunks": [
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 3: Build the Greatest Economy in History\n4. **Reliable and Abundant Low Cost Energy.** Republicans will increase energy production across the board, streamline permitting, and end market-distorting restrictions on oil, natural gas, and coal. The Republican Party will once again make America energy independent, and then energy dominant, lowering energy prices even below the record lows achieved during President Trump's first term."
+                  },
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 4: Bring Back the American Dream and Make it Affordable Again for Families, Young People, and Everyone\n4. **Lower Everyday Costs.** Republicans will reduce the regulatory burden, lower energy costs, and promote economic policies that drive down the cost of living and prices for everyday goods and services."
+                  },
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 1: Defeat Inflation and Quickly Bring Down All Prices\n1. **Unleash American Energy.** Under President Trump, the U.S. became the number one producer of oil and natural gas in the world \u2014 and we will soon be again by lifting restrictions on American energy production and terminating the Green New Deal. Republicans will unleash energy production from all sources, including nuclear, to immediately slash inflation and power American homes, cars, and factories with reliable, abundant, and affordable energy."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Points of ongoing political and expert debate\n- **Legal authority:** Supporters argue Congress never explicitly authorized EPA to regulate climate pollution and that courts should return that authority to the legislature; opponents argue the endangerment finding was a valid, court-tested application of the Clean Air Act's public health mandate, and that removing it eliminates any near-term federal tool for climate regulation.\n- **Cost vs. health trade-offs:** Deregulation proponents emphasize consumer savings (e.g., lower vehicle costs, lower energy prices) and economic competitiveness; opponents cite research on air-pollution health costs and potential increases in premature deaths and healthcare burdens, though the specific figures cited by advocacy groups are contested and not universally agreed upon.\n- **Climate science framing:** The administration has generally characterized climate regulation as economically burdensome and, in some communications, has avoided or reframed climate terminology; critics describe this as scientifically unsupported; supporters frame it as focusing on measurable economic outcomes rather than contested projections.\n- **Energy strategy for AI growth:** There is broad agreement across the political spectrum that electricity demand is rising sharply due to AI infrastructure; disagreement centers on whether this should be met primarily through fossil fuel/gas expansion (administration's approach) or through accelerated renewable and nuclear buildout (a position favored by many clean-energy advocates and some parts of industry).\n- **Litigation outlook:** Nearly every major rollback described above faces or is expected to face litigation; the ultimate legal outcome (especially at the Supreme Court) is not yet settled as of mid-2026, meaning current policy could still change."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Purpose of this document\nThis file summarizes the shift in U.S. federal climate and energy policy since January 2025, contrasts it with the prior (Biden-era) regulatory approach, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Libertarian",
+                "content": "The hidden cost in Democratic's $7 trillion figure is what it reveals: governments already centrally plan energy by leaving pollution unpriced. That's not market failure\u2014it's government failure. IRA's $400 billion wasn't \"private investment\"; it was Washington-directed capital picking winners. Real market signals price externalities through tort law and property rights, not EPA mandates or tax credits. Both parties want central planning\u2014just different favored industries.",
+                "turn_number": 10,
+                "rag_query": "Climate Policy policy position from a Libertarian perspective, responding to: The Democratic's $7 trillion IMF figure counts unpriced externalities as \"subsidies\"\u2014that's not a subsidy, it's a cost metric, and it applies globally, not to U.S. policy. The IRA's $400 billion was a",
+                "rag_chunks": [
+                  {
+                    "party_id": "libertarian",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### 2.3 Energy and Resources\nGovernment should not be subsidizing any particular form of energy. We oppose all government control of energy pricing, allocation, and production."
+                  },
+                  {
+                    "party_id": "libertarian",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### 2.14 Retirement and Income Security\nRetirement planning is the responsibility of the individual, not the government. Libertarians would phase out the current government-sponsored Social Security system and transition to a private, voluntary system."
+                  },
+                  {
+                    "party_id": "libertarian",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### 3.3 International Affairs\nAmerican foreign policy should emphasize peace with all nations, entangling alliances with none. We would end current U.S. government policies of foreign intervention including military and economic aid, tariffs, economic sanctions, and regime change. We condemn the use of force, and especially terrorism, against the innocent, regardless of who commits it."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Key actions since January 2025\n7. **Cost-benefit methodology change:** Per reporting, EPA plans to stop factoring the monetary cost of health harms into air-pollution rulemaking, a departure from decades of agency practice. (Estimates cited by advocacy groups put total U.S. air-pollution costs at roughly $800 billion/year, with oil and gas pollution linked to an estimated 91,000 premature deaths annually \u2014 these figures originate from advocacy sources and should be treated as contested rather than settled consensus figures.)"
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Points of ongoing political and expert debate\n- **Legal authority:** Supporters argue Congress never explicitly authorized EPA to regulate climate pollution and that courts should return that authority to the legislature; opponents argue the endangerment finding was a valid, court-tested application of the Clean Air Act's public health mandate, and that removing it eliminates any near-term federal tool for climate regulation.\n- **Cost vs. health trade-offs:** Deregulation proponents emphasize consumer savings (e.g., lower vehicle costs, lower energy prices) and economic competitiveness; opponents cite research on air-pollution health costs and potential increases in premature deaths and healthcare burdens, though the specific figures cited by advocacy groups are contested and not universally agreed upon.\n- **Climate science framing:** The administration has generally characterized climate regulation as economically burdensome and, in some communications, has avoided or reframed climate terminology; critics describe this as scientifically unsupported; supporters frame it as focusing on measurable economic outcomes rather than contested projections.\n- **Energy strategy for AI growth:** There is broad agreement across the political spectrum that electricity demand is rising sharply due to AI infrastructure; disagreement centers on whether this should be met primarily through fossil fuel/gas expansion (administration's approach) or through accelerated renewable and nuclear buildout (a position favored by many clean-energy advocates and some parts of industry).\n- **Litigation outlook:** Nearly every major rollback described above faces or is expected to face litigation; the ultimate legal outcome (especially at the Supreme Court) is not yet settled as of mid-2026, meaning current policy could still change."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Democratic",
+                "content": "The Republican is right that gas is cheap today\u2014but $3/MMBtu is a snapshot, not a strategy. Henry Hub hit $9 in 2022, and EIA projects continued volatility through 2030. Locking in 30-year infrastructure while BloombergNEF tracks 90% storage cost declines is the stranded asset gamble. The IRA's 585 manufacturing facilities across 47 states prove industrial policy scales. China's path isn't the only route to AI dominance\u2014it's the destination of clean manufacturing leadership that matters.",
+                "turn_number": 11,
+                "rag_query": "Climate Policy policy position from a Democratic perspective, responding to: The hidden cost in Democratic's $7 trillion figure is what it reveals: governments already centrally plan energy by leaving pollution unpriced. That's not market failure\u2014it's government failure. IRA's",
+                "rag_chunks": [
+                  {
+                    "party_id": "democratic",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter Four: Tackling the Climate Crisis, Lowering Energy Costs, & Securing Energy Independence\n**Global Climate Leadership:** Cites rejoining the Paris Agreement, a net-zero-by-2050 goal, a 155-country methane reduction pledge, and international climate-finance commitments (including a $100 billion collective climate-financing goal met by 2022)."
+                  },
+                  {
+                    "party_id": "democratic",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter Four: Tackling the Climate Crisis, Lowering Energy Costs, & Securing Energy Independence\nFrames climate change as an urgent, worsening crisis, citing over $1 trillion in weather/disaster damage over seven years, and criticizes Trump's first-term rollback of over 125 environmental protections and withdrawal from the Paris Agreement."
+                  },
+                  {
+                    "party_id": "democratic",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter Four: Tackling the Climate Crisis, Lowering Energy Costs, & Securing Energy Independence\nCites the Inflation Reduction Act as the largest clean-energy investment in U.S. history (over $400 billion in attracted private investment, 585 new manufacturing projects across 47 states), over 300,000 clean-energy jobs created, and a goal to triple clean energy generation by 2030. Commits to a new climate-focused research agency (ARPA-C), continued tax credits/rebates for home energy efficiency and EVs, and continued investment in clean-energy manufacturing and apprenticeships."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Points of ongoing political and expert debate\n- **Legal authority:** Supporters argue Congress never explicitly authorized EPA to regulate climate pollution and that courts should return that authority to the legislature; opponents argue the endangerment finding was a valid, court-tested application of the Clean Air Act's public health mandate, and that removing it eliminates any near-term federal tool for climate regulation.\n- **Cost vs. health trade-offs:** Deregulation proponents emphasize consumer savings (e.g., lower vehicle costs, lower energy prices) and economic competitiveness; opponents cite research on air-pollution health costs and potential increases in premature deaths and healthcare burdens, though the specific figures cited by advocacy groups are contested and not universally agreed upon.\n- **Climate science framing:** The administration has generally characterized climate regulation as economically burdensome and, in some communications, has avoided or reframed climate terminology; critics describe this as scientifically unsupported; supporters frame it as focusing on measurable economic outcomes rather than contested projections.\n- **Energy strategy for AI growth:** There is broad agreement across the political spectrum that electricity demand is rising sharply due to AI infrastructure; disagreement centers on whether this should be met primarily through fossil fuel/gas expansion (administration's approach) or through accelerated renewable and nuclear buildout (a position favored by many clean-energy advocates and some parts of industry).\n- **Litigation outlook:** Nearly every major rollback described above faces or is expected to face litigation; the ultimate legal outcome (especially at the Supreme Court) is not yet settled as of mid-2026, meaning current policy could still change."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Suggested framing for debate agents\n- A **deregulation/energy-abundance** position can draw on: reduced consumer/vehicle costs, streamlined permitting for gas and AI-driven power demand, arguments about EPA overreach and lack of explicit congressional authorization.\n- A **climate-action/regulatory** position can draw on: public-health cost estimates, loss of the primary legal tool for greenhouse gas regulation, delayed methane controls, and reduced climate/disaster-preparedness funding.\n- A **states'-rights/federalism** position can draw on the fact that several rollbacks are being challenged by coalitions of states and could shift more regulatory authority to the state level.\n- An **economic-competitiveness** position (either direction) can draw on tension between fossil-fuel-driven growth for AI infrastructure vs. renewable energy investment and clean-tech manufacturing jobs."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Republican",
+                "content": "The stranded asset risk the Democratic raises cuts both ways\u2014solar panels degrade to 80% output within 25 years and require full replacement, while combined-cycle gas plants operate reliably for 40+ years. EIA's 2024 Annual Energy Outlook projects natural gas remains the lowest-cost firm generation through 2050 across most reference scenarios. And the IRA's 585 manufacturing facilities concentrated heavily in Republican-governed states like Georgia, Ohio, and Texas\u2014proving streamlined permitting, not Democratic subsidies, drove actual deployment.",
+                "turn_number": 12,
+                "rag_query": "Climate Policy policy position from a Republican perspective, responding to: The Republican is right that gas is cheap today\u2014but $3/MMBtu is a snapshot, not a strategy. Henry Hub hit $9 in 2022, and EIA projects continued volatility through 2030. Locking in 30-year infrastruct",
+                "rag_chunks": [
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 1: Defeat Inflation and Quickly Bring Down All Prices\n1. **Unleash American Energy.** Under President Trump, the U.S. became the number one producer of oil and natural gas in the world \u2014 and we will soon be again by lifting restrictions on American energy production and terminating the Green New Deal. Republicans will unleash energy production from all sources, including nuclear, to immediately slash inflation and power American homes, cars, and factories with reliable, abundant, and affordable energy."
+                  },
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 3: Build the Greatest Economy in History\n4. **Reliable and Abundant Low Cost Energy.** Republicans will increase energy production across the board, streamline permitting, and end market-distorting restrictions on oil, natural gas, and coal. The Republican Party will once again make America energy independent, and then energy dominant, lowering energy prices even below the record lows achieved during President Trump's first term."
+                  },
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 1: Defeat Inflation and Quickly Bring Down All Prices\n3. **Cut Costly and Burdensome Regulations.** Republicans will reinstate President Trump's deregulation policies, which saved Americans $11,000 per household, and end Democrats' regulatory onslaught that disproportionately harms low- and middle-income households."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Purpose of this document\nThis file summarizes the shift in U.S. federal climate and energy policy since January 2025, contrasts it with the prior (Biden-era) regulatory approach, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Historical backdrop\n- **2009 EPA \"endangerment finding\":** Determined that six greenhouse gases (including CO2 and methane) endanger public health and welfare, providing the legal basis under the Clean Air Act for regulating greenhouse gas emissions from vehicles, power plants, and oil and gas operations. This finding underpinned most major federal climate rules for over a decade.\n- **Biden administration (2021\u20132025):** Strengthened vehicle emissions standards (aiming for EVs to reach up to 56% of new sales by 2032), tightened fine-particulate (soot) standards, finalized a methane rule for oil and gas infrastructure, and expanded mandatory greenhouse gas emissions reporting.\n- **First Trump administration / Project 2025 influence:** Laid groundwork for challenging the endangerment finding's legal basis; the second Trump administration has pursued this more aggressively."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "round_number": 2,
+            "turns": [
+              {
+                "agent_name": "Democratic",
+                "content": "The Republican's degradation point is a strawman\u2014Lazard's LCOE already factors in 0.5% annual panel decline, which is why solar still prices at $29\u201392/MWh. And his \"Republican states\" argument inverts causation: those 585 IRA facilities located in Georgia, Ohio, and Texas because the tax credits made projects financeable. Strip the credits and the capital doesn't deploy\u2014permitting reform alone doesn't build factories. The Goldman 47 GW figure also assumes demand-side growth, not supply-side ideology. Build clean, build fast, or cede the manufacturing base permanently.",
+                "turn_number": 13,
+                "rag_query": "Climate Policy policy position from a Democratic perspective, responding to: The stranded asset risk the Democratic raises cuts both ways\u2014solar panels degrade to 80% output within 25 years and require full replacement, while combined-cycle gas plants operate reliably for 40+ y",
+                "rag_chunks": [
+                  {
+                    "party_id": "democratic",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter Four: Tackling the Climate Crisis, Lowering Energy Costs, & Securing Energy Independence\n**Environmental Justice:** Cites the Justice40 initiative (directing 40 percent of climate/infrastructure investment benefits to overburdened communities), the Solar for All program, and bonus tax credits for fossil-fuel transition communities."
+                  },
+                  {
+                    "party_id": "democratic",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter Four: Tackling the Climate Crisis, Lowering Energy Costs, & Securing Energy Independence\nFrames climate change as an urgent, worsening crisis, citing over $1 trillion in weather/disaster damage over seven years, and criticizes Trump's first-term rollback of over 125 environmental protections and withdrawal from the Paris Agreement."
+                  },
+                  {
+                    "party_id": "democratic",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter Four: Tackling the Climate Crisis, Lowering Energy Costs, & Securing Energy Independence\n**Global Climate Leadership:** Cites rejoining the Paris Agreement, a net-zero-by-2050 goal, a 155-country methane reduction pledge, and international climate-finance commitments (including a $100 billion collective climate-financing goal met by 2022)."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Purpose of this document\nThis file summarizes the shift in U.S. federal climate and energy policy since January 2025, contrasts it with the prior (Biden-era) regulatory approach, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Suggested framing for debate agents\n- A **deregulation/energy-abundance** position can draw on: reduced consumer/vehicle costs, streamlined permitting for gas and AI-driven power demand, arguments about EPA overreach and lack of explicit congressional authorization.\n- A **climate-action/regulatory** position can draw on: public-health cost estimates, loss of the primary legal tool for greenhouse gas regulation, delayed methane controls, and reduced climate/disaster-preparedness funding.\n- A **states'-rights/federalism** position can draw on the fact that several rollbacks are being challenged by coalitions of states and could shift more regulatory authority to the state level.\n- An **economic-competitiveness** position (either direction) can draw on tension between fossil-fuel-driven growth for AI infrastructure vs. renewable energy investment and clean-tech manufacturing jobs."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Republican",
+                "content": "The real stranded assets are factories built on political support that just evaporated. The Democratic claims IRA credits drove the 585 facilities\u2014but they clustered in Republican-governed Georgia, Ohio, and Texas because of cheap gas, right-to-work laws, and state permitting speed, not federal tax dependency. EIA's 2024 AEO projects gas remains lowest-cost firm generation through 2050. With IRA subsidies repealed, underlying competitiveness\u2014abundant $3/MMBtu shale, skilled labor, fastest permitting reform\u2014remains.",
+                "turn_number": 14,
+                "rag_query": "Climate Policy policy position from a Republican perspective, responding to: The Republican's degradation point is a strawman\u2014Lazard's LCOE already factors in 0.5% annual panel decline, which is why solar still prices at $29\u201392/MWh. And his \"Republican states\" argument inverts",
+                "rag_chunks": [
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 1: Defeat Inflation and Quickly Bring Down All Prices\n3. **Cut Costly and Burdensome Regulations.** Republicans will reinstate President Trump's deregulation policies, which saved Americans $11,000 per household, and end Democrats' regulatory onslaught that disproportionately harms low- and middle-income households."
+                  },
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 4: Bring Back the American Dream and Make it Affordable Again for Families, Young People, and Everyone\n4. **Lower Everyday Costs.** Republicans will reduce the regulatory burden, lower energy costs, and promote economic policies that drive down the cost of living and prices for everyday goods and services."
+                  },
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 1: Defeat Inflation and Quickly Bring Down All Prices\n1. **Unleash American Energy.** Under President Trump, the U.S. became the number one producer of oil and natural gas in the world \u2014 and we will soon be again by lifting restrictions on American energy production and terminating the Green New Deal. Republicans will unleash energy production from all sources, including nuclear, to immediately slash inflation and power American homes, cars, and factories with reliable, abundant, and affordable energy."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Purpose of this document\nThis file summarizes the shift in U.S. federal climate and energy policy since January 2025, contrasts it with the prior (Biden-era) regulatory approach, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Points of ongoing political and expert debate\n- **Legal authority:** Supporters argue Congress never explicitly authorized EPA to regulate climate pollution and that courts should return that authority to the legislature; opponents argue the endangerment finding was a valid, court-tested application of the Clean Air Act's public health mandate, and that removing it eliminates any near-term federal tool for climate regulation.\n- **Cost vs. health trade-offs:** Deregulation proponents emphasize consumer savings (e.g., lower vehicle costs, lower energy prices) and economic competitiveness; opponents cite research on air-pollution health costs and potential increases in premature deaths and healthcare burdens, though the specific figures cited by advocacy groups are contested and not universally agreed upon.\n- **Climate science framing:** The administration has generally characterized climate regulation as economically burdensome and, in some communications, has avoided or reframed climate terminology; critics describe this as scientifically unsupported; supporters frame it as focusing on measurable economic outcomes rather than contested projections.\n- **Energy strategy for AI growth:** There is broad agreement across the political spectrum that electricity demand is rising sharply due to AI infrastructure; disagreement centers on whether this should be met primarily through fossil fuel/gas expansion (administration's approach) or through accelerated renewable and nuclear buildout (a position favored by many clean-energy advocates and some parts of industry).\n- **Litigation outlook:** Nearly every major rollback described above faces or is expected to face litigation; the ultimate legal outcome (especially at the Supreme Court) is not yet settled as of mid-2026, meaning current policy could still change."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Green",
+                "content": "The Republican's $3/MMBtu snapshot ignores true-cost pricing\u2014the methane leakage, water contamination, and unpriced climate damages Greens' platform explicitly requires markets reflect. His \"energy abundance\" framing treats the atmosphere as infinite sink capacity, violating the bioregional principle that air, water, and land are an interconnected whole. Locking in 40-year fossil infrastructure while IPCC pathways demand 43% emissions cuts by 2030 isn't competitive strategy\u2014it's compounding intergenerational debt with every permitting approval.",
+                "turn_number": 15,
+                "rag_query": "Climate Policy policy position from a Green perspective, responding to: The real stranded assets are factories built on political support that just evaporated. The Democratic claims IRA credits drove the 585 facilities\u2014but they clustered in Republican-governed Georgia, Oh",
+                "rag_chunks": [
+                  {
+                    "party_id": "green",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### A. Energy Policy\n1\u20133. We call for pervasive conservation efforts, state energy policies with taxes/fines on waste and funding for alternative energy research, and mandatory carbon-reduction measures.\n4. Natural gas plants could help replace polluting nuclear and coal plants during the transition, but should not be used to feed increased demand.\n5. Renewable energy could realistically supply 10% of national energy use by 2010 and 20% by 2020 with increased emphasis, supported by incentives toward solar power stations.\n6. **\"True-cost pricing\"** reflecting ecological damage and externalities must be adopted for accurate financial accounting."
+                  },
+                  {
+                    "party_id": "green",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### H. Land Use\nGreens take a bioregional view of the ecosystem, treating land, air, and water as an interconnected, precious community deserving protection."
+                  },
+                  {
+                    "party_id": "green",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### A. Eco-Nomics\n\n1\u20135. We call for an economic system combining private business, democratic cooperatives, public enterprise, and alternative structures accountable to community needs; community-based economics as an alternative to both corporate capitalism and state socialism; a major redesign of commerce around \"true-cost pricing\" and closed-loop production; support for small business and diverse economic cooperation over concentrated corporate power; and treating the economy as part of the ecosystem rather than an isolated subset."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Purpose of this document\nThis file summarizes the shift in U.S. federal climate and energy policy since January 2025, contrasts it with the prior (Biden-era) regulatory approach, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Suggested framing for debate agents\n- A **deregulation/energy-abundance** position can draw on: reduced consumer/vehicle costs, streamlined permitting for gas and AI-driven power demand, arguments about EPA overreach and lack of explicit congressional authorization.\n- A **climate-action/regulatory** position can draw on: public-health cost estimates, loss of the primary legal tool for greenhouse gas regulation, delayed methane controls, and reduced climate/disaster-preparedness funding.\n- A **states'-rights/federalism** position can draw on the fact that several rollbacks are being challenged by coalitions of states and could shift more regulatory authority to the state level.\n- An **economic-competitiveness** position (either direction) can draw on tension between fossil-fuel-driven growth for AI infrastructure vs. renewable energy investment and clean-tech manufacturing jobs."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Democratic",
+                "content": "There's some validity that state conditions influence siting\u2014but the Republican's causal inversion fails the evidence. Of 585 IRA facilities, the majority are clean-tech manufacturing requiring production tax credits to compete against below-cost Chinese imports. Georgia's Hyundai, Ohio's Intel, Texas's TSMC didn't close financing without federal anchors. And his $3/MMBtu snapshot ignores Carbon Mapper satellite data showing U.S. methane leakage equivalent to 2 gigatonnes CO2 annually. Cheap gas isn't cheap when the atmosphere isn't priced.",
+                "turn_number": 16,
+                "rag_query": "Climate Policy policy position from a Democratic perspective, responding to: The Republican's $3/MMBtu snapshot ignores true-cost pricing\u2014the methane leakage, water contamination, and unpriced climate damages Greens' platform explicitly requires markets reflect. His \"energy ab",
+                "rag_chunks": [
+                  {
+                    "party_id": "democratic",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter Four: Tackling the Climate Crisis, Lowering Energy Costs, & Securing Energy Independence\n**Global Climate Leadership:** Cites rejoining the Paris Agreement, a net-zero-by-2050 goal, a 155-country methane reduction pledge, and international climate-finance commitments (including a $100 billion collective climate-financing goal met by 2022)."
+                  },
+                  {
+                    "party_id": "democratic",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter Four: Tackling the Climate Crisis, Lowering Energy Costs, & Securing Energy Independence\nFrames climate change as an urgent, worsening crisis, citing over $1 trillion in weather/disaster damage over seven years, and criticizes Trump's first-term rollback of over 125 environmental protections and withdrawal from the Paris Agreement."
+                  },
+                  {
+                    "party_id": "democratic",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter Four: Tackling the Climate Crisis, Lowering Energy Costs, & Securing Energy Independence\n**Environmental Justice:** Cites the Justice40 initiative (directing 40 percent of climate/infrastructure investment benefits to overburdened communities), the Solar for All program, and bonus tax credits for fossil-fuel transition communities."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Points of ongoing political and expert debate\n- **Legal authority:** Supporters argue Congress never explicitly authorized EPA to regulate climate pollution and that courts should return that authority to the legislature; opponents argue the endangerment finding was a valid, court-tested application of the Clean Air Act's public health mandate, and that removing it eliminates any near-term federal tool for climate regulation.\n- **Cost vs. health trade-offs:** Deregulation proponents emphasize consumer savings (e.g., lower vehicle costs, lower energy prices) and economic competitiveness; opponents cite research on air-pollution health costs and potential increases in premature deaths and healthcare burdens, though the specific figures cited by advocacy groups are contested and not universally agreed upon.\n- **Climate science framing:** The administration has generally characterized climate regulation as economically burdensome and, in some communications, has avoided or reframed climate terminology; critics describe this as scientifically unsupported; supporters frame it as focusing on measurable economic outcomes rather than contested projections.\n- **Energy strategy for AI growth:** There is broad agreement across the political spectrum that electricity demand is rising sharply due to AI infrastructure; disagreement centers on whether this should be met primarily through fossil fuel/gas expansion (administration's approach) or through accelerated renewable and nuclear buildout (a position favored by many clean-energy advocates and some parts of industry).\n- **Litigation outlook:** Nearly every major rollback described above faces or is expected to face litigation; the ultimate legal outcome (especially at the Supreme Court) is not yet settled as of mid-2026, meaning current policy could still change."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Purpose of this document\nThis file summarizes the shift in U.S. federal climate and energy policy since January 2025, contrasts it with the prior (Biden-era) regulatory approach, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Republican",
+                "content": "The Green's \"bioregional principle\" is unfalsifiable ideology masquerading as science\u2014EPA data shows U.S. methane emissions fell 16% since 1990 even as production doubled. The \"intergenerational debt\" framing ignores that India added 25 GW of coal in 2024 and Africa needs 600 GW of new gas\u2014our unilateral deindustrialization doesn't cool the planet, it just cedes manufacturing to adversaries with dirtier grids. Morality that produces blackouts and Chinese dominance isn't ethics; it's performance.",
+                "turn_number": 17,
+                "rag_query": "Climate Policy policy position from a Republican perspective, responding to: There's some validity that state conditions influence siting\u2014but the Republican's causal inversion fails the evidence. Of 585 IRA facilities, the majority are clean-tech manufacturing requiring produc",
+                "rag_chunks": [
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 5: Protect American Workers and Farmers from Unfair Trade\n4. **Bring Home Critical Supply Chains.** Republicans will bring critical supply chains back to the U.S., ensuring national security and economic stability, while also creating jobs and raising wages for American workers."
+                  },
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 5: Protect American Workers and Farmers from Unfair Trade\n5. **Buy American and Hire American.** Republicans will strengthen Buy American and Hire American policies, banning companies that outsource jobs from doing business with the federal government."
+                  },
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 5: Protect American Workers and Farmers from Unfair Trade\n6. **Become the Manufacturing Superpower.** By protecting American workers from unfair foreign competition and unleashing American energy, Republicans will restore American manufacturing, creating jobs, wealth, and investment."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Suggested framing for debate agents\n- A **deregulation/energy-abundance** position can draw on: reduced consumer/vehicle costs, streamlined permitting for gas and AI-driven power demand, arguments about EPA overreach and lack of explicit congressional authorization.\n- A **climate-action/regulatory** position can draw on: public-health cost estimates, loss of the primary legal tool for greenhouse gas regulation, delayed methane controls, and reduced climate/disaster-preparedness funding.\n- A **states'-rights/federalism** position can draw on the fact that several rollbacks are being challenged by coalitions of states and could shift more regulatory authority to the state level.\n- An **economic-competitiveness** position (either direction) can draw on tension between fossil-fuel-driven growth for AI infrastructure vs. renewable energy investment and clean-tech manufacturing jobs."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Purpose of this document\nThis file summarizes the shift in U.S. federal climate and energy policy since January 2025, contrasts it with the prior (Biden-era) regulatory approach, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Green",
+                "content": "The Republican's 16% methane decline claim relies on EPA's self-reported inventory, which Carbon Mapper satellites and peer-reviewed studies show undercounts leakage by 60-100%\u2014the actual trend is flat or rising. His \"unilateral deindustrialization\" framing inverts responsibility: the U.S. holds 20% of cumulative historical emissions with 4% of population. Global South development doesn't require America compounding the atmospheric debt\u2014that's the false choice fossil lock-in advocates construct.",
+                "turn_number": 18,
+                "rag_query": "Climate Policy policy position from a Green perspective, responding to: The Green's \"bioregional principle\" is unfalsifiable ideology masquerading as science\u2014EPA data shows U.S. methane emissions fell 16% since 1990 even as production doubled. The \"intergenerational debt\"",
+                "rag_chunks": [
+                  {
+                    "party_id": "green",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### A. Energy Policy\n1\u20133. We call for pervasive conservation efforts, state energy policies with taxes/fines on waste and funding for alternative energy research, and mandatory carbon-reduction measures.\n4. Natural gas plants could help replace polluting nuclear and coal plants during the transition, but should not be used to feed increased demand.\n5. Renewable energy could realistically supply 10% of national energy use by 2010 and 20% by 2020 with increased emphasis, supported by incentives toward solar power stations.\n6. **\"True-cost pricing\"** reflecting ecological damage and externalities must be adopted for accurate financial accounting."
+                  },
+                  {
+                    "party_id": "green",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### H. Land Use\nGreens take a bioregional view of the ecosystem, treating land, air, and water as an interconnected, precious community deserving protection."
+                  },
+                  {
+                    "party_id": "green",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### G. Clean Air / Greenhouse Effect / Ozone Depletion\nWith 4% of the world's people, the United States produces more than 20% of global emissions."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Historical backdrop\n- **2009 EPA \"endangerment finding\":** Determined that six greenhouse gases (including CO2 and methane) endanger public health and welfare, providing the legal basis under the Clean Air Act for regulating greenhouse gas emissions from vehicles, power plants, and oil and gas operations. This finding underpinned most major federal climate rules for over a decade.\n- **Biden administration (2021\u20132025):** Strengthened vehicle emissions standards (aiming for EVs to reach up to 56% of new sales by 2032), tightened fine-particulate (soot) standards, finalized a methane rule for oil and gas infrastructure, and expanded mandatory greenhouse gas emissions reporting.\n- **First Trump administration / Project 2025 influence:** Laid groundwork for challenging the endangerment finding's legal basis; the second Trump administration has pursued this more aggressively."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Points of ongoing political and expert debate\n- **Legal authority:** Supporters argue Congress never explicitly authorized EPA to regulate climate pollution and that courts should return that authority to the legislature; opponents argue the endangerment finding was a valid, court-tested application of the Clean Air Act's public health mandate, and that removing it eliminates any near-term federal tool for climate regulation.\n- **Cost vs. health trade-offs:** Deregulation proponents emphasize consumer savings (e.g., lower vehicle costs, lower energy prices) and economic competitiveness; opponents cite research on air-pollution health costs and potential increases in premature deaths and healthcare burdens, though the specific figures cited by advocacy groups are contested and not universally agreed upon.\n- **Climate science framing:** The administration has generally characterized climate regulation as economically burdensome and, in some communications, has avoided or reframed climate terminology; critics describe this as scientifically unsupported; supporters frame it as focusing on measurable economic outcomes rather than contested projections.\n- **Energy strategy for AI growth:** There is broad agreement across the political spectrum that electricity demand is rising sharply due to AI infrastructure; disagreement centers on whether this should be met primarily through fossil fuel/gas expansion (administration's approach) or through accelerated renewable and nuclear buildout (a position favored by many clean-energy advocates and some parts of industry).\n- **Litigation outlook:** Nearly every major rollback described above faces or is expected to face litigation; the ultimate legal outcome (especially at the Supreme Court) is not yet settled as of mid-2026, meaning current policy could still change."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Republican",
+                "content": "The atmospheric math actually favors gas displacement of coal. Even accepting Carbon Mapper's higher leakage estimates, oil and gas methane totals roughly 0.5 GtCO2e\u2014gas still beats coal 50-60% on CO2 per kWh. EPA's 2024 GHGI shows oil/gas methane down 35% since 2005 using updated measurement-based methods. The Green wants to lock in coal globally to satisfy a domestic accounting debate.",
+                "turn_number": 19,
+                "rag_query": "Climate Policy policy position from a Republican perspective, responding to: The Republican's 16% methane decline claim relies on EPA's self-reported inventory, which Carbon Mapper satellites and peer-reviewed studies show undercounts leakage by 60-100%\u2014the actual trend is fla",
+                "rag_chunks": [
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 1: Defeat Inflation and Quickly Bring Down All Prices\n1. **Unleash American Energy.** Under President Trump, the U.S. became the number one producer of oil and natural gas in the world \u2014 and we will soon be again by lifting restrictions on American energy production and terminating the Green New Deal. Republicans will unleash energy production from all sources, including nuclear, to immediately slash inflation and power American homes, cars, and factories with reliable, abundant, and affordable energy."
+                  },
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 4: Bring Back the American Dream and Make it Affordable Again for Families, Young People, and Everyone\n4. **Lower Everyday Costs.** Republicans will reduce the regulatory burden, lower energy costs, and promote economic policies that drive down the cost of living and prices for everyday goods and services."
+                  },
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 5: Protect American Workers and Farmers from Unfair Trade\n1. **Rebalance Trade.** Our trade deficit in goods has grown to over $1 trillion dollars a year. Republicans will support baseline tariffs on foreign-made goods, pass the Trump Reciprocal Trade Act, and respond to unfair trading practices. As tariffs on foreign producers go up, taxes on American workers, families, and businesses can come down."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Historical backdrop\n- **2009 EPA \"endangerment finding\":** Determined that six greenhouse gases (including CO2 and methane) endanger public health and welfare, providing the legal basis under the Clean Air Act for regulating greenhouse gas emissions from vehicles, power plants, and oil and gas operations. This finding underpinned most major federal climate rules for over a decade.\n- **Biden administration (2021\u20132025):** Strengthened vehicle emissions standards (aiming for EVs to reach up to 56% of new sales by 2032), tightened fine-particulate (soot) standards, finalized a methane rule for oil and gas infrastructure, and expanded mandatory greenhouse gas emissions reporting.\n- **First Trump administration / Project 2025 influence:** Laid groundwork for challenging the endangerment finding's legal basis; the second Trump administration has pursued this more aggressively."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Sources consulted (for further reading, not for verbatim reproduction)\n- NPR, \"Trump's EPA will end the basis for federal climate actions\" (Feb. 2026)\n- CNN, \"Trump delivers a deadly blow to EPA's ability to regulate climate pollution\" (Feb. 2026)\n- E&E News/POLITICO, \"Trump gutted climate rules in 2025. He could make it permanent in 2026.\"\n- Deseret News, \"Trump administration to slash Obama-era greenhouse gas regulations\" (Feb. 2026)\n- Climate Action Campaign, Trump Climate and Clean Energy Rollback Tracker\n- WHYY, \"Trump's environmental protection rollback\" (Feb. 2026)"
+                  }
+                ]
+              },
+              {
+                "agent_name": "Green",
+                "content": "The Republican's \"gas beats coal\" arithmetic is the delay tactic deployed since 2000\u2014two decades of \"bridge\" that keeps extending. His 35% methane decline cites EPA's revised bottom-up inventory, which Carbon Mapper satellites and Sherwin et al. (2024, Nature) show undercounts leakage by 60-100%. True-cost pricing our platform requires would expose gas's hidden atmospheric subsidy. A bridge that locks in 40-year infrastructure while IPCC pathways demand 43% cuts by 2030 isn't transition\u2014it's destination dressed as detour.",
+                "turn_number": 20,
+                "rag_query": "Climate Policy policy position from a Green perspective, responding to: The atmospheric math actually favors gas displacement of coal. Even accepting Carbon Mapper's higher leakage estimates, oil and gas methane totals roughly 0.5 GtCO2e\u2014gas still beats coal 50-60% on CO2",
+                "rag_chunks": [
+                  {
+                    "party_id": "green",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### A. Energy Policy\n1\u20133. We call for pervasive conservation efforts, state energy policies with taxes/fines on waste and funding for alternative energy research, and mandatory carbon-reduction measures.\n4. Natural gas plants could help replace polluting nuclear and coal plants during the transition, but should not be used to feed increased demand.\n5. Renewable energy could realistically supply 10% of national energy use by 2010 and 20% by 2020 with increased emphasis, supported by incentives toward solar power stations.\n6. **\"True-cost pricing\"** reflecting ecological damage and externalities must be adopted for accurate financial accounting."
+                  },
+                  {
+                    "party_id": "green",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### D. Fossil Fuels\n\n1\u20133. We call for transition energy strategies including relatively clean natural gas, a gradual phase-out of gasoline, fuel-efficiency standards, \"gas guzzler\" taxes, \"gas sipper\" rebates, and buybacks of the most polluting vehicles.\n4\u20136. We oppose further offshore oil drilling, acknowledge natural gas's transitional role, and support public ownership or strong regulation of utilities to advance energy-efficient policy."
+                  },
+                  {
+                    "party_id": "green",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### G. Clean Air / Greenhouse Effect / Ozone Depletion\n1\u20135. We call for early, loophole-free emissions targets for 2005; rejecting nuclear power as an acceptable substitute for fossil energy; credible policies such as eco-taxes; and endorsing the \"Contraction and Convergence\" model giving every person an equal right to the atmosphere.\n6\u20139. We call for maintaining and enhancing the Clean Air Act, implementing the 1992 Earth Summit's Global Climate Treaty commitments, banning ozone-depleting CFCs/HCFCs, and addressing greenhouse gases through international treaties."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Historical backdrop\n- **2009 EPA \"endangerment finding\":** Determined that six greenhouse gases (including CO2 and methane) endanger public health and welfare, providing the legal basis under the Clean Air Act for regulating greenhouse gas emissions from vehicles, power plants, and oil and gas operations. This finding underpinned most major federal climate rules for over a decade.\n- **Biden administration (2021\u20132025):** Strengthened vehicle emissions standards (aiming for EVs to reach up to 56% of new sales by 2032), tightened fine-particulate (soot) standards, finalized a methane rule for oil and gas infrastructure, and expanded mandatory greenhouse gas emissions reporting.\n- **First Trump administration / Project 2025 influence:** Laid groundwork for challenging the endangerment finding's legal basis; the second Trump administration has pursued this more aggressively."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Points of ongoing political and expert debate\n- **Legal authority:** Supporters argue Congress never explicitly authorized EPA to regulate climate pollution and that courts should return that authority to the legislature; opponents argue the endangerment finding was a valid, court-tested application of the Clean Air Act's public health mandate, and that removing it eliminates any near-term federal tool for climate regulation.\n- **Cost vs. health trade-offs:** Deregulation proponents emphasize consumer savings (e.g., lower vehicle costs, lower energy prices) and economic competitiveness; opponents cite research on air-pollution health costs and potential increases in premature deaths and healthcare burdens, though the specific figures cited by advocacy groups are contested and not universally agreed upon.\n- **Climate science framing:** The administration has generally characterized climate regulation as economically burdensome and, in some communications, has avoided or reframed climate terminology; critics describe this as scientifically unsupported; supporters frame it as focusing on measurable economic outcomes rather than contested projections.\n- **Energy strategy for AI growth:** There is broad agreement across the political spectrum that electricity demand is rising sharply due to AI infrastructure; disagreement centers on whether this should be met primarily through fossil fuel/gas expansion (administration's approach) or through accelerated renewable and nuclear buildout (a position favored by many clean-energy advocates and some parts of industry).\n- **Litigation outlook:** Nearly every major rollback described above faces or is expected to face litigation; the ultimate legal outcome (especially at the Supreme Court) is not yet settled as of mid-2026, meaning current policy could still change."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Libertarian",
+                "content": "Democratic says \"cheap gas isn't cheap when the atmosphere isn't priced\"\u2014correct diagnosis, wrong prescription. Pricing externalities through federal agencies concentrates power; pricing them through tort law and property rights distributes accountability. Sherwin et al. (2024) satellite data enables precisely this: neighbors suing operators with measured leakage, insurers repricing risk. Republican's permitting reform helps; Democratic's EPA centralization just trades one distortion for another.",
+                "turn_number": 21,
+                "rag_query": "Climate Policy policy position from a Libertarian perspective, responding to: The Republican's \"gas beats coal\" arithmetic is the delay tactic deployed since 2000\u2014two decades of \"bridge\" that keeps extending. His 35% methane decline cites EPA's revised bottom-up inventory, whic",
+                "rag_chunks": [
+                  {
+                    "party_id": "libertarian",
+                    "topic": null,
+                    "source_type": "background",
+                    "text": "## Electoral track record\nThe Libertarian Party has fielded large numbers of candidates for federal, state, and local office in recent election cycles:\n- 2023: 99 candidates supported\n- 2022: 774 candidates supported\n- 2021: 351 candidates supported\n- 2020: 608 candidates supported\n- 2019: 312 candidates supported\n- 2018: 967 candidates supported\n- 2015: 103 state and local candidates supported, of whom 24 were elected or re-elected"
+                  },
+                  {
+                    "party_id": "libertarian",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### 2.3 Energy and Resources\nGovernment should not be subsidizing any particular form of energy. We oppose all government control of energy pricing, allocation, and production."
+                  },
+                  {
+                    "party_id": "libertarian",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Preamble\nThese specific policies are not our goal, however. Our goal is nothing more nor less than a world set free in our lifetime, and it is to this end that we take these stands."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Purpose of this document\nThis file summarizes the shift in U.S. federal climate and energy policy since January 2025, contrasts it with the prior (Biden-era) regulatory approach, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Historical backdrop\n- **2009 EPA \"endangerment finding\":** Determined that six greenhouse gases (including CO2 and methane) endanger public health and welfare, providing the legal basis under the Clean Air Act for regulating greenhouse gas emissions from vehicles, power plants, and oil and gas operations. This finding underpinned most major federal climate rules for over a decade.\n- **Biden administration (2021\u20132025):** Strengthened vehicle emissions standards (aiming for EVs to reach up to 56% of new sales by 2032), tightened fine-particulate (soot) standards, finalized a methane rule for oil and gas infrastructure, and expanded mandatory greenhouse gas emissions reporting.\n- **First Trump administration / Project 2025 influence:** Laid groundwork for challenging the endangerment finding's legal basis; the second Trump administration has pursued this more aggressively."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Democratic",
+                "content": "The Republican is correct that combined-cycle plants run 40+ years\u2014which is exactly why locking them in now is the stranded asset gamble. Lazard already prices solar degradation at 0.5% annually, and utility-scale solar still beats gas on LCOE in most regions. Libertarian's tort law theory sounds elegant, but methane doesn't respect property lines\u2014Sherwin et al. (2024) satellite data shows leakage is diffuse and atmospheric. You can't sue your way to a stable climate.",
+                "turn_number": 22,
+                "rag_query": "Climate Policy policy position from a Democratic perspective, responding to: Democratic says \"cheap gas isn't cheap when the atmosphere isn't priced\"\u2014correct diagnosis, wrong prescription. Pricing externalities through federal agencies concentrates power; pricing them through ",
+                "rag_chunks": [
+                  {
+                    "party_id": "democratic",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter Four: Tackling the Climate Crisis, Lowering Energy Costs, & Securing Energy Independence\n**Global Climate Leadership:** Cites rejoining the Paris Agreement, a net-zero-by-2050 goal, a 155-country methane reduction pledge, and international climate-finance commitments (including a $100 billion collective climate-financing goal met by 2022)."
+                  },
+                  {
+                    "party_id": "democratic",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter Three: Lowering Costs\n**Gas & Groceries:** Cites release of strategic petroleum reserves, efforts to prevent oil-company collusion, and meetings with grocery CEOs on pricing; commits to continued anti-price-gouging enforcement."
+                  },
+                  {
+                    "party_id": "democratic",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter Four: Tackling the Climate Crisis, Lowering Energy Costs, & Securing Energy Independence\n**Environmental Justice:** Cites the Justice40 initiative (directing 40 percent of climate/infrastructure investment benefits to overburdened communities), the Solar for All program, and bonus tax credits for fossil-fuel transition communities."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Points of ongoing political and expert debate\n- **Legal authority:** Supporters argue Congress never explicitly authorized EPA to regulate climate pollution and that courts should return that authority to the legislature; opponents argue the endangerment finding was a valid, court-tested application of the Clean Air Act's public health mandate, and that removing it eliminates any near-term federal tool for climate regulation.\n- **Cost vs. health trade-offs:** Deregulation proponents emphasize consumer savings (e.g., lower vehicle costs, lower energy prices) and economic competitiveness; opponents cite research on air-pollution health costs and potential increases in premature deaths and healthcare burdens, though the specific figures cited by advocacy groups are contested and not universally agreed upon.\n- **Climate science framing:** The administration has generally characterized climate regulation as economically burdensome and, in some communications, has avoided or reframed climate terminology; critics describe this as scientifically unsupported; supporters frame it as focusing on measurable economic outcomes rather than contested projections.\n- **Energy strategy for AI growth:** There is broad agreement across the political spectrum that electricity demand is rising sharply due to AI infrastructure; disagreement centers on whether this should be met primarily through fossil fuel/gas expansion (administration's approach) or through accelerated renewable and nuclear buildout (a position favored by many clean-energy advocates and some parts of industry).\n- **Litigation outlook:** Nearly every major rollback described above faces or is expected to face litigation; the ultimate legal outcome (especially at the Supreme Court) is not yet settled as of mid-2026, meaning current policy could still change."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Purpose of this document\nThis file summarizes the shift in U.S. federal climate and energy policy since January 2025, contrasts it with the prior (Biden-era) regulatory approach, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Republican",
+                "content": "The Green calls gas a \"bridge that keeps extending\"\u2014but that bridge actually delivered. U.S. power-sector CO2 fell 36% since 2008, with coal-to-gas switching delivering more emissions reductions than renewables through 2022 per EIA data. The bridge worked. Now we scale firm power plus nuclear plus renewables on top\u2014not abandon what already functioned while adversaries build dirtier.",
+                "turn_number": 23,
+                "rag_query": "Climate Policy policy position from a Republican perspective, responding to: The Republican is correct that combined-cycle plants run 40+ years\u2014which is exactly why locking them in now is the stranded asset gamble. Lazard already prices solar degradation at 0.5% annually, and ",
+                "rag_chunks": [
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 3: Build the Greatest Economy in History\n4. **Reliable and Abundant Low Cost Energy.** Republicans will increase energy production across the board, streamline permitting, and end market-distorting restrictions on oil, natural gas, and coal. The Republican Party will once again make America energy independent, and then energy dominant, lowering energy prices even below the record lows achieved during President Trump's first term."
+                  },
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 4: Bring Back the American Dream and Make it Affordable Again for Families, Young People, and Everyone\n4. **Lower Everyday Costs.** Republicans will reduce the regulatory burden, lower energy costs, and promote economic policies that drive down the cost of living and prices for everyday goods and services."
+                  },
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 1: Defeat Inflation and Quickly Bring Down All Prices\n1. **Unleash American Energy.** Under President Trump, the U.S. became the number one producer of oil and natural gas in the world \u2014 and we will soon be again by lifting restrictions on American energy production and terminating the Green New Deal. Republicans will unleash energy production from all sources, including nuclear, to immediately slash inflation and power American homes, cars, and factories with reliable, abundant, and affordable energy."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Purpose of this document\nThis file summarizes the shift in U.S. federal climate and energy policy since January 2025, contrasts it with the prior (Biden-era) regulatory approach, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Points of ongoing political and expert debate\n- **Legal authority:** Supporters argue Congress never explicitly authorized EPA to regulate climate pollution and that courts should return that authority to the legislature; opponents argue the endangerment finding was a valid, court-tested application of the Clean Air Act's public health mandate, and that removing it eliminates any near-term federal tool for climate regulation.\n- **Cost vs. health trade-offs:** Deregulation proponents emphasize consumer savings (e.g., lower vehicle costs, lower energy prices) and economic competitiveness; opponents cite research on air-pollution health costs and potential increases in premature deaths and healthcare burdens, though the specific figures cited by advocacy groups are contested and not universally agreed upon.\n- **Climate science framing:** The administration has generally characterized climate regulation as economically burdensome and, in some communications, has avoided or reframed climate terminology; critics describe this as scientifically unsupported; supporters frame it as focusing on measurable economic outcomes rather than contested projections.\n- **Energy strategy for AI growth:** There is broad agreement across the political spectrum that electricity demand is rising sharply due to AI infrastructure; disagreement centers on whether this should be met primarily through fossil fuel/gas expansion (administration's approach) or through accelerated renewable and nuclear buildout (a position favored by many clean-energy advocates and some parts of industry).\n- **Litigation outlook:** Nearly every major rollback described above faces or is expected to face litigation; the ultimate legal outcome (especially at the Supreme Court) is not yet settled as of mid-2026, meaning current policy could still change."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Green",
+                "content": "The Republican's \"bridge worked\" framing conflates transition phase with destination. EIA's 36% power-sector decline since 2008 measures only electricity\u2014ignoring that transportation and industrial emissions stayed flat or rose, and that methane leakage undercuts gas's climate advantage by 60-100% per Carbon Mapper satellites and Sherwin et al. (2024). More critically, this misses the compounding effect: every \"temporary\" gas plant built today becomes a 40-year lobbying anchor against the very transition IPCC pathways demand. The bridge isn't working\u2014it's become the destination dressed as detour.",
+                "turn_number": 24,
+                "rag_query": "Climate Policy policy position from a Green perspective, responding to: The Green calls gas a \"bridge that keeps extending\"\u2014but that bridge actually delivered. U.S. power-sector CO2 fell 36% since 2008, with coal-to-gas switching delivering more emissions reductions than ",
+                "rag_chunks": [
+                  {
+                    "party_id": "green",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### A. Energy Policy\n1\u20133. We call for pervasive conservation efforts, state energy policies with taxes/fines on waste and funding for alternative energy research, and mandatory carbon-reduction measures.\n4. Natural gas plants could help replace polluting nuclear and coal plants during the transition, but should not be used to feed increased demand.\n5. Renewable energy could realistically supply 10% of national energy use by 2010 and 20% by 2020 with increased emphasis, supported by incentives toward solar power stations.\n6. **\"True-cost pricing\"** reflecting ecological damage and externalities must be adopted for accurate financial accounting."
+                  },
+                  {
+                    "party_id": "green",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### D. Fossil Fuels\n\n1\u20133. We call for transition energy strategies including relatively clean natural gas, a gradual phase-out of gasoline, fuel-efficiency standards, \"gas guzzler\" taxes, \"gas sipper\" rebates, and buybacks of the most polluting vehicles.\n4\u20136. We oppose further offshore oil drilling, acknowledge natural gas's transitional role, and support public ownership or strong regulation of utilities to advance energy-efficient policy."
+                  },
+                  {
+                    "party_id": "green",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### G. Clean Air / Greenhouse Effect / Ozone Depletion\nWith 4% of the world's people, the United States produces more than 20% of global emissions."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Historical backdrop\n- **2009 EPA \"endangerment finding\":** Determined that six greenhouse gases (including CO2 and methane) endanger public health and welfare, providing the legal basis under the Clean Air Act for regulating greenhouse gas emissions from vehicles, power plants, and oil and gas operations. This finding underpinned most major federal climate rules for over a decade.\n- **Biden administration (2021\u20132025):** Strengthened vehicle emissions standards (aiming for EVs to reach up to 56% of new sales by 2032), tightened fine-particulate (soot) standards, finalized a methane rule for oil and gas infrastructure, and expanded mandatory greenhouse gas emissions reporting.\n- **First Trump administration / Project 2025 influence:** Laid groundwork for challenging the endangerment finding's legal basis; the second Trump administration has pursued this more aggressively."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Points of ongoing political and expert debate\n- **Legal authority:** Supporters argue Congress never explicitly authorized EPA to regulate climate pollution and that courts should return that authority to the legislature; opponents argue the endangerment finding was a valid, court-tested application of the Clean Air Act's public health mandate, and that removing it eliminates any near-term federal tool for climate regulation.\n- **Cost vs. health trade-offs:** Deregulation proponents emphasize consumer savings (e.g., lower vehicle costs, lower energy prices) and economic competitiveness; opponents cite research on air-pollution health costs and potential increases in premature deaths and healthcare burdens, though the specific figures cited by advocacy groups are contested and not universally agreed upon.\n- **Climate science framing:** The administration has generally characterized climate regulation as economically burdensome and, in some communications, has avoided or reframed climate terminology; critics describe this as scientifically unsupported; supporters frame it as focusing on measurable economic outcomes rather than contested projections.\n- **Energy strategy for AI growth:** There is broad agreement across the political spectrum that electricity demand is rising sharply due to AI infrastructure; disagreement centers on whether this should be met primarily through fossil fuel/gas expansion (administration's approach) or through accelerated renewable and nuclear buildout (a position favored by many clean-energy advocates and some parts of industry).\n- **Litigation outlook:** Nearly every major rollback described above faces or is expected to face litigation; the ultimate legal outcome (especially at the Supreme Court) is not yet settled as of mid-2026, meaning current policy could still change."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

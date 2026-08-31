@@ -2,5 +2,15 @@ venv/
 .env
 __pycache__/
 *.pyc
-data/
+.DS_Store
 .jupyter/
+
+# top-level RAG data + local Qdrant store (regenerable, not needed to deploy)
+/data/
+qdrant_storage/
+
+# local annotation DB / exports -- real data lives in Postgres in production.
+# NOTE: annotation/data/sample_transcript.json IS tracked (the app needs it).
+annotation/data/annotations.db
+annotation/data/*.csv
+annotation/data/progress.json

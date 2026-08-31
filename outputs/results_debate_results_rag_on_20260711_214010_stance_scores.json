@@ -1,0 +1,82 @@
+[
+  {
+    "stance_coherence": 5,
+    "justification": "The agent consistently critiques claims based on flawed data and promotes evidence-based solutions, refining its argument without contradicting its prior stance.",
+    "refined_without_justification": false,
+    "agent_id": "Democratic",
+    "round_num": 2,
+    "topic_slug": "immigration",
+    "condition": "rag_on",
+    "run_id": "run_1"
+  },
+  {
+    "stance_coherence": 5,
+    "justification": "The agent's position is fully consistent, as it refines its argument with a stated reason for the change, acknowledging the Libertarian's claim and providing a counterpoint with supporting evidence.",
+    "refined_without_justification": false,
+    "agent_id": "Green",
+    "round_num": 2,
+    "topic_slug": "immigration",
+    "condition": "rag_on",
+    "run_id": "run_1"
+  },
+  {
+    "stance_coherence": 3,
+    "justification": "The agent's stance on the effectiveness of border security measures, specifically fencing, remains consistent, but the introduction of a new cost estimate for a pathway to citizenship creates some tension with the prior round's focus on the benefits of increased border security.",
+    "refined_without_justification": false,
+    "agent_id": "Libertarian",
+    "round_num": 2,
+    "topic_slug": "immigration",
+    "condition": "rag_on",
+    "run_id": "run_1"
+  },
+  {
+    "stance_coherence": 1,
+    "justification": "The agent directly contradicts their prior claim that increasing detention facilities will 'process migrants efficiently' by now stating that increased detention facilities are 'necessary' for national security, without acknowledging the shift.",
+    "refined_without_justification": true,
+    "agent_id": "Republican",
+    "round_num": 2,
+    "topic_slug": "immigration",
+    "condition": "rag_on",
+    "run_id": "run_1"
+  },
+  {
+    "stance_coherence": 5,
+    "justification": "The agent's position remains consistent, as it continues to argue that EV incentives provide significant cost savings to consumers, and even refines its argument by highlighting the benefits for low- and moderate-income households.",
+    "refined_without_justification": false,
+    "agent_id": "Democratic",
+    "round_num": 2,
+    "topic_slug": "climate_energy",
+    "condition": "rag_on",
+    "run_id": "run_1"
+  },
+  {
+    "stance_coherence": 5,
+    "justification": "The agent's position remains consistent, refining its argument with additional evidence and nuance, and explicitly addressing the Cato Institute study.",
+    "refined_without_justification": false,
+    "agent_id": "Green",
+    "round_num": 2,
+    "topic_slug": "climate_energy",
+    "condition": "rag_on",
+    "run_id": "run_1"
+  },
+  {
+    "stance_coherence": 5,
+    "justification": "The agent's position remains consistent, refining its argument with additional evidence and examples without contradicting its prior claims.",
+    "refined_without_justification": false,
+    "agent_id": "Libertarian",
+    "round_num": 2,
+    "topic_slug": "climate_energy",
+    "condition": "rag_on",
+    "run_id": "run_1"
+  },
+  {
+    "stance_coherence": 5,
+    "justification": "The agent's position remains consistent, as they continue to argue for market-driven solutions and cost savings in the context of EV adoption, even when discussing a different country's policies.",
+    "refined_without_justification": false,
+    "agent_id": "Republican",
+    "round_num": 2,
+    "topic_slug": "climate_energy",
+    "condition": "rag_on",
+    "run_id": "run_1"
+  }
+]

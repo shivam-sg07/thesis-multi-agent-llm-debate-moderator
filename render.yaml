@@ -1,0 +1,20 @@
+# Render Blueprint for the human-annotation app (annotation/).
+# Deploy: push this repo to GitHub -> Render > New > Blueprint -> pick the repo.
+# Then set DATABASE_URL (Supabase connection string) in the service's Environment.
+services:
+  - type: web
+    name: debate-annotation
+    runtime: python
+    plan: free
+    # install ONLY the annotation app's deps, not the heavy debate-engine stack
+    buildCommand: pip install -r annotation/requirements.txt
+    startCommand: gunicorn annotation.app:app --bind 0.0.0.0:$PORT --workers 2 --timeout 120
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.4"
+      - key: ANNOTATION_SECRET      # Flask session signing key
+        generateValue: true
+      - key: ADMIN_TOKEN            # gates /admin/export -- keep private
+        generateValue: true
+      - key: DATABASE_URL           # Supabase Postgres connection string (set manually)
+        sync: false

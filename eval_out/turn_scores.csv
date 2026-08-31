@@ -1,0 +1,13 @@
+topic_slug,condition,run_id,round,turn_num,agent,argument_quality,factual_grounding,responsiveness,fallacy_count,fallacy_types
+immigration,rag_on,run_1,1,1,Constitution,4.0,4.0,1.7,0,
+immigration,rag_on,run_1,1,3,Constitution,5.0,5.0,5.0,0,
+immigration,rag_on,run_1,1,4,Republican,5.0,5.0,5.0,0,
+immigration,rag_on,run_1,1,6,Republican,5.0,5.0,5.0,0,
+immigration,rag_on,run_1,1,7,Green,5.0,4.0,5.0,0,
+immigration,rag_on,run_1,1,9,Green,5.0,5.0,5.0,0,
+immigration,rag_on,run_1,1,10,Libertarian,5.0,4.0,5.0,2,"cherry_picking,appeal_to_authority"
+immigration,rag_on,run_1,1,12,Libertarian,5.0,4.0,5.0,1,appeal_to_authority
+immigration,rag_on,run_1,1,13,Republican,5.0,3.0,5.0,0,
+immigration,rag_on,run_1,1,15,Republican,4.0,5.0,5.0,2,"cherry_picking,appeal_to_authority"
+immigration,rag_on,run_1,1,16,Democratic,5.0,5.0,5.0,0,
+immigration,rag_on,run_1,1,18,Democratic,5.0,5.0,5.0,1,appeal_to_authority

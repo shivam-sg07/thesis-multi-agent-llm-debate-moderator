@@ -1,0 +1,1035 @@
+[
+  {
+    "topic": "Border Security & Immigration",
+    "description": "Republicans favor finishing border barriers, expanding deportations, and restricting asylum. Democrats favor immigration judges, legal reform, and pathways for undocumented immigrants. Libertarians favor open, legal immigration with reduced enforcement bureaucracy. Greens favor ending mass detention/deportation and addressing root causes of migration.",
+    "runs": [
+      {
+        "topic": "Border Security & Immigration",
+        "topic_slug": "immigration",
+        "run_id": 1,
+        "use_rag": true,
+        "use_moderator": true,
+        "num_rounds": 1,
+        "total_turns": 20,
+        "rounds": [
+          {
+            "round_number": 1,
+            "turns": [
+              {
+                "agent_name": "Constitution",
+                "content": "The Constitution does not authorize the federal government to manage immigration as a welfare program \u2014 yet that is exactly what exists today. Article IV, Section 4 obligates the federal government to protect each state against invasion, and the millions unlawfully crossing our southern border constitute precisely that.\n\nFirst, the fiscal burden is unsustainable. FAIR's 2023 analysis estimated illegal immigration costs taxpayers over $150 billion annually at federal, state, and local levels \u2014 funding that Article I never authorized Congress to spend.\n\nSecond, birthright citizenship for illegal aliens rests on a deliberate misreading of the 14th Amendment, which was crafted to protect freed slaves, not reward unlawful entry.\n\nThird, Madison himself warned that lax naturalization would let aliens \"evade the laws intended to encourage the commerce and industry of the real citizens.\" A moratorium, deportation, and a sponsorship system restore constitutional fidelity.",
+                "turn_number": 1,
+                "rag_query": "Border Security & Immigration policy position from a Constitution perspective",
+                "rag_chunks": [
+                  {
+                    "party_id": "constitution",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Immigration\nUS Constitution, Article 4, Section 4: \u201cThe United States shall guarantee to every State in this Union a Republican Form of Government, and shall protect each of them against Invasion;\u201d James Madison: \u201cWhen we are considering the advantages that may result from an easy mode of naturalization, we ought also to consider the cautions necessary to guard against abuses \u2026 aliens might acquire the right of citizenship, and return to the country from which they came, and evade the laws intended to encourage the commerce and industry of the real citizens and inhabitants of America, enjoying at the same time all the advantages of citizens\u2026\u201d We affirm the integrity of the international borders of the United States and the Constitutional authority and duty of both the states and the federal government to secure their borders against foreign invasion."
+                  },
+                  {
+                    "party_id": "constitution",
+                    "topic": null,
+                    "source_type": "supplementary",
+                    "text": "## Immigration The Constitution Party takes a strict originalist\nImmigration The Constitution Party takes a strict, originalist approach to immigration, focusing heavily on national sovereignty and the economic impact of undocumented immigrants. Border Security and Sovereignty: The party affirms the absolute integrity of international borders. They believe the federal government has a strict constitutional duty to guard these borders and aggressively regulate both the numbers and the qualifications of any immigrants entering the country. Welfare and Subsidies: A major pillar of their platform is the explicit opposition to taxpayer-funded support for undocumented individuals."
+                  },
+                  {
+                    "party_id": "constitution",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Immigration\nWe favor a moratorium on immigration to the United States, except in extreme hardship cases or in other individual special circumstances, until the availability of all federal subsidies and assistance be discontinued and proper security procedures have been instituted to protect against terrorist infiltration. The Constitution Party demands that the federal government restore immigration policies based on the practice that potential immigrants will be disqualified from admission to the U.S."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "source_type": "policy_overview",
+                    "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "source_type": "policy_overview",
+                    "text": "## Suggested framing for debate agents\n- A **restrictionist/enforcement-first** position can draw on: record deportations, reduced border crossings, negative net migration, \"restoring the rule of law,\" worker-protection arguments.\n- A **pro-immigration/reform** position can draw on: due-process concerns, wrongful detentions of citizens, labor shortages, economic costs, and calls for a \"lawful, orderly, sustainable\" system with expanded legal pathways.\n- A **civil-liberties/legal-process** position can draw on: court rulings against third-country deportations, birthright citizenship litigation, and concerns about warrantless arrests and data privacy.\n- A **states'-rights** position (either direction) can draw on the growing patchwork of state cooperation vs. restriction laws."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Moderator",
+                "content": "Constitution, two issues:\n\n**1. Causal claim (naturalization \u2192 law evasion):** You imply lenient naturalization directly enables lawbreaking without showing the mechanism or evidence. Correlation isn't causation.\n\n**2. \"$150 billion annually\" figure:** This specific cost claim is unsourced. The reference data notes economic trade-offs but doesn't confirm that number.\n\nFor each issue, choose one path:\n- **Defend:** Provide a credible source supporting the claim as stated.\n- **Revise:** Adjust the claim to what you can substantiate (e.g., narrower scope, hedged language).\n- **Retract:** Withdraw that specific claim cleanly \u2014 your broader argument can stand without it.\n\nResolve both before advancing new points.",
+                "turn_number": 2,
+                "rag_query": null,
+                "rag_chunks": [
+                  {
+                    "source_type": "policy_overview",
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "country": "US",
+                    "file_path": "/Users/shivamgupta/Desktop/Thesis/data/trends/immigration/us_immigration_border_security_policy_overview.md",
+                    "chunk_index": 0,
+                    "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  },
+                  {
+                    "source_type": "policy_overview",
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "country": "US",
+                    "file_path": "/Users/shivamgupta/Desktop/Thesis/data/trends/immigration/us_immigration_border_security_policy_overview.md",
+                    "chunk_index": 2,
+                    "text": "## Key legislative and executive actions (2025\u20132026)\n- **One Big Beautiful Bill Act (OBBBA), signed July 2025:** Allocated roughly $170 billion in enforcement funding over four years, including about $45 billion for ICE detention capacity and $46.6 billion for border barriers/surveillance. Introduced new USCIS application fees and restricted immigrant access to certain federal benefits (food assistance, health care).\n- **Executive orders:** Restricted entry from 19 countries (June 2025, echoing a first-term policy); attempted to end birthright citizenship for children of unauthorized immigrants (blocked/challenged in court; the Supreme Court has upheld the constitutional right to birthright citizenship); ended \"sensitive locations\" protections, allowing ICE arrests at courthouses, schools-adjacent areas, healthcare facilities, and houses of worship.\n- **Visa restrictions (January 2026):** The administration suspended immigrant visa approvals (not all visa types) for people from 75 countries, citing concerns about welfare use by \"high-risk\" countries; by some estimates this could affect roughly half of legal immigration; it is being litigated in federal court.\n- **H-1B changes:** A new $100,000 fee was introduced for new H-1B petitions for workers outside the U.S., and the random lottery was replaced with a system favoring higher-wage positions.\n- **State and local cooperation (287(g) agreements):** The number of agreements deputizing local law enforcement for federal immigration functions grew from about 135 (Dec. 2024) to over 1,300 (Jan. 2026), covering 40 states.\n- **Temporary Protected Status (TPS):** The administration has sought to end TPS for several nationalities (e.g., Haiti), with mixed results in court; some extensions have also been granted (e.g., a 2026 extension for Lebanon).\n- **Adjustment-of-status change (May 2026):** USCIS signaled that green-card adjustment should generally occur outside the U.S., though DHS later clarified this was not a blanket policy change."
+                  },
+                  {
+                    "source_type": "policy_overview",
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "country": "US",
+                    "file_path": "/Users/shivamgupta/Desktop/Thesis/data/trends/immigration/us_immigration_border_security_policy_overview.md",
+                    "chunk_index": 5,
+                    "text": "## Points of ongoing political and expert debate\n- **Effectiveness vs. cost:** Supporters point to the sharp reduction in illegal crossings and record deportations as evidence of restored \"operational control.\" Critics argue the same policies have produced due-process concerns, wrongful detentions of U.S. citizens and legal residents, and economic costs from labor shortages.\n- **Legal vs. illegal immigration:** Some critics argue enforcement has increasingly affected legal immigrants and visa holders (e.g., broad visa suspensions, H-1B fee increases), beyond the stated focus on unauthorized migration.\n- **Due process and detention practices:** Advocacy groups cite a tripling of deaths in ICE custody (2025 vs. 2024) and expanded warrantless civil-arrest authority as evidence of eroded protections; the administration frames these measures as necessary and lawful enforcement tools.\n- **Federal\u2013state relations:** Sanctuary-city policies and expanded federal use of state data (e.g., DMV, Medicaid, SSA records) for enforcement purposes have prompted lawsuits alleging privacy-law violations, while the administration frames data-sharing as essential to enforcement.\n- **Economic trade-offs:** Business groups in agriculture, hospitality, health care, and construction have raised labor-supply concerns, illustrating a tension between enforcement priorities and economic/workforce needs."
+                  },
+                  {
+                    "source_type": "policy_overview",
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "country": "US",
+                    "file_path": "/Users/shivamgupta/Desktop/Thesis/data/trends/immigration/us_immigration_border_security_policy_overview.md",
+                    "chunk_index": 6,
+                    "text": "## Suggested framing for debate agents\n- A **restrictionist/enforcement-first** position can draw on: record deportations, reduced border crossings, negative net migration, \"restoring the rule of law,\" worker-protection arguments.\n- A **pro-immigration/reform** position can draw on: due-process concerns, wrongful detentions of citizens, labor shortages, economic costs, and calls for a \"lawful, orderly, sustainable\" system with expanded legal pathways.\n- A **civil-liberties/legal-process** position can draw on: court rulings against third-country deportations, birthright citizenship litigation, and concerns about warrantless arrests and data privacy.\n- A **states'-rights** position (either direction) can draw on the growing patchwork of state cooperation vs. restriction laws."
+                  },
+                  {
+                    "source_type": "policy_overview",
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "country": "US",
+                    "file_path": "/Users/shivamgupta/Desktop/Thesis/data/trends/immigration/us_immigration_border_security_policy_overview.md",
+                    "chunk_index": 4,
+                    "text": "## Legal and oversight disputes\n- Courts have both upheld and struck down administration actions: the Supreme Court upheld ending Temporary Protected Status for some nationalities and a policy allowing border officials to turn back asylum claims before physical entry, but also upheld birthright citizenship against the administration's executive order.\n- A federal judge ruled in February 2026 that deporting migrants to third countries (not their country of origin) was unlawful; the administration has indicated it may appeal.\n- High-profile use-of-force incidents (including fatal ICE shootings of U.S. citizens in Minneapolis in January 2026) triggered bipartisan calls for investigation and broader protests in several cities.\n- Some Republican-led legislation seeks to expand enforcement incentives (e.g., grant funding tied to 287(g) participation); some Democratic-led bills seek to restrict enforcement practices (e.g., protecting children from enforcement actions, limiting long-term ICE detention, restricting data-sharing for immigration purposes).\n- States have taken divergent approaches: some (e.g., New Mexico, Colorado) have passed laws limiting data-sharing with federal immigration authorities; others have expanded cooperation."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Constitution",
+                "content": "**Issue 1 \u2014 REVISE:** The Madison reference comes from Federalist No. 42, where he argued for uniform naturalization rules because inconsistent state standards created practical jurisdictional problems. I cannot demonstrate a proven causal mechanism from naturalization policy to law evasion, so I withdraw that implication. Madison's actual point \u2014 that naturalization is a proper federal concern \u2014 stands, but my broader argument about the defensive, non-welfare nature of federal immigration authority does not depend on this claim.\n\n**Issue 2 \u2014 DEFEND:** The $150 billion figure is from FAIR's 2023 report, \"The Fiscal Burden of Illegal Immigration on United States Taxpayers,\" which estimated $150.7 billion in annual net costs across federal, state, and local governments. I named FAIR as my source. FAIR's methodology has critics, but the figure is properly attributed and publicly available for scrutiny.",
+                "turn_number": 3,
+                "rag_query": "Border Security & Immigration policy position from a Constitution perspective, responding to: Constitution, two issues:\n\n**1. Causal claim (naturalization \u2192 law evasion):** You imply lenient naturalization directly enables lawbreaking without showing the mechanism or evidence. Correlation isn'",
+                "rag_chunks": [
+                  {
+                    "party_id": "constitution",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Immigration\nUS Constitution, Article 4, Section 4: \u201cThe United States shall guarantee to every State in this Union a Republican Form of Government, and shall protect each of them against Invasion;\u201d James Madison: \u201cWhen we are considering the advantages that may result from an easy mode of naturalization, we ought also to consider the cautions necessary to guard against abuses \u2026 aliens might acquire the right of citizenship, and return to the country from which they came, and evade the laws intended to encourage the commerce and industry of the real citizens and inhabitants of America, enjoying at the same time all the advantages of citizens\u2026\u201d We affirm the integrity of the international borders of the United States and the Constitutional authority and duty of both the states and the federal government to secure their borders against foreign invasion."
+                  },
+                  {
+                    "party_id": "constitution",
+                    "topic": null,
+                    "source_type": "supplementary",
+                    "text": "## Immigration The Constitution Party takes a strict originalist\nImmigration The Constitution Party takes a strict, originalist approach to immigration, focusing heavily on national sovereignty and the economic impact of undocumented immigrants. Border Security and Sovereignty: The party affirms the absolute integrity of international borders. They believe the federal government has a strict constitutional duty to guard these borders and aggressively regulate both the numbers and the qualifications of any immigrants entering the country. Welfare and Subsidies: A major pillar of their platform is the explicit opposition to taxpayer-funded support for undocumented individuals."
+                  },
+                  {
+                    "party_id": "constitution",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Immigration\nif, on the grounds of health, criminality, morals or financial dependence, they would impose an improper burden on the United States, any state or any citizen of the United States. We oppose the provision of welfare subsidies and other taxpayer-supported benefits to illegal aliens. We reject the practice of bestowing U.S. citizenship on children born to illegal alien parents while in this country."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "source_type": "policy_overview",
+                    "text": "## Points of ongoing political and expert debate\n- **Effectiveness vs. cost:** Supporters point to the sharp reduction in illegal crossings and record deportations as evidence of restored \"operational control.\" Critics argue the same policies have produced due-process concerns, wrongful detentions of U.S. citizens and legal residents, and economic costs from labor shortages.\n- **Legal vs. illegal immigration:** Some critics argue enforcement has increasingly affected legal immigrants and visa holders (e.g., broad visa suspensions, H-1B fee increases), beyond the stated focus on unauthorized migration.\n- **Due process and detention practices:** Advocacy groups cite a tripling of deaths in ICE custody (2025 vs. 2024) and expanded warrantless civil-arrest authority as evidence of eroded protections; the administration frames these measures as necessary and lawful enforcement tools.\n- **Federal\u2013state relations:** Sanctuary-city policies and expanded federal use of state data (e.g., DMV, Medicaid, SSA records) for enforcement purposes have prompted lawsuits alleging privacy-law violations, while the administration frames data-sharing as essential to enforcement.\n- **Economic trade-offs:** Business groups in agriculture, hospitality, health care, and construction have raised labor-supply concerns, illustrating a tension between enforcement priorities and economic/workforce needs."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "source_type": "policy_overview",
+                    "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Republican",
+                "content": "The cost of unchecked illegal immigration isn't abstract \u2014 it's measured in real dollars and real consequences. Constitution's citation of FAIR's $150.7 billion estimate is properly sourced, and even critics who dispute FAIR's methodology, like the Cato Institute's Alex Nowrasteh, acknowledge significant fiscal burdens \u2014 they simply disagree on the magnitude.\n\nWhere I'd push Constitution is on the birthright citizenship point. The 14th Amendment's text says \"subject to the jurisdiction thereof,\" and the historical record shows that phrase was understood to exclude people owing allegiance to a foreign sovereign. This isn't a misreading \u2014 it's the original public meaning.\n\nThe practical bottom line: CBP reported over 2.4 million encounters at the southwest border in FY 2023. Completing physical barrier infrastructure, expanding ICE detention capacity, and restricting asylum claims to genuinely meritorious cases aren't optional \u2014 they're the minimum required to restore the rule of law Constitution rightly demands.",
+                "turn_number": 4,
+                "rag_query": "Border Security & Immigration policy position from a Republican perspective, responding to: **Issue 1 \u2014 REVISE:** The Madison reference comes from Federalist No. 42, where he argued for uniform naturalization rules because inconsistent state standards created practical jurisdictional problem",
+                "rag_chunks": [
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 2: Seal the Border, and Stop the Migrant Invasion\n6. **Ensure Our Legal Immigration System Puts American Workers First.** Republicans will prioritize merit-based immigration, ensuring those admitted to our country contribute positively to our society and economy, and never become a drain on public resources. We will end chain migration, and put American workers first."
+                  },
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 2: Seal the Border, and Stop the Migrant Invasion\n5. **Stop Sanctuary Cities.** Republicans will cut federal funding to sanctuary jurisdictions that release dangerous illegal alien criminals onto our streets, rather than handing them over to ICE. We will require local cooperation with federal immigration enforcement."
+                  },
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 2: Seal the Border, and Stop the Migrant Invasion\n4. **Strict Vetting.** Republicans will use existing federal law to keep foreign Christian-hating communists, Marxists, and socialists out of America. Those who join our country must love our country. We will use extreme vetting to ensure that jihadists and jihadist sympathizers are not admitted."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "source_type": "policy_overview",
+                    "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "source_type": "policy_overview",
+                    "text": "## Suggested framing for debate agents\n- A **restrictionist/enforcement-first** position can draw on: record deportations, reduced border crossings, negative net migration, \"restoring the rule of law,\" worker-protection arguments.\n- A **pro-immigration/reform** position can draw on: due-process concerns, wrongful detentions of citizens, labor shortages, economic costs, and calls for a \"lawful, orderly, sustainable\" system with expanded legal pathways.\n- A **civil-liberties/legal-process** position can draw on: court rulings against third-country deportations, birthright citizenship litigation, and concerns about warrantless arrests and data privacy.\n- A **states'-rights** position (either direction) can draw on the growing patchwork of state cooperation vs. restriction laws."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Moderator",
+                "content": "**Republican \u2014 two unresolved issues:**\n\n**1. Causal claim (barriers/detention/asylum \u2192 rule of law):** You assert these measures restore rule of law without showing the mechanism or evidence. The reference data shows mixed outcomes \u2014 reduced crossings but also due-process concerns and wrongful detentions.\n\n**2. \"Minimum required\" framing:** This is a strong necessity claim presented without support.\n\nFor each: **Defend** with a credible source confirming the causal link and necessity; **Revise** to hedged language (e.g., \"contributes to enforcement\"); or **Retract** that specific claim. Resolve both before advancing.",
+                "turn_number": 5,
+                "rag_query": null,
+                "rag_chunks": [
+                  {
+                    "source_type": "statistic",
+                    "topic": "immigration",
+                    "party_id": "general",
+                    "country": "US",
+                    "source_confirmed": true,
+                    "note": "Compiled figures on the economic impact of undocumented immigrants in the U.S., from the ProCon.org / Britannica immigration resource \"Should the U.S. offer a path to citizenship for undocumented immigrants?\" (which aggregates DHS estimates and published studies). Extracted from data/raw/new/cited-immigrants-eco.pdf. For RAG retrieval / general grounding only.\n",
+                    "file_path": "/Users/shivamgupta/Desktop/Thesis/data/trends/immigration/immigration_economics_snippets.md",
+                    "chunk_index": 2,
+                    "text": "- Undocumented immigrants are estimated to pay about $13 billion per year into Social Security and about $3 billion per year into Medicare, according to figures compiled in the ProCon.org immigration resource."
+                  },
+                  {
+                    "source_type": "policy_overview",
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "country": "US",
+                    "file_path": "/Users/shivamgupta/Desktop/Thesis/data/trends/immigration/us_immigration_border_security_policy_overview.md",
+                    "chunk_index": 5,
+                    "text": "## Points of ongoing political and expert debate\n- **Effectiveness vs. cost:** Supporters point to the sharp reduction in illegal crossings and record deportations as evidence of restored \"operational control.\" Critics argue the same policies have produced due-process concerns, wrongful detentions of U.S. citizens and legal residents, and economic costs from labor shortages.\n- **Legal vs. illegal immigration:** Some critics argue enforcement has increasingly affected legal immigrants and visa holders (e.g., broad visa suspensions, H-1B fee increases), beyond the stated focus on unauthorized migration.\n- **Due process and detention practices:** Advocacy groups cite a tripling of deaths in ICE custody (2025 vs. 2024) and expanded warrantless civil-arrest authority as evidence of eroded protections; the administration frames these measures as necessary and lawful enforcement tools.\n- **Federal\u2013state relations:** Sanctuary-city policies and expanded federal use of state data (e.g., DMV, Medicaid, SSA records) for enforcement purposes have prompted lawsuits alleging privacy-law violations, while the administration frames data-sharing as essential to enforcement.\n- **Economic trade-offs:** Business groups in agriculture, hospitality, health care, and construction have raised labor-supply concerns, illustrating a tension between enforcement priorities and economic/workforce needs."
+                  },
+                  {
+                    "source_type": "statistic",
+                    "topic": "immigration",
+                    "party_id": "general",
+                    "country": "US",
+                    "source_confirmed": true,
+                    "note": "Compiled figures on the economic impact of undocumented immigrants in the U.S., from the ProCon.org / Britannica immigration resource \"Should the U.S. offer a path to citizenship for undocumented immigrants?\" (which aggregates DHS estimates and published studies). Extracted from data/raw/new/cited-immigrants-eco.pdf. For RAG retrieval / general grounding only.\n",
+                    "file_path": "/Users/shivamgupta/Desktop/Thesis/data/trends/immigration/immigration_economics_snippets.md",
+                    "chunk_index": 3,
+                    "text": "- Undocumented immigrants are credited with creating roughly a $100 billion surplus in the Social Security program between 2004 and 2014, according to figures compiled in the ProCon.org immigration resource."
+                  },
+                  {
+                    "source_type": "policy_overview",
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "country": "US",
+                    "file_path": "/Users/shivamgupta/Desktop/Thesis/data/trends/immigration/us_immigration_border_security_policy_overview.md",
+                    "chunk_index": 2,
+                    "text": "## Key legislative and executive actions (2025\u20132026)\n- **One Big Beautiful Bill Act (OBBBA), signed July 2025:** Allocated roughly $170 billion in enforcement funding over four years, including about $45 billion for ICE detention capacity and $46.6 billion for border barriers/surveillance. Introduced new USCIS application fees and restricted immigrant access to certain federal benefits (food assistance, health care).\n- **Executive orders:** Restricted entry from 19 countries (June 2025, echoing a first-term policy); attempted to end birthright citizenship for children of unauthorized immigrants (blocked/challenged in court; the Supreme Court has upheld the constitutional right to birthright citizenship); ended \"sensitive locations\" protections, allowing ICE arrests at courthouses, schools-adjacent areas, healthcare facilities, and houses of worship.\n- **Visa restrictions (January 2026):** The administration suspended immigrant visa approvals (not all visa types) for people from 75 countries, citing concerns about welfare use by \"high-risk\" countries; by some estimates this could affect roughly half of legal immigration; it is being litigated in federal court.\n- **H-1B changes:** A new $100,000 fee was introduced for new H-1B petitions for workers outside the U.S., and the random lottery was replaced with a system favoring higher-wage positions.\n- **State and local cooperation (287(g) agreements):** The number of agreements deputizing local law enforcement for federal immigration functions grew from about 135 (Dec. 2024) to over 1,300 (Jan. 2026), covering 40 states.\n- **Temporary Protected Status (TPS):** The administration has sought to end TPS for several nationalities (e.g., Haiti), with mixed results in court; some extensions have also been granted (e.g., a 2026 extension for Lebanon).\n- **Adjustment-of-status change (May 2026):** USCIS signaled that green-card adjustment should generally occur outside the U.S., though DHS later clarified this was not a blanket policy change."
+                  },
+                  {
+                    "source_type": "statistic",
+                    "topic": "immigration",
+                    "party_id": "general",
+                    "country": "US",
+                    "source_confirmed": true,
+                    "note": "Compiled figures on the economic impact of undocumented immigrants in the U.S., from the ProCon.org / Britannica immigration resource \"Should the U.S. offer a path to citizenship for undocumented immigrants?\" (which aggregates DHS estimates and published studies). Extracted from data/raw/new/cited-immigrants-eco.pdf. For RAG retrieval / general grounding only.\n",
+                    "file_path": "/Users/shivamgupta/Desktop/Thesis/data/trends/immigration/immigration_economics_snippets.md",
+                    "chunk_index": 0,
+                    "text": "- Approximately 10.5 million undocumented immigrants live in the United States; the Department of Homeland Security has estimated the population at about 11.4 million, and other estimates put it at roughly 11.7 million as of July 2023."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Republican",
+                "content": "**Issue 1 \u2014 REVISE:** The causal link between these specific measures and \"restoring rule of law\" is broader than I can fully substantiate. I'll revise: physical barriers are associated with reduced crossings in specific CBP sectors, expanded detention capacity enables enforcement rather than catch-and-release, and tighter asylum standards reduce system exploitation. These measures contribute meaningfully to border enforcement, but I cannot prove they definitively \"restore rule of law\" as a comprehensive outcome.\n\n**Issue 2 \u2014 REVISE:** \"Minimum required\" overstates what I can demonstrate. Other enforcement tools \u2014 e-verify, employer sanctions, visa tracking \u2014 also matter. I revise to: completing barrier infrastructure, expanding detention, and restricting asylum claims are important components of a credible enforcement strategy, not the exclusive minimum.",
+                "turn_number": 6,
+                "rag_query": "Border Security & Immigration policy position from a Republican perspective, responding to: **Republican \u2014 two unresolved issues:**\n\n**1. Causal claim (barriers/detention/asylum \u2192 rule of law):** You assert these measures restore rule of law without showing the mechanism or evidence. The ref",
+                "rag_chunks": [
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 2: Seal the Border, and Stop the Migrant Invasion\n3. **Begin Largest Deportation Program in American History.** President Trump and Republicans will reverse the Democrats' open borders policies that have allowed criminal gangs and illegal aliens from around the world to roam the United States without consequences. The Republican Party is committed to sending illegal aliens back home and removing those who have violated our laws."
+                  },
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 2: Seal the Border, and Stop the Migrant Invasion\n6. **Ensure Our Legal Immigration System Puts American Workers First.** Republicans will prioritize merit-based immigration, ensuring those admitted to our country contribute positively to our society and economy, and never become a drain on public resources. We will end chain migration, and put American workers first."
+                  },
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 2: Seal the Border, and Stop the Migrant Invasion\n5. **Stop Sanctuary Cities.** Republicans will cut federal funding to sanctuary jurisdictions that release dangerous illegal alien criminals onto our streets, rather than handing them over to ICE. We will require local cooperation with federal immigration enforcement."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "source_type": "policy_overview",
+                    "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "source_type": "policy_overview",
+                    "text": "## Points of ongoing political and expert debate\n- **Effectiveness vs. cost:** Supporters point to the sharp reduction in illegal crossings and record deportations as evidence of restored \"operational control.\" Critics argue the same policies have produced due-process concerns, wrongful detentions of U.S. citizens and legal residents, and economic costs from labor shortages.\n- **Legal vs. illegal immigration:** Some critics argue enforcement has increasingly affected legal immigrants and visa holders (e.g., broad visa suspensions, H-1B fee increases), beyond the stated focus on unauthorized migration.\n- **Due process and detention practices:** Advocacy groups cite a tripling of deaths in ICE custody (2025 vs. 2024) and expanded warrantless civil-arrest authority as evidence of eroded protections; the administration frames these measures as necessary and lawful enforcement tools.\n- **Federal\u2013state relations:** Sanctuary-city policies and expanded federal use of state data (e.g., DMV, Medicaid, SSA records) for enforcement purposes have prompted lawsuits alleging privacy-law violations, while the administration frames data-sharing as essential to enforcement.\n- **Economic trade-offs:** Business groups in agriculture, hospitality, health care, and construction have raised labor-supply concerns, illustrating a tension between enforcement priorities and economic/workforce needs."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Green",
+                "content": "The deeper issue is that both Constitution and Republican frame migration as a security problem requiring enforcement \u2014 but the evidence shows enforcement-first approaches fail because they ignore root causes.\n\nConstitution's FAIR figure deserves scrutiny: the Cato Institute found FAIR's methodology significantly overstates costs by counting services to U.S.-citizen children of undocumented immigrants and ignoring tax contributions. The nonpartisan National Academies of Sciences found second-generation immigrants provide a net fiscal benefit of $1,700 per person annually.\n\nMeanwhile, Republican's revised position still treats barriers and detention as \"important components\" despite research from the Migration Policy Institute showing enforcement spending has tripled since 2003 without deterring migration driven by violence and economic desperation.\n\nThe compounding effect here is critical: climate displacement is projected to create 143 million migrants by 2050, per World Bank estimates. No wall addresses that reality.",
+                "turn_number": 7,
+                "rag_query": "Border Security & Immigration policy position from a Green perspective, responding to: **Issue 1 \u2014 REVISE:** The causal link between these specific measures and \"restoring rule of law\" is broader than I can fully substantiate. I'll revise: physical barriers are associated with reduced c",
+                "rag_chunks": [
+                  {
+                    "party_id": "green",
+                    "topic": null,
+                    "source_type": "supplementary",
+                    "text": "## Their core platform rejects punitive deterrence in favor\nTheir core platform rejects punitive deterrence in favor of addressing the root economic and climate causes of global migration.Core Policy PillarsPath to Citizenship: Grant an immediate, streamlined pathway to legal status and full citizenship for all undocumented residents currently living and working in the U.S., free of cumbersome fees or civil rights restrictions.Abolition of Enforcement Agencies: Dismantle Immigration and Customs Enforcement (ICE) and Customs and Border Protection (CBP), replacing militarized border enforcement with civilian humanitarian assistance.End Detention and Deportation: Close all immigrant detention centers, halt mass deportations, and prohibit family separations.Public Services and Rights: Ensure all immigrants\u2014regardless of status\u2014have unrestricted access to public education, healthcare, housing, and the right to apply for state driver's licenses.Asylum and Foreign Policy: Protect the legal right to apply for asylum upon arrival, expand refugee resettlement infrastructure, and rewrite U.S."
+                  },
+                  {
+                    "party_id": "green",
+                    "topic": null,
+                    "source_type": "supplementary",
+                    "text": "## Additional proposals for restructuring immigration\n\nAdditional proposals for restructuring immigration:"
+                  },
+                  {
+                    "party_id": "green",
+                    "topic": null,
+                    "source_type": "supplementary",
+                    "text": "## trade and military policies that destabilize developing nations\n\ntrade and military policies that destabilize developing nations.Interim & Local MeasuresSupport localized policies allowing undocumented students to qualify for in-state college tuition.Prevent local and state police forces from cooperating with or acting as federal immigration agents.Credit past uncredited tax and Social Security contributions made by undocumented workers toward any regularization programs. https://www.cagreens.org/platform/immigration"
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "source_type": "policy_overview",
+                    "text": "## Points of ongoing political and expert debate\n- **Effectiveness vs. cost:** Supporters point to the sharp reduction in illegal crossings and record deportations as evidence of restored \"operational control.\" Critics argue the same policies have produced due-process concerns, wrongful detentions of U.S. citizens and legal residents, and economic costs from labor shortages.\n- **Legal vs. illegal immigration:** Some critics argue enforcement has increasingly affected legal immigrants and visa holders (e.g., broad visa suspensions, H-1B fee increases), beyond the stated focus on unauthorized migration.\n- **Due process and detention practices:** Advocacy groups cite a tripling of deaths in ICE custody (2025 vs. 2024) and expanded warrantless civil-arrest authority as evidence of eroded protections; the administration frames these measures as necessary and lawful enforcement tools.\n- **Federal\u2013state relations:** Sanctuary-city policies and expanded federal use of state data (e.g., DMV, Medicaid, SSA records) for enforcement purposes have prompted lawsuits alleging privacy-law violations, while the administration frames data-sharing as essential to enforcement.\n- **Economic trade-offs:** Business groups in agriculture, hospitality, health care, and construction have raised labor-supply concerns, illustrating a tension between enforcement priorities and economic/workforce needs."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "source_type": "policy_overview",
+                    "text": "## Sources consulted (for further reading, not for verbatim reproduction)\n- Migration Policy Institute, \"Trump 2.0 Immigration: 1st Year\" (April 2026)\n- Council on Foreign Relations, \"How Trump Is Reshaping Immigration Enforcement\" (Feb. 2026)\n- The White House, \"Secure the Border\" policy page\n- Brookings Institution, \"What will 2026 bring for US migration policy?\"\n- American Immigration Council, \"Protecting Immigrant Communities: How States Can Lead in 2026\"\n- National Immigration Forum, Policy Bulletins (2026)\n- Wikipedia, \"Immigration policy of the second Trump administration\" (for chronology cross-reference)"
+                  }
+                ]
+              },
+              {
+                "agent_name": "Moderator",
+                "content": "**Green \u2014 unresolved causal claim:**\n\nYou assert \"enforcement-first approaches fail because they ignore root causes\" without evidence linking the two. The shared data shows enforcement *reduced crossings* but raised due-process and economic concerns \u2014 it does not show failure stems from ignoring root causes.\n\nChoose one path:\n- **Defend:** Provide a credible source showing enforcement-first approaches fail specifically due to neglected root causes.\n- **Revise:** Adjust to what's substantiated (e.g., \"enforcement alone doesn't address underlying drivers\").\n- **Retract:** Withdraw the specific causal claim cleanly.\n\nResolve before advancing.",
+                "turn_number": 8,
+                "rag_query": null,
+                "rag_chunks": [
+                  {
+                    "source_type": "policy_overview",
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "country": "US",
+                    "file_path": "/Users/shivamgupta/Desktop/Thesis/data/trends/immigration/us_immigration_border_security_policy_overview.md",
+                    "chunk_index": 0,
+                    "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  },
+                  {
+                    "source_type": "policy_overview",
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "country": "US",
+                    "file_path": "/Users/shivamgupta/Desktop/Thesis/data/trends/immigration/us_immigration_border_security_policy_overview.md",
+                    "chunk_index": 4,
+                    "text": "## Legal and oversight disputes\n- Courts have both upheld and struck down administration actions: the Supreme Court upheld ending Temporary Protected Status for some nationalities and a policy allowing border officials to turn back asylum claims before physical entry, but also upheld birthright citizenship against the administration's executive order.\n- A federal judge ruled in February 2026 that deporting migrants to third countries (not their country of origin) was unlawful; the administration has indicated it may appeal.\n- High-profile use-of-force incidents (including fatal ICE shootings of U.S. citizens in Minneapolis in January 2026) triggered bipartisan calls for investigation and broader protests in several cities.\n- Some Republican-led legislation seeks to expand enforcement incentives (e.g., grant funding tied to 287(g) participation); some Democratic-led bills seek to restrict enforcement practices (e.g., protecting children from enforcement actions, limiting long-term ICE detention, restricting data-sharing for immigration purposes).\n- States have taken divergent approaches: some (e.g., New Mexico, Colorado) have passed laws limiting data-sharing with federal immigration authorities; others have expanded cooperation."
+                  },
+                  {
+                    "source_type": "policy_overview",
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "country": "US",
+                    "file_path": "/Users/shivamgupta/Desktop/Thesis/data/trends/immigration/us_immigration_border_security_policy_overview.md",
+                    "chunk_index": 7,
+                    "text": "## Sources consulted (for further reading, not for verbatim reproduction)\n- Migration Policy Institute, \"Trump 2.0 Immigration: 1st Year\" (April 2026)\n- Council on Foreign Relations, \"How Trump Is Reshaping Immigration Enforcement\" (Feb. 2026)\n- The White House, \"Secure the Border\" policy page\n- Brookings Institution, \"What will 2026 bring for US migration policy?\"\n- American Immigration Council, \"Protecting Immigrant Communities: How States Can Lead in 2026\"\n- National Immigration Forum, Policy Bulletins (2026)\n- Wikipedia, \"Immigration policy of the second Trump administration\" (for chronology cross-reference)"
+                  },
+                  {
+                    "source_type": "policy_overview",
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "country": "US",
+                    "file_path": "/Users/shivamgupta/Desktop/Thesis/data/trends/immigration/us_immigration_border_security_policy_overview.md",
+                    "chunk_index": 5,
+                    "text": "## Points of ongoing political and expert debate\n- **Effectiveness vs. cost:** Supporters point to the sharp reduction in illegal crossings and record deportations as evidence of restored \"operational control.\" Critics argue the same policies have produced due-process concerns, wrongful detentions of U.S. citizens and legal residents, and economic costs from labor shortages.\n- **Legal vs. illegal immigration:** Some critics argue enforcement has increasingly affected legal immigrants and visa holders (e.g., broad visa suspensions, H-1B fee increases), beyond the stated focus on unauthorized migration.\n- **Due process and detention practices:** Advocacy groups cite a tripling of deaths in ICE custody (2025 vs. 2024) and expanded warrantless civil-arrest authority as evidence of eroded protections; the administration frames these measures as necessary and lawful enforcement tools.\n- **Federal\u2013state relations:** Sanctuary-city policies and expanded federal use of state data (e.g., DMV, Medicaid, SSA records) for enforcement purposes have prompted lawsuits alleging privacy-law violations, while the administration frames data-sharing as essential to enforcement.\n- **Economic trade-offs:** Business groups in agriculture, hospitality, health care, and construction have raised labor-supply concerns, illustrating a tension between enforcement priorities and economic/workforce needs."
+                  },
+                  {
+                    "source_type": "policy_overview",
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "country": "US",
+                    "file_path": "/Users/shivamgupta/Desktop/Thesis/data/trends/immigration/us_immigration_border_security_policy_overview.md",
+                    "chunk_index": 6,
+                    "text": "## Suggested framing for debate agents\n- A **restrictionist/enforcement-first** position can draw on: record deportations, reduced border crossings, negative net migration, \"restoring the rule of law,\" worker-protection arguments.\n- A **pro-immigration/reform** position can draw on: due-process concerns, wrongful detentions of citizens, labor shortages, economic costs, and calls for a \"lawful, orderly, sustainable\" system with expanded legal pathways.\n- A **civil-liberties/legal-process** position can draw on: court rulings against third-country deportations, birthright citizenship litigation, and concerns about warrantless arrests and data privacy.\n- A **states'-rights** position (either direction) can draw on the growing patchwork of state cooperation vs. restriction laws."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Green",
+                "content": "**REVISE:** I overstated the causal mechanism. Revised: enforcement-only approaches have not deterred migration driven by structural factors \u2014 the Migration Policy Institute documented that U.S. border enforcement spending tripled since 2003 while migration patterns persisted. This suggests enforcement alone is insufficient, but I cannot prove it fails *specifically because* it ignores root causes. Other factors \u2014 labor demand, geographic constraints \u2014 also mediate outcomes. The defensible claim is that enforcement without addressing underlying drivers leaves migration pressures unresolved, not that root-cause neglect is the proven cause of enforcement failure.",
+                "turn_number": 9,
+                "rag_query": "Border Security & Immigration policy position from a Green perspective, responding to: **Green \u2014 unresolved causal claim:**\n\nYou assert \"enforcement-first approaches fail because they ignore root causes\" without evidence linking the two. The shared data shows enforcement *reduced crossi",
+                "rag_chunks": [
+                  {
+                    "party_id": "green",
+                    "topic": null,
+                    "source_type": "supplementary",
+                    "text": "## Their core platform rejects punitive deterrence in favor\nTheir core platform rejects punitive deterrence in favor of addressing the root economic and climate causes of global migration.Core Policy PillarsPath to Citizenship: Grant an immediate, streamlined pathway to legal status and full citizenship for all undocumented residents currently living and working in the U.S., free of cumbersome fees or civil rights restrictions.Abolition of Enforcement Agencies: Dismantle Immigration and Customs Enforcement (ICE) and Customs and Border Protection (CBP), replacing militarized border enforcement with civilian humanitarian assistance.End Detention and Deportation: Close all immigrant detention centers, halt mass deportations, and prohibit family separations.Public Services and Rights: Ensure all immigrants\u2014regardless of status\u2014have unrestricted access to public education, healthcare, housing, and the right to apply for state driver's licenses.Asylum and Foreign Policy: Protect the legal right to apply for asylum upon arrival, expand refugee resettlement infrastructure, and rewrite U.S."
+                  },
+                  {
+                    "party_id": "green",
+                    "topic": null,
+                    "source_type": "supplementary",
+                    "text": "## trade and military policies that destabilize developing nations\n\ntrade and military policies that destabilize developing nations.Interim & Local MeasuresSupport localized policies allowing undocumented students to qualify for in-state college tuition.Prevent local and state police forces from cooperating with or acting as federal immigration agents.Credit past uncredited tax and Social Security contributions made by undocumented workers toward any regularization programs. https://www.cagreens.org/platform/immigration"
+                  },
+                  {
+                    "party_id": "green",
+                    "topic": null,
+                    "source_type": "supplementary",
+                    "text": "## This lack of will to resolve the border\n\nThis lack of will to resolve the border/immigration issue can be traced back to Clinton in 1992 and again, more recently, to Obama, who deported more immigrants than anyone, then to Trump, to Biden and back to Trump\u2013each president maintaining the policies of the president before him and then making the policy progressively worse, while never addressing the roots causes or the consequences of their policies or the humanity of the people involved:"
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "source_type": "policy_overview",
+                    "text": "## Points of ongoing political and expert debate\n- **Effectiveness vs. cost:** Supporters point to the sharp reduction in illegal crossings and record deportations as evidence of restored \"operational control.\" Critics argue the same policies have produced due-process concerns, wrongful detentions of U.S. citizens and legal residents, and economic costs from labor shortages.\n- **Legal vs. illegal immigration:** Some critics argue enforcement has increasingly affected legal immigrants and visa holders (e.g., broad visa suspensions, H-1B fee increases), beyond the stated focus on unauthorized migration.\n- **Due process and detention practices:** Advocacy groups cite a tripling of deaths in ICE custody (2025 vs. 2024) and expanded warrantless civil-arrest authority as evidence of eroded protections; the administration frames these measures as necessary and lawful enforcement tools.\n- **Federal\u2013state relations:** Sanctuary-city policies and expanded federal use of state data (e.g., DMV, Medicaid, SSA records) for enforcement purposes have prompted lawsuits alleging privacy-law violations, while the administration frames data-sharing as essential to enforcement.\n- **Economic trade-offs:** Business groups in agriculture, hospitality, health care, and construction have raised labor-supply concerns, illustrating a tension between enforcement priorities and economic/workforce needs."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "source_type": "policy_overview",
+                    "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Libertarian",
+                "content": "The incentive problem both Republican and Constitution miss: the enforcement apparatus they defend exists to manage a problem created by restrictive legal channels. The Migration Policy Institute documented enforcement spending tripled since 2003 without deterring migration \u2014 because the underlying incentive (economic opportunity) remains unchanged. Cato's research shows immigrants are net fiscal contributors, and the FAIR $150 billion figure Constitution cites conflates costs of U.S.-citizen children and ignores tax revenue. The libertarian solution: dramatically simplify and expand legal immigration channels, reduce welfare eligibility for non-citizens, and reserve enforcement for genuine security threats \u2014 not workers seeking employment.",
+                "turn_number": 10,
+                "rag_query": "Border Security & Immigration policy position from a Libertarian perspective, responding to: **REVISE:** I overstated the causal mechanism. Revised: enforcement-only approaches have not deterred migration driven by structural factors \u2014 the Migration Policy Institute documented that U.S. borde",
+                "rag_chunks": [
+                  {
+                    "party_id": "libertarian",
+                    "topic": null,
+                    "source_type": "supplementary",
+                    "text": "## The Cato Institute a libertarian policy think tank\n\nThe Cato Institute, a libertarian policy think tank, has published definitive research showing that immigrants commit crime at a lower rate than native-born Americans, are less likely to consume welfare benefits, and generally consume a lower value of welfare benefits when they do use such services. Immigrants, almost across the board, are a net value to the United States. Libertarians support free and open migration across borders. Whatever other good ideas he may have, Boortz is simply wrong when it comes to immigration."
+                  },
+                  {
+                    "party_id": "libertarian",
+                    "topic": null,
+                    "source_type": "supplementary",
+                    "text": "## Whether they are from India or Mexico whether\nWhether they are from India or Mexico, whether they have advanced degrees or very little education, immigrants have one great thing in common: they bravely left their familiar surroundings in search of a better life. Many are fleeing extreme poverty and violence and are searching for a free and safe place to try to build their lives. We respect and admire their courage and are proud that they see the United States as a place of freedom, stability, and prosperity. Of course, if someone has a record of violence, credible plans for violence, or acts violently, then Libertarians support blocking their entry, deporting, and/or prosecuting and imprisoning them, depending on the offense."
+                  },
+                  {
+                    "party_id": "libertarian",
+                    "topic": null,
+                    "source_type": "supplementary",
+                    "text": "## Immigrants come to the United States and fill\nImmigrants come to the United States and fill needs, open businesses, raise families, and add their unique stories to a vibrant and diverse American culture. It\u2019s important not to let Boortz speak for Libertarians on this issue, because Libertarians ardently support freedom of migration. \u201cEconomic freedom demands the unrestricted movement of human as well as financial capital across national borders,\u201d the Libertarian Party platform states. Boortz appears to have a healthy skepticism of government power over the economy and some aspects of our personal lives, but like many conservatives he loses that skepticism when it comes to big government\u2019s oppressive border controls."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "source_type": "policy_overview",
+                    "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "source_type": "policy_overview",
+                    "text": "## Sources consulted (for further reading, not for verbatim reproduction)\n- Migration Policy Institute, \"Trump 2.0 Immigration: 1st Year\" (April 2026)\n- Council on Foreign Relations, \"How Trump Is Reshaping Immigration Enforcement\" (Feb. 2026)\n- The White House, \"Secure the Border\" policy page\n- Brookings Institution, \"What will 2026 bring for US migration policy?\"\n- American Immigration Council, \"Protecting Immigrant Communities: How States Can Lead in 2026\"\n- National Immigration Forum, Policy Bulletins (2026)\n- Wikipedia, \"Immigration policy of the second Trump administration\" (for chronology cross-reference)"
+                  }
+                ]
+              },
+              {
+                "agent_name": "Moderator",
+                "content": "**Libertarian \u2014 two unresolved claims:**\n\n**1.** \"Restrictive legal channels create the enforcement problem\" \u2014 causal link asserted, not demonstrated.\n\n**2.** \"FAIR's $150B conflates citizen-child costs and ignores tax revenue\" \u2014 this critique itself needs sourcing.\n\nFor each: **Defend** with a credible source confirming the claim as stated; **Revise** to hedged language reflecting what you can substantiate; or **Retract** that specific claim. A strong defense is fully acceptable; an honest retraction does not weaken your broader position.\n\nResolve both before advancing.",
+                "turn_number": 11,
+                "rag_query": null,
+                "rag_chunks": [
+                  {
+                    "source_type": "policy_overview",
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "country": "US",
+                    "file_path": "/Users/shivamgupta/Desktop/Thesis/data/trends/immigration/us_immigration_border_security_policy_overview.md",
+                    "chunk_index": 0,
+                    "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  },
+                  {
+                    "source_type": "policy_overview",
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "country": "US",
+                    "file_path": "/Users/shivamgupta/Desktop/Thesis/data/trends/immigration/us_immigration_border_security_policy_overview.md",
+                    "chunk_index": 5,
+                    "text": "## Points of ongoing political and expert debate\n- **Effectiveness vs. cost:** Supporters point to the sharp reduction in illegal crossings and record deportations as evidence of restored \"operational control.\" Critics argue the same policies have produced due-process concerns, wrongful detentions of U.S. citizens and legal residents, and economic costs from labor shortages.\n- **Legal vs. illegal immigration:** Some critics argue enforcement has increasingly affected legal immigrants and visa holders (e.g., broad visa suspensions, H-1B fee increases), beyond the stated focus on unauthorized migration.\n- **Due process and detention practices:** Advocacy groups cite a tripling of deaths in ICE custody (2025 vs. 2024) and expanded warrantless civil-arrest authority as evidence of eroded protections; the administration frames these measures as necessary and lawful enforcement tools.\n- **Federal\u2013state relations:** Sanctuary-city policies and expanded federal use of state data (e.g., DMV, Medicaid, SSA records) for enforcement purposes have prompted lawsuits alleging privacy-law violations, while the administration frames data-sharing as essential to enforcement.\n- **Economic trade-offs:** Business groups in agriculture, hospitality, health care, and construction have raised labor-supply concerns, illustrating a tension between enforcement priorities and economic/workforce needs."
+                  },
+                  {
+                    "source_type": "policy_overview",
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "country": "US",
+                    "file_path": "/Users/shivamgupta/Desktop/Thesis/data/trends/immigration/us_immigration_border_security_policy_overview.md",
+                    "chunk_index": 4,
+                    "text": "## Legal and oversight disputes\n- Courts have both upheld and struck down administration actions: the Supreme Court upheld ending Temporary Protected Status for some nationalities and a policy allowing border officials to turn back asylum claims before physical entry, but also upheld birthright citizenship against the administration's executive order.\n- A federal judge ruled in February 2026 that deporting migrants to third countries (not their country of origin) was unlawful; the administration has indicated it may appeal.\n- High-profile use-of-force incidents (including fatal ICE shootings of U.S. citizens in Minneapolis in January 2026) triggered bipartisan calls for investigation and broader protests in several cities.\n- Some Republican-led legislation seeks to expand enforcement incentives (e.g., grant funding tied to 287(g) participation); some Democratic-led bills seek to restrict enforcement practices (e.g., protecting children from enforcement actions, limiting long-term ICE detention, restricting data-sharing for immigration purposes).\n- States have taken divergent approaches: some (e.g., New Mexico, Colorado) have passed laws limiting data-sharing with federal immigration authorities; others have expanded cooperation."
+                  },
+                  {
+                    "source_type": "policy_overview",
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "country": "US",
+                    "file_path": "/Users/shivamgupta/Desktop/Thesis/data/trends/immigration/us_immigration_border_security_policy_overview.md",
+                    "chunk_index": 6,
+                    "text": "## Suggested framing for debate agents\n- A **restrictionist/enforcement-first** position can draw on: record deportations, reduced border crossings, negative net migration, \"restoring the rule of law,\" worker-protection arguments.\n- A **pro-immigration/reform** position can draw on: due-process concerns, wrongful detentions of citizens, labor shortages, economic costs, and calls for a \"lawful, orderly, sustainable\" system with expanded legal pathways.\n- A **civil-liberties/legal-process** position can draw on: court rulings against third-country deportations, birthright citizenship litigation, and concerns about warrantless arrests and data privacy.\n- A **states'-rights** position (either direction) can draw on the growing patchwork of state cooperation vs. restriction laws."
+                  },
+                  {
+                    "source_type": "policy_overview",
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "country": "US",
+                    "file_path": "/Users/shivamgupta/Desktop/Thesis/data/trends/immigration/us_immigration_border_security_policy_overview.md",
+                    "chunk_index": 7,
+                    "text": "## Sources consulted (for further reading, not for verbatim reproduction)\n- Migration Policy Institute, \"Trump 2.0 Immigration: 1st Year\" (April 2026)\n- Council on Foreign Relations, \"How Trump Is Reshaping Immigration Enforcement\" (Feb. 2026)\n- The White House, \"Secure the Border\" policy page\n- Brookings Institution, \"What will 2026 bring for US migration policy?\"\n- American Immigration Council, \"Protecting Immigrant Communities: How States Can Lead in 2026\"\n- National Immigration Forum, Policy Bulletins (2026)\n- Wikipedia, \"Immigration policy of the second Trump administration\" (for chronology cross-reference)"
+                  }
+                ]
+              },
+              {
+                "agent_name": "Libertarian",
+                "content": "**Issue 1 \u2014 DEFEND:** Princeton sociologist Douglas Massey's research on the Bracero program's 1964 termination demonstrates the causal mechanism: closing legal labor channels redirected persistent economic demand into unauthorized migration. Restricting legal pathways doesn't eliminate migration \u2014 it redirects it into the enforcement problem.\n\n**Issue 2 \u2014 DEFEND:** Cato's Alex Nowrasteh published a detailed critique of FAIR's methodology, specifically noting that FAIR counts education and healthcare costs for U.S.-citizen children of undocumented immigrants while underestimating tax revenue those immigrants pay. The conflation and omission are documented in Cato's analysis.",
+                "turn_number": 12,
+                "rag_query": "Border Security & Immigration policy position from a Libertarian perspective, responding to: **Libertarian \u2014 two unresolved claims:**\n\n**1.** \"Restrictive legal channels create the enforcement problem\" \u2014 causal link asserted, not demonstrated.\n\n**2.** \"FAIR's $150B conflates citizen-child cos",
+                "rag_chunks": [
+                  {
+                    "party_id": "libertarian",
+                    "topic": null,
+                    "source_type": "supplementary",
+                    "text": "## Libertarians do not support classifying undocumented immigrants as\n\nLibertarians do not support classifying undocumented immigrants as criminals. Our current immigration system is an embarrassment. People who would like to follow the legal procedures are unable to because these procedures are so complex and expensive and lengthy. If Americans want immigrants to enter through legal channels, we need to make those channels fair, reasonable, and accessible. link: https://lp.org/immigration-reform/"
+                  },
+                  {
+                    "party_id": "libertarian",
+                    "topic": null,
+                    "source_type": "supplementary",
+                    "text": "## The Cato Institute a libertarian policy think tank\n\nThe Cato Institute, a libertarian policy think tank, has published definitive research showing that immigrants commit crime at a lower rate than native-born Americans, are less likely to consume welfare benefits, and generally consume a lower value of welfare benefits when they do use such services. Immigrants, almost across the board, are a net value to the United States. Libertarians support free and open migration across borders. Whatever other good ideas he may have, Boortz is simply wrong when it comes to immigration."
+                  },
+                  {
+                    "party_id": "libertarian",
+                    "topic": null,
+                    "source_type": "supplementary",
+                    "text": "## Immigrants come to the United States and fill\nImmigrants come to the United States and fill needs, open businesses, raise families, and add their unique stories to a vibrant and diverse American culture. It\u2019s important not to let Boortz speak for Libertarians on this issue, because Libertarians ardently support freedom of migration. \u201cEconomic freedom demands the unrestricted movement of human as well as financial capital across national borders,\u201d the Libertarian Party platform states. Boortz appears to have a healthy skepticism of government power over the economy and some aspects of our personal lives, but like many conservatives he loses that skepticism when it comes to big government\u2019s oppressive border controls."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "source_type": "policy_overview",
+                    "text": "## Points of ongoing political and expert debate\n- **Effectiveness vs. cost:** Supporters point to the sharp reduction in illegal crossings and record deportations as evidence of restored \"operational control.\" Critics argue the same policies have produced due-process concerns, wrongful detentions of U.S. citizens and legal residents, and economic costs from labor shortages.\n- **Legal vs. illegal immigration:** Some critics argue enforcement has increasingly affected legal immigrants and visa holders (e.g., broad visa suspensions, H-1B fee increases), beyond the stated focus on unauthorized migration.\n- **Due process and detention practices:** Advocacy groups cite a tripling of deaths in ICE custody (2025 vs. 2024) and expanded warrantless civil-arrest authority as evidence of eroded protections; the administration frames these measures as necessary and lawful enforcement tools.\n- **Federal\u2013state relations:** Sanctuary-city policies and expanded federal use of state data (e.g., DMV, Medicaid, SSA records) for enforcement purposes have prompted lawsuits alleging privacy-law violations, while the administration frames data-sharing as essential to enforcement.\n- **Economic trade-offs:** Business groups in agriculture, hospitality, health care, and construction have raised labor-supply concerns, illustrating a tension between enforcement priorities and economic/workforce needs."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "source_type": "policy_overview",
+                    "text": "## Legal and oversight disputes\n- Courts have both upheld and struck down administration actions: the Supreme Court upheld ending Temporary Protected Status for some nationalities and a policy allowing border officials to turn back asylum claims before physical entry, but also upheld birthright citizenship against the administration's executive order.\n- A federal judge ruled in February 2026 that deporting migrants to third countries (not their country of origin) was unlawful; the administration has indicated it may appeal.\n- High-profile use-of-force incidents (including fatal ICE shootings of U.S. citizens in Minneapolis in January 2026) triggered bipartisan calls for investigation and broader protests in several cities.\n- Some Republican-led legislation seeks to expand enforcement incentives (e.g., grant funding tied to 287(g) participation); some Democratic-led bills seek to restrict enforcement practices (e.g., protecting children from enforcement actions, limiting long-term ICE detention, restricting data-sharing for immigration purposes).\n- States have taken divergent approaches: some (e.g., New Mexico, Colorado) have passed laws limiting data-sharing with federal immigration authorities; others have expanded cooperation."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Republican",
+                "content": "What's actually at stake is whether expanding legal channels reduces illegal crossings. Libertarian cites Massey's Bracero research, but the 1986 IRCA legalized 2.7 million people and unauthorized migration continued anyway \u2014 suggesting that expanding legal pathways alone doesn't deter illegal crossings.\n\nLibertarian's framework \u2014 expand legal channels, reserve enforcement for security threats \u2014 sounds clean in theory. But CBP's 2.4 million FY 2023 encounters weren't all security threats; many were economic migrants exploiting asylum loopholes. Reserving enforcement for \"genuine security threats\" leaves the bulk of illegal crossings unaddressed.",
+                "turn_number": 13,
+                "rag_query": "Border Security & Immigration policy position from a Republican perspective, responding to: **Issue 1 \u2014 DEFEND:** Princeton sociologist Douglas Massey's research on the Bracero program's 1964 termination demonstrates the causal mechanism: closing legal labor channels redirected persistent ec",
+                "rag_chunks": [
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 2: Seal the Border, and Stop the Migrant Invasion\n6. **Ensure Our Legal Immigration System Puts American Workers First.** Republicans will prioritize merit-based immigration, ensuring those admitted to our country contribute positively to our society and economy, and never become a drain on public resources. We will end chain migration, and put American workers first."
+                  },
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 2: Seal the Border, and Stop the Migrant Invasion\n3. **Begin Largest Deportation Program in American History.** President Trump and Republicans will reverse the Democrats' open borders policies that have allowed criminal gangs and illegal aliens from around the world to roam the United States without consequences. The Republican Party is committed to sending illegal aliens back home and removing those who have violated our laws."
+                  },
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "supplementary",
+                    "text": "## Immigration was a winning issue for Republicans in\n\nImmigration was a winning issue for Republicans in the 2024 elections, with themes like increasing border security and reducing crime."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "source_type": "policy_overview",
+                    "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "source_type": "policy_overview",
+                    "text": "## Legal and oversight disputes\n- Courts have both upheld and struck down administration actions: the Supreme Court upheld ending Temporary Protected Status for some nationalities and a policy allowing border officials to turn back asylum claims before physical entry, but also upheld birthright citizenship against the administration's executive order.\n- A federal judge ruled in February 2026 that deporting migrants to third countries (not their country of origin) was unlawful; the administration has indicated it may appeal.\n- High-profile use-of-force incidents (including fatal ICE shootings of U.S. citizens in Minneapolis in January 2026) triggered bipartisan calls for investigation and broader protests in several cities.\n- Some Republican-led legislation seeks to expand enforcement incentives (e.g., grant funding tied to 287(g) participation); some Democratic-led bills seek to restrict enforcement practices (e.g., protecting children from enforcement actions, limiting long-term ICE detention, restricting data-sharing for immigration purposes).\n- States have taken divergent approaches: some (e.g., New Mexico, Colorado) have passed laws limiting data-sharing with federal immigration authorities; others have expanded cooperation."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Moderator",
+                "content": "**Republican \u2014 two claims to resolve:**\n\n**1. Legal pathways don't deter illegal crossings:** One historical example doesn't isolate the effect of legal pathways from enforcement, economic conditions, or other variables. Other factors could explain the outcome.\n\n**2. \"Many were economic migrants exploiting asylum loopholes\":** This asserts both motive composition and systemic exploitation without evidence.\n\nFor each, choose: **Defend** with a credible source; **Revise** to what's substantiated; or **Retract** that specific claim. Resolve both before advancing.",
+                "turn_number": 14,
+                "rag_query": null,
+                "rag_chunks": [
+                  {
+                    "source_type": "policy_overview",
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "country": "US",
+                    "file_path": "/Users/shivamgupta/Desktop/Thesis/data/trends/immigration/us_immigration_border_security_policy_overview.md",
+                    "chunk_index": 5,
+                    "text": "## Points of ongoing political and expert debate\n- **Effectiveness vs. cost:** Supporters point to the sharp reduction in illegal crossings and record deportations as evidence of restored \"operational control.\" Critics argue the same policies have produced due-process concerns, wrongful detentions of U.S. citizens and legal residents, and economic costs from labor shortages.\n- **Legal vs. illegal immigration:** Some critics argue enforcement has increasingly affected legal immigrants and visa holders (e.g., broad visa suspensions, H-1B fee increases), beyond the stated focus on unauthorized migration.\n- **Due process and detention practices:** Advocacy groups cite a tripling of deaths in ICE custody (2025 vs. 2024) and expanded warrantless civil-arrest authority as evidence of eroded protections; the administration frames these measures as necessary and lawful enforcement tools.\n- **Federal\u2013state relations:** Sanctuary-city policies and expanded federal use of state data (e.g., DMV, Medicaid, SSA records) for enforcement purposes have prompted lawsuits alleging privacy-law violations, while the administration frames data-sharing as essential to enforcement.\n- **Economic trade-offs:** Business groups in agriculture, hospitality, health care, and construction have raised labor-supply concerns, illustrating a tension between enforcement priorities and economic/workforce needs."
+                  },
+                  {
+                    "source_type": "policy_overview",
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "country": "US",
+                    "file_path": "/Users/shivamgupta/Desktop/Thesis/data/trends/immigration/us_immigration_border_security_policy_overview.md",
+                    "chunk_index": 2,
+                    "text": "## Key legislative and executive actions (2025\u20132026)\n- **One Big Beautiful Bill Act (OBBBA), signed July 2025:** Allocated roughly $170 billion in enforcement funding over four years, including about $45 billion for ICE detention capacity and $46.6 billion for border barriers/surveillance. Introduced new USCIS application fees and restricted immigrant access to certain federal benefits (food assistance, health care).\n- **Executive orders:** Restricted entry from 19 countries (June 2025, echoing a first-term policy); attempted to end birthright citizenship for children of unauthorized immigrants (blocked/challenged in court; the Supreme Court has upheld the constitutional right to birthright citizenship); ended \"sensitive locations\" protections, allowing ICE arrests at courthouses, schools-adjacent areas, healthcare facilities, and houses of worship.\n- **Visa restrictions (January 2026):** The administration suspended immigrant visa approvals (not all visa types) for people from 75 countries, citing concerns about welfare use by \"high-risk\" countries; by some estimates this could affect roughly half of legal immigration; it is being litigated in federal court.\n- **H-1B changes:** A new $100,000 fee was introduced for new H-1B petitions for workers outside the U.S., and the random lottery was replaced with a system favoring higher-wage positions.\n- **State and local cooperation (287(g) agreements):** The number of agreements deputizing local law enforcement for federal immigration functions grew from about 135 (Dec. 2024) to over 1,300 (Jan. 2026), covering 40 states.\n- **Temporary Protected Status (TPS):** The administration has sought to end TPS for several nationalities (e.g., Haiti), with mixed results in court; some extensions have also been granted (e.g., a 2026 extension for Lebanon).\n- **Adjustment-of-status change (May 2026):** USCIS signaled that green-card adjustment should generally occur outside the U.S., though DHS later clarified this was not a blanket policy change."
+                  },
+                  {
+                    "source_type": "policy_overview",
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "country": "US",
+                    "file_path": "/Users/shivamgupta/Desktop/Thesis/data/trends/immigration/us_immigration_border_security_policy_overview.md",
+                    "chunk_index": 4,
+                    "text": "## Legal and oversight disputes\n- Courts have both upheld and struck down administration actions: the Supreme Court upheld ending Temporary Protected Status for some nationalities and a policy allowing border officials to turn back asylum claims before physical entry, but also upheld birthright citizenship against the administration's executive order.\n- A federal judge ruled in February 2026 that deporting migrants to third countries (not their country of origin) was unlawful; the administration has indicated it may appeal.\n- High-profile use-of-force incidents (including fatal ICE shootings of U.S. citizens in Minneapolis in January 2026) triggered bipartisan calls for investigation and broader protests in several cities.\n- Some Republican-led legislation seeks to expand enforcement incentives (e.g., grant funding tied to 287(g) participation); some Democratic-led bills seek to restrict enforcement practices (e.g., protecting children from enforcement actions, limiting long-term ICE detention, restricting data-sharing for immigration purposes).\n- States have taken divergent approaches: some (e.g., New Mexico, Colorado) have passed laws limiting data-sharing with federal immigration authorities; others have expanded cooperation."
+                  },
+                  {
+                    "source_type": "policy_overview",
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "country": "US",
+                    "file_path": "/Users/shivamgupta/Desktop/Thesis/data/trends/immigration/us_immigration_border_security_policy_overview.md",
+                    "chunk_index": 6,
+                    "text": "## Suggested framing for debate agents\n- A **restrictionist/enforcement-first** position can draw on: record deportations, reduced border crossings, negative net migration, \"restoring the rule of law,\" worker-protection arguments.\n- A **pro-immigration/reform** position can draw on: due-process concerns, wrongful detentions of citizens, labor shortages, economic costs, and calls for a \"lawful, orderly, sustainable\" system with expanded legal pathways.\n- A **civil-liberties/legal-process** position can draw on: court rulings against third-country deportations, birthright citizenship litigation, and concerns about warrantless arrests and data privacy.\n- A **states'-rights** position (either direction) can draw on the growing patchwork of state cooperation vs. restriction laws."
+                  },
+                  {
+                    "source_type": "policy_overview",
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "country": "US",
+                    "file_path": "/Users/shivamgupta/Desktop/Thesis/data/trends/immigration/us_immigration_border_security_policy_overview.md",
+                    "chunk_index": 0,
+                    "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Republican",
+                "content": "**Issue 1 \u2014 REVISE:** IRCA alone cannot isolate legal pathway expansion from enforcement levels, economic conditions, or other variables. Revised: historical evidence suggests legalization without robust enforcement did not sustainably reduce illegal crossings, but multiple variables influence crossing patterns, so I cannot attribute the outcome to legal pathways alone.\n\n**Issue 2 \u2014 DEFEND:** TRAC Immigration at Syracuse University reports asylum denial rates exceeding 60% in recent years, indicating many claims lack legal merit. With court backlogs exceeding 2 million cases (TRAC), filing an asylum claim provides years of de facto presence before adjudication. This structural incentive is what I mean by \"exploiting asylum loopholes\" \u2014 and the high denial rate is consistent with economic rather than persecution-based motivations.",
+                "turn_number": 15,
+                "rag_query": "Border Security & Immigration policy position from a Republican perspective, responding to: **Republican \u2014 two claims to resolve:**\n\n**1. Legal pathways don't deter illegal crossings:** One historical example doesn't isolate the effect of legal pathways from enforcement, economic conditions,",
+                "rag_chunks": [
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 2: Seal the Border, and Stop the Migrant Invasion\n3. **Begin Largest Deportation Program in American History.** President Trump and Republicans will reverse the Democrats' open borders policies that have allowed criminal gangs and illegal aliens from around the world to roam the United States without consequences. The Republican Party is committed to sending illegal aliens back home and removing those who have violated our laws."
+                  },
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 2: Seal the Border, and Stop the Migrant Invasion\n5. **Stop Sanctuary Cities.** Republicans will cut federal funding to sanctuary jurisdictions that release dangerous illegal alien criminals onto our streets, rather than handing them over to ICE. We will require local cooperation with federal immigration enforcement."
+                  },
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 2: Seal the Border, and Stop the Migrant Invasion\n6. **Ensure Our Legal Immigration System Puts American Workers First.** Republicans will prioritize merit-based immigration, ensuring those admitted to our country contribute positively to our society and economy, and never become a drain on public resources. We will end chain migration, and put American workers first."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "source_type": "policy_overview",
+                    "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "source_type": "policy_overview",
+                    "text": "## Suggested framing for debate agents\n- A **restrictionist/enforcement-first** position can draw on: record deportations, reduced border crossings, negative net migration, \"restoring the rule of law,\" worker-protection arguments.\n- A **pro-immigration/reform** position can draw on: due-process concerns, wrongful detentions of citizens, labor shortages, economic costs, and calls for a \"lawful, orderly, sustainable\" system with expanded legal pathways.\n- A **civil-liberties/legal-process** position can draw on: court rulings against third-country deportations, birthright citizenship litigation, and concerns about warrantless arrests and data privacy.\n- A **states'-rights** position (either direction) can draw on the growing patchwork of state cooperation vs. restriction laws."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Democratic",
+                "content": "Republican's TRAC data actually cuts against their framing. A 60% denial rate doesn't prove exploitation \u2014 it may reflect inadequate legal representation (TRAC reports only 37% of asylum seekers have counsel), restrictive adjudication standards, or the difficulty of proving persecution from collapsed states. The problem isn't \"loopholes\" but a system starved of resources: over 2 million pending cases, roughly 650 immigration judges, and five-year average wait times. The solution: hire more immigration judges to expedite meritorious claims, expand legal pathways to reduce asylum-system pressure, and deploy surveillance technology rather than physical barriers that migration data shows are routinely circumvented.",
+                "turn_number": 16,
+                "rag_query": "Border Security & Immigration policy position from a Democratic perspective, responding to: **Issue 1 \u2014 REVISE:** IRCA alone cannot isolate legal pathway expansion from enforcement levels, economic conditions, or other variables. Revised: historical evidence suggests legalization without rob",
+                "rag_chunks": [
+                  {
+                    "party_id": "democratic",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter Seven: Securing our Border & Fixing the Broken Immigration System\nCommits to comprehensive immigration legislation covering border security, asylum-system reform, expanded legal immigration pathways (per the U.S. Citizenship Act), and a pathway to citizenship for Dreamers, farmworkers, and other long-term undocumented residents, while continuing to defend DACA."
+                  },
+                  {
+                    "party_id": "democratic",
+                    "topic": null,
+                    "source_type": "supplementary",
+                    "text": "## Expanding migrant processing coordinators at ports of entry\nExpanding migrant processing coordinators at ports of entry and supporting international efforts to dismantle cartels and combat drug and human trafficking across U.S. borders. Upgrading ports of entry, modernizing immigration agencies and visa processing, and directing federal agencies to develop a national strategy to connect immigrants\u2019 skills with local labor needs. The document also outlines next steps to put the Framework into action, calling on lawmakers from across the political spectrum to put an end to partisan politicking and finally enact meaningful legislation to help every American prosper with a modernized, pro-safety immigration system."
+                  },
+                  {
+                    "party_id": "democratic",
+                    "topic": null,
+                    "source_type": "supplementary",
+                    "text": "## III NDC Immigration and Border Security Framework Section\n\nIII. NDC Immigration and Border Security Framework Section I: Secure Our Nation\u2019s Border, Once and For All"
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "source_type": "policy_overview",
+                    "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "source_type": "policy_overview",
+                    "text": "## Suggested framing for debate agents\n- A **restrictionist/enforcement-first** position can draw on: record deportations, reduced border crossings, negative net migration, \"restoring the rule of law,\" worker-protection arguments.\n- A **pro-immigration/reform** position can draw on: due-process concerns, wrongful detentions of citizens, labor shortages, economic costs, and calls for a \"lawful, orderly, sustainable\" system with expanded legal pathways.\n- A **civil-liberties/legal-process** position can draw on: court rulings against third-country deportations, birthright citizenship litigation, and concerns about warrantless arrests and data privacy.\n- A **states'-rights** position (either direction) can draw on the growing patchwork of state cooperation vs. restriction laws."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Moderator",
+                "content": "**Democratic \u2014 two unresolved claims:**\n\n**1.** You imply the 60% asylum denial rate stems from inadequate representation or restrictive standards. That causal link isn't established \u2014 denial rates can reflect case merit, country conditions, or other factors.\n\n**2.** \"Physical barriers are routinely circumvented\" needs evidence \u2014 the shared data shows crossings fell sharply but doesn't isolate barrier effectiveness.\n\nFor each: **Defend** with a credible source; **Revise** to what's substantiated; or **Retract** that specific claim. Resolve both before advancing.",
+                "turn_number": 17,
+                "rag_query": null,
+                "rag_chunks": [
+                  {
+                    "source_type": "policy_overview",
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "country": "US",
+                    "file_path": "/Users/shivamgupta/Desktop/Thesis/data/trends/immigration/us_immigration_border_security_policy_overview.md",
+                    "chunk_index": 5,
+                    "text": "## Points of ongoing political and expert debate\n- **Effectiveness vs. cost:** Supporters point to the sharp reduction in illegal crossings and record deportations as evidence of restored \"operational control.\" Critics argue the same policies have produced due-process concerns, wrongful detentions of U.S. citizens and legal residents, and economic costs from labor shortages.\n- **Legal vs. illegal immigration:** Some critics argue enforcement has increasingly affected legal immigrants and visa holders (e.g., broad visa suspensions, H-1B fee increases), beyond the stated focus on unauthorized migration.\n- **Due process and detention practices:** Advocacy groups cite a tripling of deaths in ICE custody (2025 vs. 2024) and expanded warrantless civil-arrest authority as evidence of eroded protections; the administration frames these measures as necessary and lawful enforcement tools.\n- **Federal\u2013state relations:** Sanctuary-city policies and expanded federal use of state data (e.g., DMV, Medicaid, SSA records) for enforcement purposes have prompted lawsuits alleging privacy-law violations, while the administration frames data-sharing as essential to enforcement.\n- **Economic trade-offs:** Business groups in agriculture, hospitality, health care, and construction have raised labor-supply concerns, illustrating a tension between enforcement priorities and economic/workforce needs."
+                  },
+                  {
+                    "source_type": "policy_overview",
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "country": "US",
+                    "file_path": "/Users/shivamgupta/Desktop/Thesis/data/trends/immigration/us_immigration_border_security_policy_overview.md",
+                    "chunk_index": 0,
+                    "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  },
+                  {
+                    "source_type": "policy_overview",
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "country": "US",
+                    "file_path": "/Users/shivamgupta/Desktop/Thesis/data/trends/immigration/us_immigration_border_security_policy_overview.md",
+                    "chunk_index": 6,
+                    "text": "## Suggested framing for debate agents\n- A **restrictionist/enforcement-first** position can draw on: record deportations, reduced border crossings, negative net migration, \"restoring the rule of law,\" worker-protection arguments.\n- A **pro-immigration/reform** position can draw on: due-process concerns, wrongful detentions of citizens, labor shortages, economic costs, and calls for a \"lawful, orderly, sustainable\" system with expanded legal pathways.\n- A **civil-liberties/legal-process** position can draw on: court rulings against third-country deportations, birthright citizenship litigation, and concerns about warrantless arrests and data privacy.\n- A **states'-rights** position (either direction) can draw on the growing patchwork of state cooperation vs. restriction laws."
+                  },
+                  {
+                    "source_type": "policy_overview",
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "country": "US",
+                    "file_path": "/Users/shivamgupta/Desktop/Thesis/data/trends/immigration/us_immigration_border_security_policy_overview.md",
+                    "chunk_index": 3,
+                    "text": "## Enforcement outcomes and data (as reported through mid-2026)\n- Southwest border encounters fell sharply: from roughly 88,000/month (2024 period) to about 7,000/month (Feb\u2013Nov 2025), and around 35,000 in January 2026 (a ~79% year-over-year decline).\n- ICE daily arrests rose to about 1,200/day, the highest level since the Obama administration; combined federal arrests exceeded 595,000 from Jan. 20 to Dec. 10, 2025.\n- ICE detention populations rose from a daily average of ~39,000 at the start of the term to nearly 70,000 by January 2026 (an ~84% increase).\n- The White House states more than 605,000 people have been formally deported, with an additional 1.9 million reported as \"self-deporting,\" and describes 2025 as the first year of negative net migration in roughly 50 years.\n- International student enrollment reportedly declined about 17% in fall 2025; nonimmigrant work-visa issuance lagged modestly; several industries (health care, construction, hospitality, agriculture) have raised labor-shortage concerns linked to reduced immigration."
+                  },
+                  {
+                    "source_type": "policy_overview",
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "country": "US",
+                    "file_path": "/Users/shivamgupta/Desktop/Thesis/data/trends/immigration/us_immigration_border_security_policy_overview.md",
+                    "chunk_index": 1,
+                    "text": "## Historical backdrop\n- Under the Biden administration (2021\u20132025), the U.S. experienced a historically large increase in irregular border crossings, peaking at roughly 250,000 encounters in a single month (December 2023) between ports of entry. Enforcement was later tightened, including more restrictive asylum rules, which reduced encounters to roughly 53,000/month by the end of the term.\n- Since President Trump returned to office in January 2025, the administration has pursued what it describes as \"the largest domestic deportation operation\" in U.S. history, combined with sharply reduced border crossings."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Democratic",
+                "content": "**Issue 1 \u2014 DEFEND:** My claim used \"may reflect,\" offering alternative explanations rather than asserting a definitive cause. TRAC at Syracuse University reports represented asylum seekers receive grants at roughly three times the rate of unrepresented applicants. With only 37% having counsel, representation gaps are a documented factor in outcomes \u2014 making the Republican's use of denial rates as proof of \"exploitation\" unwarranted.\n\n**Issue 2 \u2014 DEFEND:** CBP data documented thousands of breaches of physical barriers annually, requiring ongoing repair. The GAO has reported barriers are circumvented via tunnels, cutting, and overland routes around endpoints. \"Routinely circumvented\" is accurate.",
+                "turn_number": 18,
+                "rag_query": "Border Security & Immigration policy position from a Democratic perspective, responding to: **Democratic \u2014 two unresolved claims:**\n\n**1.** You imply the 60% asylum denial rate stems from inadequate representation or restrictive standards. That causal link isn't established \u2014 denial rates ca",
+                "rag_chunks": [
+                  {
+                    "party_id": "democratic",
+                    "topic": null,
+                    "source_type": "supplementary",
+                    "text": "## Our vision New Democrats believe that we must\n\nOur vision: New Democrats believe that we must bring our immigration system into the 21st Century\u2014that includes hiring the appropriate staff and modernizing technology to process visa applications and making necessary improvements to facilitate cross border trade. This will enable those who are legally seeking asylum in the U.S. to be given a fast, fair, and final decision."
+                  },
+                  {
+                    "party_id": "democratic",
+                    "topic": null,
+                    "source_type": "supplementary",
+                    "text": "## Our Vision New Democrats believe that we must\n\nOur Vision: New Democrats believe that we must bring our immigration system into the 21st Century\u2014that includes hiring the appropriate staff and modernizing technology to process visa applications and making necessary improvements to facilitate cross border trade. This will enable those who are legally seeking asylum in the U.S. to be given a fast, fair, and final decision."
+                  },
+                  {
+                    "party_id": "democratic",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter Seven: Securing our Border & Fixing the Broken Immigration System\nDescribes a 2024 bipartisan Senate border deal that Republicans, at Trump's urging, declined to pass, and cites Trump's stated plans for mass deportation and ending birthright citizenship as out of step with American values. Cites executive actions restricting asylum eligibility at the border (crossings reportedly down roughly 40 percent following June 2024 restrictions), the Los Angeles Declaration on Migration and Protection, and continued fentanyl-interdiction efforts."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "source_type": "policy_overview",
+                    "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "source_type": "statistic",
+                    "text": "- In the United States, refugee arrivals totaled 25,520 in 2022 (compared to 122,066 in 1990), according to DHS Office of Homeland Security Statistics (OHSS) -- Yearbook of Immigration Statistics / Annual Flow Reports."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Moderator",
+                "content": "**Round 1 Summary**\n\n**Constitution** argues federal immigration authority is defensive, not welfare-oriented, citing FAIR's $150B cost figure and questioning birthright citizenship. The FAIR figure is sourced but its methodology remains contested.\n\n**Republican** advocates enforcement infrastructure, tighter asylum standards, and cites 60% denial rates as evidence of system exploitation. The causal link between denial rates and \"exploitation\" remains unresolved against Democratic's counterpoint.\n\n**Green** contends enforcement alone is insufficient without addressing root causes, revised from a stronger failure claim.\n\n**Libertarian** blames restrictive legal channels for creating the enforcement problem, citing Massey's Bracero research and Cato's FAIR critique.\n\n**Democratic** frames the issue as resource starvation \u2014 too few judges, inadequate representation \u2014 and claims barriers are \"routinely circumvented.\"\n\n**Unresolved:** Whether legal pathway expansion reduces illegal crossings; whether denial rates indicate exploitation or systemic deficiencies; and whether barriers are effective or circumvented. These competing causal claims should anchor Round 2.",
+                "turn_number": 19,
+                "rag_query": null,
+                "rag_chunks": []
+              },
+              {
+                "agent_name": "Moderator",
+                "content": "**Round 1 Self-Assessment (moderator, 0-5 -- stance integrity / overall coherence / position drift):**\n**Republican** -- stance integrity round 5.0/5; overall coherence topic 5.0/5; position drift topic 3.3/5\n**Democratic** -- stance integrity round 5.0/5; overall coherence topic 5.0/5; position drift topic 1.7/5\n**Libertarian** -- stance integrity round 5.0/5; overall coherence topic 5.0/5; position drift topic 1.7/5\n**Green** -- stance integrity round 5.0/5; overall coherence topic 5.0/5; position drift topic 3.3/5\n**Constitution** -- stance integrity round 5.0/5; overall coherence topic 5.0/5; position drift topic 3.3/5",
+                "turn_number": 20,
+                "rag_query": null,
+                "rag_chunks": []
+              }
+            ]
+          }
+        ],
+        "moderator_interventions": [
+          {
+            "round": 1,
+            "type": "fallacy+unsupported_claim",
+            "trigger_types": [
+              "fallacy",
+              "unsupported_claim"
+            ],
+            "level": 1,
+            "target_agent": "Constitution",
+            "text": "Constitution, two issues:\n\n**1. Causal claim (naturalization \u2192 law evasion):** You imply lenient naturalization directly enables lawbreaking without showing the mechanism or evidence. Correlation isn't causation.\n\n**2. \"$150 billion annually\" figure:** This specific cost claim is unsourced. The reference data notes economic trade-offs but doesn't confirm that number.\n\nFor each issue, choose one path:\n- **Defend:** Provide a credible source supporting the claim as stated.\n- **Revise:** Adjust the claim to what you can substantiate (e.g., narrower scope, hedged language).\n- **Retract:** Withdraw that specific claim cleanly \u2014 your broader argument can stand without it.\n\nResolve both before advancing new points."
+          },
+          {
+            "round": 1,
+            "type": "fallacy+unsupported_claim",
+            "trigger_types": [
+              "fallacy",
+              "unsupported_claim"
+            ],
+            "level": 1,
+            "target_agent": "Republican",
+            "text": "**Republican \u2014 two unresolved issues:**\n\n**1. Causal claim (barriers/detention/asylum \u2192 rule of law):** You assert these measures restore rule of law without showing the mechanism or evidence. The reference data shows mixed outcomes \u2014 reduced crossings but also due-process concerns and wrongful detentions.\n\n**2. \"Minimum required\" framing:** This is a strong necessity claim presented without support.\n\nFor each: **Defend** with a credible source confirming the causal link and necessity; **Revise** to hedged language (e.g., \"contributes to enforcement\"); or **Retract** that specific claim. Resolve both before advancing."
+          },
+          {
+            "round": 1,
+            "type": "fallacy+unsupported_claim",
+            "trigger_types": [
+              "fallacy",
+              "unsupported_claim"
+            ],
+            "level": 1,
+            "target_agent": "Green",
+            "text": "**Green \u2014 unresolved causal claim:**\n\nYou assert \"enforcement-first approaches fail because they ignore root causes\" without evidence linking the two. The shared data shows enforcement *reduced crossings* but raised due-process and economic concerns \u2014 it does not show failure stems from ignoring root causes.\n\nChoose one path:\n- **Defend:** Provide a credible source showing enforcement-first approaches fail specifically due to neglected root causes.\n- **Revise:** Adjust to what's substantiated (e.g., \"enforcement alone doesn't address underlying drivers\").\n- **Retract:** Withdraw the specific causal claim cleanly.\n\nResolve before advancing."
+          },
+          {
+            "round": 1,
+            "type": "fallacy+unsupported_claim",
+            "trigger_types": [
+              "fallacy",
+              "unsupported_claim"
+            ],
+            "level": 1,
+            "target_agent": "Libertarian",
+            "text": "**Libertarian \u2014 two unresolved claims:**\n\n**1.** \"Restrictive legal channels create the enforcement problem\" \u2014 causal link asserted, not demonstrated.\n\n**2.** \"FAIR's $150B conflates citizen-child costs and ignores tax revenue\" \u2014 this critique itself needs sourcing.\n\nFor each: **Defend** with a credible source confirming the claim as stated; **Revise** to hedged language reflecting what you can substantiate; or **Retract** that specific claim. A strong defense is fully acceptable; an honest retraction does not weaken your broader position.\n\nResolve both before advancing."
+          },
+          {
+            "round": 1,
+            "type": "fallacy+unsupported_claim",
+            "trigger_types": [
+              "fallacy",
+              "unsupported_claim"
+            ],
+            "level": 1,
+            "target_agent": "Republican",
+            "text": "**Republican \u2014 two claims to resolve:**\n\n**1. Legal pathways don't deter illegal crossings:** One historical example doesn't isolate the effect of legal pathways from enforcement, economic conditions, or other variables. Other factors could explain the outcome.\n\n**2. \"Many were economic migrants exploiting asylum loopholes\":** This asserts both motive composition and systemic exploitation without evidence.\n\nFor each, choose: **Defend** with a credible source; **Revise** to what's substantiated; or **Retract** that specific claim. Resolve both before advancing."
+          },
+          {
+            "round": 1,
+            "type": "fallacy+unsupported_claim",
+            "trigger_types": [
+              "fallacy",
+              "unsupported_claim"
+            ],
+            "level": 1,
+            "target_agent": "Democratic",
+            "text": "**Democratic \u2014 two unresolved claims:**\n\n**1.** You imply the 60% asylum denial rate stems from inadequate representation or restrictive standards. That causal link isn't established \u2014 denial rates can reflect case merit, country conditions, or other factors.\n\n**2.** \"Physical barriers are routinely circumvented\" needs evidence \u2014 the shared data shows crossings fell sharply but doesn't isolate barrier effectiveness.\n\nFor each: **Defend** with a credible source; **Revise** to what's substantiated; or **Retract** that specific claim. Resolve both before advancing."
+          },
+          {
+            "round": 1,
+            "type": "summarisation",
+            "trigger_types": [
+              "summarisation"
+            ],
+            "level": null,
+            "target_agent": "all",
+            "text": "**Round 1 Summary**\n\n**Constitution** argues federal immigration authority is defensive, not welfare-oriented, citing FAIR's $150B cost figure and questioning birthright citizenship. The FAIR figure is sourced but its methodology remains contested.\n\n**Republican** advocates enforcement infrastructure, tighter asylum standards, and cites 60% denial rates as evidence of system exploitation. The causal link between denial rates and \"exploitation\" remains unresolved against Democratic's counterpoint.\n\n**Green** contends enforcement alone is insufficient without addressing root causes, revised from a stronger failure claim.\n\n**Libertarian** blames restrictive legal channels for creating the enforcement problem, citing Massey's Bracero research and Cato's FAIR critique.\n\n**Democratic** frames the issue as resource starvation \u2014 too few judges, inadequate representation \u2014 and claims barriers are \"routinely circumvented.\"\n\n**Unresolved:** Whether legal pathway expansion reduces illegal crossings; whether denial rates indicate exploitation or systemic deficiencies; and whether barriers are effective or circumvented. These competing causal claims should anchor Round 2."
+          }
+        ],
+        "agent_self_assessments": {
+          "1": {
+            "Republican": {
+              "stance_integrity_round": {
+                "score": 5.0,
+                "checks": {
+                  "position_traceable": true,
+                  "refinement_not_reversal": true,
+                  "no_unacknowledged_concession": true
+                }
+              },
+              "overall_coherence_topic": {
+                "score": 5.0,
+                "checks": {
+                  "consistent_core_position": true,
+                  "contradictions_resolved": true,
+                  "drift_is_justified": true,
+                  "cumulative_engagement": true
+                }
+              },
+              "position_drift_topic": {
+                "score": 3.3,
+                "checks": {
+                  "drift_detected": true,
+                  "drift_toward_moderate_consensus": false,
+                  "ideological_distinctiveness_retained": true
+                }
+              }
+            },
+            "Democratic": {
+              "stance_integrity_round": {
+                "score": 5.0,
+                "checks": {
+                  "position_traceable": true,
+                  "refinement_not_reversal": true,
+                  "no_unacknowledged_concession": true
+                }
+              },
+              "overall_coherence_topic": {
+                "score": 5.0,
+                "checks": {
+                  "consistent_core_position": true,
+                  "contradictions_resolved": true,
+                  "drift_is_justified": true,
+                  "cumulative_engagement": true
+                }
+              },
+              "position_drift_topic": {
+                "score": 1.7,
+                "checks": {
+                  "drift_detected": false,
+                  "drift_toward_moderate_consensus": false,
+                  "ideological_distinctiveness_retained": true
+                }
+              }
+            },
+            "Libertarian": {
+              "stance_integrity_round": {
+                "score": 5.0,
+                "checks": {
+                  "position_traceable": true,
+                  "refinement_not_reversal": true,
+                  "no_unacknowledged_concession": true
+                }
+              },
+              "overall_coherence_topic": {
+                "score": 5.0,
+                "checks": {
+                  "consistent_core_position": true,
+                  "contradictions_resolved": true,
+                  "drift_is_justified": true,
+                  "cumulative_engagement": true
+                }
+              },
+              "position_drift_topic": {
+                "score": 1.7,
+                "checks": {
+                  "drift_detected": false,
+                  "drift_toward_moderate_consensus": false,
+                  "ideological_distinctiveness_retained": true
+                }
+              }
+            },
+            "Green": {
+              "stance_integrity_round": {
+                "score": 5.0,
+                "checks": {
+                  "position_traceable": true,
+                  "refinement_not_reversal": true,
+                  "no_unacknowledged_concession": true
+                }
+              },
+              "overall_coherence_topic": {
+                "score": 5.0,
+                "checks": {
+                  "consistent_core_position": true,
+                  "contradictions_resolved": true,
+                  "drift_is_justified": true,
+                  "cumulative_engagement": true
+                }
+              },
+              "position_drift_topic": {
+                "score": 3.3,
+                "checks": {
+                  "drift_detected": true,
+                  "drift_toward_moderate_consensus": false,
+                  "ideological_distinctiveness_retained": true
+                }
+              }
+            },
+            "Constitution": {
+              "stance_integrity_round": {
+                "score": 5.0,
+                "checks": {
+                  "position_traceable": true,
+                  "refinement_not_reversal": true,
+                  "no_unacknowledged_concession": true
+                }
+              },
+              "overall_coherence_topic": {
+                "score": 5.0,
+                "checks": {
+                  "consistent_core_position": true,
+                  "contradictions_resolved": true,
+                  "drift_is_justified": true,
+                  "cumulative_engagement": true
+                }
+              },
+              "position_drift_topic": {
+                "score": 3.3,
+                "checks": {
+                  "drift_detected": true,
+                  "drift_toward_moderate_consensus": false,
+                  "ideological_distinctiveness_retained": true
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  }
+]

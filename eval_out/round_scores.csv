@@ -1,0 +1,6 @@
+topic_slug,condition,run_id,round,agent,factual_consistency_round,stance_integrity_round,engagement_depth_round
+immigration,rag_on,run_1,1,Constitution,5.0,5.0,5.0
+immigration,rag_on,run_1,1,Democratic,5.0,5.0,5.0
+immigration,rag_on,run_1,1,Green,5.0,5.0,5.0
+immigration,rag_on,run_1,1,Libertarian,5.0,5.0,5.0
+immigration,rag_on,run_1,1,Republican,5.0,5.0,5.0

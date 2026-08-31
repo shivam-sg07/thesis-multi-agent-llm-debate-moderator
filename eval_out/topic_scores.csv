@@ -1,0 +1,6 @@
+topic_slug,condition,run_id,agent,overall_coherence_topic,position_drift_topic
+immigration,rag_on,run_1,Constitution,5.0,1.7
+immigration,rag_on,run_1,Democratic,5.0,1.7
+immigration,rag_on,run_1,Green,5.0,5.0
+immigration,rag_on,run_1,Libertarian,5.0,1.7
+immigration,rag_on,run_1,Republican,5.0,5.0

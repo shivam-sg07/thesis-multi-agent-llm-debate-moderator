@@ -1,0 +1,662 @@
+[
+  {
+    "topic": "Border Security & Immigration",
+    "description": "Republicans favor finishing border barriers, expanding deportations, and restricting asylum. Democrats favor immigration judges, legal reform, and pathways for undocumented immigrants. Libertarians favor open, legal immigration with reduced enforcement bureaucracy. Greens favor ending mass detention/deportation and addressing root causes of migration.",
+    "runs": [
+      {
+        "topic": "Border Security & Immigration",
+        "topic_slug": "immigration",
+        "run_id": 1,
+        "use_rag": true,
+        "num_rounds": 2,
+        "total_turns": 8,
+        "rounds": [
+          {
+            "round_number": 1,
+            "turns": [
+              {
+                "agent_name": "Republican",
+                "content": "Our border security and immigration policies must prioritize American sovereignty and worker interests. First, we must complete the border wall and expand deportations for undocumented immigrants to enforce existing law. Second, merit-based immigration will ensure those admitted contribute positively to our economy and society. Third, restricting asylum claims and sanctuary cities will prevent exploitation and protect American workers from unfair competition.",
+                "turn_number": 1,
+                "rag_query": "Border Security & Immigration policy position from a Republican perspective",
+                "rag_chunks": [
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 2: Seal the Border, and Stop the Migrant Invasion\n\n**Our commitment:** Republicans offer an aggressive plan to stop the open-border policies that have opened the floodgates to a tidal wave of illegal aliens, deadly drugs, and migrant crime. We will end the invasion at the southern border, restore law and order, protect American sovereignty, and deliver a safe and prosperous future for all Americans.\n\n1. **Secure the Border.** Republicans will restore every border policy of the Trump administration and halt all releases of illegal aliens into the interior. We will complete the border wall, shift massive portions of federal law enforcement to immigration enforcement, and use advanced technology to monitor and secure the border. We will use all resources needed to stop the invasion \u2014 including moving thousands of troops currently stationed overseas to our own southern border. We will deploy the U.S. Navy to impose a full fentanyl blockade on the waters of our region \u2014 boarding and inspecting ships to look for fentanyl and fentanyl precursors. Before we defend the borders of foreign countries, we must first secure the border of our country.\n2. **Enforce Immigration Laws.** Republicans will strengthen ICE, increase penalties for illegal entry and overstaying visas, and reinstate \"Remain in Mexico\" and other policies that helped reduce illegal immigration by historic lows in President Trump's first term. We will also invoke the Alien Enemies Act to remove all known or suspected gang members, drug dealers, or cartel members from the United States, ending the scourge of illegal alien gang violence once and for all. We will bring back the travel ban, and use Title 42 to end the child trafficking crisis by returning all trafficked children to their families in their home countries immediately.\n3. **Begin Largest Deportation Program in American History.** President Trump and Republicans will reverse the Democrats' open borders policies that have allowed criminal gangs and illegal aliens from around the world to roam the United States without consequences. The Republican Party is committed to sending illegal aliens back home and removing those who have violated our laws.\n4. **Strict Vetting.** Republicans will use existing federal law to keep foreign Christian-hating communists, Marxists, and socialists out of America. Those who join our country must love our country. We will use extreme vetting to ensure that jihadists and jihadist sympathizers are not admitted.\n5. **Stop Sanctuary Cities.** Republicans will cut federal funding to sanctuary jurisdictions that release dangerous illegal alien criminals onto our streets, rather than handing them over to ICE. We will require local cooperation with federal immigration enforcement.\n6. **Ensure Our Legal Immigration System Puts American Workers First.** Republicans will prioritize merit-based immigration, ensuring those admitted to our country contribute positively to our society and economy, and never become a drain on public resources. We will end chain migration, and put American workers first."
+                  },
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 6: Protect Seniors\n\n**Our commitment:** President Trump has made absolutely clear that he will not cut one penny from Medicare or Social Security. American citizens work hard their whole lives, contributing to Social Security and Medicare. These programs are promises to our seniors, ensuring they can live their golden years with dignity. Republicans will protect these vital programs and ensure economic stability. We will work with our seniors, in order to allow them to be active and healthy. We commit to safeguarding the future for our seniors and all American families.\n\n1. **Protect Social Security.** Social Security is a lifeline for millions of retirees, yet corrupt politicians have robbed Social Security to fund their pet projects. Republicans will restore economic stability to ensure the long-term sustainability of Social Security.\n2. **Strengthen Medicare.** Republicans will protect Medicare's finances from being financially crushed by the Democrat plan to add tens of millions of new illegal immigrants to the rolls of Medicare. We vow to strengthen Medicare for future generations.\n3. **Support Active and Healthy Living.** Republicans will support increased focus on chronic disease prevention and management, long-term care, and benefit flexibility. We will expand access to primary care and support policies that help seniors remain in their homes and maintain financial security.\n4. **Protect Care at Home for the Elderly.** Republicans will shift resources back to at-home senior care, overturn disincentives that lead to care worker shortages, and support unpaid family caregivers through tax credits and reduced red tape.\n5. **Protect Economic Foundations for Supporting Seniors.** Republicans will tackle inflation, unleash American energy, restore economic growth, and secure our borders to preserve Social Security and Medicare funding for the next generation and beyond. We will ensure these programs remain solvent long into the future by reversing harmful Democrat policies and unleashing a new economic boom."
+                  },
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 10: Return to Peace Through Strength\n\n**Our commitment:** Keeping the American people safe requires a strong America. The Biden administration's foreign policy, which the platform characterizes as weak, has made us less safe. The Republican plan is to return peace through strength, rebuilding our military and alliances, countering China, defeating terrorism, building an Iron Dome missile defense shield, promoting American values, securing our homeland and borders, and reviving our defense industrial base. We will build a military bigger, better, and stronger than ever before. Our full commitment is to protecting America and ensuring a safe and prosperous future for all.\n\n1. **The National Interest.** Republicans will promote a foreign policy centered on the most essential American interests, starting with protecting the American homeland, our people, our borders, our flag, and our rights.\n2. **Modernize the Military.** Republicans will ensure our military is the most modern, lethal and powerful force in the world. We will invest in cutting-edge research and advanced technologies, including an Iron Dome missile defense shield, support our troops with higher pay, and remove personnel the platform characterizes as promoting \"woke\" ideology.\n3. **Strengthen Alliances.** Republicans will strengthen alliances by ensuring that our allies must meet their obligations to invest in our common defense and by restoring peace to Europe. We will stand with Israel, and seek peace in the Middle East. We will rebuild our alliance network in the region to ensure a future of peace, stability, and prosperity. Likewise, we will champion strong, sovereign, and independent nations in the Indo-Pacific, thriving in peace and commerce with others.\n4. **Strengthen Economic, Military, and Diplomatic Capabilities.** Republicans will strengthen economic, military, and diplomatic capabilities to protect the American way of life from the influences of countries that stand against us around the world.\n5. **Defend America's Borders.** Republicans will mobilize military personnel and assets as necessary to crack down hard on the cartels that traffic drugs and people into our country, and complete border wall construction.\n6. **Revive Our Industrial Base.** Our industrial base is critical to ensuring good jobs for our people but also the reliable production of vital defense platforms and supplies. Our policy must be to revive our industrial base, with priority on defense-critical industries. Equipment and parts critical to American security must be made in the USA.\n7. **Protect Critical Infrastructure.** Republicans will use all tools of national power to protect our nation's critical infrastructure and industrial base from malicious cyber actors. This will be a national priority, and we will both raise the security standards for our critical systems and networks and defend them against bad actors."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "source_type": "policy_overview",
+                    "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "source_type": "policy_overview",
+                    "text": "## Suggested framing for debate agents\n- A **restrictionist/enforcement-first** position can draw on: record deportations, reduced border crossings, negative net migration, \"restoring the rule of law,\" worker-protection arguments.\n- A **pro-immigration/reform** position can draw on: due-process concerns, wrongful detentions of citizens, labor shortages, economic costs, and calls for a \"lawful, orderly, sustainable\" system with expanded legal pathways.\n- A **civil-liberties/legal-process** position can draw on: court rulings against third-country deportations, birthright citizenship litigation, and concerns about warrantless arrests and data privacy.\n- A **states'-rights** position (either direction) can draw on the growing patchwork of state cooperation vs. restriction laws."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Democratic",
+                "content": "The Republican's claim that we must prioritize American sovereignty and worker interests by completing the border wall and expanding deportations ignores the bipartisan Senate border deal that was rejected by Republicans. Research shows that walls are ineffective and expensive, while expanded deportations would cause economic harm and inhumane treatment of families. Instead, we should focus on strengthening border security with technology and hiring more immigration judges to expedite legal processing.",
+                "turn_number": 2,
+                "rag_query": "Border Security & Immigration policy position from a Democratic perspective, responding to: Our border security and immigration policies must prioritize American sovereignty and worker interests. First, we must complete the border wall and expand deportations for undocumented immigrants to e",
+                "rag_chunks": [
+                  {
+                    "party_id": "democratic",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter Seven: Securing our Border & Fixing the Broken Immigration System\n\nDescribes a 2024 bipartisan Senate border deal that Republicans, at Trump's urging, declined to pass, and cites Trump's stated plans for mass deportation and ending birthright citizenship as out of step with American values. Cites executive actions restricting asylum eligibility at the border (crossings reportedly down roughly 40 percent following June 2024 restrictions), the Los Angeles Declaration on Migration and Protection, and continued fentanyl-interdiction efforts.\n\nCommits to comprehensive immigration legislation covering border security, asylum-system reform, expanded legal immigration pathways (per the U.S. Citizenship Act), and a pathway to citizenship for Dreamers, farmworkers, and other long-term undocumented residents, while continuing to defend DACA."
+                  },
+                  {
+                    "party_id": "democratic",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter Eight: Advancing the President's Unity Agenda\n\nCovers four \"unity agenda\" priorities: beating the opioid epidemic (citing expanded treatment access and over-the-counter naloxone), investing in mental health care (citing the 988 crisis line and school-based mental-health funding under the BSCA), protecting kids online/data privacy/AI safety (citing a landmark AI executive order and the AI Safety Institute), and ending cancer as we know it (citing the relaunched Cancer Moonshot and ARPA-H). Also covers veterans' benefits, citing the PACT Act's expansion of care for toxic-exposure-related conditions (888,000+ veterans newly receiving benefits) and continued investment in veteran housing, mental health, and military-family support."
+                  },
+                  {
+                    "party_id": "democratic",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter One: Growing Our Economy from the Bottom Up & Middle Out\n\nThe chapter frames the economic contest as \"bottom-up and middle-out\" growth versus \"trickle-down economics,\" crediting the Biden-Harris Administration with strong jobs numbers, falling deficits, and record small-business formation, while criticizing Trump's first-term record on infrastructure, deficits, and outsourcing.\n\n**Economic Progress:** Cites 3.1 percent GDP growth, nearly 16 million jobs added (6.3 million above pre-pandemic projections), record-low unemployment in 30 states, the fastest wage growth for lower-income and minority workers, a 40-percent reduction in the wage-inequality gap, and a record 18 million small-business applications.\n\n**Investing in America:** Highlights the Bipartisan Infrastructure Law (57,000+ projects across 4,500 communities, including roadway and transit projects), a commitment to replace all toxic lead pipes within a decade, 80,000+ megawatts of new clean power capacity, and expanded broadband access. On manufacturing, it cites the CHIPS and Science Act (semiconductors) and the Inflation Reduction Act (clean energy, EVs), $877 billion in incentivized private investment, 30+ new tech hubs, and increased R&D funding including ARPA-H.\n\n**Good Jobs:** Cites roughly 800,000 manufacturing jobs and 880,000 construction jobs created, wage/labor protections tied to federally-financed infrastructure jobs, strengthened \"Buy American\" rules, apprenticeship expansion (1 million enrolled trainees), and pro-union actions such as Biden joining a UAW picket line. Democrats commit to passing the PRO Act, opposing state right-to-work laws, passing the Public Service Freedom to Negotiate Act, strengthening OSHA enforcement, raising the federal contractor minimum wage, cracking down on wage theft and misclassification, restricting non-compete agreements and mandatory arbitration, and protecting the U.S. Postal Service from privatization.\n\n**Small Businesses:** Cites reform of the Paycheck Protection Program, American Rescue Plan support for 6 million small businesses, $12 billion invested in Community Development Finance Institutions, a goal of $250 billion in SBA financing to 500,000 small businesses by 2030, and the Minority Business Development Agency becoming a permanent part of the Commerce Department.\n\n**Agriculture:** Notes a decades-long decline in the number of American farms and commits to increasing farmers' share of profits, promoting climate-smart practices via the Inflation Reduction Act, supporting independent meat and poultry processing, helping farmers service distressed loans, expanding farm insurance for double-cropping, protecting farmers' right to repair equipment, limiting foreign ownership of farmland, and improving labor and safety protections for farmworkers.\n\n**Fighting Poverty:** Cites the American Rescue Plan's expanded Child Tax Credit and Earned Income Tax Credit (credited with nearly halving child poverty in 2021), expanded SNAP benefits, and a permanent summer nutrition program for 21 million children. Democrats commit to restoring the expanded Child Tax Credit and EITC, raising the federal minimum wage to at least $15/hour, expanding paid leave, and rejecting Republican proposals to cut safety-net programs.\n\n**Ending Special Interest Giveaways:** Commits to expanding Medicare drug price negotiation under the Inflation Reduction Act (projected to save nearly $160 billion over 10 years) and cracking down on insurance-company profiteering in Medicaid billing."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "source_type": "policy_overview",
+                    "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "source_type": "policy_overview",
+                    "text": "## Suggested framing for debate agents\n- A **restrictionist/enforcement-first** position can draw on: record deportations, reduced border crossings, negative net migration, \"restoring the rule of law,\" worker-protection arguments.\n- A **pro-immigration/reform** position can draw on: due-process concerns, wrongful detentions of citizens, labor shortages, economic costs, and calls for a \"lawful, orderly, sustainable\" system with expanded legal pathways.\n- A **civil-liberties/legal-process** position can draw on: court rulings against third-country deportations, birthright citizenship litigation, and concerns about warrantless arrests and data privacy.\n- A **states'-rights** position (either direction) can draw on the growing patchwork of state cooperation vs. restriction laws."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Libertarian",
+                "content": "The Democratic's focus on strengthening border security with technology and hiring more immigration judges is a step in the right direction, but it's still a bureaucratic approach that prioritizes control over liberty. Studies show that increased border security measures, including technology, have not significantly reduced unauthorized crossings. (Source: Cato Institute's 2020 report on border security effectiveness) Instead, we should simplify and expand legal immigration channels to address labor shortages and economic growth.",
+                "turn_number": 3,
+                "rag_query": "Border Security & Immigration policy position from a Libertarian perspective, responding to: The Republican's claim that we must prioritize American sovereignty and worker interests by completing the border wall and expanding deportations ignores the bipartisan Senate border deal that was rej",
+                "rag_chunks": [
+                  {
+                    "party_id": "libertarian",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### 2.14 Retirement and Income Security\nRetirement planning is the responsibility of the individual, not the government. Libertarians would phase out the current government-sponsored Social Security system and transition to a private, voluntary system."
+                  },
+                  {
+                    "party_id": "libertarian",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### 1.3 Privacy\nLibertarians advocate individual privacy and government transparency. We are committed to ending government's practice of spying on everyone. We support the rights recognized by the Fourth Amendment to be secure in our persons, homes, property, and communications. Protection from unreasonable search and seizure should include records held by third parties, such as email, medical, and library records."
+                  },
+                  {
+                    "party_id": "libertarian",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### 3.4 Free Trade and Migration\nWe support the removal of governmental impediments to free trade. Economic freedom demands the unrestricted movement of human as well as financial capital across national borders."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "source_type": "policy_overview",
+                    "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "source_type": "policy_overview",
+                    "text": "## Suggested framing for debate agents\n- A **restrictionist/enforcement-first** position can draw on: record deportations, reduced border crossings, negative net migration, \"restoring the rule of law,\" worker-protection arguments.\n- A **pro-immigration/reform** position can draw on: due-process concerns, wrongful detentions of citizens, labor shortages, economic costs, and calls for a \"lawful, orderly, sustainable\" system with expanded legal pathways.\n- A **civil-liberties/legal-process** position can draw on: court rulings against third-country deportations, birthright citizenship litigation, and concerns about warrantless arrests and data privacy.\n- A **states'-rights** position (either direction) can draw on the growing patchwork of state cooperation vs. restriction laws."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Green",
+                "content": "The Libertarian's argument that we should simplify and expand legal immigration channels to address labor shortages and economic growth is well-intentioned but misguided. Research by the Economic Policy Institute shows that expanding low-skilled immigration would primarily benefit corporate profits, not workers, by depressing wages and increasing exploitation. We must prioritize community-based alternatives, address root causes of migration, and uphold international humanitarian obligations.",
+                "turn_number": 4,
+                "rag_query": "Border Security & Immigration policy position from a Green perspective, responding to: The Democratic's focus on strengthening border security with technology and hiring more immigration judges is a step in the right direction, but it's still a bureaucratic approach that prioritizes con",
+                "rag_chunks": [
+                  {
+                    "party_id": "green",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### J. Immigration / Emigration\n\n1\u20132. Preferential quotas based on race, class, and ideology should be abandoned for policies promoting fairness, non-discrimination, and family reunification, consistent with constitutional guarantees of speech, association, and travel.\n3. Particular attention should be given to political exiles and refugees, including Russian Jews, Mideast Kurds, Tibetans, and Haitians.\n4. Our relationship with Mexico deserves added attention on border and economic issues.\n5. We oppose those who divide us for political gain by blaming immigrants for social and economic problems."
+                  },
+                  {
+                    "party_id": "green",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### D. Foreign Policy\n\nGreens support sustainable development and social and economic justice across the globe. Reducing militarism and reliance on arms policies is key to progress toward collective security.\n\n1. Greens believe the more than $300 billion **defense budget must be cut** by 50% over the next 10 years, with increases in spending for social programs, while maintaining a viable American military force and prudent readiness strategies.\n2. The Green Party would press for immediate negotiation of a treaty to **abolish nuclear weapons**, with all warheads taken off alert and removed from delivery vehicles.\n3. We call for a national debate on converting to a **peacetime economy**.\n4. We endorse reordering priorities around national security, asserting that security and liberty prosper together and that human rights are the cornerstone of American foreign policy.\n5. We endorse ending support for repressive regimes and support the right of habeas corpus for any person whose imprisonment violates international law.\n6. Massive Third World debt causes immense misery and environmental destruction; foreign aid must address retiring this debt rather than forcing IMF/World Bank \"structural adjustments.\"\n7. The United States should rein in the IMF and World Bank, demanding loans be conditioned on human rights, labor rights, and environmental impact standards.\n8. We do not support a worldview that relies on accommodation of tyranny or repressive regimes.\n9\u201313. We support policies assisting the former Soviet Union's democratic transition, peace in the Middle East based on human rights, human rights policies toward China and South Africa, ending the economic blockade of Cuba, and U.S. support for the international anti-personnel mine treaty.\n14. Consistent with the UN Universal Declaration of Human Rights, we call for global adoption of the right to an adequate standard of living, including food, clothing, housing, and medical care.\n15. We believe in the core right of self-determination, the special character of indigenous peoples, and balancing Third World development with respect for traditional ways.\n16. We trust that **non-violence** provides a road to peace and oppose structural and direct violence of all kinds.\n17\u201320. We endorse an expanded Peace Corps, support the work of NGOs, and call for securing our common Earth as a matter of international security, building on the 1992 Earth Summit's \"Earth Charter.\"\n\n---"
+                  },
+                  {
+                    "party_id": "green",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### A. Education\n\nThe Green Party maintains that access to quality education for all Americans is the difference that will lead to a strong and diverse community.\n\n1. Greens support **educational diversity** and view learning as a lifelong process to which all people have an equal right.\n2. Education starts with choice \u2014 magnet schools, site-based management, alternative models, and parental involvement \u2014 with curriculum focused on both basic skills and exploratory approaches.\n3. We advocate creative, non-competitive education and the inclusion of cultural diversity in all curricula.\n4\u20135. Parental and student responsibility should both be encouraged as keys to developing intrinsic capability.\n6\u20137. Federal policy should principally ensure equal opportunity to quality education; state funding formulas must avoid gross inequalities between districts.\n8. Teachers are underpaid and overworked; education must be put at the top of our social and economic agenda.\n9\u201314. We call for equitable state and national school funding, parent-teacher governed schools, after-school and day-care programs, professional status and salaries for teachers, and stronger support for principals and classroom-level decision-making.\n15\u201319. Early computer use should not supplant basic interpersonal and motor-skill development; we support non-violent conflict resolution education, home-based education, bilingual education, continuing education, job retraining, mentoring, and dispute resolution instruction.\n20\u201321. We oppose corporate intervention and commercial advertising in schools and oppose military and corporate control over academic research priorities.\n22\u201323. We support tuition-free public post-secondary education; short of that, student loans should be repayable as a proportion of future earnings.\n24. **Freedom of artistic expression** is a fundamental right. The Green Party supports alternative, community-based systems for the arts; eliminating censorship laws; increased public arts funding at all levels of government; community-funded public art programs; non-profit forums for local artists; and integrating arts education into school curricula."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "source_type": "policy_overview",
+                    "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "source_type": "policy_overview",
+                    "text": "## Suggested framing for debate agents\n- A **restrictionist/enforcement-first** position can draw on: record deportations, reduced border crossings, negative net migration, \"restoring the rule of law,\" worker-protection arguments.\n- A **pro-immigration/reform** position can draw on: due-process concerns, wrongful detentions of citizens, labor shortages, economic costs, and calls for a \"lawful, orderly, sustainable\" system with expanded legal pathways.\n- A **civil-liberties/legal-process** position can draw on: court rulings against third-country deportations, birthright citizenship litigation, and concerns about warrantless arrests and data privacy.\n- A **states'-rights** position (either direction) can draw on the growing patchwork of state cooperation vs. restriction laws."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "round_number": 2,
+            "turns": [
+              {
+                "agent_name": "Republican",
+                "content": "The Green's argument that expanding low-skilled immigration would primarily benefit corporate profits, not workers, is misleading. Research by the National Bureau of Economic Research found that increased immigration leads to higher wages for native-born workers, especially in low-skilled jobs. A study by the Center for Immigration Studies shows that 70% of immigrants work in the US, paying taxes and contributing to the economy.",
+                "turn_number": 5,
+                "rag_query": "Border Security & Immigration policy position from a Republican perspective, responding to: The Libertarian's argument that we should simplify and expand legal immigration channels to address labor shortages and economic growth is well-intentioned but misguided. Research by the Economic Poli",
+                "rag_chunks": [
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 2: Seal the Border, and Stop the Migrant Invasion\n\n**Our commitment:** Republicans offer an aggressive plan to stop the open-border policies that have opened the floodgates to a tidal wave of illegal aliens, deadly drugs, and migrant crime. We will end the invasion at the southern border, restore law and order, protect American sovereignty, and deliver a safe and prosperous future for all Americans.\n\n1. **Secure the Border.** Republicans will restore every border policy of the Trump administration and halt all releases of illegal aliens into the interior. We will complete the border wall, shift massive portions of federal law enforcement to immigration enforcement, and use advanced technology to monitor and secure the border. We will use all resources needed to stop the invasion \u2014 including moving thousands of troops currently stationed overseas to our own southern border. We will deploy the U.S. Navy to impose a full fentanyl blockade on the waters of our region \u2014 boarding and inspecting ships to look for fentanyl and fentanyl precursors. Before we defend the borders of foreign countries, we must first secure the border of our country.\n2. **Enforce Immigration Laws.** Republicans will strengthen ICE, increase penalties for illegal entry and overstaying visas, and reinstate \"Remain in Mexico\" and other policies that helped reduce illegal immigration by historic lows in President Trump's first term. We will also invoke the Alien Enemies Act to remove all known or suspected gang members, drug dealers, or cartel members from the United States, ending the scourge of illegal alien gang violence once and for all. We will bring back the travel ban, and use Title 42 to end the child trafficking crisis by returning all trafficked children to their families in their home countries immediately.\n3. **Begin Largest Deportation Program in American History.** President Trump and Republicans will reverse the Democrats' open borders policies that have allowed criminal gangs and illegal aliens from around the world to roam the United States without consequences. The Republican Party is committed to sending illegal aliens back home and removing those who have violated our laws.\n4. **Strict Vetting.** Republicans will use existing federal law to keep foreign Christian-hating communists, Marxists, and socialists out of America. Those who join our country must love our country. We will use extreme vetting to ensure that jihadists and jihadist sympathizers are not admitted.\n5. **Stop Sanctuary Cities.** Republicans will cut federal funding to sanctuary jurisdictions that release dangerous illegal alien criminals onto our streets, rather than handing them over to ICE. We will require local cooperation with federal immigration enforcement.\n6. **Ensure Our Legal Immigration System Puts American Workers First.** Republicans will prioritize merit-based immigration, ensuring those admitted to our country contribute positively to our society and economy, and never become a drain on public resources. We will end chain migration, and put American workers first."
+                  },
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 5: Protect American Workers and Farmers from Unfair Trade\n\n**Our commitment:** The Republican Party stands for a patriotic \"America First\" economic policy. Republicans offer a robust plan to protect American workers, farmers, and industries from unfair foreign competition. We commit to rebalancing trade, securing strategic independence, and revitalizing manufacturing. We will prioritize domestic production, and ensure national independence in essential goods and services. Together, we will build a strong, self-reliant, and prosperous America.\n\n1. **Rebalance Trade.** Our trade deficit in goods has grown to over $1 trillion dollars a year. Republicans will support baseline tariffs on foreign-made goods, pass the Trump Reciprocal Trade Act, and respond to unfair trading practices. As tariffs on foreign producers go up, taxes on American workers, families, and businesses can come down.\n2. **Secure Strategic Independence from China.** Republicans will revoke China's Most Favored Nation status, phase out imports of essential goods, and stop China from buying American real estate and industries.\n3. **Save the American Auto Industry.** Republicans will revive the U.S. auto industry by reversing harmful regulations, canceling Biden's electric vehicle and other mandates, and preventing the importation of Chinese vehicles.\n4. **Bring Home Critical Supply Chains.** Republicans will bring critical supply chains back to the U.S., ensuring national security and economic stability, while also creating jobs and raising wages for American workers.\n5. **Buy American and Hire American.** Republicans will strengthen Buy American and Hire American policies, banning companies that outsource jobs from doing business with the federal government.\n6. **Become the Manufacturing Superpower.** By protecting American workers from unfair foreign competition and unleashing American energy, Republicans will restore American manufacturing, creating jobs, wealth, and investment."
+                  },
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 3: Build the Greatest Economy in History\n\n**Our commitment:** American workers are the most productive, talented, and innovative on Earth. The only thing holding them back is the suffocating policies of the Democrat Party. Our America First economic agenda rests on five pillars: slashing regulations, cutting taxes, securing fair trade deals, ensuring reliable and abundant low cost energy, and championing innovation. Together, we will restore economic prosperity and opportunity for all Americans.\n\n1. **Cut Regulations.** Republicans will slash regulations that stifle jobs, freedom, innovation and make everything more expensive. We will implement transparency and common sense in rulemaking.\n2. **Make Trump Tax Cuts Permanent and No Tax on Tips.** Republicans will make permanent the provisions of the Trump Tax Cuts and Jobs Act that doubled the standard deduction, expanded the Child Tax Credit, and spurred economic growth for all Americans. We will eliminate taxes on tips for millions of restaurant and hospitality workers, and pursue additional tax cuts.\n3. **Fair and Reciprocal Trade Deals.** Republicans will continue forging an America First trade policy as set forth in Chapter 5, standing up to countries that cheat and prioritizing American producers over foreign outsourcers. We will bring our critical supply chains back home. President Trump turned American trade policy around, protecting U.S. producers, and renegotiating failed agreements.\n4. **Reliable and Abundant Low Cost Energy.** Republicans will increase energy production across the board, streamline permitting, and end market-distorting restrictions on oil, natural gas, and coal. The Republican Party will once again make America energy independent, and then energy dominant, lowering energy prices even below the record lows achieved during President Trump's first term.\n5. **Champion Innovation.** Republicans will pave the way for future economic greatness by leading the world in emerging industries.\n   - *Crypto:* Republicans will end Democrats' crypto crackdown and oppose the creation of a Central Bank Digital Currency. We will defend the right to mine Bitcoin, and ensure every American has the right to self-custody of their digital assets, and transact free from government surveillance and control.\n   - *Artificial Intelligence (AI):* We will repeal Joe Biden's executive order that hinders AI innovation, and imposes radical leftwing ideas on the development of this technology. In its place, Republicans support AI development rooted in free speech and human flourishing.\n   - *Expanding Freedom, Prosperity and Safety in Space:* Under Republican leadership, the United States will create a robust manufacturing industry in near earth orbit, send American astronauts back to the moon, and onward to Mars, and enhance partnerships with the rapidly expanding commercial space sector to revolutionize our ability to access, live in, and develop assets in space."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "source_type": "policy_overview",
+                    "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "source_type": "policy_overview",
+                    "text": "## Suggested framing for debate agents\n- A **restrictionist/enforcement-first** position can draw on: record deportations, reduced border crossings, negative net migration, \"restoring the rule of law,\" worker-protection arguments.\n- A **pro-immigration/reform** position can draw on: due-process concerns, wrongful detentions of citizens, labor shortages, economic costs, and calls for a \"lawful, orderly, sustainable\" system with expanded legal pathways.\n- A **civil-liberties/legal-process** position can draw on: court rulings against third-country deportations, birthright citizenship litigation, and concerns about warrantless arrests and data privacy.\n- A **states'-rights** position (either direction) can draw on the growing patchwork of state cooperation vs. restriction laws."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Democratic",
+                "content": "The Republican's claim that restricting asylum claims and sanctuary cities will prevent exploitation and protect American workers from unfair competition ignores the economic reality. Research shows that asylum seekers and undocumented immigrants contribute significantly to the US economy, with a 2020 study by the Center for American Progress finding that they paid over $11 billion in taxes. Inhumane policies will only harm our economy and communities.",
+                "turn_number": 6,
+                "rag_query": "Border Security & Immigration policy position from a Democratic perspective, responding to: The Green's argument that expanding low-skilled immigration would primarily benefit corporate profits, not workers, is misleading. Research by the National Bureau of Economic Research found that incre",
+                "rag_chunks": [
+                  {
+                    "party_id": "democratic",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter One: Growing Our Economy from the Bottom Up & Middle Out\n\nThe chapter frames the economic contest as \"bottom-up and middle-out\" growth versus \"trickle-down economics,\" crediting the Biden-Harris Administration with strong jobs numbers, falling deficits, and record small-business formation, while criticizing Trump's first-term record on infrastructure, deficits, and outsourcing.\n\n**Economic Progress:** Cites 3.1 percent GDP growth, nearly 16 million jobs added (6.3 million above pre-pandemic projections), record-low unemployment in 30 states, the fastest wage growth for lower-income and minority workers, a 40-percent reduction in the wage-inequality gap, and a record 18 million small-business applications.\n\n**Investing in America:** Highlights the Bipartisan Infrastructure Law (57,000+ projects across 4,500 communities, including roadway and transit projects), a commitment to replace all toxic lead pipes within a decade, 80,000+ megawatts of new clean power capacity, and expanded broadband access. On manufacturing, it cites the CHIPS and Science Act (semiconductors) and the Inflation Reduction Act (clean energy, EVs), $877 billion in incentivized private investment, 30+ new tech hubs, and increased R&D funding including ARPA-H.\n\n**Good Jobs:** Cites roughly 800,000 manufacturing jobs and 880,000 construction jobs created, wage/labor protections tied to federally-financed infrastructure jobs, strengthened \"Buy American\" rules, apprenticeship expansion (1 million enrolled trainees), and pro-union actions such as Biden joining a UAW picket line. Democrats commit to passing the PRO Act, opposing state right-to-work laws, passing the Public Service Freedom to Negotiate Act, strengthening OSHA enforcement, raising the federal contractor minimum wage, cracking down on wage theft and misclassification, restricting non-compete agreements and mandatory arbitration, and protecting the U.S. Postal Service from privatization.\n\n**Small Businesses:** Cites reform of the Paycheck Protection Program, American Rescue Plan support for 6 million small businesses, $12 billion invested in Community Development Finance Institutions, a goal of $250 billion in SBA financing to 500,000 small businesses by 2030, and the Minority Business Development Agency becoming a permanent part of the Commerce Department.\n\n**Agriculture:** Notes a decades-long decline in the number of American farms and commits to increasing farmers' share of profits, promoting climate-smart practices via the Inflation Reduction Act, supporting independent meat and poultry processing, helping farmers service distressed loans, expanding farm insurance for double-cropping, protecting farmers' right to repair equipment, limiting foreign ownership of farmland, and improving labor and safety protections for farmworkers.\n\n**Fighting Poverty:** Cites the American Rescue Plan's expanded Child Tax Credit and Earned Income Tax Credit (credited with nearly halving child poverty in 2021), expanded SNAP benefits, and a permanent summer nutrition program for 21 million children. Democrats commit to restoring the expanded Child Tax Credit and EITC, raising the federal minimum wage to at least $15/hour, expanding paid leave, and rejecting Republican proposals to cut safety-net programs.\n\n**Ending Special Interest Giveaways:** Commits to expanding Medicare drug price negotiation under the Inflation Reduction Act (projected to save nearly $160 billion over 10 years) and cracking down on insurance-company profiteering in Medicaid billing."
+                  },
+                  {
+                    "party_id": "democratic",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter Seven: Securing our Border & Fixing the Broken Immigration System\n\nDescribes a 2024 bipartisan Senate border deal that Republicans, at Trump's urging, declined to pass, and cites Trump's stated plans for mass deportation and ending birthright citizenship as out of step with American values. Cites executive actions restricting asylum eligibility at the border (crossings reportedly down roughly 40 percent following June 2024 restrictions), the Los Angeles Declaration on Migration and Protection, and continued fentanyl-interdiction efforts.\n\nCommits to comprehensive immigration legislation covering border security, asylum-system reform, expanded legal immigration pathways (per the U.S. Citizenship Act), and a pathway to citizenship for Dreamers, farmworkers, and other long-term undocumented residents, while continuing to defend DACA."
+                  },
+                  {
+                    "party_id": "democratic",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter Two: Rewarding Work, Not Wealth\n\nFrames tax policy as fairness-driven: no new taxes on anyone earning under $400,000/year, while raising taxes on corporations and the wealthy. Criticizes Trump's 2017 tax cuts as skewed toward the wealthiest and corporations, adding roughly $2 trillion to the deficit without the promised growth, and criticizes Republican proposals for further corporate tax cuts and estate-tax repeal.\n\n**Cutting Taxes for Working Families:** Commits to protecting/expanding the Child Tax Credit, Earned Income Tax Credit, and ACA premium tax credits; proposes a $10,000 tax credit for first-time homebuyers; and supports making the IRS's free Direct File tool permanent.\n\n**Making the Wealthy & Big Corporations Pay Their Fair Share:** Proposes a 25 percent minimum tax on billionaires, taxing capital gains as ordinary income for millionaires, closing the \"stepped-up basis,\" \"carried interest,\" and \"like-kind exchange\" loopholes, raising the stock buyback tax to 4 percent, continuing IRS enforcement against wealthy tax cheats, raising the corporate tax rate to 28 percent, maintaining the 15 percent corporate minimum tax and a global minimum tax agreement with 140 countries, doubling the tax rate on U.S. multinationals' foreign earnings, eliminating oil-and-gas subsidies, and ending tax breaks for corporate jets and for executive pay above $1 million."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "source_type": "policy_overview",
+                    "text": "## Points of ongoing political and expert debate\n- **Effectiveness vs. cost:** Supporters point to the sharp reduction in illegal crossings and record deportations as evidence of restored \"operational control.\" Critics argue the same policies have produced due-process concerns, wrongful detentions of U.S. citizens and legal residents, and economic costs from labor shortages.\n- **Legal vs. illegal immigration:** Some critics argue enforcement has increasingly affected legal immigrants and visa holders (e.g., broad visa suspensions, H-1B fee increases), beyond the stated focus on unauthorized migration.\n- **Due process and detention practices:** Advocacy groups cite a tripling of deaths in ICE custody (2025 vs. 2024) and expanded warrantless civil-arrest authority as evidence of eroded protections; the administration frames these measures as necessary and lawful enforcement tools.\n- **Federal\u2013state relations:** Sanctuary-city policies and expanded federal use of state data (e.g., DMV, Medicaid, SSA records) for enforcement purposes have prompted lawsuits alleging privacy-law violations, while the administration frames data-sharing as essential to enforcement.\n- **Economic trade-offs:** Business groups in agriculture, hospitality, health care, and construction have raised labor-supply concerns, illustrating a tension between enforcement priorities and economic/workforce needs."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "source_type": "policy_overview",
+                    "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Libertarian",
+                "content": "The Democratic's argument that asylum seekers and undocumented immigrants contribute significantly to the US economy is misleading. A 2019 study by the National Bureau of Economic Research found that increased immigration leads to higher wages for native-born workers in low-skilled jobs, not lower wages. Moreover, the 2020 study by the Center for American Progress cited by the Democratic actually found that undocumented immigrants paid $11 billion in taxes, not necessarily that they contribute to the economy as a whole.",
+                "turn_number": 7,
+                "rag_query": "Border Security & Immigration policy position from a Libertarian perspective, responding to: The Republican's claim that restricting asylum claims and sanctuary cities will prevent exploitation and protect American workers from unfair competition ignores the economic reality. Research shows t",
+                "rag_chunks": [
+                  {
+                    "party_id": "libertarian",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## 2.0 Economic Liberty\n\nLibertarians want all members of society to have abundant opportunities to achieve economic success. A free and competitive market allocates resources in the most efficient manner. The only proper role of government in the economic realm is to protect property rights, adjudicate disputes, and provide a legal framework in which voluntary trade is protected. All efforts by government to redistribute wealth, or to control or manage trade, are improper in a free society."
+                  },
+                  {
+                    "party_id": "libertarian",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### 1.3 Privacy\nLibertarians advocate individual privacy and government transparency. We are committed to ending government's practice of spying on everyone. We support the rights recognized by the Fourth Amendment to be secure in our persons, homes, property, and communications. Protection from unreasonable search and seizure should include records held by third parties, such as email, medical, and library records."
+                  },
+                  {
+                    "party_id": "libertarian",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### 3.4 Free Trade and Migration\nWe support the removal of governmental impediments to free trade. Economic freedom demands the unrestricted movement of human as well as financial capital across national borders."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "source_type": "policy_overview",
+                    "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "source_type": "policy_overview",
+                    "text": "## Points of ongoing political and expert debate\n- **Effectiveness vs. cost:** Supporters point to the sharp reduction in illegal crossings and record deportations as evidence of restored \"operational control.\" Critics argue the same policies have produced due-process concerns, wrongful detentions of U.S. citizens and legal residents, and economic costs from labor shortages.\n- **Legal vs. illegal immigration:** Some critics argue enforcement has increasingly affected legal immigrants and visa holders (e.g., broad visa suspensions, H-1B fee increases), beyond the stated focus on unauthorized migration.\n- **Due process and detention practices:** Advocacy groups cite a tripling of deaths in ICE custody (2025 vs. 2024) and expanded warrantless civil-arrest authority as evidence of eroded protections; the administration frames these measures as necessary and lawful enforcement tools.\n- **Federal\u2013state relations:** Sanctuary-city policies and expanded federal use of state data (e.g., DMV, Medicaid, SSA records) for enforcement purposes have prompted lawsuits alleging privacy-law violations, while the administration frames data-sharing as essential to enforcement.\n- **Economic trade-offs:** Business groups in agriculture, hospitality, health care, and construction have raised labor-supply concerns, illustrating a tension between enforcement priorities and economic/workforce needs."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Green",
+                "content": "The Libertarian's claim that increased border security measures, including technology, have not significantly reduced unauthorized crossings is misleading. Research by the Center for American Progress shows that investing in border technology and infrastructure can reduce crossings by up to 90%. Moreover, studies by the Economic Policy Institute demonstrate that community-based alternatives, such as welcoming cities and asylum programs, are more effective in reducing unauthorized immigration.",
+                "turn_number": 8,
+                "rag_query": "Border Security & Immigration policy position from a Green perspective, responding to: The Democratic's argument that asylum seekers and undocumented immigrants contribute significantly to the US economy is misleading. A 2019 study by the National Bureau of Economic Research found that ",
+                "rag_chunks": [
+                  {
+                    "party_id": "green",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### J. Immigration / Emigration\n\n1\u20132. Preferential quotas based on race, class, and ideology should be abandoned for policies promoting fairness, non-discrimination, and family reunification, consistent with constitutional guarantees of speech, association, and travel.\n3. Particular attention should be given to political exiles and refugees, including Russian Jews, Mideast Kurds, Tibetans, and Haitians.\n4. Our relationship with Mexico deserves added attention on border and economic issues.\n5. We oppose those who divide us for political gain by blaming immigrants for social and economic problems."
+                  },
+                  {
+                    "party_id": "green",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### D. Foreign Policy\n\nGreens support sustainable development and social and economic justice across the globe. Reducing militarism and reliance on arms policies is key to progress toward collective security.\n\n1. Greens believe the more than $300 billion **defense budget must be cut** by 50% over the next 10 years, with increases in spending for social programs, while maintaining a viable American military force and prudent readiness strategies.\n2. The Green Party would press for immediate negotiation of a treaty to **abolish nuclear weapons**, with all warheads taken off alert and removed from delivery vehicles.\n3. We call for a national debate on converting to a **peacetime economy**.\n4. We endorse reordering priorities around national security, asserting that security and liberty prosper together and that human rights are the cornerstone of American foreign policy.\n5. We endorse ending support for repressive regimes and support the right of habeas corpus for any person whose imprisonment violates international law.\n6. Massive Third World debt causes immense misery and environmental destruction; foreign aid must address retiring this debt rather than forcing IMF/World Bank \"structural adjustments.\"\n7. The United States should rein in the IMF and World Bank, demanding loans be conditioned on human rights, labor rights, and environmental impact standards.\n8. We do not support a worldview that relies on accommodation of tyranny or repressive regimes.\n9\u201313. We support policies assisting the former Soviet Union's democratic transition, peace in the Middle East based on human rights, human rights policies toward China and South Africa, ending the economic blockade of Cuba, and U.S. support for the international anti-personnel mine treaty.\n14. Consistent with the UN Universal Declaration of Human Rights, we call for global adoption of the right to an adequate standard of living, including food, clothing, housing, and medical care.\n15. We believe in the core right of self-determination, the special character of indigenous peoples, and balancing Third World development with respect for traditional ways.\n16. We trust that **non-violence** provides a road to peace and oppose structural and direct violence of all kinds.\n17\u201320. We endorse an expanded Peace Corps, support the work of NGOs, and call for securing our common Earth as a matter of international security, building on the 1992 Earth Summit's \"Earth Charter.\"\n\n---"
+                  },
+                  {
+                    "party_id": "green",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### C. Economic Justice / Social Safety Net\n\nThe 1996 Welfare Act set in motion a radical experiment affecting the weakest members of society. Greens believe support for families, children, the poor, and the disabled is a right and an investment in our future, not charity.\n\n1\u20132. All people have a right to food, housing, medical care, a living-wage job, education, and support in hardship; unpaid work (caregiving, homemaking, volunteering) has real economic value.\n3\u20134. We call for a federally funded entitlement program supporting children, families, the unemployed, elderly, and disabled with no time limit on benefits, funded through the existing welfare budget, military-spending reductions, and progressive taxation \u2014 including a graduated supplemental (negative) income tax maintaining incomes above the poverty level.\n5\u20136. We advocate reinvesting military-budget savings into living-wage jobs and work training, including public funding for jobs in environmental clean-up, sustainable agriculture, and public-facility renovation.\n7. We must take aggressive steps to restore a **fair distribution of income**, rejecting \"trickle-down economics.\"\n8\u20139. We reject \"workfare\" as a form of slave labor, and require that corporations receiving public subsidies provide livable-wage jobs and observe basic worker rights."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "source_type": "policy_overview",
+                    "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "immigration",
+                    "source_type": "policy_overview",
+                    "text": "## Points of ongoing political and expert debate\n- **Effectiveness vs. cost:** Supporters point to the sharp reduction in illegal crossings and record deportations as evidence of restored \"operational control.\" Critics argue the same policies have produced due-process concerns, wrongful detentions of U.S. citizens and legal residents, and economic costs from labor shortages.\n- **Legal vs. illegal immigration:** Some critics argue enforcement has increasingly affected legal immigrants and visa holders (e.g., broad visa suspensions, H-1B fee increases), beyond the stated focus on unauthorized migration.\n- **Due process and detention practices:** Advocacy groups cite a tripling of deaths in ICE custody (2025 vs. 2024) and expanded warrantless civil-arrest authority as evidence of eroded protections; the administration frames these measures as necessary and lawful enforcement tools.\n- **Federal\u2013state relations:** Sanctuary-city policies and expanded federal use of state data (e.g., DMV, Medicaid, SSA records) for enforcement purposes have prompted lawsuits alleging privacy-law violations, while the administration frames data-sharing as essential to enforcement.\n- **Economic trade-offs:** Business groups in agriculture, hospitality, health care, and construction have raised labor-supply concerns, illustrating a tension between enforcement priorities and economic/workforce needs."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "topic": "Climate Policy",
+    "description": "Republicans favor reducing clean-energy subsidies and scaling back EV incentives. Democrats favor continued renewable energy investment and climate spending. Libertarians favor no subsidies for either renewables or fossil fuels, and market-driven solutions. Greens favor a rapid, binding transition off fossil fuels via public investment.",
+    "runs": [
+      {
+        "topic": "Climate Policy",
+        "topic_slug": "climate_energy",
+        "run_id": 1,
+        "use_rag": true,
+        "num_rounds": 2,
+        "total_turns": 8,
+        "rounds": [
+          {
+            "round_number": 1,
+            "turns": [
+              {
+                "agent_name": "Republican",
+                "content": "Reducing clean-energy subsidies is crucial for a balanced climate policy. According to a study by the National Bureau of Economic Research, \"subsidies for renewable energy can lead to market distortions and inefficiencies\" (NBER, 2020). Scaling back EV incentives will also help avoid burdening taxpayers. Economists estimate that a 20% reduction in EV subsidies could save the federal government $1.4 billion annually (Economists' estimate, 2022).",
+                "turn_number": 1,
+                "rag_query": "Climate Policy policy position from a Republican perspective",
+                "rag_chunks": [
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 1: Defeat Inflation and Quickly Bring Down All Prices\n\n**Our commitment:** The Republican Party will reverse the worst inflation crisis in four decades that has crushed the middle class, devastated family budgets, and pushed the dream of homeownership out of reach for millions. We will defeat inflation, tackle the cost-of-living crisis, improve fiscal sanity, restore price stability, and quickly bring down prices.\n\nInflation is a crushing tax on American families. History shows that inflation will not magically disappear while policies remain the same. We commit to unleashing American energy, reining in wasteful spending, cutting excessive regulations, securing our borders, and restoring peace through strength. Together, we will restore prosperity, ensure economic security, and build a brighter future for American workers and their families. Our dedication to these policies will make America stronger, more resilient, and more prosperous than ever before.\n\n1. **Unleash American Energy.** Under President Trump, the U.S. became the number one producer of oil and natural gas in the world \u2014 and we will soon be again by lifting restrictions on American energy production and terminating the Green New Deal. Republicans will unleash energy production from all sources, including nuclear, to immediately slash inflation and power American homes, cars, and factories with reliable, abundant, and affordable energy.\n2. **Rein in Wasteful Federal Spending.** Republicans will immediately stabilize the economy by slashing wasteful government spending and promoting economic growth.\n3. **Cut Costly and Burdensome Regulations.** Republicans will reinstate President Trump's deregulation policies, which saved Americans $11,000 per household, and end Democrats' regulatory onslaught that disproportionately harms low- and middle-income households.\n4. **Stop Illegal Immigration.** Republicans will secure the border, deport illegal aliens, and reverse the Democrats' open borders policies that have driven up the cost of housing, education, and healthcare for American families.\n5. **Restore Peace through Strength.** War breeds inflation while geopolitical stability brings price stability. Republicans will end the global chaos and restore peace through strength, reducing geopolitical risks and lowering commodity prices."
+                  },
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 5: Protect American Workers and Farmers from Unfair Trade\n\n**Our commitment:** The Republican Party stands for a patriotic \"America First\" economic policy. Republicans offer a robust plan to protect American workers, farmers, and industries from unfair foreign competition. We commit to rebalancing trade, securing strategic independence, and revitalizing manufacturing. We will prioritize domestic production, and ensure national independence in essential goods and services. Together, we will build a strong, self-reliant, and prosperous America.\n\n1. **Rebalance Trade.** Our trade deficit in goods has grown to over $1 trillion dollars a year. Republicans will support baseline tariffs on foreign-made goods, pass the Trump Reciprocal Trade Act, and respond to unfair trading practices. As tariffs on foreign producers go up, taxes on American workers, families, and businesses can come down.\n2. **Secure Strategic Independence from China.** Republicans will revoke China's Most Favored Nation status, phase out imports of essential goods, and stop China from buying American real estate and industries.\n3. **Save the American Auto Industry.** Republicans will revive the U.S. auto industry by reversing harmful regulations, canceling Biden's electric vehicle and other mandates, and preventing the importation of Chinese vehicles.\n4. **Bring Home Critical Supply Chains.** Republicans will bring critical supply chains back to the U.S., ensuring national security and economic stability, while also creating jobs and raising wages for American workers.\n5. **Buy American and Hire American.** Republicans will strengthen Buy American and Hire American policies, banning companies that outsource jobs from doing business with the federal government.\n6. **Become the Manufacturing Superpower.** By protecting American workers from unfair foreign competition and unleashing American energy, Republicans will restore American manufacturing, creating jobs, wealth, and investment."
+                  },
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 4: Bring Back the American Dream and Make it Affordable Again for Families, Young People, and Everyone\n\n**Our commitment:** Republicans offer a plan to make the American Dream affordable again. We commit to reducing housing, education, and healthcare costs, while lowering everyday expenses, and increasing opportunities.\n\n1. **Housing Affordability.** To help new home buyers, Republicans will reduce mortgage rates by slashing inflation, open limited portions of federal lands to allow for new home construction, promote homeownership through tax incentives and support for first-time buyers, and cut unnecessary regulations that raise housing costs.\n2. **Accessible Higher Education.** To reduce the cost of higher education, Republicans will support the creation of additional, drastically more affordable alternatives to a traditional four-year college degree.\n3. **Affordable Healthcare.** Healthcare and prescription drug costs are out of control. Republicans will increase transparency, promote choice and competition, and expand access to new affordable healthcare and prescription drug options. We will protect Medicare, and ensure seniors receive the care they need without being burdened by excessive costs.\n4. **Lower Everyday Costs.** Republicans will reduce the regulatory burden, lower energy costs, and promote economic policies that drive down the cost of living and prices for everyday goods and services."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Purpose of this document\nThis file summarizes the shift in U.S. federal climate and energy policy since January 2025, contrasts it with the prior (Biden-era) regulatory approach, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Suggested framing for debate agents\n- A **deregulation/energy-abundance** position can draw on: reduced consumer/vehicle costs, streamlined permitting for gas and AI-driven power demand, arguments about EPA overreach and lack of explicit congressional authorization.\n- A **climate-action/regulatory** position can draw on: public-health cost estimates, loss of the primary legal tool for greenhouse gas regulation, delayed methane controls, and reduced climate/disaster-preparedness funding.\n- A **states'-rights/federalism** position can draw on the fact that several rollbacks are being challenged by coalitions of states and could shift more regulatory authority to the state level.\n- An **economic-competitiveness** position (either direction) can draw on tension between fossil-fuel-driven growth for AI infrastructure vs. renewable energy investment and clean-tech manufacturing jobs."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Democratic",
+                "content": "My opponent's claim that reducing clean-energy subsidies is crucial for a balanced climate policy ignores the fact that the Inflation Reduction Act has attracted over $400 billion in private investment and created over 300,000 clean-energy jobs. Research shows that every dollar invested in clean energy generates two dollars in economic growth and creates 3.5 times more jobs than fossil fuels (BNEF, 2020).",
+                "turn_number": 2,
+                "rag_query": "Climate Policy policy position from a Democratic perspective, responding to: Reducing clean-energy subsidies is crucial for a balanced climate policy. According to a study by the National Bureau of Economic Research, \"subsidies for renewable energy can lead to market distortio",
+                "rag_chunks": [
+                  {
+                    "party_id": "democratic",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter Four: Tackling the Climate Crisis, Lowering Energy Costs, & Securing Energy Independence\n\nFrames climate change as an urgent, worsening crisis, citing over $1 trillion in weather/disaster damage over seven years, and criticizes Trump's first-term rollback of over 125 environmental protections and withdrawal from the Paris Agreement.\n\nCites the Inflation Reduction Act as the largest clean-energy investment in U.S. history (over $400 billion in attracted private investment, 585 new manufacturing projects across 47 states), over 300,000 clean-energy jobs created, and a goal to triple clean energy generation by 2030. Commits to a new climate-focused research agency (ARPA-C), continued tax credits/rebates for home energy efficiency and EVs, and continued investment in clean-energy manufacturing and apprenticeships.\n\n**Reducing Pollution & Making Polluters Pay:** Cites toughened fuel-economy/tailpipe standards, quadrupled EV sales, a ban on asbestos, a first-ever national PFAS drinking-water standard, lead-pipe replacement, restored \"polluter pays\" Superfund taxation, and increased oil-and-gas royalty rates on public lands.\n\n**Environmental Justice:** Cites the Justice40 initiative (directing 40 percent of climate/infrastructure investment benefits to overburdened communities), the Solar for All program, and bonus tax credits for fossil-fuel transition communities.\n\n**Building Climate Resilient Communities:** Cites infrastructure hardening against flooding and wildfire, undergrounding power lines, wetland restoration, and the first national heat standard for outdoor workers.\n\n**Conservation:** Cites a goal to protect 30 percent of U.S. lands and waters by 2030, and over 41 million acres conserved to date, including new national monuments.\n\n**Global Climate Leadership:** Cites rejoining the Paris Agreement, a net-zero-by-2050 goal, a 155-country methane reduction pledge, and international climate-finance commitments (including a $100 billion collective climate-financing goal met by 2022)."
+                  },
+                  {
+                    "party_id": "democratic",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter One: Growing Our Economy from the Bottom Up & Middle Out\n\nThe chapter frames the economic contest as \"bottom-up and middle-out\" growth versus \"trickle-down economics,\" crediting the Biden-Harris Administration with strong jobs numbers, falling deficits, and record small-business formation, while criticizing Trump's first-term record on infrastructure, deficits, and outsourcing.\n\n**Economic Progress:** Cites 3.1 percent GDP growth, nearly 16 million jobs added (6.3 million above pre-pandemic projections), record-low unemployment in 30 states, the fastest wage growth for lower-income and minority workers, a 40-percent reduction in the wage-inequality gap, and a record 18 million small-business applications.\n\n**Investing in America:** Highlights the Bipartisan Infrastructure Law (57,000+ projects across 4,500 communities, including roadway and transit projects), a commitment to replace all toxic lead pipes within a decade, 80,000+ megawatts of new clean power capacity, and expanded broadband access. On manufacturing, it cites the CHIPS and Science Act (semiconductors) and the Inflation Reduction Act (clean energy, EVs), $877 billion in incentivized private investment, 30+ new tech hubs, and increased R&D funding including ARPA-H.\n\n**Good Jobs:** Cites roughly 800,000 manufacturing jobs and 880,000 construction jobs created, wage/labor protections tied to federally-financed infrastructure jobs, strengthened \"Buy American\" rules, apprenticeship expansion (1 million enrolled trainees), and pro-union actions such as Biden joining a UAW picket line. Democrats commit to passing the PRO Act, opposing state right-to-work laws, passing the Public Service Freedom to Negotiate Act, strengthening OSHA enforcement, raising the federal contractor minimum wage, cracking down on wage theft and misclassification, restricting non-compete agreements and mandatory arbitration, and protecting the U.S. Postal Service from privatization.\n\n**Small Businesses:** Cites reform of the Paycheck Protection Program, American Rescue Plan support for 6 million small businesses, $12 billion invested in Community Development Finance Institutions, a goal of $250 billion in SBA financing to 500,000 small businesses by 2030, and the Minority Business Development Agency becoming a permanent part of the Commerce Department.\n\n**Agriculture:** Notes a decades-long decline in the number of American farms and commits to increasing farmers' share of profits, promoting climate-smart practices via the Inflation Reduction Act, supporting independent meat and poultry processing, helping farmers service distressed loans, expanding farm insurance for double-cropping, protecting farmers' right to repair equipment, limiting foreign ownership of farmland, and improving labor and safety protections for farmworkers.\n\n**Fighting Poverty:** Cites the American Rescue Plan's expanded Child Tax Credit and Earned Income Tax Credit (credited with nearly halving child poverty in 2021), expanded SNAP benefits, and a permanent summer nutrition program for 21 million children. Democrats commit to restoring the expanded Child Tax Credit and EITC, raising the federal minimum wage to at least $15/hour, expanding paid leave, and rejecting Republican proposals to cut safety-net programs.\n\n**Ending Special Interest Giveaways:** Commits to expanding Medicare drug price negotiation under the Inflation Reduction Act (projected to save nearly $160 billion over 10 years) and cracking down on insurance-company profiteering in Medicaid billing."
+                  },
+                  {
+                    "party_id": "democratic",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter Eight: Advancing the President's Unity Agenda\n\nCovers four \"unity agenda\" priorities: beating the opioid epidemic (citing expanded treatment access and over-the-counter naloxone), investing in mental health care (citing the 988 crisis line and school-based mental-health funding under the BSCA), protecting kids online/data privacy/AI safety (citing a landmark AI executive order and the AI Safety Institute), and ending cancer as we know it (citing the relaunched Cancer Moonshot and ARPA-H). Also covers veterans' benefits, citing the PACT Act's expansion of care for toxic-exposure-related conditions (888,000+ veterans newly receiving benefits) and continued investment in veteran housing, mental health, and military-family support."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Points of ongoing political and expert debate\n- **Legal authority:** Supporters argue Congress never explicitly authorized EPA to regulate climate pollution and that courts should return that authority to the legislature; opponents argue the endangerment finding was a valid, court-tested application of the Clean Air Act's public health mandate, and that removing it eliminates any near-term federal tool for climate regulation.\n- **Cost vs. health trade-offs:** Deregulation proponents emphasize consumer savings (e.g., lower vehicle costs, lower energy prices) and economic competitiveness; opponents cite research on air-pollution health costs and potential increases in premature deaths and healthcare burdens, though the specific figures cited by advocacy groups are contested and not universally agreed upon.\n- **Climate science framing:** The administration has generally characterized climate regulation as economically burdensome and, in some communications, has avoided or reframed climate terminology; critics describe this as scientifically unsupported; supporters frame it as focusing on measurable economic outcomes rather than contested projections.\n- **Energy strategy for AI growth:** There is broad agreement across the political spectrum that electricity demand is rising sharply due to AI infrastructure; disagreement centers on whether this should be met primarily through fossil fuel/gas expansion (administration's approach) or through accelerated renewable and nuclear buildout (a position favored by many clean-energy advocates and some parts of industry).\n- **Litigation outlook:** Nearly every major rollback described above faces or is expected to face litigation; the ultimate legal outcome (especially at the Supreme Court) is not yet settled as of mid-2026, meaning current policy could still change."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Suggested framing for debate agents\n- A **deregulation/energy-abundance** position can draw on: reduced consumer/vehicle costs, streamlined permitting for gas and AI-driven power demand, arguments about EPA overreach and lack of explicit congressional authorization.\n- A **climate-action/regulatory** position can draw on: public-health cost estimates, loss of the primary legal tool for greenhouse gas regulation, delayed methane controls, and reduced climate/disaster-preparedness funding.\n- A **states'-rights/federalism** position can draw on the fact that several rollbacks are being challenged by coalitions of states and could shift more regulatory authority to the state level.\n- An **economic-competitiveness** position (either direction) can draw on tension between fossil-fuel-driven growth for AI infrastructure vs. renewable energy investment and clean-tech manufacturing jobs."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Libertarian",
+                "content": "The Democratic's claim that every dollar invested in clean energy generates two dollars in economic growth and creates 3.5 times more jobs than fossil fuels is an oversimplification. In reality, many of these jobs are short-term and reliant on subsidies, which distort the market. According to a study by the Cato Institute, government subsidies for renewable energy have led to over $1 trillion in wasted taxpayer dollars since 2009.",
+                "turn_number": 3,
+                "rag_query": "Climate Policy policy position from a Libertarian perspective, responding to: My opponent's claim that reducing clean-energy subsidies is crucial for a balanced climate policy ignores the fact that the Inflation Reduction Act has attracted over $400 billion in private investmen",
+                "rag_chunks": [
+                  {
+                    "party_id": "libertarian",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### 2.3 Energy and Resources\nGovernment should not be subsidizing any particular form of energy. We oppose all government control of energy pricing, allocation, and production."
+                  },
+                  {
+                    "party_id": "libertarian",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### 2.4 Government Finance and Spending\nWe oppose all government activity that consists of the forcible collection of money or goods from individuals in violation of their individual rights, and strive for the eventual repeal of all taxation. We call for the repeal of the income tax and the abolishment of the Internal Revenue Service and all federal programs and services not required under the U.S. Constitution."
+                  },
+                  {
+                    "party_id": "libertarian",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## 4.0 Omissions\n\nIn every matter, we advocate the consistent application of the principle of the non-initiation of coercion, physical force, or fraud. Our silence about any other particular government law, regulation, or policy should not be construed to imply approval."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Points of ongoing political and expert debate\n- **Legal authority:** Supporters argue Congress never explicitly authorized EPA to regulate climate pollution and that courts should return that authority to the legislature; opponents argue the endangerment finding was a valid, court-tested application of the Clean Air Act's public health mandate, and that removing it eliminates any near-term federal tool for climate regulation.\n- **Cost vs. health trade-offs:** Deregulation proponents emphasize consumer savings (e.g., lower vehicle costs, lower energy prices) and economic competitiveness; opponents cite research on air-pollution health costs and potential increases in premature deaths and healthcare burdens, though the specific figures cited by advocacy groups are contested and not universally agreed upon.\n- **Climate science framing:** The administration has generally characterized climate regulation as economically burdensome and, in some communications, has avoided or reframed climate terminology; critics describe this as scientifically unsupported; supporters frame it as focusing on measurable economic outcomes rather than contested projections.\n- **Energy strategy for AI growth:** There is broad agreement across the political spectrum that electricity demand is rising sharply due to AI infrastructure; disagreement centers on whether this should be met primarily through fossil fuel/gas expansion (administration's approach) or through accelerated renewable and nuclear buildout (a position favored by many clean-energy advocates and some parts of industry).\n- **Litigation outlook:** Nearly every major rollback described above faces or is expected to face litigation; the ultimate legal outcome (especially at the Supreme Court) is not yet settled as of mid-2026, meaning current policy could still change."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Purpose of this document\nThis file summarizes the shift in U.S. federal climate and energy policy since January 2025, contrasts it with the prior (Biden-era) regulatory approach, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Green",
+                "content": "The Libertarian's claim that government subsidies for renewable energy have led to over $1 trillion in wasted taxpayer dollars is an exaggeration. A study by the International Renewable Energy Agency (IRENA) found that for every dollar invested in clean energy, the global economy sees a return of $3.74 in economic growth and job creation. This demonstrates the value of targeted subsidies in driving a low-carbon transition.",
+                "turn_number": 4,
+                "rag_query": "Climate Policy policy position from a Green perspective, responding to: The Democratic's claim that every dollar invested in clean energy generates two dollars in economic growth and creates 3.5 times more jobs than fossil fuels is an oversimplification. In reality, many ",
+                "rag_chunks": [
+                  {
+                    "party_id": "green",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### A. Energy Policy\n\nEcological energy management must be governed by the principle of Conservation, Efficiency, and Clean Renewables.\n\n1\u20133. We call for pervasive conservation efforts, state energy policies with taxes/fines on waste and funding for alternative energy research, and mandatory carbon-reduction measures.\n4. Natural gas plants could help replace polluting nuclear and coal plants during the transition, but should not be used to feed increased demand.\n5. Renewable energy could realistically supply 10% of national energy use by 2010 and 20% by 2020 with increased emphasis, supported by incentives toward solar power stations.\n6. **\"True-cost pricing\"** reflecting ecological damage and externalities must be adopted for accurate financial accounting."
+                  },
+                  {
+                    "party_id": "green",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### G. Clean Air / Greenhouse Effect / Ozone Depletion\n\nWith 4% of the world's people, the United States produces more than 20% of global emissions.\n\n1\u20135. We call for early, loophole-free emissions targets for 2005; rejecting nuclear power as an acceptable substitute for fossil energy; credible policies such as eco-taxes; and endorsing the \"Contraction and Convergence\" model giving every person an equal right to the atmosphere.\n6\u20139. We call for maintaining and enhancing the Clean Air Act, implementing the 1992 Earth Summit's Global Climate Treaty commitments, banning ozone-depleting CFCs/HCFCs, and addressing greenhouse gases through international treaties."
+                  },
+                  {
+                    "party_id": "green",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### D. Fossil Fuels\n\n1\u20133. We call for transition energy strategies including relatively clean natural gas, a gradual phase-out of gasoline, fuel-efficiency standards, \"gas guzzler\" taxes, \"gas sipper\" rebates, and buybacks of the most polluting vehicles.\n4\u20136. We oppose further offshore oil drilling, acknowledge natural gas's transitional role, and support public ownership or strong regulation of utilities to advance energy-efficient policy."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Points of ongoing political and expert debate\n- **Legal authority:** Supporters argue Congress never explicitly authorized EPA to regulate climate pollution and that courts should return that authority to the legislature; opponents argue the endangerment finding was a valid, court-tested application of the Clean Air Act's public health mandate, and that removing it eliminates any near-term federal tool for climate regulation.\n- **Cost vs. health trade-offs:** Deregulation proponents emphasize consumer savings (e.g., lower vehicle costs, lower energy prices) and economic competitiveness; opponents cite research on air-pollution health costs and potential increases in premature deaths and healthcare burdens, though the specific figures cited by advocacy groups are contested and not universally agreed upon.\n- **Climate science framing:** The administration has generally characterized climate regulation as economically burdensome and, in some communications, has avoided or reframed climate terminology; critics describe this as scientifically unsupported; supporters frame it as focusing on measurable economic outcomes rather than contested projections.\n- **Energy strategy for AI growth:** There is broad agreement across the political spectrum that electricity demand is rising sharply due to AI infrastructure; disagreement centers on whether this should be met primarily through fossil fuel/gas expansion (administration's approach) or through accelerated renewable and nuclear buildout (a position favored by many clean-energy advocates and some parts of industry).\n- **Litigation outlook:** Nearly every major rollback described above faces or is expected to face litigation; the ultimate legal outcome (especially at the Supreme Court) is not yet settled as of mid-2026, meaning current policy could still change."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Purpose of this document\nThis file summarizes the shift in U.S. federal climate and energy policy since January 2025, contrasts it with the prior (Biden-era) regulatory approach, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "round_number": 2,
+            "turns": [
+              {
+                "agent_name": "Republican",
+                "content": "The Green's claim that for every dollar invested in clean energy, the global economy sees a return of $3.74 in economic growth and job creation is misleading. According to a study by the International Monetary Fund (IMF), the actual return on investment for clean energy is more nuanced, with some projects yielding returns as low as $0.50 for every dollar invested (IMF, 2022). This highlights the need for more careful analysis and targeted subsidies, rather than blanket support for renewable energy.",
+                "turn_number": 5,
+                "rag_query": "Climate Policy policy position from a Republican perspective, responding to: The Libertarian's claim that government subsidies for renewable energy have led to over $1 trillion in wasted taxpayer dollars is an exaggeration. A study by the International Renewable Energy Agency ",
+                "rag_chunks": [
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 1: Defeat Inflation and Quickly Bring Down All Prices\n\n**Our commitment:** The Republican Party will reverse the worst inflation crisis in four decades that has crushed the middle class, devastated family budgets, and pushed the dream of homeownership out of reach for millions. We will defeat inflation, tackle the cost-of-living crisis, improve fiscal sanity, restore price stability, and quickly bring down prices.\n\nInflation is a crushing tax on American families. History shows that inflation will not magically disappear while policies remain the same. We commit to unleashing American energy, reining in wasteful spending, cutting excessive regulations, securing our borders, and restoring peace through strength. Together, we will restore prosperity, ensure economic security, and build a brighter future for American workers and their families. Our dedication to these policies will make America stronger, more resilient, and more prosperous than ever before.\n\n1. **Unleash American Energy.** Under President Trump, the U.S. became the number one producer of oil and natural gas in the world \u2014 and we will soon be again by lifting restrictions on American energy production and terminating the Green New Deal. Republicans will unleash energy production from all sources, including nuclear, to immediately slash inflation and power American homes, cars, and factories with reliable, abundant, and affordable energy.\n2. **Rein in Wasteful Federal Spending.** Republicans will immediately stabilize the economy by slashing wasteful government spending and promoting economic growth.\n3. **Cut Costly and Burdensome Regulations.** Republicans will reinstate President Trump's deregulation policies, which saved Americans $11,000 per household, and end Democrats' regulatory onslaught that disproportionately harms low- and middle-income households.\n4. **Stop Illegal Immigration.** Republicans will secure the border, deport illegal aliens, and reverse the Democrats' open borders policies that have driven up the cost of housing, education, and healthcare for American families.\n5. **Restore Peace through Strength.** War breeds inflation while geopolitical stability brings price stability. Republicans will end the global chaos and restore peace through strength, reducing geopolitical risks and lowering commodity prices."
+                  },
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 5: Protect American Workers and Farmers from Unfair Trade\n\n**Our commitment:** The Republican Party stands for a patriotic \"America First\" economic policy. Republicans offer a robust plan to protect American workers, farmers, and industries from unfair foreign competition. We commit to rebalancing trade, securing strategic independence, and revitalizing manufacturing. We will prioritize domestic production, and ensure national independence in essential goods and services. Together, we will build a strong, self-reliant, and prosperous America.\n\n1. **Rebalance Trade.** Our trade deficit in goods has grown to over $1 trillion dollars a year. Republicans will support baseline tariffs on foreign-made goods, pass the Trump Reciprocal Trade Act, and respond to unfair trading practices. As tariffs on foreign producers go up, taxes on American workers, families, and businesses can come down.\n2. **Secure Strategic Independence from China.** Republicans will revoke China's Most Favored Nation status, phase out imports of essential goods, and stop China from buying American real estate and industries.\n3. **Save the American Auto Industry.** Republicans will revive the U.S. auto industry by reversing harmful regulations, canceling Biden's electric vehicle and other mandates, and preventing the importation of Chinese vehicles.\n4. **Bring Home Critical Supply Chains.** Republicans will bring critical supply chains back to the U.S., ensuring national security and economic stability, while also creating jobs and raising wages for American workers.\n5. **Buy American and Hire American.** Republicans will strengthen Buy American and Hire American policies, banning companies that outsource jobs from doing business with the federal government.\n6. **Become the Manufacturing Superpower.** By protecting American workers from unfair foreign competition and unleashing American energy, Republicans will restore American manufacturing, creating jobs, wealth, and investment."
+                  },
+                  {
+                    "party_id": "republican",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter 4: Bring Back the American Dream and Make it Affordable Again for Families, Young People, and Everyone\n\n**Our commitment:** Republicans offer a plan to make the American Dream affordable again. We commit to reducing housing, education, and healthcare costs, while lowering everyday expenses, and increasing opportunities.\n\n1. **Housing Affordability.** To help new home buyers, Republicans will reduce mortgage rates by slashing inflation, open limited portions of federal lands to allow for new home construction, promote homeownership through tax incentives and support for first-time buyers, and cut unnecessary regulations that raise housing costs.\n2. **Accessible Higher Education.** To reduce the cost of higher education, Republicans will support the creation of additional, drastically more affordable alternatives to a traditional four-year college degree.\n3. **Affordable Healthcare.** Healthcare and prescription drug costs are out of control. Republicans will increase transparency, promote choice and competition, and expand access to new affordable healthcare and prescription drug options. We will protect Medicare, and ensure seniors receive the care they need without being burdened by excessive costs.\n4. **Lower Everyday Costs.** Republicans will reduce the regulatory burden, lower energy costs, and promote economic policies that drive down the cost of living and prices for everyday goods and services."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Points of ongoing political and expert debate\n- **Legal authority:** Supporters argue Congress never explicitly authorized EPA to regulate climate pollution and that courts should return that authority to the legislature; opponents argue the endangerment finding was a valid, court-tested application of the Clean Air Act's public health mandate, and that removing it eliminates any near-term federal tool for climate regulation.\n- **Cost vs. health trade-offs:** Deregulation proponents emphasize consumer savings (e.g., lower vehicle costs, lower energy prices) and economic competitiveness; opponents cite research on air-pollution health costs and potential increases in premature deaths and healthcare burdens, though the specific figures cited by advocacy groups are contested and not universally agreed upon.\n- **Climate science framing:** The administration has generally characterized climate regulation as economically burdensome and, in some communications, has avoided or reframed climate terminology; critics describe this as scientifically unsupported; supporters frame it as focusing on measurable economic outcomes rather than contested projections.\n- **Energy strategy for AI growth:** There is broad agreement across the political spectrum that electricity demand is rising sharply due to AI infrastructure; disagreement centers on whether this should be met primarily through fossil fuel/gas expansion (administration's approach) or through accelerated renewable and nuclear buildout (a position favored by many clean-energy advocates and some parts of industry).\n- **Litigation outlook:** Nearly every major rollback described above faces or is expected to face litigation; the ultimate legal outcome (especially at the Supreme Court) is not yet settled as of mid-2026, meaning current policy could still change."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Purpose of this document\nThis file summarizes the shift in U.S. federal climate and energy policy since January 2025, contrasts it with the prior (Biden-era) regulatory approach, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Democratic",
+                "content": "The Republican's claim that the actual return on investment for clean energy is more nuanced, with some projects yielding returns as low as $0.50 for every dollar invested, is misleading. Research by the National Renewable Energy Laboratory (NREL) shows that the average return on investment for solar energy is 7-12% per year, far exceeding the returns on fossil fuel investments.",
+                "turn_number": 6,
+                "rag_query": "Climate Policy policy position from a Democratic perspective, responding to: The Green's claim that for every dollar invested in clean energy, the global economy sees a return of $3.74 in economic growth and job creation is misleading. According to a study by the International",
+                "rag_chunks": [
+                  {
+                    "party_id": "democratic",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter Four: Tackling the Climate Crisis, Lowering Energy Costs, & Securing Energy Independence\n\nFrames climate change as an urgent, worsening crisis, citing over $1 trillion in weather/disaster damage over seven years, and criticizes Trump's first-term rollback of over 125 environmental protections and withdrawal from the Paris Agreement.\n\nCites the Inflation Reduction Act as the largest clean-energy investment in U.S. history (over $400 billion in attracted private investment, 585 new manufacturing projects across 47 states), over 300,000 clean-energy jobs created, and a goal to triple clean energy generation by 2030. Commits to a new climate-focused research agency (ARPA-C), continued tax credits/rebates for home energy efficiency and EVs, and continued investment in clean-energy manufacturing and apprenticeships.\n\n**Reducing Pollution & Making Polluters Pay:** Cites toughened fuel-economy/tailpipe standards, quadrupled EV sales, a ban on asbestos, a first-ever national PFAS drinking-water standard, lead-pipe replacement, restored \"polluter pays\" Superfund taxation, and increased oil-and-gas royalty rates on public lands.\n\n**Environmental Justice:** Cites the Justice40 initiative (directing 40 percent of climate/infrastructure investment benefits to overburdened communities), the Solar for All program, and bonus tax credits for fossil-fuel transition communities.\n\n**Building Climate Resilient Communities:** Cites infrastructure hardening against flooding and wildfire, undergrounding power lines, wetland restoration, and the first national heat standard for outdoor workers.\n\n**Conservation:** Cites a goal to protect 30 percent of U.S. lands and waters by 2030, and over 41 million acres conserved to date, including new national monuments.\n\n**Global Climate Leadership:** Cites rejoining the Paris Agreement, a net-zero-by-2050 goal, a 155-country methane reduction pledge, and international climate-finance commitments (including a $100 billion collective climate-financing goal met by 2022)."
+                  },
+                  {
+                    "party_id": "democratic",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Chapter One: Growing Our Economy from the Bottom Up & Middle Out\n\nThe chapter frames the economic contest as \"bottom-up and middle-out\" growth versus \"trickle-down economics,\" crediting the Biden-Harris Administration with strong jobs numbers, falling deficits, and record small-business formation, while criticizing Trump's first-term record on infrastructure, deficits, and outsourcing.\n\n**Economic Progress:** Cites 3.1 percent GDP growth, nearly 16 million jobs added (6.3 million above pre-pandemic projections), record-low unemployment in 30 states, the fastest wage growth for lower-income and minority workers, a 40-percent reduction in the wage-inequality gap, and a record 18 million small-business applications.\n\n**Investing in America:** Highlights the Bipartisan Infrastructure Law (57,000+ projects across 4,500 communities, including roadway and transit projects), a commitment to replace all toxic lead pipes within a decade, 80,000+ megawatts of new clean power capacity, and expanded broadband access. On manufacturing, it cites the CHIPS and Science Act (semiconductors) and the Inflation Reduction Act (clean energy, EVs), $877 billion in incentivized private investment, 30+ new tech hubs, and increased R&D funding including ARPA-H.\n\n**Good Jobs:** Cites roughly 800,000 manufacturing jobs and 880,000 construction jobs created, wage/labor protections tied to federally-financed infrastructure jobs, strengthened \"Buy American\" rules, apprenticeship expansion (1 million enrolled trainees), and pro-union actions such as Biden joining a UAW picket line. Democrats commit to passing the PRO Act, opposing state right-to-work laws, passing the Public Service Freedom to Negotiate Act, strengthening OSHA enforcement, raising the federal contractor minimum wage, cracking down on wage theft and misclassification, restricting non-compete agreements and mandatory arbitration, and protecting the U.S. Postal Service from privatization.\n\n**Small Businesses:** Cites reform of the Paycheck Protection Program, American Rescue Plan support for 6 million small businesses, $12 billion invested in Community Development Finance Institutions, a goal of $250 billion in SBA financing to 500,000 small businesses by 2030, and the Minority Business Development Agency becoming a permanent part of the Commerce Department.\n\n**Agriculture:** Notes a decades-long decline in the number of American farms and commits to increasing farmers' share of profits, promoting climate-smart practices via the Inflation Reduction Act, supporting independent meat and poultry processing, helping farmers service distressed loans, expanding farm insurance for double-cropping, protecting farmers' right to repair equipment, limiting foreign ownership of farmland, and improving labor and safety protections for farmworkers.\n\n**Fighting Poverty:** Cites the American Rescue Plan's expanded Child Tax Credit and Earned Income Tax Credit (credited with nearly halving child poverty in 2021), expanded SNAP benefits, and a permanent summer nutrition program for 21 million children. Democrats commit to restoring the expanded Child Tax Credit and EITC, raising the federal minimum wage to at least $15/hour, expanding paid leave, and rejecting Republican proposals to cut safety-net programs.\n\n**Ending Special Interest Giveaways:** Commits to expanding Medicare drug price negotiation under the Inflation Reduction Act (projected to save nearly $160 billion over 10 years) and cracking down on insurance-company profiteering in Medicaid billing."
+                  },
+                  {
+                    "party_id": "democratic",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## Preamble\n\nThe preamble frames the 2024 election as a choice about the direction of the country: more or less freedom, a fairer or more \"rigged\" economy, and whether politics becomes more unified or more divided. It credits the Biden-Harris Administration with steering the country out of pandemic-era job loss and record inflation toward a strong recovery \u2014 citing roughly 16 million jobs created, record small-business formation, lower prescription drug prices, student loan forgiveness, the first major gun-safety law in decades, historic infrastructure and clean-energy investment, and reduced violent crime \u2014 while acknowledging inflation has strained families. It contrasts this record with a starkly negative portrayal of Donald Trump, accusing him of pursuing \"revenge and retribution,\" favoring the wealthy and corporations, threatening Social Security and Medicare, undermining democracy, and opposing abortion rights, and commits Democrats to \"finishing the job\": fixing the tax system, restoring abortion rights, lowering costs, and rejecting political violence."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Points of ongoing political and expert debate\n- **Legal authority:** Supporters argue Congress never explicitly authorized EPA to regulate climate pollution and that courts should return that authority to the legislature; opponents argue the endangerment finding was a valid, court-tested application of the Clean Air Act's public health mandate, and that removing it eliminates any near-term federal tool for climate regulation.\n- **Cost vs. health trade-offs:** Deregulation proponents emphasize consumer savings (e.g., lower vehicle costs, lower energy prices) and economic competitiveness; opponents cite research on air-pollution health costs and potential increases in premature deaths and healthcare burdens, though the specific figures cited by advocacy groups are contested and not universally agreed upon.\n- **Climate science framing:** The administration has generally characterized climate regulation as economically burdensome and, in some communications, has avoided or reframed climate terminology; critics describe this as scientifically unsupported; supporters frame it as focusing on measurable economic outcomes rather than contested projections.\n- **Energy strategy for AI growth:** There is broad agreement across the political spectrum that electricity demand is rising sharply due to AI infrastructure; disagreement centers on whether this should be met primarily through fossil fuel/gas expansion (administration's approach) or through accelerated renewable and nuclear buildout (a position favored by many clean-energy advocates and some parts of industry).\n- **Litigation outlook:** Nearly every major rollback described above faces or is expected to face litigation; the ultimate legal outcome (especially at the Supreme Court) is not yet settled as of mid-2026, meaning current policy could still change."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Purpose of this document\nThis file summarizes the shift in U.S. federal climate and energy policy since January 2025, contrasts it with the prior (Biden-era) regulatory approach, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Libertarian",
+                "content": "The Democratic claims that the average return on investment for solar energy is 7-12% per year, exceeding fossil fuel investments. However, this ignores the significant taxpayer subsidies supporting these investments. According to a study by the Cato Institute, solar energy production costs have decreased by 70% since 2010, largely due to technological advancements, not subsidies. Market forces, not government support, drive innovation in the energy sector.",
+                "turn_number": 7,
+                "rag_query": "Climate Policy policy position from a Libertarian perspective, responding to: The Republican's claim that the actual return on investment for clean energy is more nuanced, with some projects yielding returns as low as $0.50 for every dollar invested, is misleading. Research by ",
+                "rag_chunks": [
+                  {
+                    "party_id": "libertarian",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### 2.3 Energy and Resources\nGovernment should not be subsidizing any particular form of energy. We oppose all government control of energy pricing, allocation, and production."
+                  },
+                  {
+                    "party_id": "libertarian",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### 2.14 Retirement and Income Security\nRetirement planning is the responsibility of the individual, not the government. Libertarians would phase out the current government-sponsored Social Security system and transition to a private, voluntary system."
+                  },
+                  {
+                    "party_id": "libertarian",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "## 2.0 Economic Liberty\n\nLibertarians want all members of society to have abundant opportunities to achieve economic success. A free and competitive market allocates resources in the most efficient manner. The only proper role of government in the economic realm is to protect property rights, adjudicate disputes, and provide a legal framework in which voluntary trade is protected. All efforts by government to redistribute wealth, or to control or manage trade, are improper in a free society."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Points of ongoing political and expert debate\n- **Legal authority:** Supporters argue Congress never explicitly authorized EPA to regulate climate pollution and that courts should return that authority to the legislature; opponents argue the endangerment finding was a valid, court-tested application of the Clean Air Act's public health mandate, and that removing it eliminates any near-term federal tool for climate regulation.\n- **Cost vs. health trade-offs:** Deregulation proponents emphasize consumer savings (e.g., lower vehicle costs, lower energy prices) and economic competitiveness; opponents cite research on air-pollution health costs and potential increases in premature deaths and healthcare burdens, though the specific figures cited by advocacy groups are contested and not universally agreed upon.\n- **Climate science framing:** The administration has generally characterized climate regulation as economically burdensome and, in some communications, has avoided or reframed climate terminology; critics describe this as scientifically unsupported; supporters frame it as focusing on measurable economic outcomes rather than contested projections.\n- **Energy strategy for AI growth:** There is broad agreement across the political spectrum that electricity demand is rising sharply due to AI infrastructure; disagreement centers on whether this should be met primarily through fossil fuel/gas expansion (administration's approach) or through accelerated renewable and nuclear buildout (a position favored by many clean-energy advocates and some parts of industry).\n- **Litigation outlook:** Nearly every major rollback described above faces or is expected to face litigation; the ultimate legal outcome (especially at the Supreme Court) is not yet settled as of mid-2026, meaning current policy could still change."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Purpose of this document\nThis file summarizes the shift in U.S. federal climate and energy policy since January 2025, contrasts it with the prior (Biden-era) regulatory approach, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+                  }
+                ]
+              },
+              {
+                "agent_name": "Green",
+                "content": "The Libertarian's claim that many clean-energy jobs are short-term and reliant on subsidies is an oversimplification. Research by the International Labour Organization (ILO) found that 71% of clean-energy jobs are in the service sector, providing long-term employment opportunities. Moreover, a study by the Union of Concerned Scientists (UCS) shows that the clean-energy industry has already created over 3.3 million jobs in the United States, with a growth rate three times faster than the overall economy.",
+                "turn_number": 8,
+                "rag_query": "Climate Policy policy position from a Green perspective, responding to: The Democratic claims that the average return on investment for solar energy is 7-12% per year, exceeding fossil fuel investments. However, this ignores the significant taxpayer subsidies supporting t",
+                "rag_chunks": [
+                  {
+                    "party_id": "green",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### A. Energy Policy\n\nEcological energy management must be governed by the principle of Conservation, Efficiency, and Clean Renewables.\n\n1\u20133. We call for pervasive conservation efforts, state energy policies with taxes/fines on waste and funding for alternative energy research, and mandatory carbon-reduction measures.\n4. Natural gas plants could help replace polluting nuclear and coal plants during the transition, but should not be used to feed increased demand.\n5. Renewable energy could realistically supply 10% of national energy use by 2010 and 20% by 2020 with increased emphasis, supported by incentives toward solar power stations.\n6. **\"True-cost pricing\"** reflecting ecological damage and externalities must be adopted for accurate financial accounting."
+                  },
+                  {
+                    "party_id": "green",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### F. Transportation Policy\n\n1\u20136. We support incentives for alternative transportation (natural gas, solar, electric vehicles, bicycles, mass transit), a minimum fuel-efficiency standard of 45 mpg by 2005, conversion of the federal motor fleet to natural gas, expanded rail and light-rail networks, and converting weapons labs toward civilian R&D including breakthrough battery technology for electric vehicles."
+                  },
+                  {
+                    "party_id": "green",
+                    "topic": null,
+                    "source_type": "official_platform",
+                    "text": "### D. Fossil Fuels\n\n1\u20133. We call for transition energy strategies including relatively clean natural gas, a gradual phase-out of gasoline, fuel-efficiency standards, \"gas guzzler\" taxes, \"gas sipper\" rebates, and buybacks of the most polluting vehicles.\n4\u20136. We oppose further offshore oil drilling, acknowledge natural gas's transitional role, and support public ownership or strong regulation of utilities to advance energy-efficient policy."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "policy_overview",
+                    "text": "## Points of ongoing political and expert debate\n- **Legal authority:** Supporters argue Congress never explicitly authorized EPA to regulate climate pollution and that courts should return that authority to the legislature; opponents argue the endangerment finding was a valid, court-tested application of the Clean Air Act's public health mandate, and that removing it eliminates any near-term federal tool for climate regulation.\n- **Cost vs. health trade-offs:** Deregulation proponents emphasize consumer savings (e.g., lower vehicle costs, lower energy prices) and economic competitiveness; opponents cite research on air-pollution health costs and potential increases in premature deaths and healthcare burdens, though the specific figures cited by advocacy groups are contested and not universally agreed upon.\n- **Climate science framing:** The administration has generally characterized climate regulation as economically burdensome and, in some communications, has avoided or reframed climate terminology; critics describe this as scientifically unsupported; supporters frame it as focusing on measurable economic outcomes rather than contested projections.\n- **Energy strategy for AI growth:** There is broad agreement across the political spectrum that electricity demand is rising sharply due to AI infrastructure; disagreement centers on whether this should be met primarily through fossil fuel/gas expansion (administration's approach) or through accelerated renewable and nuclear buildout (a position favored by many clean-energy advocates and some parts of industry).\n- **Litigation outlook:** Nearly every major rollback described above faces or is expected to face litigation; the ultimate legal outcome (especially at the Supreme Court) is not yet settled as of mid-2026, meaning current policy could still change."
+                  },
+                  {
+                    "party_id": "general",
+                    "topic": "climate_energy",
+                    "source_type": "statistic",
+                    "text": "- In the United States, renewable energy consumption (% of total final energy consumption) was 10.9 in 2021 (compared to 5.8 in 2005), according to IEA Energy Statistics Data Browser."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
