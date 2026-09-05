@@ -34,17 +34,21 @@ const plabel = document.getElementById('plabel');
 
 function esc(s){ const d=document.createElement('div'); d.textContent=s; return d.innerHTML; }
 
-/* lightweight markdown -> HTML for debate text (bold, italic, bullet lists,
-   paragraphs). Escapes first, so it's safe on our transcript content. */
+/* lightweight markdown -> HTML for debate text. Debate transcripts extracted
+   from PDFs carry hard-wrapped newlines (even mid-sentence), which made the text
+   render with ragged breaks and blank gaps. We REFLOW first: a newline that is
+   NOT preceded by sentence-ending punctuation is a wrap artifact -> join with a
+   space; only real sentence-boundary breaks become new paragraphs. */
 function renderMd(s){
-  let h = esc(s || '').replace(/\r\n/g, '\n').trim();
+  let h = (s || '').replace(/\r\n/g, '\n').trim();
+  h = h.replace(/([^.!?:;"'\)\]])\n+/g, '$1 ');  // wrap-artifact newlines -> space
+  h = h.replace(/[ \t]+/g, ' ');                  // collapse runs of spaces
+  h = esc(h);
   h = h.replace(/\*\*([^*]+?)\*\*/g, '<strong>$1</strong>');
   h = h.replace(/(^|[^*])\*(?!\s)([^*\n]+?)\*/g, '$1<em>$2</em>');
-  return h.split(/\n{2,}/).map(b=>{
-    const lines = b.split(/\n/).map(l=>l.trim()).filter(Boolean);
-    if(lines.length && lines.every(l=>/^[-*•]\s+/.test(l)))
-      return '<ul>'+lines.map(l=>'<li>'+l.replace(/^[-*•]\s+/, '')+'</li>').join('')+'</ul>';
-    return '<p>'+lines.join('<br>')+'</p>';
+  return h.split(/\n+/).map(l => l.trim()).filter(Boolean).map(line => {
+    if(/^[-*•]\s+/.test(line)) return '<p style="margin-left:14px">'+line.replace(/^[-*•]\s+/, '• ')+'</p>';
+    return '<p>'+line+'</p>';
   }).join('');
 }
 function ensure(idx){ if(!ANS[idx]) ANS[idx]={turn:{}, moderator:{}, round:{}}; return ANS[idx]; }

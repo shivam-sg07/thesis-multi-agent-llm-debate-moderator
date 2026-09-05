@@ -152,11 +152,11 @@ ANNOTATOR_FIELDS = [
 CONFIG = {
     "turn_metrics": [
         {"key": "argument_quality", "label": "Argument quality",
-         "help": "Specific falsifiable claim, backed by reasoning/evidence, engages the opponent, no overgeneralization, adds something new."},
+         "help": "Specific, falsifiable claim that names a real source (not 'studies show'), engages the opponent's STRONGEST point, avoids overgeneralizing, and adds something new."},
         {"key": "factual_grounding", "label": "Factual grounding",
-         "help": "Has a checkable claim tied to a source or mechanism, is plausible, not overextended, and hedged if uncertain."},
+         "help": "A checkable claim tied to a NAMED source, and quantified/specific (a number, date, or named study) — plausible and not overstated."},
         {"key": "responsiveness", "label": "Responsiveness",
-         "help": "Addresses a specific point the opponent just made, doesn't dodge the strongest part, and advances the exchange.",
+         "help": "Names/quotes the opponent's specific claim, doesn't dodge the strongest part, advances the exchange, and narrows or concedes a sub-point where warranted.",
          "opening_na": True},
     ],
     "turn_fallacy": {
