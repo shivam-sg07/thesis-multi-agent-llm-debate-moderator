@@ -1,0 +1,277 @@
+{
+ "role": "moderator",
+ "model": "meta-llama/Llama-3.3-70B-Instruct",
+ "minutes": 1.3,
+ "records": [
+  {
+   "key": "b24b839d192b#1",
+   "ok": true,
+   "fallacy": true,
+   "fallacy_type": "false_dilemma",
+   "unsupported": true,
+   "factual_error": false,
+   "sec": 3.6
+  },
+  {
+   "key": "b24b839d192b#6",
+   "ok": true,
+   "fallacy": false,
+   "fallacy_type": "none",
+   "unsupported": false,
+   "factual_error": false,
+   "sec": 1.96
+  },
+  {
+   "key": "b24b839d192b#7",
+   "ok": true,
+   "fallacy": false,
+   "fallacy_type": "none",
+   "unsupported": true,
+   "factual_error": false,
+   "sec": 2.35
+  },
+  {
+   "key": "b24b839d192b#10",
+   "ok": true,
+   "fallacy": true,
+   "fallacy_type": "cherry_picking",
+   "unsupported": true,
+   "factual_error": false,
+   "sec": 4.48
+  },
+  {
+   "key": "b24b839d192b#13",
+   "ok": true,
+   "fallacy": true,
+   "fallacy_type": "cherry_picking",
+   "unsupported": true,
+   "factual_error": false,
+   "sec": 3.03
+  },
+  {
+   "key": "b24b839d192b#25",
+   "ok": true,
+   "fallacy": true,
+   "fallacy_type": "strawman",
+   "unsupported": true,
+   "factual_error": false,
+   "sec": 2.97
+  },
+  {
+   "key": "b24b839d192b#28",
+   "ok": true,
+   "fallacy": false,
+   "fallacy_type": "none",
+   "unsupported": true,
+   "factual_error": false,
+   "sec": 2.39
+  },
+  {
+   "key": "b24b839d192b#34",
+   "ok": true,
+   "fallacy": false,
+   "fallacy_type": "none",
+   "unsupported": true,
+   "factual_error": false,
+   "sec": 2.19
+  },
+  {
+   "key": "b24b839d192b#37",
+   "ok": true,
+   "fallacy": false,
+   "fallacy_type": "none",
+   "unsupported": false,
+   "factual_error": false,
+   "sec": 2.13
+  },
+  {
+   "key": "b24b839d192b#47",
+   "ok": true,
+   "fallacy": true,
+   "fallacy_type": "cherry_picking",
+   "unsupported": true,
+   "factual_error": true,
+   "sec": 4.5
+  },
+  {
+   "key": "b24b839d192b#55",
+   "ok": true,
+   "fallacy": false,
+   "fallacy_type": "none",
+   "unsupported": true,
+   "factual_error": false,
+   "sec": 2.55
+  },
+  {
+   "key": "b24b839d192b#58",
+   "ok": true,
+   "fallacy": false,
+   "fallacy_type": "none",
+   "unsupported": false,
+   "factual_error": false,
+   "sec": 1.98
+  },
+  {
+   "key": "b24b839d192b#59",
+   "ok": true,
+   "fallacy": false,
+   "fallacy_type": "none",
+   "unsupported": true,
+   "factual_error": false,
+   "sec": 2.19
+  },
+  {
+   "key": "b24b839d192b#62",
+   "ok": true,
+   "fallacy": false,
+   "fallacy_type": "none",
+   "unsupported": false,
+   "factual_error": false,
+   "sec": 1.96
+  },
+  {
+   "key": "b24b839d192b#70",
+   "ok": true,
+   "fallacy": false,
+   "fallacy_type": "none",
+   "unsupported": true,
+   "factual_error": false,
+   "sec": 2.47
+  },
+  {
+   "key": "769c85edfb91#1",
+   "ok": true,
+   "fallacy": true,
+   "fallacy_type": "false_dilemma",
+   "unsupported": true,
+   "factual_error": false,
+   "sec": 2.96
+  },
+  {
+   "key": "769c85edfb91#4",
+   "ok": true,
+   "fallacy": false,
+   "fallacy_type": "none",
+   "unsupported": false,
+   "factual_error": false,
+   "sec": 1.98
+  },
+  {
+   "key": "769c85edfb91#9",
+   "ok": true,
+   "fallacy": false,
+   "fallacy_type": "none",
+   "unsupported": false,
+   "factual_error": false,
+   "sec": 1.94
+  },
+  {
+   "key": "769c85edfb91#15",
+   "ok": true,
+   "fallacy": false,
+   "fallacy_type": "none",
+   "unsupported": false,
+   "factual_error": false,
+   "sec": 1.97
+  },
+  {
+   "key": "769c85edfb91#27",
+   "ok": true,
+   "fallacy": false,
+   "fallacy_type": "none",
+   "unsupported": true,
+   "factual_error": false,
+   "sec": 2.45
+  },
+  {
+   "key": "769c85edfb91#32",
+   "ok": true,
+   "fallacy": false,
+   "fallacy_type": "none",
+   "unsupported": false,
+   "factual_error": false,
+   "sec": 1.99
+  },
+  {
+   "key": "769c85edfb91#38",
+   "ok": true,
+   "fallacy": false,
+   "fallacy_type": "none",
+   "unsupported": true,
+   "factual_error": false,
+   "sec": 2.38
+  },
+  {
+   "key": "769c85edfb91#41",
+   "ok": true,
+   "fallacy": false,
+   "fallacy_type": "none",
+   "unsupported": true,
+   "factual_error": false,
+   "sec": 2.31
+  },
+  {
+   "key": "769c85edfb91#44",
+   "ok": true,
+   "fallacy": false,
+   "fallacy_type": "none",
+   "unsupported": true,
+   "factual_error": false,
+   "sec": 3.06
+  },
+  {
+   "key": "769c85edfb91#56",
+   "ok": true,
+   "fallacy": true,
+   "fallacy_type": "strawman",
+   "unsupported": false,
+   "factual_error": false,
+   "sec": 2.67
+  },
+  {
+   "key": "769c85edfb91#61",
+   "ok": true,
+   "fallacy": false,
+   "fallacy_type": "none",
+   "unsupported": false,
+   "factual_error": false,
+   "sec": 1.99
+  },
+  {
+   "key": "769c85edfb91#64",
+   "ok": true,
+   "fallacy": false,
+   "fallacy_type": "none",
+   "unsupported": true,
+   "factual_error": false,
+   "sec": 2.44
+  },
+  {
+   "key": "769c85edfb91#67",
+   "ok": true,
+   "fallacy": false,
+   "fallacy_type": "none",
+   "unsupported": false,
+   "factual_error": false,
+   "sec": 2.0
+  },
+  {
+   "key": "769c85edfb91#70",
+   "ok": true,
+   "fallacy": false,
+   "fallacy_type": "none",
+   "unsupported": false,
+   "factual_error": false,
+   "sec": 1.96
+  },
+  {
+   "key": "769c85edfb91#80",
+   "ok": true,
+   "fallacy": true,
+   "fallacy_type": "false_dilemma",
+   "unsupported": true,
+   "factual_error": false,
+   "sec": 3.52
+  }
+ ]
+}

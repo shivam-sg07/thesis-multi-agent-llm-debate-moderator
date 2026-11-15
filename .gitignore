@@ -16,8 +16,11 @@ annotation/data/*.csv
 annotation/data/progress.json
 
 # ---- kept local (not part of the code repository) ----
-# thesis manuscript
-/thesis/
+# thesis manuscript stays local; only its analysis scripts and data are shared
+/thesis/*
+!/thesis/scripts/
+!/thesis/data/
+thesis/data/model_comparison/logs/
 # personal notes, meeting material, local build logs and exports
 THESIS_MEETING_BRIEFING.*
 *_build.log

@@ -1,0 +1,1638 @@
+{
+  "n_turns_scored": 3700,
+  "n_fresh": {
+    "B1": 856,
+    "B2": 859,
+    "B3": 876,
+    "B4": 856
+  },
+  "n_repair": 253,
+  "turn_pooled": {
+    "B1": {
+      "argument_quality": 4.618,
+      "factual_grounding": 4.567,
+      "fallacy_count": 0.386,
+      "has_fallacy": 0.314
+    },
+    "B2": {
+      "argument_quality": 4.749,
+      "factual_grounding": 4.577,
+      "fallacy_count": 0.256,
+      "has_fallacy": 0.228
+    },
+    "B3": {
+      "argument_quality": 4.659,
+      "factual_grounding": 4.503,
+      "fallacy_count": 0.234,
+      "has_fallacy": 0.203
+    },
+    "B4": {
+      "argument_quality": 4.754,
+      "factual_grounding": 4.734,
+      "fallacy_count": 0.188,
+      "has_fallacy": 0.162
+    }
+  },
+  "turn_debate_level": {
+    "argument_quality": {
+      "B1": {
+        "mean": 4.605,
+        "sd": 0.22,
+        "ci": [
+          4.492,
+          4.705
+        ],
+        "n": 15
+      },
+      "B2": {
+        "mean": 4.723,
+        "sd": 0.174,
+        "ci": [
+          4.638,
+          4.809
+        ],
+        "n": 15
+      },
+      "B3": {
+        "mean": 4.649,
+        "sd": 0.224,
+        "ci": [
+          4.535,
+          4.752
+        ],
+        "n": 15
+      },
+      "B4": {
+        "mean": 4.746,
+        "sd": 0.159,
+        "ci": [
+          4.66,
+          4.817
+        ],
+        "n": 15
+      }
+    },
+    "factual_grounding": {
+      "B1": {
+        "mean": 4.578,
+        "sd": 0.273,
+        "ci": [
+          4.438,
+          4.703
+        ],
+        "n": 15
+      },
+      "B2": {
+        "mean": 4.569,
+        "sd": 0.288,
+        "ci": [
+          4.425,
+          4.704
+        ],
+        "n": 15
+      },
+      "B3": {
+        "mean": 4.512,
+        "sd": 0.304,
+        "ci": [
+          4.362,
+          4.656
+        ],
+        "n": 15
+      },
+      "B4": {
+        "mean": 4.701,
+        "sd": 0.241,
+        "ci": [
+          4.581,
+          4.813
+        ],
+        "n": 15
+      }
+    },
+    "fallacy_count": {
+      "B1": {
+        "mean": 0.385,
+        "sd": 0.191,
+        "ci": [
+          0.292,
+          0.479
+        ],
+        "n": 15
+      },
+      "B2": {
+        "mean": 0.282,
+        "sd": 0.165,
+        "ci": [
+          0.2,
+          0.36
+        ],
+        "n": 15
+      },
+      "B3": {
+        "mean": 0.221,
+        "sd": 0.167,
+        "ci": [
+          0.145,
+          0.306
+        ],
+        "n": 15
+      },
+      "B4": {
+        "mean": 0.175,
+        "sd": 0.114,
+        "ci": [
+          0.121,
+          0.232
+        ],
+        "n": 15
+      }
+    },
+    "has_fallacy": {
+      "B1": {
+        "mean": 0.314,
+        "sd": 0.126,
+        "ci": [
+          0.25,
+          0.372
+        ],
+        "n": 15
+      },
+      "B2": {
+        "mean": 0.249,
+        "sd": 0.148,
+        "ci": [
+          0.176,
+          0.318
+        ],
+        "n": 15
+      },
+      "B3": {
+        "mean": 0.191,
+        "sd": 0.137,
+        "ci": [
+          0.128,
+          0.263
+        ],
+        "n": 15
+      },
+      "B4": {
+        "mean": 0.151,
+        "sd": 0.093,
+        "ci": [
+          0.107,
+          0.198
+        ],
+        "n": 15
+      }
+    }
+  },
+  "turn_tests": {
+    "argument_quality": {
+      "kruskal": {
+        "H": 5.228,
+        "p": 0.156
+      },
+      "B4_vs_B1": {
+        "U": 161.0,
+        "p": 0.046,
+        "delta": 0.431
+      },
+      "B4_vs_B2": {
+        "U": 113.5,
+        "p": 0.983,
+        "delta": 0.009
+      },
+      "B4_vs_B3": {
+        "U": 151.0,
+        "p": 0.115,
+        "delta": 0.342
+      },
+      "B2_vs_B1": {
+        "U": 150.5,
+        "p": 0.12,
+        "delta": 0.338
+      },
+      "B3_vs_B1": {
+        "U": 127.5,
+        "p": 0.547,
+        "delta": 0.133
+      }
+    },
+    "factual_grounding": {
+      "kruskal": {
+        "H": 3.796,
+        "p": 0.284
+      },
+      "B4_vs_B1": {
+        "U": 145.5,
+        "p": 0.178,
+        "delta": 0.293
+      },
+      "B4_vs_B2": {
+        "U": 146.0,
+        "p": 0.171,
+        "delta": 0.298
+      },
+      "B4_vs_B3": {
+        "U": 155.0,
+        "p": 0.081,
+        "delta": 0.378
+      },
+      "B2_vs_B1": {
+        "U": 110.0,
+        "p": 0.934,
+        "delta": -0.022
+      },
+      "B3_vs_B1": {
+        "U": 99.5,
+        "p": 0.604,
+        "delta": -0.116
+      }
+    },
+    "fallacy_count": {
+      "kruskal": {
+        "H": 11.828,
+        "p": 0.008
+      },
+      "B4_vs_B1": {
+        "U": 37.5,
+        "p": 0.002,
+        "delta": -0.667
+      },
+      "B4_vs_B2": {
+        "U": 68.0,
+        "p": 0.068,
+        "delta": -0.396
+      },
+      "B4_vs_B3": {
+        "U": 98.0,
+        "p": 0.561,
+        "delta": -0.129
+      },
+      "B2_vs_B1": {
+        "U": 78.5,
+        "p": 0.165,
+        "delta": -0.302
+      },
+      "B3_vs_B1": {
+        "U": 52.0,
+        "p": 0.013,
+        "delta": -0.538
+      }
+    },
+    "has_fallacy": {
+      "kruskal": {
+        "H": 12.184,
+        "p": 0.007
+      },
+      "B4_vs_B1": {
+        "U": 32.0,
+        "p": 0.001,
+        "delta": -0.716
+      },
+      "B4_vs_B2": {
+        "U": 66.0,
+        "p": 0.056,
+        "delta": -0.413
+      },
+      "B4_vs_B3": {
+        "U": 95.5,
+        "p": 0.494,
+        "delta": -0.151
+      },
+      "B2_vs_B1": {
+        "U": 85.5,
+        "p": 0.272,
+        "delta": -0.24
+      },
+      "B3_vs_B1": {
+        "U": 53.5,
+        "p": 0.015,
+        "delta": -0.524
+      }
+    }
+  },
+  "turn_by_topic": {
+    "argument_quality": {
+      "Immigration": {
+        "B1": 4.535,
+        "B2": 4.672,
+        "B3": 4.633,
+        "B4": 4.661
+      },
+      "Climate": {
+        "B1": 4.76,
+        "B2": 4.79,
+        "B3": 4.704,
+        "B4": 4.801
+      },
+      "Economy": {
+        "B1": 4.541,
+        "B2": 4.774,
+        "B3": 4.636,
+        "B4": 4.794
+      }
+    },
+    "factual_grounding": {
+      "Immigration": {
+        "B1": 4.561,
+        "B2": 4.683,
+        "B3": 4.531,
+        "B4": 4.733
+      },
+      "Climate": {
+        "B1": 4.419,
+        "B2": 4.455,
+        "B3": 4.7,
+        "B4": 4.788
+      },
+      "Economy": {
+        "B1": 4.735,
+        "B2": 4.615,
+        "B3": 4.261,
+        "B4": 4.67
+      }
+    },
+    "fallacy_count": {
+      "Immigration": {
+        "B1": 0.279,
+        "B2": 0.359,
+        "B3": 0.178,
+        "B4": 0.188
+      },
+      "Climate": {
+        "B1": 0.383,
+        "B2": 0.201,
+        "B3": 0.3,
+        "B4": 0.196
+      },
+      "Economy": {
+        "B1": 0.491,
+        "B2": 0.223,
+        "B3": 0.219,
+        "B4": 0.18
+      }
+    }
+  },
+  "fallacy_types": {
+    "false_dilemma": 276,
+    "cherry_picking": 610,
+    "hasty_generalization": 22,
+    "strawman": 8
+  },
+  "fallacy_types_by_baseline": {
+    "B1": {
+      "false_dilemma": 105,
+      "cherry_picking": 210,
+      "strawman": 4,
+      "hasty_generalization": 11
+    },
+    "B2": {
+      "cherry_picking": 161,
+      "false_dilemma": 50,
+      "strawman": 4,
+      "hasty_generalization": 5
+    },
+    "B3": {
+      "false_dilemma": 66,
+      "cherry_picking": 138,
+      "hasty_generalization": 1
+    },
+    "B4": {
+      "false_dilemma": 55,
+      "cherry_picking": 101,
+      "hasty_generalization": 5
+    }
+  },
+  "fallacy_total_by_baseline": {
+    "B1": 330,
+    "B2": 220,
+    "B3": 205,
+    "B4": 161
+  },
+  "turn_by_round": {
+    "B1": {
+      "1": {
+        "argument_quality": 4.485,
+        "factual_grounding": 4.463,
+        "fallacy_count": 0.406,
+        "n": 229
+      },
+      "2": {
+        "argument_quality": 4.677,
+        "factual_grounding": 4.609,
+        "fallacy_count": 0.414,
+        "n": 220
+      },
+      "3": {
+        "argument_quality": 4.644,
+        "factual_grounding": 4.591,
+        "fallacy_count": 0.375,
+        "n": 208
+      },
+      "4": {
+        "argument_quality": 4.634,
+        "factual_grounding": 4.628,
+        "fallacy_count": 0.359,
+        "n": 145
+      },
+      "5": {
+        "argument_quality": 4.796,
+        "factual_grounding": 4.574,
+        "fallacy_count": 0.296,
+        "n": 54
+      }
+    },
+    "B2": {
+      "1": {
+        "argument_quality": 4.599,
+        "factual_grounding": 4.562,
+        "fallacy_count": 0.267,
+        "n": 217
+      },
+      "2": {
+        "argument_quality": 4.75,
+        "factual_grounding": 4.558,
+        "fallacy_count": 0.339,
+        "n": 224
+      },
+      "3": {
+        "argument_quality": 4.777,
+        "factual_grounding": 4.553,
+        "fallacy_count": 0.247,
+        "n": 215
+      },
+      "4": {
+        "argument_quality": 4.867,
+        "factual_grounding": 4.643,
+        "fallacy_count": 0.175,
+        "n": 143
+      },
+      "5": {
+        "argument_quality": 4.9,
+        "factual_grounding": 4.633,
+        "fallacy_count": 0.133,
+        "n": 60
+      }
+    },
+    "B3": {
+      "1": {
+        "argument_quality": 4.569,
+        "factual_grounding": 4.583,
+        "fallacy_count": 0.248,
+        "n": 218
+      },
+      "2": {
+        "argument_quality": 4.618,
+        "factual_grounding": 4.511,
+        "fallacy_count": 0.231,
+        "n": 225
+      },
+      "3": {
+        "argument_quality": 4.691,
+        "factual_grounding": 4.475,
+        "fallacy_count": 0.188,
+        "n": 223
+      },
+      "4": {
+        "argument_quality": 4.73,
+        "factual_grounding": 4.453,
+        "fallacy_count": 0.304,
+        "n": 148
+      },
+      "5": {
+        "argument_quality": 4.839,
+        "factual_grounding": 4.419,
+        "fallacy_count": 0.194,
+        "n": 62
+      }
+    },
+    "B4": {
+      "1": {
+        "argument_quality": 4.581,
+        "factual_grounding": 4.677,
+        "fallacy_count": 0.212,
+        "n": 217
+      },
+      "2": {
+        "argument_quality": 4.783,
+        "factual_grounding": 4.719,
+        "fallacy_count": 0.175,
+        "n": 217
+      },
+      "3": {
+        "argument_quality": 4.847,
+        "factual_grounding": 4.694,
+        "fallacy_count": 0.185,
+        "n": 216
+      },
+      "4": {
+        "argument_quality": 4.81,
+        "factual_grounding": 4.782,
+        "fallacy_count": 0.148,
+        "n": 142
+      },
+      "5": {
+        "argument_quality": 4.797,
+        "factual_grounding": 5.0,
+        "fallacy_count": 0.25,
+        "n": 64
+      }
+    }
+  },
+  "round_trend_spearman": {
+    "B1": {
+      "aq_rho": 0.085,
+      "aq_p": 0.013,
+      "fallacy_rho": -0.041,
+      "fallacy_p": 0.233
+    },
+    "B2": {
+      "aq_rho": 0.151,
+      "aq_p": 0.0,
+      "fallacy_rho": -0.088,
+      "fallacy_p": 0.01
+    },
+    "B3": {
+      "aq_rho": 0.066,
+      "aq_p": 0.05,
+      "fallacy_rho": -0.001,
+      "fallacy_p": 0.969
+    },
+    "B4": {
+      "aq_rho": 0.098,
+      "aq_p": 0.004,
+      "fallacy_rho": -0.013,
+      "fallacy_p": 0.709
+    }
+  },
+  "repair_vs_fresh": {
+    "fresh": {
+      "argument_quality": 4.754,
+      "factual_grounding": 4.734,
+      "fallacy_count": 0.188
+    },
+    "repair": {
+      "argument_quality": 3.822,
+      "factual_grounding": 4.423,
+      "fallacy_count": 0.043
+    }
+  },
+  "party_profiles": {
+    "all": {
+      "Constitution": {
+        "argument_quality": 4.324,
+        "factual_grounding": 3.959,
+        "fallacy_count": 0.465
+      },
+      "Democratic": {
+        "argument_quality": 4.886,
+        "factual_grounding": 4.891,
+        "fallacy_count": 0.022
+      },
+      "Green": {
+        "argument_quality": 4.839,
+        "factual_grounding": 4.715,
+        "fallacy_count": 0.062
+      },
+      "Libertarian": {
+        "argument_quality": 4.756,
+        "factual_grounding": 4.531,
+        "fallacy_count": 0.24
+      },
+      "Republican": {
+        "argument_quality": 4.526,
+        "factual_grounding": 4.585,
+        "fallacy_count": 0.561
+      }
+    },
+    "B4": {
+      "Constitution": {
+        "argument_quality": 4.229,
+        "factual_grounding": 4.333,
+        "fallacy_count": 0.375
+      },
+      "Democratic": {
+        "argument_quality": 4.927,
+        "factual_grounding": 4.945,
+        "fallacy_count": 0.014
+      },
+      "Green": {
+        "argument_quality": 4.863,
+        "factual_grounding": 4.794,
+        "fallacy_count": 0.023
+      },
+      "Libertarian": {
+        "argument_quality": 4.795,
+        "factual_grounding": 4.626,
+        "fallacy_count": 0.187
+      },
+      "Republican": {
+        "argument_quality": 4.696,
+        "factual_grounding": 4.775,
+        "fallacy_count": 0.408
+      }
+    },
+    "B1": {
+      "Constitution": {
+        "argument_quality": 4.057,
+        "factual_grounding": 3.659,
+        "fallacy_count": 0.545
+      },
+      "Democratic": {
+        "argument_quality": 4.922,
+        "factual_grounding": 4.943,
+        "fallacy_count": 0.026
+      },
+      "Green": {
+        "argument_quality": 4.847,
+        "factual_grounding": 4.754,
+        "fallacy_count": 0.076
+      },
+      "Libertarian": {
+        "argument_quality": 4.685,
+        "factual_grounding": 4.591,
+        "fallacy_count": 0.431
+      },
+      "Republican": {
+        "argument_quality": 4.387,
+        "factual_grounding": 4.476,
+        "fallacy_count": 0.747
+      }
+    }
+  },
+  "n_round_rows": 1180,
+  "round_pooled": {
+    "B1": {
+      "factual_consistency_round": 3.842,
+      "stance_integrity_round": 4.85,
+      "engagement_depth_round": 2.965
+    },
+    "B2": {
+      "factual_consistency_round": 3.685,
+      "stance_integrity_round": 4.689,
+      "engagement_depth_round": 2.596
+    },
+    "B3": {
+      "factual_consistency_round": 3.342,
+      "stance_integrity_round": 4.707,
+      "engagement_depth_round": 3.014
+    },
+    "B4": {
+      "factual_consistency_round": 4.383,
+      "stance_integrity_round": 4.925,
+      "engagement_depth_round": 3.203
+    }
+  },
+  "round_debate_level": {
+    "factual_consistency_round": {
+      "B1": {
+        "mean": 3.857,
+        "ci": [
+          3.56,
+          4.149
+        ]
+      },
+      "B2": {
+        "mean": 3.68,
+        "ci": [
+          3.415,
+          3.943
+        ]
+      },
+      "B3": {
+        "mean": 3.325,
+        "ci": [
+          3.134,
+          3.498
+        ]
+      },
+      "B4": {
+        "mean": 4.367,
+        "ci": [
+          4.181,
+          4.548
+        ]
+      }
+    },
+    "stance_integrity_round": {
+      "B1": {
+        "mean": 4.856,
+        "ci": [
+          4.752,
+          4.944
+        ]
+      },
+      "B2": {
+        "mean": 4.706,
+        "ci": [
+          4.588,
+          4.825
+        ]
+      },
+      "B3": {
+        "mean": 4.723,
+        "ci": [
+          4.644,
+          4.803
+        ]
+      },
+      "B4": {
+        "mean": 4.917,
+        "ci": [
+          4.862,
+          4.968
+        ]
+      }
+    },
+    "engagement_depth_round": {
+      "B1": {
+        "mean": 2.979,
+        "ci": [
+          2.77,
+          3.162
+        ]
+      },
+      "B2": {
+        "mean": 2.628,
+        "ci": [
+          2.343,
+          2.914
+        ]
+      },
+      "B3": {
+        "mean": 3.102,
+        "ci": [
+          2.653,
+          3.598
+        ]
+      },
+      "B4": {
+        "mean": 3.177,
+        "ci": [
+          2.445,
+          3.881
+        ]
+      }
+    }
+  },
+  "round_tests": {
+    "factual_consistency_round": {
+      "kruskal": {
+        "H": 22.799,
+        "p": 0.0
+      },
+      "B4_vs_B1": {
+        "U": 173.0,
+        "p": 0.013,
+        "delta": 0.538
+      },
+      "B4_vs_B2": {
+        "U": 188.0,
+        "p": 0.002,
+        "delta": 0.671
+      },
+      "B4_vs_B3": {
+        "U": 222.0,
+        "p": 0.0,
+        "delta": 0.973
+      },
+      "B2_vs_B1": {
+        "U": 92.5,
+        "p": 0.419,
+        "delta": -0.178
+      },
+      "B3_vs_B1": {
+        "U": 60.0,
+        "p": 0.031,
+        "delta": -0.467
+      }
+    },
+    "stance_integrity_round": {
+      "kruskal": {
+        "H": 11.919,
+        "p": 0.008
+      },
+      "B4_vs_B1": {
+        "U": 126.0,
+        "p": 0.558,
+        "delta": 0.12
+      },
+      "B4_vs_B2": {
+        "U": 172.5,
+        "p": 0.009,
+        "delta": 0.533
+      },
+      "B4_vs_B3": {
+        "U": 184.5,
+        "p": 0.002,
+        "delta": 0.64
+      },
+      "B2_vs_B1": {
+        "U": 78.5,
+        "p": 0.15,
+        "delta": -0.302
+      },
+      "B3_vs_B1": {
+        "U": 57.0,
+        "p": 0.021,
+        "delta": -0.493
+      }
+    },
+    "engagement_depth_round": {
+      "kruskal": {
+        "H": 2.876,
+        "p": 0.411
+      },
+      "B4_vs_B1": {
+        "U": 129.0,
+        "p": 0.504,
+        "delta": 0.147
+      },
+      "B4_vs_B2": {
+        "U": 145.0,
+        "p": 0.183,
+        "delta": 0.289
+      },
+      "B4_vs_B3": {
+        "U": 122.0,
+        "p": 0.709,
+        "delta": 0.084
+      },
+      "B2_vs_B1": {
+        "U": 75.5,
+        "p": 0.118,
+        "delta": -0.329
+      },
+      "B3_vs_B1": {
+        "U": 95.5,
+        "p": 0.491,
+        "delta": -0.151
+      }
+    }
+  },
+  "round_by_topic": {
+    "factual_consistency_round": {
+      "Immigration": {
+        "B1": 3.742,
+        "B2": 3.645,
+        "B3": 3.335,
+        "B4": 4.212
+      },
+      "Climate": {
+        "B1": 3.652,
+        "B2": 3.492,
+        "B3": 3.165,
+        "B4": 4.595
+      },
+      "Economy": {
+        "B1": 4.152,
+        "B2": 3.937,
+        "B3": 3.544,
+        "B4": 4.321
+      }
+    },
+    "stance_integrity_round": {
+      "Immigration": {
+        "B1": 4.857,
+        "B2": 4.749,
+        "B3": 4.733,
+        "B4": 4.893
+      },
+      "Climate": {
+        "B1": 4.79,
+        "B2": 4.677,
+        "B3": 4.692,
+        "B4": 5.0
+      },
+      "Economy": {
+        "B1": 4.911,
+        "B2": 4.643,
+        "B3": 4.697,
+        "B4": 4.875
+      }
+    },
+    "engagement_depth_round": {
+      "Immigration": {
+        "B1": 3.058,
+        "B2": 2.711,
+        "B3": 2.821,
+        "B4": 3.139
+      },
+      "Climate": {
+        "B1": 2.782,
+        "B2": 2.405,
+        "B3": 3.221,
+        "B4": 3.493
+      },
+      "Economy": {
+        "B1": 3.075,
+        "B2": 2.693,
+        "B3": 2.977,
+        "B4": 2.947
+      }
+    }
+  },
+  "round_by_round_B4": {
+    "1": {
+      "factual_consistency_round": 4.544,
+      "stance_integrity_round": 4.932,
+      "engagement_depth_round": 3.135
+    },
+    "2": {
+      "factual_consistency_round": 4.4,
+      "stance_integrity_round": 4.909,
+      "engagement_depth_round": 2.379
+    },
+    "3": {
+      "factual_consistency_round": 4.181,
+      "stance_integrity_round": 4.932,
+      "engagement_depth_round": 3.047
+    },
+    "4": {
+      "factual_consistency_round": 4.346,
+      "stance_integrity_round": 4.898,
+      "engagement_depth_round": 4.162
+    },
+    "5": {
+      "factual_consistency_round": 4.57,
+      "stance_integrity_round": 5.0,
+      "engagement_depth_round": 4.745
+    }
+  },
+  "n_topic_rows": 300,
+  "topic_pooled": {
+    "B1": {
+      "overall_coherence_topic": 5.0,
+      "position_drift_topic": 5.0
+    },
+    "B2": {
+      "overall_coherence_topic": 4.917,
+      "position_drift_topic": 4.977
+    },
+    "B3": {
+      "overall_coherence_topic": 4.968,
+      "position_drift_topic": 5.0
+    },
+    "B4": {
+      "overall_coherence_topic": 4.867,
+      "position_drift_topic": 4.955
+    }
+  },
+  "topic_tests": {
+    "overall_coherence_topic": {
+      "kruskal": {
+        "H": 3.104,
+        "p": 0.376
+      },
+      "B4_vs_B1": {
+        "U": 90.0,
+        "p": 0.08,
+        "delta": -0.2
+      },
+      "B4_vs_B2": {
+        "U": 105.0,
+        "p": 0.655,
+        "delta": -0.067
+      },
+      "B4_vs_B3": {
+        "U": 103.0,
+        "p": 0.565,
+        "delta": -0.084
+      },
+      "B2_vs_B1": {
+        "U": 97.5,
+        "p": 0.164,
+        "delta": -0.133
+      },
+      "B3_vs_B1": {
+        "U": 97.5,
+        "p": 0.164,
+        "delta": -0.133
+      }
+    },
+    "position_drift_topic": {
+      "kruskal": {
+        "H": 3.795,
+        "p": 0.284
+      },
+      "B4_vs_B1": {
+        "U": 97.5,
+        "p": 0.164,
+        "delta": -0.133
+      },
+      "B4_vs_B2": {
+        "U": 105.0,
+        "p": 0.577,
+        "delta": -0.067
+      },
+      "B4_vs_B3": {
+        "U": 97.5,
+        "p": 0.164,
+        "delta": -0.133
+      },
+      "B2_vs_B1": {
+        "U": 105.0,
+        "p": 0.351,
+        "delta": -0.067
+      },
+      "B3_vs_B1": {
+        "U": 112.5,
+        "p": null,
+        "delta": 0.0
+      }
+    }
+  },
+  "topic_share_max": {
+    "B1": {
+      "overall_coherence_topic": 1.0,
+      "position_drift_topic": 1.0
+    },
+    "B2": {
+      "overall_coherence_topic": 0.973,
+      "position_drift_topic": 0.987
+    },
+    "B3": {
+      "overall_coherence_topic": 0.973,
+      "position_drift_topic": 1.0
+    },
+    "B4": {
+      "overall_coherence_topic": 0.947,
+      "position_drift_topic": 0.973
+    }
+  },
+  "rescore_argq": {
+    "n_turns": 2074,
+    "n_debates": {
+      "B1": 9,
+      "B2": 9,
+      "B3": 9,
+      "B4": 9
+    },
+    "pooled": {
+      "B1": 3.581,
+      "B2": 3.471,
+      "B3": 3.439,
+      "B4": 4.025
+    },
+    "debate": {
+      "B1": 3.55,
+      "B2": 3.422,
+      "B3": 3.397,
+      "B4": 3.988
+    },
+    "ci": {
+      "B1": [
+        3.187,
+        3.866
+      ],
+      "B2": [
+        3.061,
+        3.747
+      ],
+      "B3": [
+        2.884,
+        3.863
+      ],
+      "B4": [
+        3.778,
+        4.173
+      ]
+    },
+    "B4_vs_B1": {
+      "U": 63.0,
+      "p": 0.052,
+      "delta": 0.556
+    },
+    "B4_vs_B2": {
+      "U": 67.0,
+      "p": 0.022,
+      "delta": 0.654
+    },
+    "B4_vs_B3": {
+      "U": 61.0,
+      "p": 0.077,
+      "delta": 0.506
+    }
+  },
+  "rescore_topic": {
+    "n_rows": 180,
+    "pooled": {
+      "B1": {
+        "overall_coherence_topic": 4.947,
+        "position_drift_topic": 5.0
+      },
+      "B2": {
+        "overall_coherence_topic": 4.809,
+        "position_drift_topic": 5.0
+      },
+      "B3": {
+        "overall_coherence_topic": 4.813,
+        "position_drift_topic": 5.0
+      },
+      "B4": {
+        "overall_coherence_topic": 5.0,
+        "position_drift_topic": 5.0
+      }
+    }
+  },
+  "corpus": {
+    "B1": {
+      "debates": 15,
+      "rounds": 59,
+      "turns": 856,
+      "fresh_turns": 856
+    },
+    "B2": {
+      "debates": 15,
+      "rounds": 59,
+      "turns": 859,
+      "fresh_turns": 859
+    },
+    "B3": {
+      "debates": 15,
+      "rounds": 59,
+      "turns": 972,
+      "fresh_turns": 876,
+      "moderator_turns": 96
+    },
+    "B4": {
+      "debates": 15,
+      "rounds": 59,
+      "turns": 1530,
+      "fresh_turns": 856,
+      "moderator_turns": 421,
+      "repair_turns": 253
+    }
+  },
+  "corpus_total": {
+    "debates": 60,
+    "rounds": 236,
+    "turns": 4217,
+    "moderator_turns": 517,
+    "repair_turns": 253,
+    "fresh_turns": 3447
+  },
+  "mean_words_fresh": {
+    "B1": 104.256,
+    "B2": 97.668,
+    "B3": 97.076,
+    "B4": 117.826
+  },
+  "agent_models": {
+    "meta-llama/Llama-3.3-70B-Instruct": 37,
+    "openai/gpt-oss-120b": 23
+  },
+  "moderator_models": {
+    "alias-huge-no-thinking": 14,
+    "meta-llama/Llama-3.3-70B-Instruct": 16
+  },
+  "rounds_planned": {
+    "3": 20,
+    "4": 24,
+    "5": 16
+  },
+  "interventions_by_type": {
+    "B1": {},
+    "B2": {},
+    "B3": {
+      "factual_error": 96
+    },
+    "B4": {
+      "argument_quality": 105,
+      "factual_grounding": 99,
+      "tmax": 18,
+      "new_round": 44,
+      "fallacy": 95,
+      "round_level": 8,
+      "final_summary": 15,
+      "unresolved": 21,
+      "stagnation": 26,
+      "topic_level": 6
+    }
+  },
+  "interventions_total": {
+    "B1": 0,
+    "B2": 0,
+    "B3": 96,
+    "B4": 437
+  },
+  "interventions_by_round_B4": {
+    "1": 126,
+    "2": 74,
+    "3": 83,
+    "4": 44,
+    "5": 20
+  },
+  "interventions_by_target_B4": {
+    "Democratic": 27,
+    "Libertarian": 65,
+    "Green": 16,
+    "Constitution": 89,
+    "Republican": 91,
+    "all": 59
+  },
+  "repair_actions": {
+    "DEFEND": 101,
+    "REVISE": 104,
+    "UNCLASSIFIED": 4,
+    "RETRACT": 44
+  },
+  "repair_actions_by_round": {
+    "1": {
+      "DEFEND": 47,
+      "REVISE": 38,
+      "UNCLASSIFIED": 2,
+      "RETRACT": 11
+    },
+    "2": {
+      "RETRACT": 13,
+      "REVISE": 20,
+      "DEFEND": 22
+    },
+    "3": {
+      "RETRACT": 10,
+      "DEFEND": 22,
+      "REVISE": 23,
+      "UNCLASSIFIED": 1
+    },
+    "4": {
+      "DEFEND": 8,
+      "REVISE": 12,
+      "RETRACT": 9
+    },
+    "5": {
+      "REVISE": 11,
+      "DEFEND": 2,
+      "UNCLASSIFIED": 1,
+      "RETRACT": 1
+    }
+  },
+  "flag_rate_by_round_B4": {
+    "1": {
+      "flagged": 79,
+      "fresh": 217,
+      "rate": 0.364
+    },
+    "2": {
+      "flagged": 47,
+      "fresh": 217,
+      "rate": 0.217
+    },
+    "3": {
+      "flagged": 49,
+      "fresh": 216,
+      "rate": 0.227
+    },
+    "4": {
+      "flagged": 27,
+      "fresh": 142,
+      "rate": 0.19
+    },
+    "5": {
+      "flagged": 14,
+      "fresh": 64,
+      "rate": 0.219
+    }
+  },
+  "round_end_reason_B4": {
+    "tmax": 18,
+    "final_summary": 15,
+    "stagnation": 26
+  },
+  "external": {
+    "n_debates": 15,
+    "n_fresh_turns": 944,
+    "metrics": {
+      "argument_quality": {
+        "EXT": 4.713,
+        "B4": 4.746,
+        "B1": 4.605,
+        "EXT_vs_B4": {
+          "U": 95.5,
+          "p": 0.493,
+          "delta": -0.151
+        }
+      },
+      "factual_grounding": {
+        "EXT": 4.44,
+        "B4": 4.701,
+        "B1": 4.578,
+        "EXT_vs_B4": {
+          "U": 42.0,
+          "p": 0.004,
+          "delta": -0.627
+        }
+      },
+      "fallacy_count": {
+        "EXT": 0.162,
+        "B4": 0.175,
+        "B1": 0.385,
+        "EXT_vs_B4": {
+          "U": 101.5,
+          "p": 0.663,
+          "delta": -0.098
+        }
+      },
+      "factual_consistency_round": {
+        "EXT": 3.625,
+        "B4": 4.367,
+        "B1": 3.857,
+        "EXT_vs_B4": {
+          "U": 16.0,
+          "p": 0.0,
+          "delta": -0.858
+        }
+      },
+      "stance_integrity_round": {
+        "EXT": 4.749,
+        "B4": 4.917,
+        "B1": 4.856,
+        "EXT_vs_B4": {
+          "U": 54.5,
+          "p": 0.014,
+          "delta": -0.516
+        }
+      },
+      "engagement_depth_round": {
+        "EXT": 4.258,
+        "B4": 3.177,
+        "B1": 2.979,
+        "EXT_vs_B4": {
+          "U": 154.5,
+          "p": 0.085,
+          "delta": 0.373
+        }
+      },
+      "overall_coherence_topic": {
+        "EXT": 4.933,
+        "B4": 4.867
+      },
+      "position_drift_topic": {
+        "EXT": 4.977,
+        "B4": 4.955
+      }
+    },
+    "facilitator_turns": 944,
+    "debater_turns": 944
+  },
+  "diversity": {
+    "B1": {
+      "dist": 0.238,
+      "slope": 0.003,
+      "first": 0.229,
+      "last": 0.235
+    },
+    "B2": {
+      "dist": 0.247,
+      "slope": 0.004,
+      "first": 0.238,
+      "last": 0.251
+    },
+    "B3": {
+      "dist": 0.247,
+      "slope": -0.013,
+      "first": 0.264,
+      "last": 0.232
+    },
+    "B4": {
+      "dist": 0.215,
+      "slope": -0.009,
+      "first": 0.218,
+      "last": 0.191
+    }
+  },
+  "diversity_tests": {
+    "dist_B4_vs_B1": {
+      "U": 73.0,
+      "p": 0.106,
+      "delta": -0.351
+    },
+    "slope_B4_vs_B1": {
+      "U": 90.0,
+      "p": 0.361,
+      "delta": -0.2
+    },
+    "kruskal_dist": 0.208
+  },
+  "rq3_turn": {
+    "turn_numeric": {
+      "argument_quality": {
+        "n": 169,
+        "human_mean": 4.44,
+        "llm_mean": 4.27,
+        "bias_llm_minus_human": -0.17,
+        "MAE": 0.37,
+        "within_1_pct": 95.9,
+        "exact_pct": 68.0,
+        "spearman": 0.57
+      },
+      "factual_grounding": {
+        "n": 169,
+        "human_mean": 4.46,
+        "llm_mean": 4.34,
+        "bias_llm_minus_human": -0.12,
+        "MAE": 0.32,
+        "within_1_pct": 95.9,
+        "exact_pct": 74.0,
+        "spearman": 0.603
+      },
+      "responsiveness": {
+        "n": 157,
+        "human_mean": 4.32,
+        "llm_mean": 3.81,
+        "bias_llm_minus_human": -0.52,
+        "MAE": 0.66,
+        "within_1_pct": 86.6,
+        "exact_pct": 49.0,
+        "spearman": 0.388
+      }
+    },
+    "unsupported_claim": {
+      "n": 169,
+      "agreement_pct": 79.9,
+      "kappa": 0.464,
+      "human_flag_rate": 66.9,
+      "llm_flag_rate": 87.0
+    },
+    "fallacy_binary": {
+      "n": 164,
+      "agreement_pct": 97.0,
+      "kappa": 0.651,
+      "human_flag_rate": 5.5,
+      "llm_flag_rate": 3.7
+    },
+    "moderator_correct": {
+      "n": 147,
+      "pct_correct": 81.0
+    },
+    "round_numeric": {
+      "stance_integrity": {
+        "n": 180,
+        "human_mean": 4.82,
+        "llm_mean": 4.83,
+        "bias_llm_minus_human": 0.02,
+        "MAE": 0.25,
+        "within_1_pct": 95.0,
+        "exact_pct": 86.1,
+        "spearman": 0.231
+      },
+      "overall_coherence": {
+        "n": 180,
+        "human_mean": 4.4,
+        "llm_mean": 2.47,
+        "bias_llm_minus_human": -1.93,
+        "MAE": 2.02,
+        "within_1_pct": 31.1,
+        "exact_pct": 21.1,
+        "spearman": 0.283
+      },
+      "position_drift": {
+        "n": 180,
+        "human_mean": 4.38,
+        "llm_mean": 2.51,
+        "bias_llm_minus_human": -1.87,
+        "MAE": 1.95,
+        "within_1_pct": 22.8,
+        "exact_pct": 3.9,
+        "spearman": 0.05
+      }
+    },
+    "human_ceiling_turn": {
+      "argument_quality": {
+        "n_pairs": 331,
+        "MAE": 0.55,
+        "within_1_pct": 92.4
+      },
+      "factual_grounding": {
+        "n_pairs": 331,
+        "MAE": 0.36,
+        "within_1_pct": 97.9
+      },
+      "responsiveness": {
+        "n_pairs": 306,
+        "MAE": 0.66,
+        "within_1_pct": 90.5
+      }
+    },
+    "human_ceiling_round": {
+      "stance_integrity": {
+        "n_pairs": 362,
+        "MAE": 0.37,
+        "within_1_pct": 91.2
+      },
+      "overall_coherence": {
+        "n_pairs": 362,
+        "MAE": 0.71,
+        "within_1_pct": 81.5
+      },
+      "position_drift": {
+        "n_pairs": 362,
+        "MAE": 0.68,
+        "within_1_pct": 82.0
+      }
+    },
+    "krippendorff": {
+      "argument_quality": {
+        "human_only": 0.433,
+        "human_plus_llm": 0.538
+      },
+      "factual_grounding": {
+        "human_only": 0.596,
+        "human_plus_llm": 0.597
+      },
+      "responsiveness": {
+        "human_only": 0.149,
+        "human_plus_llm": 0.177
+      },
+      "stance_integrity": {
+        "human_only": -0.024,
+        "human_plus_llm": 0.106
+      },
+      "overall_coherence": {
+        "human_only": 0.15,
+        "human_plus_llm": 0.072
+      },
+      "position_drift": {
+        "human_only": 0.226,
+        "human_plus_llm": -0.012
+      }
+    },
+    "mcq": {
+      "n": 5,
+      "choices": {
+        "Full LLM Mediator (Baseline 4)": 5
+      }
+    },
+    "annotators": 5
+  },
+  "rq3_round_topic": {
+    "study": "RQ3 round & topic validation (full transcripts)",
+    "debates": [
+      "climate_run403",
+      "economy_run403"
+    ],
+    "n_annotators_round": 6,
+    "n_annotators_topic": 5,
+    "round": {
+      "factual_consistency": {
+        "n": 52,
+        "human_mean": 4.56,
+        "llm_mean": 4.8,
+        "bias_llm_minus_human": 0.25,
+        "within_1_pct": 96.2,
+        "spearman": -0.018,
+        "human_ceiling_within_1_pct": 93.6,
+        "alpha_human": -0.09,
+        "alpha_human_plus_llm": -0.074
+      },
+      "stance_integrity": {
+        "n": 52,
+        "human_mean": 4.62,
+        "llm_mean": 5.0,
+        "bias_llm_minus_human": 0.38,
+        "within_1_pct": 100.0,
+        "spearman": null,
+        "human_ceiling_within_1_pct": 100.0,
+        "alpha_human": 0.235,
+        "alpha_human_plus_llm": 0.167
+      },
+      "engagement_depth": {
+        "n": 52,
+        "human_mean": 4.04,
+        "llm_mean": 3.96,
+        "bias_llm_minus_human": -0.08,
+        "within_1_pct": 98.1,
+        "spearman": 0.786,
+        "human_ceiling_within_1_pct": 96.4,
+        "alpha_human": 0.804,
+        "alpha_human_plus_llm": 0.828
+      }
+    },
+    "topic": {
+      "overall_coherence": {
+        "n": 50,
+        "human_mean": 4.68,
+        "llm_mean": 5.0,
+        "bias_llm_minus_human": 0.32,
+        "within_1_pct": 96.0,
+        "spearman": null,
+        "human_ceiling_within_1_pct": 95.0,
+        "alpha_human": 0.111,
+        "alpha_human_plus_llm": 0.075
+      },
+      "position_drift": {
+        "n": 50,
+        "human_mean": 4.7,
+        "llm_mean": 5.0,
+        "bias_llm_minus_human": 0.3,
+        "within_1_pct": 98.0,
+        "spearman": null,
+        "human_ceiling_within_1_pct": 98.0,
+        "alpha_human": 0.177,
+        "alpha_human_plus_llm": 0.124
+      }
+    }
+  }
+}

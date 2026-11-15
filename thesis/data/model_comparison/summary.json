@@ -1,0 +1,156 @@
+{
+ "judge": {
+  "Qwen/Qwen3.8-27B": {
+   "n": 30,
+   "aq_within1": 84.2,
+   "aq_mae": 0.8,
+   "aq_rho": 0.23,
+   "aq_fail": 2,
+   "fg_within1": 77.0,
+   "fg_mae": 1.02,
+   "fg_rho": 0.45,
+   "fg_fail": 4,
+   "fallacy_agree": 89.7,
+   "sec_per_call": 7.7,
+   "fail_total": 7,
+   "rate_limited": 8
+  },
+  "deepseek-ai/DeepSeek-V4.1-Flash": {
+   "n": 30,
+   "aq_within1": 79.4,
+   "aq_mae": 0.93,
+   "aq_rho": 0.29,
+   "aq_fail": 5,
+   "fg_within1": 63.6,
+   "fg_mae": 1.18,
+   "fg_rho": 0.31,
+   "fg_fail": 13,
+   "fallacy_agree": 96.6,
+   "sec_per_call": 8.3,
+   "fail_total": 19,
+   "rate_limited": 0
+  },
+  "meta-llama/Llama-3.3-70B-Instruct": {
+   "n": 30,
+   "aq_within1": 89.7,
+   "aq_mae": 0.55,
+   "aq_rho": 0.36,
+   "aq_fail": 0,
+   "fg_within1": 80.8,
+   "fg_mae": 0.8,
+   "fg_rho": 0.68,
+   "fg_fail": 0,
+   "fallacy_agree": 90.0,
+   "sec_per_call": 5.2,
+   "fail_total": 0,
+   "rate_limited": 0
+  },
+  "openai/gpt-oss-120b": {
+   "n": 30,
+   "aq_within1": 82.1,
+   "aq_mae": 0.76,
+   "aq_rho": 0.21,
+   "aq_fail": 0,
+   "fg_within1": 81.4,
+   "fg_mae": 0.84,
+   "fg_rho": 0.3,
+   "fg_fail": 0,
+   "fallacy_agree": 73.3,
+   "sec_per_call": 7.5,
+   "fail_total": 0,
+   "rate_limited": 21
+  }
+ },
+ "moderator": {
+  "alias-huge-no-thinking": {
+   "n": 30,
+   "ok": 30,
+   "unsupported_agree": 36.7,
+   "unsupported_kappa": 0.03,
+   "unsupported_rate": 3.3,
+   "human_unsupported_rate": 66.7,
+   "fallacy_agree": 96.7,
+   "fallacy_rate": 0.0,
+   "sec_median": 3.4,
+   "empty_retries": 0
+  },
+  "deepseek-ai/DeepSeek-V4.1-Flash": {
+   "n": 30,
+   "ok": 30,
+   "unsupported_agree": 56.7,
+   "unsupported_kappa": 0.26,
+   "unsupported_rate": 23.3,
+   "human_unsupported_rate": 66.7,
+   "fallacy_agree": 90.0,
+   "fallacy_rate": 6.7,
+   "sec_median": 21.8,
+   "empty_retries": 28
+  },
+  "meta-llama/Llama-3.3-70B-Instruct": {
+   "n": 30,
+   "ok": 30,
+   "unsupported_agree": 66.7,
+   "unsupported_kappa": 0.29,
+   "unsupported_rate": 60.0,
+   "human_unsupported_rate": 66.7,
+   "fallacy_agree": 76.7,
+   "fallacy_rate": 26.7,
+   "sec_median": 2.4,
+   "empty_retries": 0
+  },
+  "openai/gpt-oss-120b": {
+   "n": 30,
+   "ok": 30,
+   "unsupported_agree": 60.0,
+   "unsupported_kappa": 0.22,
+   "unsupported_rate": 46.7,
+   "human_unsupported_rate": 66.7,
+   "fallacy_agree": 76.7,
+   "fallacy_rate": 26.7,
+   "sec_median": 10.6,
+   "empty_retries": 0
+  }
+ },
+ "agent": {
+  "Qwen/Qwen3.8-27B": {
+   "n": 28,
+   "empty": 0,
+   "sec_median": 10.5,
+   "words_mean": 113.0,
+   "in_word_range": 75.0,
+   "aq": 4.79,
+   "fg": 4.82,
+   "fallacies": 0.14
+  },
+  "google/gemma-4-26B-A4B-it": {
+   "n": 28,
+   "empty": 0,
+   "sec_median": 2.0,
+   "words_mean": 115.0,
+   "in_word_range": 79.0,
+   "aq": 3.61,
+   "fg": 3.29,
+   "fallacies": 0.5
+  },
+  "meta-llama/Llama-3.3-70B-Instruct": {
+   "n": 28,
+   "empty": 0,
+   "sec_median": 3.8,
+   "words_mean": 114.0,
+   "in_word_range": 86.0,
+   "aq": 3.54,
+   "fg": 4.61,
+   "fallacies": 0.36
+  },
+  "openai/gpt-oss-120b": {
+   "n": 28,
+   "empty": 0,
+   "sec_median": 65.6,
+   "words_mean": 140.0,
+   "in_word_range": 18.0,
+   "aq": 3.86,
+   "fg": 4.75,
+   "fallacies": 0.18
+  }
+ }
+}
