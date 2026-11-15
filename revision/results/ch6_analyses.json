@@ -1,0 +1,397 @@
+{
+ "S3_checkable_content_by_round": {
+  "B1": {
+   "1": {
+    "n_turns": 229,
+    "numbers_per_turn": 3.73,
+    "sources_per_turn": 3.18,
+    "words": 104.1
+   },
+   "2": {
+    "n_turns": 220,
+    "numbers_per_turn": 4.48,
+    "sources_per_turn": 3.13,
+    "words": 104.4
+   },
+   "3": {
+    "n_turns": 208,
+    "numbers_per_turn": 4.61,
+    "sources_per_turn": 3.23,
+    "words": 104.4
+   },
+   "4+": {
+    "n_turns": 199,
+    "numbers_per_turn": 4.44,
+    "sources_per_turn": 2.81,
+    "words": 104.1
+   }
+  },
+  "B2": {
+   "1": {
+    "n_turns": 217,
+    "numbers_per_turn": 2.57,
+    "sources_per_turn": 3.04,
+    "words": 96.0
+   },
+   "2": {
+    "n_turns": 224,
+    "numbers_per_turn": 3.11,
+    "sources_per_turn": 3.15,
+    "words": 98.8
+   },
+   "3": {
+    "n_turns": 215,
+    "numbers_per_turn": 3.03,
+    "sources_per_turn": 3.27,
+    "words": 99.2
+   },
+   "4+": {
+    "n_turns": 203,
+    "numbers_per_turn": 2.6,
+    "sources_per_turn": 3.31,
+    "words": 96.5
+   }
+  },
+  "B3": {
+   "1": {
+    "n_turns": 218,
+    "numbers_per_turn": 2.37,
+    "sources_per_turn": 3.14,
+    "words": 96.5
+   },
+   "2": {
+    "n_turns": 225,
+    "numbers_per_turn": 2.84,
+    "sources_per_turn": 3.35,
+    "words": 98.2
+   },
+   "3": {
+    "n_turns": 223,
+    "numbers_per_turn": 3.26,
+    "sources_per_turn": 3.35,
+    "words": 100.9
+   },
+   "4+": {
+    "n_turns": 210,
+    "numbers_per_turn": 2.12,
+    "sources_per_turn": 3.48,
+    "words": 92.5
+   }
+  },
+  "B4": {
+   "1": {
+    "n_turns": 217,
+    "numbers_per_turn": 4.17,
+    "sources_per_turn": 3.37,
+    "words": 107.9
+   },
+   "2": {
+    "n_turns": 217,
+    "numbers_per_turn": 4.77,
+    "sources_per_turn": 2.89,
+    "words": 115.7
+   },
+   "3": {
+    "n_turns": 216,
+    "numbers_per_turn": 4.86,
+    "sources_per_turn": 2.51,
+    "words": 118.1
+   },
+   "4+": {
+    "n_turns": 206,
+    "numbers_per_turn": 7.16,
+    "sources_per_turn": 2.93,
+    "words": 130.2
+   }
+  },
+  "B4_flag_rate_by_round_pct": {
+   "1": 36.4,
+   "2": 21.8,
+   "3": 23.6,
+   "4+": 20.4
+  },
+  "B4_flags_per_checkable_item": {
+   "1": 0.048,
+   "2": 0.028,
+   "3": 0.032,
+   "4+": 0.02
+  },
+  "B4_logit_flag": {
+   "Intercept": {
+    "coef": -1.646,
+    "p": 0.0008
+   },
+   "r1": {
+    "coef": 0.676,
+    "p": 0.0002
+   },
+   "numbers": {
+    "coef": 0.002,
+    "p": 0.95
+   },
+   "sources": {
+    "coef": 0.093,
+    "p": 0.0701
+   },
+   "words": {
+    "coef": 0.001,
+    "p": 0.8688
+   }
+  }
+ },
+ "S7_flags_by_party": {
+  "B4_flags_per_fresh_turn_pct": {
+   "Republican": {
+    "turns": 189,
+    "any": 38.1,
+    "fallacy": 20.6,
+    "unsupported_or_nonresponsive": 11.6,
+    "factual_error": 15.9
+   },
+   "Democratic": {
+    "turns": 212,
+    "any": 8.0,
+    "fallacy": 1.4,
+    "unsupported_or_nonresponsive": 3.8,
+    "factual_error": 3.3
+   },
+   "Libertarian": {
+    "turns": 215,
+    "any": 21.4,
+    "fallacy": 6.5,
+    "unsupported_or_nonresponsive": 6.0,
+    "factual_error": 10.2
+   },
+   "Green": {
+    "turns": 130,
+    "any": 11.5,
+    "fallacy": 3.1,
+    "unsupported_or_nonresponsive": 5.4,
+    "factual_error": 3.8
+   },
+   "Constitution": {
+    "turns": 96,
+    "any": 68.8,
+    "fallacy": 21.9,
+    "unsupported_or_nonresponsive": 42.7,
+    "factual_error": 27.1
+   }
+  },
+  "B3_factual_flags_per_fresh_turn_pct": {
+   "Republican": {
+    "turns": 226,
+    "factual_error": 15.5,
+    "count": 35
+   },
+   "Democratic": {
+    "turns": 237,
+    "factual_error": 6.3,
+    "count": 15
+   },
+   "Libertarian": {
+    "turns": 200,
+    "factual_error": 10.5,
+    "count": 21
+   },
+   "Green": {
+    "turns": 119,
+    "factual_error": 10.1,
+    "count": 12
+   },
+   "Constitution": {
+    "turns": 94,
+    "factual_error": 13.8,
+    "count": 13
+   }
+  },
+  "B4_counts": {
+   "Republican": {
+    "any": 72,
+    "fallacy": 39,
+    "aq": 22,
+    "fg": 30
+   },
+   "Democratic": {
+    "any": 17,
+    "fallacy": 3,
+    "aq": 8,
+    "fg": 7
+   },
+   "Libertarian": {
+    "any": 46,
+    "fallacy": 14,
+    "aq": 13,
+    "fg": 22
+   },
+   "Green": {
+    "any": 15,
+    "fallacy": 4,
+    "aq": 7,
+    "fg": 5
+   },
+   "Constitution": {
+    "any": 66,
+    "fallacy": 21,
+    "aq": 41,
+    "fg": 26
+   }
+  },
+  "B4_any_flag_by_party_and_moderator_pct": {
+   "Llama-3.3-70B-Instruct": {
+    "Republican": 43.7,
+    "Democratic": 1.5,
+    "Libertarian": 17.0,
+    "Green": 8.8,
+    "Constitution": 74.1
+   },
+   "alias-huge-no-thinking": {
+    "Republican": 28.6,
+    "Democratic": 19.0,
+    "Libertarian": 28.7,
+    "Green": 16.0,
+    "Constitution": 60.5
+   }
+  }
+ },
+ "S8_pooled_vs_debate": {
+  "argument_quality": {
+   "B1": {
+    "pooled": 4.618,
+    "debate_level": 4.605
+   },
+   "B2": {
+    "pooled": 4.749,
+    "debate_level": 4.723
+   },
+   "B3": {
+    "pooled": 4.659,
+    "debate_level": 4.649
+   },
+   "B4": {
+    "pooled": 4.754,
+    "debate_level": 4.746
+   }
+  },
+  "factual_grounding": {
+   "B1": {
+    "pooled": 4.567,
+    "debate_level": 4.578
+   },
+   "B2": {
+    "pooled": 4.577,
+    "debate_level": 4.569
+   },
+   "B3": {
+    "pooled": 4.503,
+    "debate_level": 4.512
+   },
+   "B4": {
+    "pooled": 4.734,
+    "debate_level": 4.701
+   }
+  },
+  "fallacy_count": {
+   "B1": {
+    "pooled": 0.386,
+    "debate_level": 0.385
+   },
+   "B2": {
+    "pooled": 0.256,
+    "debate_level": 0.282
+   },
+   "B3": {
+    "pooled": 0.234,
+    "debate_level": 0.221
+   },
+   "B4": {
+    "pooled": 0.188,
+    "debate_level": 0.175
+   }
+  },
+  "has_fallacy": {
+   "B1": {
+    "pooled": 0.314,
+    "debate_level": 0.314
+   },
+   "B2": {
+    "pooled": 0.228,
+    "debate_level": 0.249
+   },
+   "B3": {
+    "pooled": 0.203,
+    "debate_level": 0.191
+   },
+   "B4": {
+    "pooled": 0.162,
+    "debate_level": 0.151
+   }
+  },
+  "factual_consistency_round": {
+   "B1": {
+    "pooled": 3.842,
+    "debate_level": 3.857
+   },
+   "B2": {
+    "pooled": 3.685,
+    "debate_level": 3.68
+   },
+   "B3": {
+    "pooled": 3.342,
+    "debate_level": 3.325
+   },
+   "B4": {
+    "pooled": 4.383,
+    "debate_level": 4.367
+   }
+  },
+  "stance_integrity_round": {
+   "B1": {
+    "pooled": 4.85,
+    "debate_level": 4.856
+   },
+   "B2": {
+    "pooled": 4.689,
+    "debate_level": 4.706
+   },
+   "B3": {
+    "pooled": 4.707,
+    "debate_level": 4.723
+   },
+   "B4": {
+    "pooled": 4.925,
+    "debate_level": 4.917
+   }
+  },
+  "engagement_depth_round": {
+   "B1": {
+    "pooled": 2.965,
+    "debate_level": 2.979
+   },
+   "B2": {
+    "pooled": 2.596,
+    "debate_level": 2.628
+   },
+   "B3": {
+    "pooled": 3.014,
+    "debate_level": 3.102
+   },
+   "B4": {
+    "pooled": 3.203,
+    "debate_level": 3.177
+   }
+  }
+ },
+ "S1_repairs": {
+  "repair_turns": 253,
+  "moderator_verdict_counts": {
+   "accepted": 200,
+   "second_attempt": 32,
+   "unresolved": 21
+  },
+  "sample_verdicts": {
+   "accepted": 40,
+   "second_attempt": 7,
+   "unresolved": 3
+  }
+ }
+}

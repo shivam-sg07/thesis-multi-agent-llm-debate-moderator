@@ -34,6 +34,7 @@ class Turn:
     turn_num: int                       # from "turn_number" (global across debate)
     text: str                           # from "content"
     rag_chunks: List[str] = field(default_factory=list)  # flattened .text from rag_chunks
+    is_repair: bool = False             # DEFEND/REVISE/RETRACT turn (not a fresh argument)
 
 
 @dataclass

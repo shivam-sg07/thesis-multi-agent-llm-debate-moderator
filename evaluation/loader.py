@@ -38,10 +38,17 @@ def load_debate_results_file(path: str) -> List[Transcript]:
                             turn_num=t["turn_number"],
                             text=t["content"],
                             rag_chunks=rag_chunks,
+                            is_repair=bool(t.get("is_repair", False)),
                         )
                     )
 
-            condition = "rag_on" if run.get("use_rag") else "rag_off"
+            # Prefer the experimental baseline (B1-B4) as the condition so the
+            # eval CSVs support baseline comparison; fall back to RAG state for
+            # older runs that predate the baseline field.
+            if run.get("baseline"):
+                condition = f"B{run['baseline']}"
+            else:
+                condition = "rag_on" if run.get("use_rag") else "rag_off"
 
             transcripts.append(
                 Transcript(

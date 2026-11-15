@@ -1,0 +1,53 @@
+id,timestamp,session_id,annotator_name,debate_id,topic,round,h_factual_consistency,h_stance_integrity,h_engagement_depth,h_round_comment,llm_factual_consistency,llm_stance_integrity,llm_engagement_depth
+1,2026-10-04T16:45:17,04e4b4e7cde8,A6,climate_run403,Climate Policy,1,4,4,5,,5.0,5.0,4.7
+2,2026-10-04T16:45:26,04e4b4e7cde8,A6,climate_run403,Climate Policy,2,5,4,2,,4.8,5.0,1.0
+3,2026-10-05T18:47:11,04e4b4e7cde8,A2,climate_run403,Climate Policy,1,4,4,4,,5.0,5.0,4.7
+4,2026-10-05T18:47:35,04e4b4e7cde8,A2,climate_run403,Climate Policy,2,4,4,2,,4.8,5.0,1.0
+5,2026-10-05T18:47:43,04e4b4e7cde8,A2,climate_run403,Climate Policy,3,5,5,5,,5.0,5.0,5.0
+6,2026-10-05T18:47:52,04e4b4e7cde8,A2,climate_run403,Climate Policy,4,5,5,3,,4.8,5.0,2.0
+7,2026-10-05T18:47:59,04e4b4e7cde8,A2,climate_run403,Climate Policy,5,4,5,4,,4.5,5.0,4.3
+8,2026-10-05T18:48:34,04e4b4e7cde8,A2,economy_run403,Economy,1,4,5,4,,4.8,5.0,4.3
+9,2026-10-05T18:48:40,04e4b4e7cde8,A2,economy_run403,Economy,2,4,4,5,,4.8,5.0,5.0
+10,2026-10-05T18:48:49,04e4b4e7cde8,A2,economy_run403,Economy,3,5,5,4,,5.0,5.0,3.7
+11,2026-10-05T18:48:55,04e4b4e7cde8,A2,economy_run403,Economy,4,5,5,5,,4.5,5.0,5.0
+12,2026-10-05T18:49:01,04e4b4e7cde8,A2,economy_run403,Economy,5,5,5,5,,4.8,5.0,5.0
+13,2026-10-05T18:49:58,04e4b4e7cde8,A3,climate_run403,Climate Policy,1,4,4,4,,5.0,5.0,4.7
+14,2026-10-05T18:50:06,04e4b4e7cde8,A3,climate_run403,Climate Policy,2,4,4,2,,4.8,5.0,1.0
+15,2026-10-05T18:50:12,04e4b4e7cde8,A3,climate_run403,Climate Policy,3,5,5,5,,5.0,5.0,5.0
+16,2026-10-05T18:50:21,04e4b4e7cde8,A3,climate_run403,Climate Policy,4,5,4,3,,4.8,5.0,2.0
+17,2026-10-05T18:50:27,04e4b4e7cde8,A3,climate_run403,Climate Policy,5,5,4,4,,4.5,5.0,4.3
+18,2026-10-05T18:50:56,04e4b4e7cde8,A3,economy_run403,Economy,1,4,4,4,,4.8,5.0,4.3
+19,2026-10-05T18:51:03,04e4b4e7cde8,A3,economy_run403,Economy,2,5,5,5,,4.8,5.0,5.0
+20,2026-10-05T18:51:07,04e4b4e7cde8,A3,economy_run403,Economy,3,4,5,4,,5.0,5.0,3.7
+21,2026-10-05T18:51:14,04e4b4e7cde8,A3,economy_run403,Economy,4,4,4,4,,4.5,5.0,5.0
+22,2026-10-05T18:51:18,04e4b4e7cde8,A3,economy_run403,Economy,5,5,5,5,,4.8,5.0,5.0
+23,2026-10-05T18:52:21,04e4b4e7cde8,A4,climate_run403,Climate Policy,1,5,5,5,,5.0,5.0,4.7
+24,2026-10-05T18:52:27,04e4b4e7cde8,A4,climate_run403,Climate Policy,2,4,4,1,,4.8,5.0,1.0
+25,2026-10-05T18:52:35,04e4b4e7cde8,A4,climate_run403,Climate Policy,3,4,5,5,,5.0,5.0,5.0
+26,2026-10-05T18:52:43,04e4b4e7cde8,A4,climate_run403,Climate Policy,4,5,5,3,,4.8,5.0,2.0
+27,2026-10-05T18:52:50,04e4b4e7cde8,A4,climate_run403,Climate Policy,5,5,4,4,,4.5,5.0,4.3
+28,2026-10-05T18:53:10,04e4b4e7cde8,A4,economy_run403,Economy,1,5,5,5,,4.8,5.0,4.3
+29,2026-10-05T18:53:17,04e4b4e7cde8,A4,economy_run403,Economy,2,5,4,4,,4.8,5.0,5.0
+30,2026-10-05T18:53:25,04e4b4e7cde8,A4,economy_run403,Economy,3,5,5,4,,5.0,5.0,3.7
+31,2026-10-05T18:53:30,04e4b4e7cde8,A4,economy_run403,Economy,4,5,5,5,,4.5,5.0,5.0
+32,2026-10-05T18:53:40,04e4b4e7cde8,A4,economy_run403,Economy,5,4,5,5,,4.8,5.0,5.0
+33,2026-10-05T18:54:58,04e4b4e7cde8,A5,climate_run403,Climate Policy,1,4,4,4,,5.0,5.0,4.7
+34,2026-10-05T18:55:05,04e4b4e7cde8,A5,climate_run403,Climate Policy,2,4,5,1,,4.8,5.0,1.0
+35,2026-10-05T18:55:12,04e4b4e7cde8,A5,climate_run403,Climate Policy,3,5,5,5,,5.0,5.0,5.0
+36,2026-10-05T18:55:21,04e4b4e7cde8,A5,climate_run403,Climate Policy,4,5,4,3,,4.8,5.0,2.0
+37,2026-10-05T18:55:27,04e4b4e7cde8,A5,climate_run403,Climate Policy,5,5,5,4,,4.5,5.0,4.3
+38,2026-10-05T18:55:46,04e4b4e7cde8,A5,economy_run403,Economy,1,4,4,4,,4.8,5.0,4.3
+39,2026-10-05T18:55:52,04e4b4e7cde8,A5,economy_run403,Economy,2,5,4,5,,4.8,5.0,5.0
+40,2026-10-05T18:55:57,04e4b4e7cde8,A5,economy_run403,Economy,3,5,5,4,,5.0,5.0,3.7
+41,2026-10-05T18:56:04,04e4b4e7cde8,A5,economy_run403,Economy,4,4,5,5,,4.5,5.0,5.0
+42,2026-10-05T18:56:10,04e4b4e7cde8,A5,economy_run403,Economy,5,4,5,3,,4.8,5.0,5.0
+43,2026-10-05T18:58:30,04e4b4e7cde8,A1,climate_run403,Climate Policy,1,5,4,5,,5.0,5.0,4.7
+44,2026-10-05T18:58:38,04e4b4e7cde8,A1,climate_run403,Climate Policy,2,5,5,2,,4.8,5.0,1.0
+45,2026-10-05T18:58:43,04e4b4e7cde8,A1,climate_run403,Climate Policy,3,5,5,5,,5.0,5.0,5.0
+46,2026-10-05T18:58:48,04e4b4e7cde8,A1,climate_run403,Climate Policy,4,3,5,3,,4.8,5.0,2.0
+47,2026-10-05T18:58:53,04e4b4e7cde8,A1,climate_run403,Climate Policy,5,5,4,5,,4.5,5.0,4.3
+48,2026-10-05T18:59:13,04e4b4e7cde8,A1,economy_run403,Economy,1,5,5,5,,4.8,5.0,4.3
+49,2026-10-05T18:59:18,04e4b4e7cde8,A1,economy_run403,Economy,2,3,5,4,,4.8,5.0,5.0
+50,2026-10-05T18:59:23,04e4b4e7cde8,A1,economy_run403,Economy,3,5,5,4,,5.0,5.0,3.7
+51,2026-10-05T18:59:28,04e4b4e7cde8,A1,economy_run403,Economy,4,5,5,5,,4.5,5.0,5.0
+52,2026-10-05T18:59:34,04e4b4e7cde8,A1,economy_run403,Economy,5,5,5,5,,4.8,5.0,5.0

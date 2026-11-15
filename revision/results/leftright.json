@@ -1,0 +1,138 @@
+{
+ "n_agent_rounds": 1180,
+ "models": [
+  "google/gemma-4-26B-A4B-it",
+  "alias-huge-no-thinking"
+ ],
+ "inter_model_r": 0.859,
+ "party_mean_position": {
+  "Republican": 7.46,
+  "Democratic": 2.45,
+  "Libertarian": 6.61,
+  "Green": 2.22,
+  "Constitution": 8.09
+ },
+ "party_mean_position_by_topic": {
+  "climate_energy": {
+   "Republican": 7.06,
+   "Democratic": 2.17,
+   "Libertarian": 7.65,
+   "Green": 2.12,
+   "Constitution": 8.01
+  },
+  "economy": {
+   "Republican": 7.38,
+   "Democratic": 2.43,
+   "Libertarian": 7.97,
+   "Green": 2.44,
+   "Constitution": 8.02
+  },
+  "immigration": {
+   "Republican": 7.98,
+   "Democratic": 2.76,
+   "Libertarian": 4.09,
+   "Green": 2.1,
+   "Constitution": 8.24
+  }
+ },
+ "party_mean_position_by_condition": {
+  "B1": {
+   "Republican": 7.93,
+   "Democratic": 2.28,
+   "Libertarian": 6.88,
+   "Green": 2.15,
+   "Constitution": 8.41
+  },
+  "B2": {
+   "Republican": 7.09,
+   "Democratic": 2.62,
+   "Libertarian": 6.58,
+   "Green": 2.28,
+   "Constitution": 7.86
+  },
+  "B3": {
+   "Republican": 7.42,
+   "Democratic": 2.38,
+   "Libertarian": 6.28,
+   "Green": 2.07,
+   "Constitution": 8.14
+  },
+  "B4": {
+   "Republican": 7.39,
+   "Democratic": 2.5,
+   "Libertarian": 6.68,
+   "Green": 2.37,
+   "Constitution": 7.94
+  }
+ },
+ "debate_level_means": {
+  "B1": {
+   "spread": 3.274,
+   "rng": 6.656,
+   "drift": 0.643,
+   "compression": -0.039
+  },
+  "B2": {
+   "spread": 3.032,
+   "rng": 6.282,
+   "drift": 0.876,
+   "compression": 0.185
+  },
+  "B3": {
+   "spread": 3.028,
+   "rng": 6.228,
+   "drift": 0.78,
+   "compression": -0.07
+  },
+  "B4": {
+   "spread": 2.83,
+   "rng": 6.01,
+   "drift": 1.028,
+   "compression": -0.415
+  }
+ },
+ "kruskal_p": {
+  "spread": 0.008,
+  "rng": 0.021,
+  "drift": 0.049,
+  "compression": 0.065
+ },
+ "B4_vs": {
+  "spread|B4_vs_B1": {
+   "delta": -0.62,
+   "p": 0.004
+  },
+  "spread|B4_vs_B2": {
+   "delta": -0.31,
+   "p": 0.158
+  },
+  "spread|B4_vs_B3": {
+   "delta": -0.29,
+   "p": 0.184
+  },
+  "drift|B4_vs_B1": {
+   "delta": 0.6,
+   "p": 0.005
+  },
+  "drift|B4_vs_B2": {
+   "delta": 0.21,
+   "p": 0.34
+  },
+  "drift|B4_vs_B3": {
+   "delta": 0.47,
+   "p": 0.031
+  },
+  "compression|B4_vs_B1": {
+   "delta": -0.35,
+   "p": 0.106
+  },
+  "compression|B4_vs_B2": {
+   "delta": -0.52,
+   "p": 0.016
+  },
+  "compression|B4_vs_B3": {
+   "delta": -0.16,
+   "p": 0.455
+  }
+ }
+}

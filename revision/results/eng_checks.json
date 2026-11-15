@@ -1,0 +1,263 @@
+{
+ "all_agents": {
+  "n_rounds": {
+   "B1": 295,
+   "B2": 295,
+   "B3": 295,
+   "B4": 295
+  },
+  "check_pass_pct": {
+   "B1": {
+    "round_progressed": 92.5,
+    "moderator_intervention_used": 0.0,
+    "crux_identified_or_approached": 92.9
+   },
+   "B2": {
+    "round_progressed": 79.3,
+    "moderator_intervention_used": 0.0,
+    "crux_identified_or_approached": 79.7
+   },
+   "B3": {
+    "round_progressed": 80.0,
+    "moderator_intervention_used": 20.7,
+    "crux_identified_or_approached": 80.3
+   },
+   "B4": {
+    "round_progressed": 66.1,
+    "moderator_intervention_used": 67.5,
+    "crux_identified_or_approached": 66.4
+   }
+  },
+  "score_3checks": {
+   "B1": 3.08,
+   "B2": 2.66,
+   "B3": 3.08,
+   "B4": 3.3
+  },
+  "score_checks_1_3": {
+   "B1": 4.67,
+   "B2": 4.03,
+   "B3": 4.06,
+   "B4": 3.28
+  },
+  "tests_score": {
+   "B4_vs_B1": {
+    "delta": 0.15,
+    "p": 0.501,
+    "n": [
+     15,
+     15
+    ]
+   },
+   "B4_vs_B2": {
+    "delta": 0.32,
+    "p": 0.134,
+    "n": [
+     15,
+     15
+    ]
+   },
+   "B4_vs_B3": {
+    "delta": 0.16,
+    "p": 0.455,
+    "n": [
+     15,
+     15
+    ]
+   },
+   "B3_vs_B1": {
+    "delta": -0.3,
+    "p": 0.165,
+    "n": [
+     15,
+     15
+    ]
+   }
+  },
+  "tests_score2": {
+   "B4_vs_B1": {
+    "delta": -0.63,
+    "p": 0.003,
+    "n": [
+     15,
+     15
+    ]
+   },
+   "B4_vs_B2": {
+    "delta": -0.33,
+    "p": 0.121,
+    "n": [
+     15,
+     15
+    ]
+   },
+   "B4_vs_B3": {
+    "delta": -0.35,
+    "p": 0.104,
+    "n": [
+     15,
+     15
+    ]
+   },
+   "B3_vs_B1": {
+    "delta": -0.45,
+    "p": 0.029,
+    "n": [
+     15,
+     15
+    ]
+   }
+  }
+ },
+ "llama_agents": {
+  "n_rounds": {
+   "B1": 160,
+   "B2": 200,
+   "B3": 225,
+   "B4": 145,
+   "EXT": 295
+  },
+  "check_pass_pct": {
+   "B1": {
+    "round_progressed": 86.2,
+    "moderator_intervention_used": 0.0,
+    "crux_identified_or_approached": 86.9
+   },
+   "B2": {
+    "round_progressed": 69.5,
+    "moderator_intervention_used": 0.0,
+    "crux_identified_or_approached": 70.0
+   },
+   "B3": {
+    "round_progressed": 73.8,
+    "moderator_intervention_used": 0.0,
+    "crux_identified_or_approached": 74.2
+   },
+   "B4": {
+    "round_progressed": 43.4,
+    "moderator_intervention_used": 38.6,
+    "crux_identified_or_approached": 44.8
+   },
+   "EXT": {
+    "round_progressed": 84.7,
+    "moderator_intervention_used": 85.1,
+    "crux_identified_or_approached": 85.4
+   }
+  },
+  "score_3checks": {
+   "B1": 2.89,
+   "B2": 2.34,
+   "B3": 2.45,
+   "B4": 2.2,
+   "EXT": 4.26
+  },
+  "score_checks_1_3": {
+   "B1": 4.38,
+   "B2": 3.54,
+   "B3": 3.72,
+   "B4": 2.29,
+   "EXT": 4.26
+  },
+  "tests_score": {
+   "B4_vs_B1": {
+    "delta": -0.47,
+    "p": 0.128,
+    "n": [
+     8,
+     8
+    ]
+   },
+   "B4_vs_B2": {
+    "delta": -0.02,
+    "p": 0.965,
+    "n": [
+     8,
+     10
+    ]
+   },
+   "B4_vs_B3": {
+    "delta": -0.07,
+    "p": 0.84,
+    "n": [
+     8,
+     11
+    ]
+   },
+   "B3_vs_B1": {
+    "delta": -0.57,
+    "p": 0.043,
+    "n": [
+     11,
+     8
+    ]
+   },
+   "EXT_vs_B4": {
+    "delta": 1.0,
+    "p": 0.0,
+    "n": [
+     15,
+     8
+    ]
+   },
+   "EXT_vs_B1": {
+    "delta": 1.0,
+    "p": 0.0,
+    "n": [
+     15,
+     8
+    ]
+   }
+  },
+  "tests_score2": {
+   "B4_vs_B1": {
+    "delta": -1.0,
+    "p": 0.001,
+    "n": [
+     8,
+     8
+    ]
+   },
+   "B4_vs_B2": {
+    "delta": -0.76,
+    "p": 0.008,
+    "n": [
+     8,
+     10
+    ]
+   },
+   "B4_vs_B3": {
+    "delta": -0.89,
+    "p": 0.001,
+    "n": [
+     8,
+     11
+    ]
+   },
+   "B3_vs_B1": {
+    "delta": -0.56,
+    "p": 0.047,
+    "n": [
+     11,
+     8
+    ]
+   },
+   "EXT_vs_B4": {
+    "delta": 1.0,
+    "p": 0.0,
+    "n": [
+     15,
+     8
+    ]
+   },
+   "EXT_vs_B1": {
+    "delta": -0.12,
+    "p": 0.673,
+    "n": [
+     15,
+     8
+    ]
+   }
+  }
+ },
+ "rescore_vs_original_spearman": 0.857
+}

@@ -1,0 +1,151 @@
+{
+  "turn_numeric": {
+    "argument_quality": {
+      "n": 169,
+      "human_mean": 4.44,
+      "llm_mean": 4.27,
+      "bias_llm_minus_human": -0.17,
+      "MAE": 0.37,
+      "within_1_pct": 95.9,
+      "exact_pct": 68.0,
+      "spearman": 0.57
+    },
+    "factual_grounding": {
+      "n": 169,
+      "human_mean": 4.46,
+      "llm_mean": 4.34,
+      "bias_llm_minus_human": -0.12,
+      "MAE": 0.32,
+      "within_1_pct": 95.9,
+      "exact_pct": 74.0,
+      "spearman": 0.603
+    },
+    "responsiveness": {
+      "n": 157,
+      "human_mean": 4.32,
+      "llm_mean": 3.81,
+      "bias_llm_minus_human": -0.52,
+      "MAE": 0.66,
+      "within_1_pct": 86.6,
+      "exact_pct": 49.0,
+      "spearman": 0.388
+    }
+  },
+  "unsupported_claim": {
+    "n": 169,
+    "agreement_pct": 79.9,
+    "kappa": 0.464,
+    "human_flag_rate": 66.9,
+    "llm_flag_rate": 87.0
+  },
+  "fallacy_binary": {
+    "n": 164,
+    "agreement_pct": 97.0,
+    "kappa": 0.651,
+    "human_flag_rate": 5.5,
+    "llm_flag_rate": 3.7
+  },
+  "moderator_correct": {
+    "n": 147,
+    "pct_correct": 81.0
+  },
+  "round_numeric": {
+    "stance_integrity": {
+      "n": 180,
+      "human_mean": 4.82,
+      "llm_mean": 4.83,
+      "bias_llm_minus_human": 0.02,
+      "MAE": 0.25,
+      "within_1_pct": 95.0,
+      "exact_pct": 86.1,
+      "spearman": 0.231
+    },
+    "overall_coherence": {
+      "n": 180,
+      "human_mean": 4.4,
+      "llm_mean": 2.47,
+      "bias_llm_minus_human": -1.93,
+      "MAE": 2.02,
+      "within_1_pct": 31.1,
+      "exact_pct": 21.1,
+      "spearman": 0.283
+    },
+    "position_drift": {
+      "n": 180,
+      "human_mean": 4.38,
+      "llm_mean": 2.51,
+      "bias_llm_minus_human": -1.87,
+      "MAE": 1.95,
+      "within_1_pct": 22.8,
+      "exact_pct": 3.9,
+      "spearman": 0.05
+    }
+  },
+  "human_ceiling_turn": {
+    "argument_quality": {
+      "n_pairs": 331,
+      "MAE": 0.55,
+      "within_1_pct": 92.4
+    },
+    "factual_grounding": {
+      "n_pairs": 331,
+      "MAE": 0.36,
+      "within_1_pct": 97.9
+    },
+    "responsiveness": {
+      "n_pairs": 306,
+      "MAE": 0.66,
+      "within_1_pct": 90.5
+    }
+  },
+  "human_ceiling_round": {
+    "stance_integrity": {
+      "n_pairs": 362,
+      "MAE": 0.37,
+      "within_1_pct": 91.2
+    },
+    "overall_coherence": {
+      "n_pairs": 362,
+      "MAE": 0.71,
+      "within_1_pct": 81.5
+    },
+    "position_drift": {
+      "n_pairs": 362,
+      "MAE": 0.68,
+      "within_1_pct": 82.0
+    }
+  },
+  "krippendorff": {
+    "argument_quality": {
+      "human_only": 0.433,
+      "human_plus_llm": 0.538
+    },
+    "factual_grounding": {
+      "human_only": 0.596,
+      "human_plus_llm": 0.597
+    },
+    "responsiveness": {
+      "human_only": 0.149,
+      "human_plus_llm": 0.177
+    },
+    "stance_integrity": {
+      "human_only": -0.024,
+      "human_plus_llm": 0.106
+    },
+    "overall_coherence": {
+      "human_only": 0.15,
+      "human_plus_llm": 0.072
+    },
+    "position_drift": {
+      "human_only": 0.226,
+      "human_plus_llm": -0.012
+    }
+  },
+  "mcq": {
+    "n": 5,
+    "choices": {
+      "Full LLM Mediator (Baseline 4)": 5
+    }
+  },
+  "annotators": 5
+}

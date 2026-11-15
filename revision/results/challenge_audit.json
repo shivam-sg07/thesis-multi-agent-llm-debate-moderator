@@ -1,0 +1,201 @@
+{
+ "challenge_flags": {
+  "B1": {
+   "Republican": {
+    "flags": 223,
+    "generic_only": 0,
+    "generic_pct": 0.0
+   },
+   "Democratic": {
+    "flags": 169,
+    "generic_only": 7,
+    "generic_pct": 4.1
+   },
+   "Libertarian": {
+    "flags": 209,
+    "generic_only": 0,
+    "generic_pct": 0.0
+   },
+   "Green": {
+    "flags": 50,
+    "generic_only": 0,
+    "generic_pct": 0.0
+   },
+   "Constitution": {
+    "flags": 0,
+    "generic_only": 0,
+    "generic_pct": null
+   }
+  },
+  "B2": {
+   "Republican": {
+    "flags": 194,
+    "generic_only": 2,
+    "generic_pct": 1.0
+   },
+   "Democratic": {
+    "flags": 197,
+    "generic_only": 3,
+    "generic_pct": 1.5
+   },
+   "Libertarian": {
+    "flags": 243,
+    "generic_only": 1,
+    "generic_pct": 0.4
+   },
+   "Green": {
+    "flags": 17,
+    "generic_only": 0,
+    "generic_pct": 0.0
+   },
+   "Constitution": {
+    "flags": 41,
+    "generic_only": 0,
+    "generic_pct": 0.0
+   }
+  },
+  "B3": {
+   "Republican": {
+    "flags": 222,
+    "generic_only": 0,
+    "generic_pct": 0.0
+   },
+   "Democratic": {
+    "flags": 258,
+    "generic_only": 4,
+    "generic_pct": 1.6
+   },
+   "Libertarian": {
+    "flags": 177,
+    "generic_only": 1,
+    "generic_pct": 0.6
+   },
+   "Green": {
+    "flags": 57,
+    "generic_only": 25,
+    "generic_pct": 43.9
+   },
+   "Constitution": {
+    "flags": 15,
+    "generic_only": 0,
+    "generic_pct": 0.0
+   }
+  },
+  "B4": {
+   "Republican": {
+    "flags": 152,
+    "generic_only": 0,
+    "generic_pct": 0.0
+   },
+   "Democratic": {
+    "flags": 251,
+    "generic_only": 2,
+    "generic_pct": 0.8
+   },
+   "Libertarian": {
+    "flags": 233,
+    "generic_only": 0,
+    "generic_pct": 0.0
+   },
+   "Green": {
+    "flags": 74,
+    "generic_only": 9,
+    "generic_pct": 12.2
+   },
+   "Constitution": {
+    "flags": 3,
+    "generic_only": 0,
+    "generic_pct": 0.0
+   }
+  }
+ },
+ "speaking_share_pct": {
+  "B1": {
+   "Republican": 26.3,
+   "Democratic": 22.5,
+   "Libertarian": 27.1,
+   "Green": 13.8,
+   "Constitution": 10.3,
+   "n_fresh_turns": 856
+  },
+  "B2": {
+   "Republican": 24.0,
+   "Democratic": 24.9,
+   "Libertarian": 26.8,
+   "Green": 11.4,
+   "Constitution": 12.9,
+   "n_fresh_turns": 859
+  },
+  "B3": {
+   "Republican": 25.8,
+   "Democratic": 27.1,
+   "Libertarian": 22.8,
+   "Green": 13.6,
+   "Constitution": 10.7,
+   "n_fresh_turns": 876
+  },
+  "B4": {
+   "Republican": 22.3,
+   "Democratic": 25.6,
+   "Libertarian": 25.6,
+   "Green": 15.3,
+   "Constitution": 11.2,
+   "n_fresh_turns": 856
+  }
+ },
+ "next_speaker_after_generic_only_flag": {
+  "B1": {
+   "turns": 6,
+   "of": 841,
+   "pct": 0.7
+  },
+  "B2": {
+   "turns": 5,
+   "of": 844,
+   "pct": 0.6
+  },
+  "B3": {
+   "turns": 8,
+   "of": 861,
+   "pct": 0.9
+  },
+  "B4": {
+   "turns": 9,
+   "of": 841,
+   "pct": 1.1
+  }
+ },
+ "overall": {
+  "flags": 2785,
+  "generic_only": 54,
+  "generic_pct": 1.9,
+  "next_speaker_after_generic_only_flag": 28,
+  "of_turns": 3387
+ },
+ "generic_examples": {
+  "Green": [
+   "ontrast, a NBER study (Hall\u202f&\u202fGreenstone\u202f2021) finds that each add",
+   "hey need. By contrast, Hall\u202f&\u202fGreenstone (NBER\u202f2021) find that add",
+   "out extra enforcement (Hall\u202f&\u202fGreenstone\u202fNBER\u202f2021). If we strip w",
+   "3\u202f% per 100,000 slots (Hall\u202f&\u202fGreenstone\u202f2021). Moreover, a World ",
+   "ise per 100,000 slots (Hall\u202f&\u202fGreenstone\u202fNBER\u202f2021).\u202fWorld\u202fBank\u202f20",
+   "GDP per 100,000 slots (Hall\u202f&\u202fGreenstone\u202fNBER\u202f2021). Targeted $1\u202fb"
+  ],
+  "Democratic": [
+   "blic\u2011health authority. Rapid, democratic, public\u2011owned transition is t",
+   "utional\u201d claim.\u202fOnly a rapid, democratic, publicly financed transition",
+   "constitutional\u201d claim. Rapid, democratic, publicly financed decarboniz",
+   "mate emergency demands rapid, democratic investment, not a false econo",
+   "e\u2011scale public investment and democratic ownership can deliver the rap",
+   "024). Only a publicly funded, democratic transition can deliver the ra"
+  ],
+  "Libertarian": [
+   "pproach, as suggested by some libertarians, could provide a more effect",
+   " more efficient, as argued by libertarian thinkers at the Heritage Foun"
+  ],
+  "Republican": [
+   "o guarantee to every State\u2026 a republican Form of Government, and to pr",
+   "cle\u202fIV, \u00a74 (\u201cto guarantee \u2026 a republican form of government\u201d).\u202fModern "
+  ]
+ }
+}

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Debate Annotation — Rounds & Whole Debate</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="wrap wrap-narrow">
+    <div class="brand">AI-Moderated Debate <span class="dot">·</span> Round &amp; Whole-Debate Study</div>
+    <h1>Welcome, and thank you for helping</h1>
+    <p class="sub">This round, you'll read a <b>complete</b> 5-round debate between five U.S. party agents, then score <b>each round</b> and <b>each party across the whole debate</b> — the parts that need the full picture to judge. If you took part before, use the <b>same name</b> so your scores stay linked.</p>
+
+    <div class="card resume-card">
+      <h2 style="margin-bottom:4px;">🔄 Already started?</h2>
+      <p style="margin:0 0 14px;color:var(--ink-soft);font-size:14px;">You can pause any time — your progress is saved. Just enter the <b>same name</b> to continue where you left off.</p>
+      {% if unknown %}<div class="err" style="margin:-6px 0 12px;">We couldn't find that name yet. If you're new, register below.</div>{% endif %}
+      <form method="post" action="{{ url_for('resume') }}" class="resume-form">
+        <input type="text" name="name" required placeholder="Your name" aria-label="Your name">
+        <button class="btn" type="submit">Continue →</button>
+      </form>
+    </div>
+
+    <div class="or-sep"><span>New here? Register below</span></div>
+
+    <form class="card" method="post" action="{{ url_for('start') }}">
+      <div class="field">
+        <label>Name <span class="req">*</span></label>
+        <input type="text" name="name" required placeholder="Your name or an alias">
+      </div>
+      <div class="grid2">
+        <div class="field"><label>Age</label><input type="number" name="age" min="10" max="120" placeholder="e.g. 27"></div>
+        <div class="field"><label>Nationality</label><input type="text" name="nationality" placeholder="e.g. Indian"></div>
+      </div>
+      <div class="grid2">
+        <div class="field">
+          <label>Status</label>
+          <select name="status"><option value="">Select…</option><option>Student</option><option>Teacher / Professor</option><option>Researcher</option><option>Professional</option><option>Other</option></select>
+        </div>
+        <div class="field"><label>Field / area of expertise <span class="hint">(optional)</span></label><input type="text" name="expertise" placeholder="e.g. Political science, CS, Law"></div>
+      </div>
+      <div class="grid2">
+        <div class="field">
+          <label>Familiarity with U.S. politics</label>
+          <select name="us_familiarity"><option value="">Select…</option><option value="1">1 — Not familiar</option><option value="2">2 — Slightly</option><option value="3">3 — Moderately</option><option value="4">4 — Quite familiar</option><option value="5">5 — Very familiar</option></select>
+        </div>
+        <div class="field">
+          <label>English proficiency</label>
+          <select name="english"><option value="">Select…</option><option>Native</option><option>Fluent</option><option>Intermediate</option><option>Basic</option></select>
+        </div>
+      </div>
+      <div class="field">
+        <label>Political leaning <span class="hint">(optional — used only to study rating bias)</span></label>
+        <select name="leaning"><option value="">Prefer not to say</option><option>Left</option><option>Center-left</option><option>Center</option><option>Center-right</option><option>Right</option></select>
+      </div>
+      <div class="field consent">
+        <input type="checkbox" id="consent" required>
+        <label for="consent" style="font-weight:400;margin:0;">I understand my anonymized responses may be used for academic research, and I'm taking part voluntarily.</label>
+      </div>
+      <div class="btn-row" style="margin-top:8px;">
+        <span class="meta">Approx. 25–40 minutes · you can pause and resume any time.</span>
+        <button class="btn" type="submit">Continue →</button>
+      </div>
+    </form>
+    <p class="meta" style="text-align:center">Fields marked <span class="req">*</span> are required. Everything else is optional.</p>
+  </div>
+</body>
+</html>

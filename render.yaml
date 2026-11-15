@@ -18,3 +18,21 @@ services:
         generateValue: true
       - key: DATABASE_URL           # Supabase Postgres connection string (set manually)
         sync: false
+
+  # Second app: ROUND + TOPIC level annotation (annotation_rt/). Uses a SEPARATE
+  # database from the turn-level app (set its DATABASE_URL to the new Supabase project).
+  - type: web
+    name: debate-annotation-rt
+    runtime: python
+    plan: free
+    buildCommand: pip install -r annotation_rt/requirements.txt
+    startCommand: gunicorn annotation_rt.app:app --bind 0.0.0.0:$PORT --workers 2 --timeout 120
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.4"
+      - key: ANNOTATION_SECRET
+        generateValue: true
+      - key: ADMIN_TOKEN
+        generateValue: true
+      - key: DATABASE_URL           # the NEW/separate Supabase DB (set manually)
+        sync: false

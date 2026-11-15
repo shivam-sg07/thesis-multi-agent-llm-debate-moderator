@@ -8,7 +8,7 @@
 </head>
 <body>
   <div class="wrap wrap-narrow">
-    <div class="brand">AI-Moderated Debate <span class="dot">·</span> Human Evaluation Study</div>
+    <div class="brand">{% if blind %}AI Debate{% else %}AI-Moderated Debate{% endif %} <span class="dot">·</span> Human Evaluation Study</div>
     <div class="card" style="text-align:center;padding:44px 30px;">
       <div style="font-size:44px;line-height:1;margin-bottom:10px;">✓</div>
       <h1 style="margin-top:0;">Thank you, {{ annotator.name }}!</h1>

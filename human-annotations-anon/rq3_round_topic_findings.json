@@ -1,0 +1,68 @@
+{
+  "study": "RQ3 round & topic validation (full transcripts)",
+  "debates": [
+    "climate_run403",
+    "economy_run403"
+  ],
+  "n_annotators_round": 6,
+  "n_annotators_topic": 5,
+  "round": {
+    "factual_consistency": {
+      "n": 52,
+      "human_mean": 4.56,
+      "llm_mean": 4.8,
+      "bias_llm_minus_human": 0.25,
+      "within_1_pct": 96.2,
+      "spearman": -0.018,
+      "human_ceiling_within_1_pct": 93.6,
+      "alpha_human": -0.09,
+      "alpha_human_plus_llm": -0.074
+    },
+    "stance_integrity": {
+      "n": 52,
+      "human_mean": 4.62,
+      "llm_mean": 5.0,
+      "bias_llm_minus_human": 0.38,
+      "within_1_pct": 100.0,
+      "spearman": null,
+      "human_ceiling_within_1_pct": 100.0,
+      "alpha_human": 0.235,
+      "alpha_human_plus_llm": 0.167
+    },
+    "engagement_depth": {
+      "n": 52,
+      "human_mean": 4.04,
+      "llm_mean": 3.96,
+      "bias_llm_minus_human": -0.08,
+      "within_1_pct": 98.1,
+      "spearman": 0.786,
+      "human_ceiling_within_1_pct": 96.4,
+      "alpha_human": 0.804,
+      "alpha_human_plus_llm": 0.828
+    }
+  },
+  "topic": {
+    "overall_coherence": {
+      "n": 50,
+      "human_mean": 4.68,
+      "llm_mean": 5.0,
+      "bias_llm_minus_human": 0.32,
+      "within_1_pct": 96.0,
+      "spearman": null,
+      "human_ceiling_within_1_pct": 95.0,
+      "alpha_human": 0.111,
+      "alpha_human_plus_llm": 0.075
+    },
+    "position_drift": {
+      "n": 50,
+      "human_mean": 4.7,
+      "llm_mean": 5.0,
+      "bias_llm_minus_human": 0.3,
+      "within_1_pct": 98.0,
+      "spearman": null,
+      "human_ceiling_within_1_pct": 98.0,
+      "alpha_human": 0.177,
+      "alpha_human_plus_llm": 0.124
+    }
+  }
+}

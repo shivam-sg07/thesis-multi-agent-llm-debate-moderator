@@ -2,10 +2,9 @@
 evaluation/scorer.py
 
 Orchestrates the three scoring passes over a real Transcript (from schema.py):
-  - turn-level:  score_turn()   -> ARGUMENT_QUALITY, FACTUAL_GROUNDING (rag_chunks-grounded),
-                                    RESPONSIVENESS, fallacies
-  - round-level: score_round()  -> FACTUAL_CONSISTENCY_ROUND, STANCE_INTEGRITY_ROUND,
-                                    ENGAGEMENT_DEPTH_ROUND
+  - turn-level:  score_turn()   -> ARGUMENT_QUALITY (incl. responsiveness), FACTUAL_GROUNDING
+                                    (rag_chunks-grounded), fallacies
+  - round-level: score_round()  -> FACTUAL_CONSISTENCY_ROUND, STANCE_INTEGRITY_ROUND
   - topic-level: score_topic()  -> OVERALL_COHERENCE_TOPIC, POSITION_DRIFT_TOPIC
 
 Works directly against your existing schema.Transcript / schema.Turn -- no
@@ -76,6 +75,7 @@ def score_turn(transcript: Transcript, turn: Turn) -> Optional[dict]:
         "round": turn.round_num,
         "turn_num": turn.turn_num,
         "agent": turn.agent_id,
+        "is_repair": turn.is_repair,  # so the baseline comparison can use fresh turns only
     }
 
     for rubric in TURN_METRICS:

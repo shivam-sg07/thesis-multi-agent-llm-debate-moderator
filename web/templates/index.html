@@ -5,49 +5,57 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI-Moderated Political Debate</title>
 <style>
-  :root { --bg:#0e1014; --panel:#181b22; --panel2:#20242e; --ink:#f2f3f5; --muted:#9aa1ac; --accent:#5b8cff; --border:#2c313c;
-          --glass: rgba(255,255,255,.045); --glass2: rgba(255,255,255,.07);
-          --glassbrd: rgba(255,255,255,.10); --glassbrd-hi: rgba(255,255,255,.20);
-          --cta1:#5145e0; --cta2:#8b34c9; }
+  :root { --bg:#f4f6fa; --panel:#ffffff; --panel2:#f7f9fc; --ink:#1a1d24; --muted:#5b6472; --accent:#3f63e6; --border:#e2e6ee;
+          --glass:#ffffff; --glass2:#f7f9fc;
+          --glassbrd: rgba(20,30,50,.10); --glassbrd-hi: rgba(63,99,230,.45);
+          --cta1:#5145e0; --cta2:#8b34c9;
+          --shadow: 0 1px 2px rgba(20,30,50,.04), 0 8px 24px rgba(20,30,50,.07);
+          --shadow-sel: 0 0 0 3px rgba(63,99,230,.16), 0 8px 24px rgba(20,30,50,.08); }
   * { box-sizing: border-box; }
   body { margin:0; font-family: system-ui,-apple-system,"Segoe UI",sans-serif; color:var(--ink);
          background:
-           radial-gradient(1100px 560px at 82% -8%, rgba(120,80,230,.12), transparent 60%),
-           radial-gradient(900px 480px at -5% 2%, rgba(60,120,255,.08), transparent 55%),
+           radial-gradient(1100px 560px at 82% -8%, rgba(120,80,230,.06), transparent 60%),
+           radial-gradient(900px 480px at -5% 2%, rgba(60,120,255,.05), transparent 55%),
            var(--bg); }
-  .wrap { max-width: 900px; margin: 0 auto; padding: 48px 24px 90px; }
-  h1 { font-size: 32px; margin: 0 0 6px; letter-spacing:-.5px; }
-  .sub { color: var(--muted); margin: 0 0 34px; }
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 40px 24px 90px; }
+  /* hero banner: soft gradient panel, title left + illustration bleeding right */
+  .hero { display:flex; align-items:center; gap:30px; margin-bottom:34px; overflow:hidden;
+          background:linear-gradient(115deg, #e9eefb 0%, #f3f0fb 55%, #fbeef4 100%);
+          border:1px solid var(--glassbrd); border-radius:22px; padding:34px 12px 34px 38px;
+          box-shadow: var(--shadow); }
+  .hero-text { flex:1; min-width:0; }
+  .hero-img { width:340px; max-width:46%; height:auto; flex-shrink:0; border-radius:14px;
+              mix-blend-mode:multiply; }
+  h1 { font-size: 34px; margin: 0 0 10px; letter-spacing:-.6px; line-height:1.1; }
+  .sub { color: var(--muted); margin: 0; font-size:15.5px; max-width:34ch; line-height:1.5; }
   .section-label { font-size:12.5px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); margin: 30px 0 12px; }
-  /* shared glass surface for cards + fields */
+  /* shared white surface for cards + fields */
   .card, .bcard, .field { background:var(--glass); border:1px solid var(--glassbrd); border-radius:16px;
-          -webkit-backdrop-filter:blur(14px); backdrop-filter:blur(14px);
-          box-shadow: inset 0 1px 0 rgba(255,255,255,.05), 0 10px 26px rgba(0,0,0,.28); }
-  /* topic cards */
-  .cards { display:grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-  .card { aspect-ratio: 1 / 1; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:10px;
-          cursor:pointer; transition: all .15s ease; padding:16px; text-align:center; }
+          box-shadow: var(--shadow); }
+  /* topic cards: compact, icon-left row */
+  .cards { display:grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+  .card { display:flex; align-items:center; gap:13px; cursor:pointer; transition: all .15s ease;
+          padding:15px 16px; text-align:left; }
   .card:hover { border-color:var(--glassbrd-hi); transform: translateY(-2px); }
-  .card.selected { border-color:var(--accent); background:rgba(91,140,255,.10);
-                   box-shadow: 0 0 0 3px rgba(91,140,255,.22), 0 10px 26px rgba(0,0,0,.28); }
-  .card .emoji { font-size:42px; }
-  .card .name { font-size:16.5px; font-weight:600; }
-  .card .desc { font-size:12px; color:var(--muted); line-height:1.35; }
+  .card.selected { border-color:var(--accent); background:rgba(63,99,230,.06); box-shadow: var(--shadow-sel); }
+  .card .emoji { font-size:26px; line-height:1; flex-shrink:0; }
+  .card .tcol { display:flex; flex-direction:column; min-width:0; }
+  .card .name { font-size:15px; font-weight:700; line-height:1.2; }
+  .card .desc { font-size:11.5px; color:var(--muted); line-height:1.3; text-transform:capitalize; }
   /* baseline cards */
   .baselines { display:grid; grid-template-columns: repeat(2, 1fr); gap:12px; }
   .bcard { padding:15px 16px; cursor:pointer; transition:all .15s ease; }
   .bcard:hover { border-color:var(--glassbrd-hi); transform:translateY(-1px); }
-  .bcard.selected { border-color:var(--accent); background:rgba(91,140,255,.10);
-                    box-shadow:0 0 0 3px rgba(91,140,255,.22), 0 10px 26px rgba(0,0,0,.28); }
+  .bcard.selected { border-color:var(--accent); background:rgba(63,99,230,.06); box-shadow: var(--shadow-sel); }
   .bhead { display:flex; align-items:center; justify-content:space-between; gap:8px; }
   .bname { font-size:15px; font-weight:700; }
-  .btag { font-size:10.5px; font-weight:800; letter-spacing:.03em; color:#cbd8ff;
-          background:rgba(120,150,255,.14); border:1px solid rgba(150,175,255,.30);
-          -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px);
+  .btag { font-size:10.5px; font-weight:800; letter-spacing:.03em; color:var(--accent);
+          background:rgba(63,99,230,.09); border:1px solid rgba(63,99,230,.28);
           padding:3px 10px; border-radius:999px; white-space:nowrap; }
-  .bcard.selected .btag { background:rgba(120,150,255,.24); border-color:rgba(165,190,255,.5); color:#eaf0ff; }
+  .bcard.selected .btag { background:rgba(63,99,230,.16); border-color:rgba(63,99,230,.5); color:#2b47c4; }
   .bhint { font-size:12px; color:var(--muted); margin-top:6px; line-height:1.4; }
-  @media (max-width:640px){ .baselines{ grid-template-columns:1fr; } .cards{ grid-template-columns:1fr; } }
+  @media (max-width:640px){ .baselines{ grid-template-columns:1fr; } .cards{ grid-template-columns:1fr; }
+                            .hero{ flex-direction:column; align-items:flex-start; } .hero-img{ width:100%; max-width:100%; } }
   /* controls */
   .controls { display:grid; grid-template-columns: repeat(2, 1fr); gap:18px; margin-top:8px; }
   .field { padding:18px 20px; }
@@ -55,38 +63,41 @@
   .field .hint { font-size:12px; color:var(--muted); margin-top:10px; line-height:1.45; }
   select { width:100%; background:var(--glass2); color:var(--ink); border:1px solid var(--glassbrd);
            border-radius:11px; padding:13px 15px; font-size:15px; font-weight:600;
-           -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px);
            appearance:none; -webkit-appearance:none;
-           background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%239aa1ac' stroke-width='2.2'><path d='M6 9l6 6 6-6'/></svg>");
+           background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%235b6472' stroke-width='2.2'><path d='M6 9l6 6 6-6'/></svg>");
            background-repeat:no-repeat; background-position:right 14px center; }
-  select:focus { outline:none; border-color:var(--accent); box-shadow:0 0 0 3px rgba(91,140,255,.18); }
+  select:focus { outline:none; border-color:var(--accent); box-shadow:0 0 0 3px rgba(63,99,230,.16); }
   /* toggle */
   .toggle-row { display:flex; align-items:center; gap:12px; }
   .switch { position:relative; width:52px; height:28px; flex:0 0 auto; }
   .switch input { opacity:0; width:0; height:0; }
-  .slider { position:absolute; inset:0; background:#3a4150; border-radius:999px; transition:.2s; cursor:pointer; }
-  .slider:before { content:""; position:absolute; height:22px; width:22px; left:3px; top:3px; background:#fff; border-radius:50%; transition:.2s; }
+  .slider { position:absolute; inset:0; background:#cfd5e0; border-radius:999px; transition:.2s; cursor:pointer; }
+  .slider:before { content:""; position:absolute; height:22px; width:22px; left:3px; top:3px; background:#fff; border-radius:50%; transition:.2s; box-shadow:0 1px 2px rgba(0,0,0,.2); }
   .switch input:checked + .slider { background:var(--accent); }
   .switch input:checked + .slider:before { transform: translateX(24px); }
   .toggle-state { font-size:14px; color:var(--muted); }
-  /* agent preview chips (glassy, colored per party) */
+  /* agent preview chips (colored per party) */
   .chips { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
-  .chip { font-size:12.5px; padding:6px 13px; border-radius:999px; border:1px solid; font-weight:700;
-          background:rgba(255,255,255,.05); -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px); }
+  .chip { font-size:12.5px; padding:6px 13px; border-radius:999px; border:1px solid; font-weight:700; background:#fff; }
   /* start */
   .start { margin-top:34px; }
   button.start-btn { width:100%; padding:17px; font-size:17px; font-weight:800; color:#fff; letter-spacing:.2px;
                      background:linear-gradient(90deg, var(--cta1), var(--cta2));
                      border:none; border-radius:14px; cursor:pointer; transition:.15s;
-                     box-shadow: 0 10px 30px rgba(120,70,220,.35); }
-  button.start-btn:hover { filter:brightness(1.08); transform:translateY(-1px); }
-  button.start-btn:disabled { background:#262b36; color:#6b7280; cursor:not-allowed; box-shadow:none; filter:none; transform:none; }
+                     box-shadow: 0 10px 30px rgba(120,70,220,.28); }
+  button.start-btn:hover { filter:brightness(1.06); transform:translateY(-1px); }
+  button.start-btn:disabled { background:#e2e6ee; color:#9aa1ac; cursor:not-allowed; box-shadow:none; filter:none; transform:none; }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <h1>AI-Moderated Political Debate</h1>
-  <p class="sub">Configure a multi-agent debate, then watch it run turn by turn with live evaluation.</p>
+  <div class="hero">
+    <div class="hero-text">
+      <h1>AI-Moderated Political Debate</h1>
+      <p class="sub">Configure a multi-agent debate, then watch it run turn by turn with live evaluation.</p>
+    </div>
+    <img class="hero-img" src="{{ url_for('static', filename='debatepic.jpg') }}" alt="Two AI agents debating at podiums">
+  </div>
 
   <div class="section-label">1 · Choose a topic</div>
   <div class="cards" id="cards">
@@ -94,8 +105,10 @@
     {% for t in topics %}
     <div class="card" data-slug="{{ t.slug }}">
       <div class="emoji">{{ emojis.get(t.slug, "🗳️") }}</div>
-      <div class="name">{{ t.name }}</div>
-      <div class="desc">{{ t.slug.replace("_"," ") }}</div>
+      <div class="tcol">
+        <div class="name">{{ t.name }}</div>
+        <div class="desc">{{ t.slug.replace("_"," ") }}</div>
+      </div>
     </div>
     {% endfor %}
   </div>
@@ -128,7 +141,9 @@
       <select id="total_rounds">
         <option value="1">1 round</option>
         <option value="2">2 rounds</option>
-        <option value="3" selected>3 rounds</option>
+        <option value="3">3 rounds</option>
+        <option value="4">4 rounds</option>
+        <option value="5" selected>5 rounds</option>
       </select>
       <div class="hint">Rounds turn over on stagnation (or the turn cap) in Baseline 4.</div>
     </div>

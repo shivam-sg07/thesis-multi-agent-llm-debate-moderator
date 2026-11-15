@@ -1,0 +1,6 @@
+id,timestamp,session_id,annotator_name,debate_id,mcq_choice,mcq_label,mcq_comment
+1,2026-09-07T14:45:45,92ef5801322d,A1,b24b839d192b,4,Full LLM Mediator (Baseline 4),
+2,2026-09-07T15:54:27,52c92be98b03,A2,b24b839d192b,4,Full LLM Mediator (Baseline 4),
+3,2026-09-08T15:39:58,6609d84cf3d7,A3,b24b839d192b,4,Full LLM Mediator (Baseline 4),
+4,2026-09-08T16:04:24,c86efb94d795,A4,b24b839d192b,4,Full LLM Mediator (Baseline 4),
+5,2026-09-08T17:49:14,d3cbcb798830,A5,b24b839d192b,4,Full LLM Mediator (Baseline 4),

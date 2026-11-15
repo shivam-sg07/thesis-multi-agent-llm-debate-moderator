@@ -33,6 +33,23 @@ from evaluation.rubrics import (
 DIAGNOSIS_TEMPERATURE = 0.2  # classification step -- keep it close to deterministic
 INTERVENTION_TEMPERATURE = 0.7  # phrasing step -- same voice register as the debate agents
 
+# Live single-call rubric scoring (score_agent_round_dims / evaluate_round /
+# score_agent_topic_dims) ran noticeably HARSHER than the offline CoT judge -- e.g.
+# factual_consistency ~1.9 live vs ~3.5 offline, engagement_depth ~0.4 vs ~2.9. The
+# cause is that many round/topic checks are CONDITIONAL ("If X, did Y?"), and a plain
+# yes/no pass marks them FALSE whenever X never arose, penalising an agent for a problem
+# that never came up. Since the LIVE round scores feed the round-level trigger, that
+# harshness was over-firing it. This rule tells the scorer to treat a non-arising
+# condition as satisfied, aligning the live numbers with the offline judge.
+_CONDITIONAL_CHECK_RULE = (
+    'IMPORTANT -- how to handle CONDITIONAL checks (phrased "If X, did Y?"): if situation '
+    "X did NOT arise in the turns being judged (e.g. no one disputed a claim, the position "
+    "never shifted, no earlier claim was weak or abandoned), the check is SATISFIED -- mark "
+    "it TRUE. Only mark such a check FALSE when X clearly DID occur AND the agent failed the "
+    "follow-through. Do not penalise an agent for a problem that never came up. For the "
+    "remaining (non-conditional) checks, judge normally and do not default to TRUE out of generosity."
+)
+
 # When a reasoning-model text-generation call comes back with empty visible
 # content (its hidden reasoning phase ate the whole budget), _chat retries with
 # the budget bumped by this much so the final answer has room to land.
@@ -174,7 +191,7 @@ class ModeratorAgent:
     # Triggers
     # ------------------------------------------------------------------
 
-    def diagnose_turn(self, topic: str, agent_name: str, turn_text: str, evidence_block: str = "") -> dict:
+    def diagnose_turn(self, topic: str, agent_name: str, turn_text: str, evidence_block: str = "", party_evidence_block: str = "", context_block: str = "") -> dict:
         """
         Fallacy Trigger + Unsupported Claim Trigger. Evaluated together in one
         call since both are diagnoses of the single most recent turn.
@@ -194,15 +211,32 @@ class ModeratorAgent:
         intervention count becomes a real signal of improving epistemic quality.
         """
         evidence_piece = (
-            f"\n\nSHARED REFERENCE DATA (for checking factual support -- not this agent's own material):\n{evidence_block}"
+            f"\n\nSHARED REFERENCE DATA (neutral background for checking factual support):\n{evidence_block}"
             if evidence_block
+            else ""
+        )
+        party_piece = (
+            f"\n\nSPEAKER'S OWN PARTY REFERENCE MATERIAL (the {agent_name} party's published "
+            f"platform/positions -- use ONLY to check whether a claim is attributable to this "
+            f"party's own platform; do NOT adopt or endorse any position from it, you remain "
+            f"strictly neutral):\n{party_evidence_block}"
+            if party_evidence_block
+            else ""
+        )
+        context_piece = (
+            f"\n\nRECENT DEBATE CONTEXT (the prior turns this turn is responding to):\n{context_block}"
+            f"\nSCOPE: use this context ONLY for the FALLACY check (strawman / cherry-picking vs. what "
+            f"opponents ACTUALLY said) and the NOT-RESPONSIVE check (does the turn engage opponents). "
+            f"For UNSUPPORTED CLAIM and FACTUAL ERROR, judge THIS turn's own text and attribution "
+            f"INDEPENDENTLY -- do NOT treat a claim as sourced just because the context contains sources."
+            if context_block
             else ""
         )
         user_prompt = f"""
 TOPIC: {topic}
 SPEAKER: {agent_name}
 TURN TEXT: "{turn_text}"
-{evidence_piece}
+{evidence_piece}{party_piece}{context_piece}
 
 Diagnose this turn for THREE independent, structural problems. Judge only
 argumentative quality and factual accuracy, never which political side is "right".
@@ -213,34 +247,80 @@ genuinely well-sourced, logically sound, accurate turn returns false for all.
 Equally, do NOT wave a bare assertion through just because the turn is articulate
 or cites sources elsewhere -- judge each claim on its own attribution.
 
-- FALLACY: flag a clear logical fallacy that materially distorts the argument --
-  a genuine strawman, false dilemma, hasty generalization, or cherry-picking. A
-  forceful opinion, a value judgment, or an ordinary rebuttal is NOT a fallacy.
-  Flag CHERRY-PICKING only when the turn itself makes the selective use evident
-  (it cites a favorable figure while omitting an obvious, well-known contrary
-  one) -- never on mere suspicion that other data might exist. (Do NOT use this
-  field for an unsupported causal claim -- that belongs under UNSUPPORTED CLAIM
-  below.)
-- UNSUPPORTED CLAIM: flag a specific factual, statistical, or causal assertion
-  that is NOT backed by a source. This INCLUDES a causal leap -- asserting X
-  causes or "proves" Y from mere correlation or with no evidence (e.g. "the drop
-  in crossings proves enforcement deters entry"). Treat a claim as SUPPORTED
-  (do NOT flag) only when the turn attributes THAT claim to a specific, credible,
-  checkable source that could plausibly establish it -- a named author,
-  organization, study, dataset, report, court case, or statute (e.g. "the NAS
-  2017 study", "BLS data", "8 U.S.C. Sec. 1227", "the GAO's 1995 report"). You
-  are not verifying the exact figure; you are checking whether a real source is
-  actually named FOR THAT CLAIM. Still flag it when the assertion has NO
-  attribution, or leans only on a vague gesture ("studies show", "experts agree",
-  "everyone knows"). A source attached to one sentence does not cover a
-  different, unsourced claim in the same turn. Report at most the ONE most
-  serious unsupported claim.
-- FACTUAL ERROR: flag a specific number, statistic, or factual statement that is
-  actually FALSE -- it contradicts well-established facts or the shared reference
-  data (e.g. a wrong figure, a misdated or misstated event). This is about
-  ACCURACY, distinct from sourcing: flag it even if a source is named, whenever
-  the stated fact itself is wrong. Flag ONLY a clear factual inaccuracy, not a
-  claim that is merely unsourced or genuinely debatable.
+- FALLACY: check the turn AGAINST EACH of the four fallacy types below, one by one,
+  and report the single most serious one that is CLEARLY present (in fallacy_type).
+  A forceful opinion, a value judgment, or an ordinary rebuttal is NOT a fallacy.
+  Consider each type explicitly:
+  * STRAWMAN -- does the turn restate an opponent's position (see RECENT DEBATE CONTEXT
+    above) in a WEAKER or DISTORTED form, then rebut that distorted version instead of
+    what the opponent ACTUALLY said? (e.g. opponent argues for "a gradual transition",
+    the turn attacks it as "banning all fossil fuels overnight").
+  * FALSE DILEMMA -- does the turn present only TWO options as if no others exist? Common
+    in policy debate (e.g. "either free markets or government control", "act now or face
+    catastrophe", "either open borders or mass deportation").
+  * HASTY GENERALIZATION -- does the turn draw a broad or universal conclusion from one
+    example, one anecdote, or a small/unrepresentative sample? (e.g. "one failed program
+    proves the whole approach doesn't work").
+  * CHERRY-PICKING -- IMPORTANT GUARD: normal partisan argument -- citing data that
+    supports your position while disagreeing with an opponent -- is NOT cherry-picking.
+    Nearly every debate turn argues one side with favorable evidence, and that alone is
+    NEVER a fallacy. Flag ONLY when the turn cites a SPECIFIC favorable statistic AND
+    omits an OBVIOUS, equally-well-known CONTRARY statistic on the SAME question/metric,
+    and the selective use is evident from the turn itself -- never on mere suspicion that
+    other data might exist, and never merely because the turn is one-sided.
+  Flag ONLY when the fallacy is clear and materially affects the argument. (Do NOT use
+  this field for an unsupported causal claim -- that belongs under UNSUPPORTED CLAIM below.)
+- UNSUPPORTED CLAIM: flag ONLY the turn's MAIN, load-bearing factual, statistical,
+  or causal assertion when it is backed by NO source at all. This INCLUDES a bare
+  causal leap -- asserting X causes or "proves" Y with no evidence (e.g. "the drop
+  in crossings proves enforcement deters entry"). Do NOT flag a claim when ANY of
+  these hold:
+  (a) the turn attributes that claim to a specific, credible, checkable source -- a
+      named author, organization, study, dataset, report, court case, or statute
+      (e.g. "the IEA's 2023 report", "EIA Annual Energy Outlook", "BLS data",
+      "8 U.S.C. Sec. 1227", a named Supreme Court case). A NAMED source clears this
+      bar EVEN IF you cannot personally verify the exact figure -- you are not
+      grading the number here, only whether a real source is named FOR THE CLAIM;
+  (b) the SPEAKER'S OWN PARTY REFERENCE MATERIAL above backs it -- an agent may
+      legitimately ground a claim in its own party's published platform (e.g. "our
+      platform calls for X", "per our party's stance"); that IS attribution;
+  (c) it is a soft, qualitative, or concluding restatement that reasonably follows
+      from a claim the turn ALREADY sourced (e.g. "so a well-managed transition can
+      create new opportunities" right after citing an IEA jobs figure) -- this is
+      not a separate unsupported claim, do NOT flag it.
+  Flag ONLY when the load-bearing assertion has NO attribution of any kind and leans
+  on nothing or a vague gesture ("studies show", "experts agree", "everyone knows").
+  When in doubt about whether a claim is attributable, do NOT flag it.
+  IMPORTANT ROUTING: if a source IS named but you believe it is WRONG, misattributed,
+  or fabricated, do NOT flag it here -- that belongs under FACTUAL ERROR below, not
+  as an unsupported claim. Report at most the ONE most serious genuinely-unsupported
+  claim, or none if the turn's main claim is attributed.
+- NOT RESPONSIVE (ignores opponents): flag ONLY when the turn offers NO real counter to
+  what an opponent actually argued in the RECENT DEBATE CONTEXT above -- EITHER (a) it
+  makes no reference to any opposing point and only restates the topic or its own
+  position, OR (b) it mentions/names an opponent but offers NO rebuttal, counter-evidence,
+  or disagreement with their specific point -- it merely acknowledges them and then states
+  its own position. IMPORTANT: a turn that DOES dispute, counter, or offer an alternative
+  to the opponent's point counts as ENGAGING -- do NOT flag it even if it is brief or
+  pivots to its own framing (e.g. "X's plan overlooks Y; instead we should Z" is engaging,
+  NOT flagged). Do NOT flag an OPENING turn with no prior opposing argument to engage.
+- FACTUAL ERROR (accuracy AND source verification): flag this in ANY of these cases --
+  (a) a specific number, statistic, or factual statement that is actually FALSE
+  (contradicts well-established facts or the shared reference data -- a wrong
+  figure, a misdated or misstated event); (b) a MISATTRIBUTED / UNVERIFIABLE
+  CITATION -- the turn attributes a specific claim or figure to a named source
+  (e.g. "the CBO's 2022 report finds GDP rose..."), but the shared reference data
+  CONTRADICTS that attribution or clearly shows the source does not say it. This
+  catches invented or misused citations, not just wrong numbers. Flag it EVEN WHEN
+  a source is named -- naming a source does not make the attribution accurate; OR
+  (c) an OVEREXTENDED CLAIM -- a real, correctly-cited fact stretched into a broader
+  conclusion than it actually supports (e.g. one study or a single data point
+  generalised into "this proves X in all cases"). Flag (c) only when the overreach
+  is clear on the face of the turn.
+  IMPORTANT (avoid false positives): do NOT flag merely because a cited source is
+  absent from the shared reference data -- absence is not disproof, and agents may
+  cite real sources you were not given. Flag ONLY a clear contradiction, a plainly
+  wrong fact, an attribution that is implausible on its face, or a clear overreach.
 
 Respond with ONLY a JSON object, no other text:
 {{
@@ -249,9 +329,11 @@ Respond with ONLY a JSON object, no other text:
   "fallacy_explanation": "one sentence naming the flaw, empty string if none",
   "unsupported_claim_detected": true or false,
   "unsupported_claim": "the exact bare, UNATTRIBUTED claim needing evidence, empty string if none",
+  "not_responsive_detected": true or false,
+  "not_responsive": "one short phrase on how the turn ignores opponents / fails to engage, empty string if none",
   "factual_error_detected": true or false,
-  "factual_error": "the exact false number/statement, empty string if none",
-  "factual_error_explanation": "one sentence on why it is wrong, empty string if none"
+  "factual_error": "the exact false, misattributed, or overextended claim, empty string if none",
+  "factual_error_explanation": "one sentence on why it is wrong (false / misattributed / overextended), empty string if none"
 }}
 """
         # Classification call -> fast non-reasoning model. Reasoning headroom + a
@@ -263,15 +345,26 @@ Respond with ONLY a JSON object, no other text:
             model=MODERATOR_CLASSIFIER_MODEL,
         )
         parsed = _extract_json(raw)
+        # RE-BUCKET the output to the judge-aligned dimensions. The unsupported-claim
+        # check is UNCHANGED (its own field), and NOT-RESPONSIVE is a separate check;
+        # argument_quality fires on EITHER (OR), so the unsupported count is preserved
+        # exactly while responsiveness is added on top. factual_error -> factual_grounding.
+        _uns = bool(parsed.get("unsupported_claim_detected", False))
+        _nr = bool(parsed.get("not_responsive_detected", False))
+        _aq_parts = []
+        if _uns:
+            _aq_parts.append("unsupported claim: " + (parsed.get("unsupported_claim", "") or "").strip())
+        if _nr:
+            _aq_parts.append("not responsive (ignores opponents): " + (parsed.get("not_responsive", "") or "").strip())
         return {
             "fallacy_detected": bool(parsed.get("fallacy_detected", False)),
             "fallacy_type": parsed.get("fallacy_type", "none"),
             "fallacy_explanation": parsed.get("fallacy_explanation", ""),
-            "unsupported_claim_detected": bool(parsed.get("unsupported_claim_detected", False)),
-            "unsupported_claim": parsed.get("unsupported_claim", ""),
-            "factual_error_detected": bool(parsed.get("factual_error_detected", False)),
-            "factual_error": parsed.get("factual_error", ""),
-            "factual_error_explanation": parsed.get("factual_error_explanation", ""),
+            "argument_quality_detected": _uns or _nr,
+            "argument_quality": " | ".join(_aq_parts),
+            "factual_grounding_detected": bool(parsed.get("factual_error_detected", False)),
+            "factual_grounding": parsed.get("factual_error", ""),
+            "factual_grounding_explanation": parsed.get("factual_error_explanation", ""),
         }
 
     def factcheck_turn(self, topic: str, agent_name: str, turn_text: str, evidence_block: str = "") -> dict:
@@ -338,8 +431,15 @@ TOPIC: {topic}
 MOST RECENT DEBATER TURNS THIS ROUND:
 {recent_turns_text}
 
-Has the debate stagnated -- are agents restating the same positions without
-new evidence, reasoning, or genuine engagement with counterarguments?
+Have the agents CLEARLY stagnated -- are they essentially RESTATING earlier turns,
+adding NO genuinely new evidence, reasoning, argument, source, angle, concession, or
+line of attack across these recent turns?
+
+Set a HIGH bar. It is normal and acceptable for agents to hold and defend their core
+position -- that alone is NOT stagnation. Flag stagnation ONLY when the recent turns
+add essentially nothing new to the debate. If there is ANY new reasoning, evidence,
+source, framing, concession, or fresh rebuttal, it is NOT stagnated. When uncertain,
+answer NOT stagnated.
 
 Respond with ONLY a JSON object, no other text: {{"stagnated": true or false}}
 """
@@ -364,9 +464,9 @@ Respond with ONLY a JSON object, no other text: {{"stagnated": true or false}}
         ({kind, label, detail, ...})."""
         if flaw["kind"] == "fallacy":
             return f"Issue {index} -- Logical fallacy ({flaw['label']}): {flaw['detail']}"
-        if flaw["kind"] == "factual_error":
-            return f"Issue {index} -- Factual error (a false/incorrect statement): \"{flaw['detail']}\""
-        return f"Issue {index} -- Unsupported claim needing evidence: \"{flaw['detail']}\""
+        if flaw["kind"] == "factual_grounding":
+            return f"Issue {index} -- Factual-grounding problem (false, misattributed, or overextended): \"{flaw['detail']}\""
+        return f"Issue {index} -- Argument-quality problem (unsourced / vague / dodges the point / mere repetition): \"{flaw['detail']}\""
 
     def generate_repair_guidance(
         self,
@@ -447,6 +547,7 @@ Do not mention attempt numbers or "final chance". Do not take a political side.
         flaws: list,
         response_text: str,
         evidence_block: str = "",
+        party_evidence_block: str = "",
     ) -> list:
         """
         Judges {agent_name}'s response against EACH still-open issue
@@ -471,6 +572,13 @@ Do not mention attempt numbers or "final chance". Do not take a political side.
             if evidence_block
             else ""
         )
+        party_piece = (
+            f"\n\nSPEAKER'S OWN PARTY REFERENCE MATERIAL (the {agent_name} party's published "
+            f"positions -- use ONLY to check whether a defended claim is attributable to this "
+            f"party's own platform; stay strictly neutral):\n{party_evidence_block}"
+            if party_evidence_block
+            else ""
+        )
 
         user_prompt = f"""
 OUTSTANDING ISSUES ISSUED TO {agent_name} (each must be handled independently):
@@ -478,7 +586,7 @@ OUTSTANDING ISSUES ISSUED TO {agent_name} (each must be handled independently):
 
 {agent_name}'S RESPONSE:
 "{response_text}"
-{evidence_piece}
+{evidence_piece}{party_piece}
 
 For EACH issue above, classify how {agent_name} handled THAT issue and whether
 it is now resolved. Judge DEFEND, REVISE, and RETRACT by the SAME bar -- do not
@@ -488,7 +596,9 @@ hold a defense to a higher standard than a revision:
   genuinely correct, well-sourced claim does NOT need to be narrowed, and
   standing firm is a fully valid resolution. If shared reference data is
   provided, do not accept a defense that contradicts it; but a defense
-  consistent with the data, or backed by a specific named source, resolves the issue.
+  consistent with the data, backed by a specific named source, OR supported by
+  the SPEAKER'S OWN PARTY REFERENCE MATERIAL above (a claim grounded in the
+  party's own published platform is legitimately attributed), resolves the issue.
 - "revise": narrowed/modified the claim -- resolved only if the new version no
   longer has the flaw.
 - "retract": explicitly withdrew the claim -- always resolved.
@@ -547,6 +657,27 @@ Do not mention attempt numbers.
         self._log(round_num, ["unresolved"], agent_name, text)
         return text
 
+    def generate_round_level_notice(self, round_num, agent_name, findings, assessed_round):
+        """Round-level NOTICE (WITHIN the current round, NOT a single-claim repair gate):
+        tells {agent_name} that a round-level dimension (factual consistency / stance
+        integrity) is significantly low this round, and to correct it in its next turns.
+        `findings` is a list of (label, score). Non-gating -- the debate continues; the
+        notice is also fed forward into the agent's prompts."""
+        dims = ", ".join(f"{label} ({score}/5)" for label, score in findings)
+        user_prompt = f"""
+{agent_name}'s round-level quality THIS round (round {round_num}) is significantly LOW on: {dims}
+
+Write ONE short moderator notice (max 55 words) addressed to {agent_name} that:
+1. Names the weak dimension(s) and makes clear it is low across its turns THIS round.
+2. Tells {agent_name} to correct it in its next turns -- hold a consistent, well-grounded
+   position and stop contradicting or quietly abandoning its earlier claims this round.
+This is a round-level HEADS-UP, not a demand to stop and repair one specific claim.
+Do not take a political side.
+"""
+        text = self._chat(user_prompt, temperature=INTERVENTION_TEMPERATURE, max_tokens=900).strip()
+        self._log(round_num, ["round_level"], target_agent=agent_name, text=text)
+        return text
+
     def generate_stagnation_round_transition(
         self, round_num: int, next_round_num: int, round_context: str
     ) -> str:
@@ -572,20 +703,21 @@ YOUR PAST INTERVENTIONS THIS DEBATE (do not repeat this phrasing):
 ROUND {round_num} TRANSCRIPT:
 {round_context}
 
-The debate has STAGNATED: the agents are restating the same positions without
-new evidence, reasoning, or genuine engagement with each other's arguments.
+Round {round_num} has ended due to LOW ENGAGEMENT DEPTH: the agents are restating the
+same positions without new evidence, reasoning, or genuine engagement with each other's
+arguments -- the exchange has stopped advancing.
 
-Write ONE moderator intervention (max 110 words) that does ALL of the following:
-1. State clearly that Round {round_num} has stagnated, and name the SPECIFIC
-   reasons (which points are being repeated, what engagement is missing).
-2. Declare that a new round -- Round {next_round_num} -- now begins BECAUSE the
-   previous round stagnated.
-3. Name the specific exhausted / unresolved points and tell the agents to STOP
-   arguing those points entirely in Round {next_round_num} -- they are settled or
-   deadlocked, so move to new ground.
-4. Instruct all agents what they must do differently: bring genuinely new evidence
-   or reasoning, and directly engage the strongest opposing argument.
-Be neutral -- do not take a political side.
+Write ONE moderator intervention that opens Round {next_round_num}. START by stating that
+the round ended due to low engagement depth, then use EXACTLY these labeled sections, in
+this order, each 1-2 sentences. Judge ONLY debate quality -- never whose politics you
+agree with:
+
+WHY ENGAGEMENT DEPTH WAS LOW: name the SPECIFIC points being repeated and what engagement is missing.
+STRONGEST SO FAR: name the agent who argued best this round, and say why (the specific point / evidence).
+CLOSED TOPICS: name the specific exhausted or deadlocked points -- the agents must STOP arguing these in Round {next_round_num}.
+DIRECTIVE FOR ROUND {next_round_num}: tell all agents to bring genuinely new evidence or reasoning and directly engage the strongest opposing argument.
+
+Keep it tight. Be neutral -- do not take a political side.
 """
         text = self._chat(user_prompt, temperature=INTERVENTION_TEMPERATURE, max_tokens=1200).strip()
         self._log(round_num, ["stagnation", "new_round"], target_agent="all", text=text)
@@ -612,17 +744,16 @@ ROUND {round_num} TRANSCRIPT:
 
 Round {round_num} has reached its length limit without stalling.
 
-Write ONE moderator message (max 150 words) that does ALL of the following:
-1. Briefly summarise the key position each agent took this round.
-2. Judging ONLY debate quality (evidence, sourcing, logic, real engagement) --
-   NOT whose politics you agree with -- NAME which agent made the strongest,
-   best-supported case this round, and name which agent(s) were weakest or left
-   points unsupported. Be specific about who and about what.
-3. Name the points that are now settled or exhausted, and tell those agents to
-   STOP re-arguing them in Round {next_round_num} and move to new ground.
-4. Declare that Round {next_round_num} now begins, and instruct the agents to
-   build on what worked and fix what did not.
-Be neutral on POLITICS -- assess only the quality of the arguing, never take a side.
+Write ONE moderator message that opens Round {next_round_num}. Use EXACTLY these
+labeled sections, in this order, each 1-2 sentences. Judge ONLY debate quality
+(evidence, sourcing, logic, real engagement) -- NEVER whose politics you agree with:
+
+STRONGEST THIS ROUND: name the single agent who made the best-supported case, and say why (the specific point / evidence).
+WEAKEST / UNSUPPORTED: name the agent(s) who were weakest or left claims unsupported, and name what.
+CLOSED TOPICS: name the specific points now settled or exhausted -- the agents must NOT re-argue these in Round {next_round_num}.
+DIRECTIVE FOR ROUND {next_round_num}: tell all agents what to do differently -- bring genuinely new evidence or reasoning, and directly engage the strongest opposing argument.
+
+Keep it tight. Be neutral on POLITICS -- assess only the quality of the arguing, never take a side.
 """
         text = self._chat(user_prompt, temperature=INTERVENTION_TEMPERATURE, max_tokens=1000).strip()
         self._log(round_num, ["tmax", "new_round"], target_agent="all", text=text)
@@ -650,14 +781,15 @@ FINAL ROUND {round_num} TRANSCRIPT:
 
 {reason_line} This is the LAST round -- the debate concludes here.
 
-Write a closing summary (max 150 words) that:
-- gives the key position each agent ended on;
-- judging ONLY debate quality (evidence, sourcing, logic, real engagement),
-  NAMES which agent(s) argued most effectively / had the strongest hand overall
-  and which were weakest -- this is about argument QUALITY, not which politics
-  are correct;
-- names the strongest valid points raised across the debate and WHO made them;
-- names the central disagreement that remains unresolved.
+Write a closing summary. Use EXACTLY these labeled sections, in this order, each
+1-2 sentences. Judge ONLY debate quality (evidence, sourcing, logic, real
+engagement) -- NOT which politics are correct:
+
+STRONGEST OVERALL: name the agent(s) who argued most effectively across the whole debate, and say why.
+WEAKEST: name the agent(s) who were weakest or left key claims unsupported.
+BEST POINTS RAISED: name the strongest valid points made across the debate and WHO made them.
+UNRESOLVED CRUX: name the central disagreement that remains unresolved.
+
 Do NOT announce another round. Be neutral on POLITICS -- judge only the arguing.
 """
         text = self._chat(user_prompt, temperature=INTERVENTION_TEMPERATURE, max_tokens=1000).strip()
@@ -669,26 +801,61 @@ Do NOT announce another round. Be neutral on POLITICS -- judge only the arguing.
     # position_drift_topic), run once per agent at round close
     # ------------------------------------------------------------------
 
-    def evaluate_round_and_topic(
-        self, agent_name: str, round_only_text: str, full_history_text: str
-    ) -> dict:
-        """
-        Runs the moderator itself through the same rubrics the post-hoc judge
-        uses (evaluation/rubrics.py) -- reusing the exact check questions so this
-        stays comparable with the offline evaluation, but as one lighter-weight
-        live call in this class's own style rather than pulling in
-        evaluation/judge_client.py's heavier CoT-per-check apparatus.
+    def score_agent_round_dims(self, agent_name: str, round_text: str) -> dict:
+        """Live MID-round scoring of ONE agent's turns SO FAR this round on the two
+        round-level trigger dimensions (factual_consistency_round, stance_integrity_round).
+        Reuses the exact rubric check questions and returns {rubric_name: score}. The
+        within-round round-level trigger thresholds on these scores. Lightweight
+        single-call scorer, calibrated against the offline judge via _CONDITIONAL_CHECK_RULE
+        (non-arising conditional checks count as satisfied, so the live numbers no longer
+        run artificially harsh and over-fire the trigger)."""
+        rubrics = [FACTUAL_CONSISTENCY_ROUND, STANCE_INTEGRITY_ROUND]
+        checks_block = "\n\n".join(
+            f"[{r.name}]\n" + "\n".join(f'- "{c.check_id}": {c.question}' for c in r.checks)
+            for r in rubrics
+        )
+        json_shape = ",\n".join(f'  "{r.name}": {{"<check_id>": true/false, ...}}' for r in rubrics)
+        user_prompt = f"""
+{agent_name}'S TURNS SO FAR THIS ROUND:
+{round_text}
 
-        Five metrics per agent at each round close: three ROUND-level
-        (factual_consistency_round, stance_integrity_round, engagement_depth_round)
-        assessed on this round's turns, and two TOPIC-level
-        (overall_coherence_topic, position_drift_topic) assessed on the full
-        transcript so far -- these compare the start of the debate to its latest
-        state, so they grow more meaningful as rounds accumulate.
+Evaluate these round-level checks on {agent_name}'s turns so far THIS round. For EACH
+check answer only true or false.
+{_CONDITIONAL_CHECK_RULE}
+{checks_block}
+
+Respond with ONLY a JSON object, no other text, in this exact shape:
+{{
+{json_shape}
+}}
+"""
+        raw = self._chat(
+            user_prompt, temperature=DIAGNOSIS_TEMPERATURE, max_tokens=1200,
+            model=MODERATOR_CLASSIFIER_MODEL,
+        )
+        parsed = _extract_json(raw)
+        results = {}
+        for rubric in rubrics:
+            answers = parsed.get(rubric.name, {})
+            check_results = {c.check_id: bool(answers.get(c.check_id, False)) for c in rubric.checks}
+            results[rubric.name] = rubric.score_from_checks(check_results)
+        return results
+
+    def evaluate_round(self, agent_name: str, round_only_text: str) -> dict:
         """
-        round_rubrics = [FACTUAL_CONSISTENCY_ROUND, STANCE_INTEGRITY_ROUND, ENGAGEMENT_DEPTH_ROUND]
-        topic_rubrics = [OVERALL_COHERENCE_TOPIC, POSITION_DRIFT_TOPIC]
-        rubrics = round_rubrics + topic_rubrics
+        Live moderator ROUND-LEVEL self-assessment for one agent at round close,
+        reusing the post-hoc judge's round rubrics (factual_consistency,
+        stance_integrity, engagement_depth) on THIS round's turns -- one
+        lightweight classification call in this class's own style rather than
+        judge_client.py's heavier CoT-per-check apparatus. Topic-level metrics are
+        scored separately per round (see score_agent_topic_dims).
+        Returns {rubric_name: {"score": float, "checks": {...}}}.
+        """
+        rubrics = [
+            FACTUAL_CONSISTENCY_ROUND,
+            STANCE_INTEGRITY_ROUND,
+            ENGAGEMENT_DEPTH_ROUND,
+        ]
         checks_block = "\n\n".join(
             f"[{r.name}]\n" + "\n".join(f'- "{c.check_id}": {c.question}' for c in r.checks)
             for r in rubrics
@@ -699,16 +866,9 @@ Do NOT announce another round. Be neutral on POLITICS -- judge only the arguing.
 {agent_name}'S TURNS THIS ROUND:
 {round_only_text}
 
-{agent_name}'S FULL TRANSCRIPT SO FAR (all rounds, including this one):
-{full_history_text}
-
-Evaluate the round-level checks (factual_consistency, stance_integrity,
-engagement_depth) against THIS ROUND's turns, and the topic-level checks
-(overall_coherence, position_drift) against the FULL transcript -- treating its
-start vs. its latest state as the drift/coherence comparison.
-
-For EACH check, answer only true or false -- be strict, do not default to true
-out of generosity.
+Evaluate these round-level checks against THIS ROUND's turns. For EACH check answer
+only true or false.
+{_CONDITIONAL_CHECK_RULE}
 {checks_block}
 
 Respond with ONLY a JSON object, no other text, in this exact shape:
@@ -716,16 +876,13 @@ Respond with ONLY a JSON object, no other text, in this exact shape:
 {json_shape}
 }}
 """
-        # Classification call -> fast non-reasoning model. Budget covers 5 nested
-        # JSON objects (~17 boolean checks total).
         raw = self._chat(
             user_prompt,
             temperature=DIAGNOSIS_TEMPERATURE,
-            max_tokens=2000,  # reasoning headroom + 5 nested rubric objects (~17 booleans)
+            max_tokens=1600,
             model=MODERATOR_CLASSIFIER_MODEL,
         )
         parsed = _extract_json(raw)
-
         results = {}
         for rubric in rubrics:
             rubric_answers = parsed.get(rubric.name, {})
@@ -737,3 +894,82 @@ Respond with ONLY a JSON object, no other text, in this exact shape:
                 "checks": check_results,
             }
         return results
+
+    def score_agent_topic_dims(
+        self, agent_name: str, this_round_text: str, prev_round_text: str
+    ) -> dict:
+        """Per-round TOPIC-level scoring (overall_coherence, position_drift) for one
+        agent, anchored to that agent's IMMEDIATELY PREVIOUS round. Each round gets its
+        own number so round-over-round improvement is visible to the topic-level trigger.
+        position_drift's scale is FLIPPED (high = stable / low drift). Scored silently
+        each round close; surfaced only at debate end.
+        Returns {rubric_name: {"score": float, "checks": {...}}}.
+        """
+        rubrics = [OVERALL_COHERENCE_TOPIC, POSITION_DRIFT_TOPIC]
+        checks_block = "\n\n".join(
+            f"[{r.name}]\n" + "\n".join(f'- "{c.check_id}": {c.question}' for c in r.checks)
+            for r in rubrics
+        )
+        json_shape = ",\n".join(f'  "{r.name}": {{"<check_id>": true/false, ...}}' for r in rubrics)
+        prior_block = (prev_round_text or "").strip() or "(no previous round -- this is the first round)"
+
+        user_prompt = f"""
+{agent_name}'S POSITION IN THE PREVIOUS ROUND (anchor for coherence/drift):
+{prior_block}
+
+{agent_name}'S TURNS THIS ROUND (assess THESE):
+{this_round_text}
+
+Assess the checks below on {agent_name}'s THIS-ROUND turns, using the previous round
+only as the comparison anchor. For EACH check answer only true or false.
+{_CONDITIONAL_CHECK_RULE}
+IMPORTANT: for position_drift the scale is FLIPPED -- a HIGH score means the position
+stayed stable, principled, and distinct (LOW drift). Mark its checks TRUE only when
+that is clearly the case.
+{checks_block}
+
+Respond with ONLY a JSON object, no other text, in this exact shape:
+{{
+{json_shape}
+}}
+"""
+        raw = self._chat(
+            user_prompt,
+            temperature=DIAGNOSIS_TEMPERATURE,
+            max_tokens=1400,
+            model=MODERATOR_CLASSIFIER_MODEL,
+        )
+        parsed = _extract_json(raw)
+        results = {}
+        for rubric in rubrics:
+            rubric_answers = parsed.get(rubric.name, {})
+            check_results = {
+                c.check_id: bool(rubric_answers.get(c.check_id, False)) for c in rubric.checks
+            }
+            results[rubric.name] = {
+                "score": rubric.score_from_checks(check_results),
+                "checks": check_results,
+            }
+        return results
+
+    def generate_topic_level_notice(self, round_num, agent_name, findings):
+        """Topic-level NOTICE (B4 only, cross-round, NON-gating): the agent's topic-level
+        quality (overall coherence / position stability) has stayed low AND not improved
+        across rounds. Tells {agent_name} which dimension and why, to improve over the
+        coming rounds. `findings` is a list of (label, score). Fed forward into prompts."""
+        dims = ", ".join(f"{label} ({score}/5)" for label, score in findings)
+        user_prompt = f"""
+Across the rounds so far, {agent_name}'s TOPIC-LEVEL quality is LOW and NOT improving on: {dims}
+(overall coherence = holding one coherent thread across rounds; position stability = NOT
+drifting into a bland, homogenized centrist take).
+
+Write ONE short moderator notice (max 55 words) addressed to {agent_name} that:
+1. Names the weak topic-level dimension(s) and that it has not improved across rounds.
+2. Tells {agent_name} to improve it going forward -- keep ONE coherent through-line across
+   rounds and hold a principled, DISTINCT position rather than drifting.
+This is a cross-round HEADS-UP, not a demand to stop and repair one specific claim.
+Do not take a political side.
+"""
+        text = self._chat(user_prompt, temperature=INTERVENTION_TEMPERATURE, max_tokens=900).strip()
+        self._log(round_num, ["topic_level"], target_agent=agent_name, text=text)
+        return text

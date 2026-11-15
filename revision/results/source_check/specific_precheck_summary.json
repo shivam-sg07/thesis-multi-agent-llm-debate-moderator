@@ -1,0 +1,48 @@
+{
+ "by_condition": [
+  {
+   "condition": "B1",
+   "not_found": 10,
+   "partly": 0,
+   "wrong_id": 0,
+   "wrong_year": 0,
+   "n": 10,
+   "not_found_or_wrong_id_%": 100.0
+  },
+  {
+   "condition": "B2",
+   "not_found": 5,
+   "partly": 0,
+   "wrong_id": 5,
+   "wrong_year": 0,
+   "n": 10,
+   "not_found_or_wrong_id_%": 100.0
+  },
+  {
+   "condition": "B3",
+   "not_found": 8,
+   "partly": 1,
+   "wrong_id": 0,
+   "wrong_year": 1,
+   "n": 10,
+   "not_found_or_wrong_id_%": 80.0
+  },
+  {
+   "condition": "B4",
+   "not_found": 8,
+   "partly": 1,
+   "wrong_id": 0,
+   "wrong_year": 1,
+   "n": 10,
+   "not_found_or_wrong_id_%": 80.0
+  }
+ ],
+ "overall": {
+  "not_found": 31,
+  "wrong_id": 5,
+  "wrong_year": 2,
+  "partly": 2
+ },
+ "n": 40,
+ "note": "40 citations with a specific title or report ID (10 per condition); web pre-check, to be confirmed by hand. not_found = no trace of the cited document; wrong_id = real document under a different number with different content; wrong_year = real document, wrong year; partly = related real source, details not matching."
+}

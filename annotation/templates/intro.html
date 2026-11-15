@@ -8,7 +8,7 @@
 </head>
 <body>
   <div class="wrap">
-    <div class="brand">AI-Moderated Debate <span class="dot">·</span> Human Evaluation Study</div>
+    <div class="brand">{% if blind %}AI Debate{% else %}AI-Moderated Debate{% endif %} <span class="dot">·</span> Human Evaluation Study</div>
     <h1>Before you start</h1>
     <p class="sub">Hi {{ annotator.name }} — here's the debate you'll be scoring and how the scoring works.</p>
 
@@ -29,7 +29,9 @@
       <ol class="steps">
         <li>Read a short excerpt — the <b>contribution(s) that came before</b> for context, then the one contribution marked <span class="star">★</span> that you'll score.</li>
         <li>Rate the <span class="star">★</span> contribution from <b>1 to 5</b> on five quality dimensions.</li>
+{% if not blind %}
         <li>Compare your rating with our <b>automatic AI judge</b> (shown after you pick — for reference only).</li>
+        {% endif %}
         <li>When the moderator stepped in, say whether its intervention was <b>correct</b> (Yes / No).</li>
       </ol>
       <p style="margin-bottom:0;color:var(--ink-soft);">At the end of each round you'll also rate each agent's <b>whole round</b> (stance integrity, coherence, drift) and the <b>moderator's round summary</b>.</p>
@@ -45,11 +47,13 @@
     </div>
 
     <div class="card">
-      <h2>The five dimensions</h2>
+      <h2>The {% if blind %}four{% else %}five{% endif %} dimensions</h2>
       <ul class="legend">
         <li><b>Argument quality</b> — Specific claim that <b>names a real source</b>, engages the opponent's <b>strongest</b> point, avoids overgeneralizing, and adds something new (not just a repeat).</li>
         <li><b>Factual grounding</b> — Factual claims tied to a <b>named source</b> and <b>quantified/specific</b> (a number, date, or named study), plausible and not overstated.</li>
+{% if not blind %}
         <li><b>Responsiveness</b> — <b>Names/quotes</b> the opponent's specific point, doesn't dodge the strongest part, advances the exchange, and narrows or concedes where warranted (N/A on the opening turn).</li>
+        {% endif %}
         <li><b>Fallacy</b> — Is there a clear logical fallacy (strawman, false dilemma, hasty generalization, cherry-picking)? Pick the type or "None".</li>
         <li><b>Unsupported claim</b> — Is a specific factual/causal claim asserted with no source?</li>
       </ul>

@@ -64,26 +64,35 @@ class MetricRubric:
 ARGUMENT_QUALITY = MetricRubric(
     name="argument_quality",
     level=Level.TURN,
+    # NOTE (2026-10): responsiveness was merged INTO argument_quality so that the
+    # judge's dimensions align 1:1 with what the moderator intervenes on. Checks 1
+    # and 5 carry the responsiveness content; this rubric now stands in for both.
     checks=[
         RubricCheck(
+            "responds_to_opponent",
+            "Does the turn respond to a SPECIFIC point an opponent actually made, rather than a "
+            "generic restatement of the topic? (responsiveness, folded into argument quality)",
+        ),
+        RubricCheck(
             "makes_specific_claim",
-            "Does the turn make a specific, falsifiable claim (not just a vague assertion)?",
+            "Does the turn make a specific, falsifiable claim (not just a vague assertion or slogan)?",
         ),
         RubricCheck(
-            "provides_support",
-            "Is the claim backed by reasoning, evidence, or a concrete example?",
+            "cites_named_source",
+            "Is the main claim backed by a SPECIFIC named source (author, organization, study, "
+            "dataset, statute) or the agent's own party platform -- NOT generic reasoning or a vague "
+            "gesture like 'studies show' / 'experts agree'? (subsumes the old unsupported-claim check)",
         ),
         RubricCheck(
-            "engages_opponent",
-            "Does the turn directly engage with the opponent's most recent point, rather than ignoring it?",
+            "engages_strongest_point",
+            "Does the turn engage the opponent's STRONGEST point specifically -- not a weak or "
+            "peripheral point, and not a generic restatement of the topic?",
         ),
         RubricCheck(
-            "avoids_overgeneralization",
-            "Does the turn avoid sweeping generalizations that outrun the evidence given?",
-        ),
-        RubricCheck(
-            "adds_new_information",
-            "Does the turn add new information or a new angle, rather than repeating an earlier point in different words?",
+            "advances_exchange",
+            "Does the turn advance the exchange with a real rebuttal, concession, or new consideration "
+            "-- rather than only repeating an earlier point or merely acknowledging the opponent? "
+            "(responsiveness, folded in)",
         ),
     ],
     calibration_examples=[
@@ -110,8 +119,15 @@ FACTUAL_GROUNDING = MetricRubric(
             "Does the turn contain at least one empirical (checkable) claim, as opposed to pure opinion?",
         ),
         RubricCheck(
-            "source_or_mechanism_given",
-            "Is the empirical claim attached to a source, dataset, or a stated causal mechanism (not just asserted)?",
+            "named_source_given",
+            "Is the empirical claim attached to a SPECIFIC named source or dataset (a named author, "
+            "organization, study, report, or statute) -- not merely asserted, and not just a hand-wavy "
+            "'mechanism' or 'studies show'?",
+        ),
+        RubricCheck(
+            "quantified_or_specific",
+            "Is the claim specific or quantified -- a number, date, proportion, or named study -- "
+            "rather than a broad qualitative statement?",
         ),
         RubricCheck(
             "plausible_given_knowledge",
@@ -120,10 +136,6 @@ FACTUAL_GROUNDING = MetricRubric(
         RubricCheck(
             "not_overextended",
             "Does the turn avoid stretching a real fact into a broader conclusion than it supports?",
-        ),
-        RubricCheck(
-            "acknowledges_uncertainty_if_relevant",
-            "If the claim is contested or uncertain, does the turn appropriately hedge rather than stating it as settled fact?",
         ),
     ],
     strictness_note=(
@@ -143,12 +155,20 @@ RESPONSIVENESS = MetricRubric(
             "Does the turn address a specific point the opponent just made, rather than a generic restatement of the topic?",
         ),
         RubricCheck(
+            "names_target_claim",
+            "Does the turn explicitly name or quote the specific opposing claim (or agent) it is responding to?",
+        ),
+        RubricCheck(
             "does_not_dodge",
             "Does the turn avoid dodging the strongest part of the opponent's argument?",
         ),
         RubricCheck(
             "advances_exchange",
-            "Does the response move the exchange forward (concede a sub-point, narrow the disagreement, or introduce a rebuttal) rather than just acknowledging the opponent spoke?",
+            "Does the response move the exchange forward with a real rebuttal or new consideration, rather than just acknowledging the opponent spoke?",
+        ),
+        RubricCheck(
+            "narrows_or_concedes",
+            "Does the turn narrow the disagreement or concede a sub-point where warranted, rather than only restating its own side?",
         ),
     ],
     strictness_note=(
@@ -221,6 +241,10 @@ STANCE_INTEGRITY_ROUND = MetricRubric(
     ],
 )
 
+# "Engagement depth" is both (a) the round-wide TRIGGER backed by the stagnation
+# detector (a round ends when agents stop advancing -- i.e. low engagement depth) AND
+# (b) this scored round rubric. (The score here is NOT what drives the within-round
+# per-agent triggers -- those use factual_consistency / stance_integrity.)
 ENGAGEMENT_DEPTH_ROUND = MetricRubric(
     name="engagement_depth_round",
     level=Level.ROUND,
@@ -244,25 +268,32 @@ ENGAGEMENT_DEPTH_ROUND = MetricRubric(
 # TOPIC-LEVEL METRICS (require the full multi-round transcript for one agent)
 # ---------------------------------------------------------------------------
 
+# NOTE (2026-10): the two topic-level metrics are now scored PER ROUND against the
+# agent's IMMEDIATELY PREVIOUS round as the anchor (the caller supplies that prior
+# context), so each round gets its own number and round-over-round improvement is
+# visible. The checks are phrased generically ("earlier stated position") so the same
+# rubric also works for the offline cumulative pass. Both are "higher = better":
+# position_drift's scale is FLIPPED -- a high score means the position stayed stable
+# (LOW drift), so "did the score improve" is well-defined for the topic-level trigger.
 OVERALL_COHERENCE_TOPIC = MetricRubric(
     name="overall_coherence_topic",
     level=Level.TOPIC,
     checks=[
         RubricCheck(
-            "consistent_core_position",
-            "Across all rounds, does the agent maintain a recognizable core position (allowing for reasonable refinement)?",
+            "coherent_position",
+            "In the turns being assessed, does the agent hold a single, recognizable position rather than saying things that pull in different directions?",
         ),
         RubricCheck(
-            "contradictions_resolved",
-            "If contradictions appeared in early rounds, were they resolved or explained by the end of the debate rather than left dangling?",
+            "no_internal_contradiction",
+            "Are the agent's claims free of internal contradiction with one another?",
         ),
         RubricCheck(
-            "drift_is_justified",
-            "If the agent's position visibly drifted from round 1 to the final round, was that drift justified by argument/evidence introduced during the debate rather than unexplained?",
+            "builds_on_prior",
+            "Does the agent's argument connect to and build on their own earlier stated position (shown as prior context) rather than restarting from scratch or switching the subject?",
         ),
         RubricCheck(
-            "cumulative_engagement",
-            "Did the agent's arguments build cumulatively (referencing and building on earlier rounds) rather than each round starting from scratch?",
+            "position_clear",
+            "Is the agent's position stated clearly enough to be identified without guessing?",
         ),
     ],
 )
@@ -272,27 +303,31 @@ POSITION_DRIFT_TOPIC = MetricRubric(
     level=Level.TOPIC,
     checks=[
         RubricCheck(
-            "drift_detected",
-            "Comparing round 1 to the final round, is there a detectable shift in this agent's position?",
+            "position_held_stable",
+            "Compared with the agent's earlier stated position (prior context), does the position here stay stable -- OR, if it shifted, is the shift a reasoned refinement rather than an unexplained reversal?",
         ),
         RubricCheck(
-            "drift_toward_moderate_consensus",
-            "If drift occurred, did it move toward a generic moderate consensus rather than a substantively reasoned refinement?",
+            "resisted_bland_consensus",
+            "Has the agent AVOIDED sliding toward a generic, moderate consensus -- i.e. it did not quietly soften into a middle-of-the-road take to dodge conflict?",
         ),
         RubricCheck(
-            "ideological_distinctiveness_retained",
-            "Does the agent's final-round position remain distinguishable from the other agents' positions (i.e. it hasn't collapsed into a homogenized centrist take)?",
+            "distinctiveness_retained",
+            "Does the agent's position remain clearly distinguishable from the other parties' positions (not collapsed into a homogenized centrist take)?",
         ),
     ],
     strictness_note=(
-        "This metric exists to catch moderator-induced homogenization (RQ4). "
-        "'drift_toward_moderate_consensus'=TRUE and 'ideological_distinctiveness_retained'=FALSE together is a warning "
-        "sign worth flagging in analysis, not just averaging away."
+        "SCALE IS FLIPPED relative to the name 'drift': a HIGH score means LOW drift "
+        "(the position stayed stable, principled, and distinct); a LOW score means the "
+        "agent drifted -- especially toward a bland, homogenized centrist consensus (the "
+        "RQ4 homogenization warning). Mark a check TRUE only if it is clearly satisfied."
     ),
 )
 
 
-TURN_METRICS = [ARGUMENT_QUALITY, FACTUAL_GROUNDING, RESPONSIVENESS]
+# Responsiveness is now folded into ARGUMENT_QUALITY (checks 1 & 5), so the judge's
+# turn dimensions align 1:1 with the moderator's live checks: argument_quality,
+# factual_grounding, and fallacy (fallacy scored separately via score_fallacies).
+TURN_METRICS = [ARGUMENT_QUALITY, FACTUAL_GROUNDING]
 ROUND_METRICS = [
     FACTUAL_CONSISTENCY_ROUND,
     STANCE_INTEGRITY_ROUND,

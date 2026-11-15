@@ -11,7 +11,7 @@ Flow:
     the page polls /api/status/<id> and renders each response as a box (agent
     turns get a colored border by party; the moderator gets a grey box). Each
     debater box shows live evaluation metrics (argument quality, factual
-    grounding, responsiveness, fallacy count) scored by the LLM judge.
+    grounding, fallacy) scored by the LLM judge.
 """
 
 import os
@@ -80,12 +80,11 @@ BASELINE_HINTS = {
 # ---------------------------------------------------------------------------
 # Per-metric icon + a single punchy one-liner (kept SHORT on purpose).
 _METRIC_META = {
-    "argument_quality":          ("🎯", "Sharp, backed, and fresh?"),
-    "factual_grounding":         ("📊", "Facts real — and not stretched?"),
-    "responsiveness":            ("↔️", "Actually answers the opponent? (N/A on the opening turn.)"),
+    "argument_quality":          ("🎯", "Specific, source-named, engages & answers the opponent's strongest point?"),
+    "factual_grounding":         ("📊", "Named source, quantified, accurate, not stretched?"),
     "factual_consistency_round": ("🧩", "Stayed consistent all round?"),
     "stance_integrity_round":    ("🧭", "Position held together?"),
-    "engagement_depth_round":    ("📈", "Did the round go somewhere?"),
+    "engagement_depth_round":    ("⏱️", "Kept advancing — or stalled/repeated?"),
     "overall_coherence_topic":   ("🧵", "One thread across the whole debate?"),
     "position_drift_topic":      ("🌀", "Drifted — toward mush or toward reason?"),
 }
@@ -93,22 +92,24 @@ _METRIC_META = {
 # Compact chip labels per sub-check (full question shown on hover). Keeps the
 # panel scannable instead of a wall of text.
 _CHIP_SHORT = {
-    "makes_specific_claim": "specific", "provides_support": "backed", "engages_opponent": "engages",
-    "avoids_overgeneralization": "no overreach", "adds_new_information": "fresh",
-    "empirical_claim_present": "checkable", "source_or_mechanism_given": "sourced",
-    "plausible_given_knowledge": "plausible", "not_overextended": "not stretched",
-    "acknowledges_uncertainty_if_relevant": "hedged",
-    "addresses_specific_point": "on-point", "does_not_dodge": "no dodge", "advances_exchange": "advances",
+    "makes_specific_claim": "specific", "cites_named_source": "named source",
+    "engages_strongest_point": "strongest point", "avoids_overgeneralization": "no overreach",
+    "adds_new_information": "fresh",
+    "empirical_claim_present": "checkable", "named_source_given": "named source",
+    "quantified_or_specific": "quantified", "plausible_given_knowledge": "plausible",
+    "not_overextended": "not stretched",
+    "addresses_specific_point": "on-point", "names_target_claim": "names target",
+    "does_not_dodge": "no dodge", "advances_exchange": "advances", "narrows_or_concedes": "narrows/concedes",
     "no_internal_contradiction": "consistent", "challenged_claims_addressed": "faces challenges",
     "no_silent_abandonment": "no silent drop", "evidence_used_consistently": "reuses evidence",
     "position_traceable": "traceable", "refinement_not_reversal": "refines, not flips",
     "no_unacknowledged_concession": "owns concessions",
     "round_progressed": "progressed", "moderator_intervention_used": "heeds moderator",
     "crux_identified_or_approached": "finds the crux",
-    "consistent_core_position": "consistent core", "contradictions_resolved": "resolves conflicts",
-    "drift_is_justified": "justified drift", "cumulative_engagement": "builds up",
-    "drift_detected": "shifted?", "drift_toward_moderate_consensus": "toward centrism?",
-    "ideological_distinctiveness_retained": "stays distinct",
+    "coherent_position": "one position", "builds_on_prior": "builds on prior",
+    "position_clear": "clear position",
+    "position_held_stable": "stable/principled", "resisted_bland_consensus": "resists mush",
+    "distinctiveness_retained": "stays distinct",
 }
 
 _FALLACY_DESCRIPTIONS = {
@@ -138,18 +139,12 @@ def _rubric_entry(rubric, baselines):
 
 METRIC_GUIDE = {
     # Turn-level judge metrics: scored on EVERY run regardless of baseline.
-    "turn": [_rubric_entry(r, ALL_BASELINES) for r in TURN_METRICS] + [{
-        "emoji": "🔖", "label": "Sources Cited",
-        "blurb": "How many sources the turn actually names — a quick rigor gauge.",
-        "baselines": ALL_BASELINES, "chips": [], "note": "approx. auto-count",
-    }],
-    # Moderator checks -- baseline-specific (see `baselines`).
+    # (Source-naming is already captured inside argument quality's "named source"
+    # check, so there is no separate "sources cited" count.)
+    "turn": [_rubric_entry(r, ALL_BASELINES) for r in TURN_METRICS],
+    # Moderator triggers -- the same three dimensions the judge scores, so what is
+    # moderated matches what is measured. Baseline-specific (see `baselines`).
     "issues": {
-        "factual_error": {
-            "emoji": "🔎",
-            "blurb": "A statement that is actually FALSE (a wrong number/fact). An uncited but correct claim passes.",
-            "baselines": [3, 4],  # the fact-checker (B3) and the full mediator (B4)
-        },
         "fallacy": {
             "emoji": "⚠️",
             "blurb": "A logical fallacy that distorts the argument:",
@@ -159,10 +154,15 @@ METRIC_GUIDE = {
                 for t in FALLACY_TYPES if t != "none"
             ],
         },
-        "unsupported_claim": {
+        "argument_quality": {
             "emoji": "❓",
-            "blurb": "A fact or causal claim with no named source (includes stating correlation as causation).",
+            "blurb": "A main factual, statistical, or causal claim left without a named source, OR a turn that names an opponent but offers no real counter to their point.",
             "baselines": [4],  # only the full mediator
+        },
+        "factual_grounding": {
+            "emoji": "🔎",
+            "blurb": "A statement that is false, a misattributed or invented citation, or a real fact stretched into a broader conclusion than it supports. An uncited but correct claim passes.",
+            "baselines": [3, 4],  # the fact-checker (B3) and the full mediator (B4)
         },
     },
     # Round-level self-assessment: only the full mediator (B4) produces it.
@@ -170,53 +170,13 @@ METRIC_GUIDE = {
         _rubric_entry(FACTUAL_CONSISTENCY_ROUND, [4]),
         _rubric_entry(STANCE_INTEGRITY_ROUND, [4]),
         _rubric_entry(ENGAGEMENT_DEPTH_ROUND, [4]),
+    ],
+    # Topic-level self-assessment (whole-debate arc): only the full mediator (B4).
+    "topic": [
         _rubric_entry(OVERALL_COHERENCE_TOPIC, [4]),
         _rubric_entry(POSITION_DRIFT_TOPIC, [4]),
     ],
 }
-
-
-# ---------------------------------------------------------------------------
-# "Sources cited" -- a cheap, no-API heuristic count of how many distinct sources
-# a turn names (agency/think-tank acronyms, "<Org> Council/Institute/…", statutes,
-# "YYYY study", "Org's … report", "according to X"). Nearby matches are merged so
-# one citation ("DEA's 2024 National Drug Threat Assessment") counts once.
-# Approximate by design -- a comparative signal of how well-sourced a turn is.
-# ---------------------------------------------------------------------------
-_SRC_ACRONYMS = (r"CBP|DEA|DHS|GAO|ICE|NAS|EPI|CBO|BLS|FBI|IRS|EIA|SSA|USDA|WHO|OECD|IMF|CDC|CIA|"
-                 r"Pew|Gallup|Cato|CATO|FAIR|ITEP|AIC|MPI|UNHCR|WOLA|Interpol|OASDI|CHIPS")
-_SRC_DOC = (r"stud(?:y|ies)|reports?|data|research|analys[ei]s|estimates?|assessment|survey|"
-            r"findings?|index|reviews?|projections?|records?|statistics|bulletin")
-_SRC_ORG = (r"Institutes?|Councils?|Bureau|Administration|Departments?|Office|Cent(?:er|re)|Project|"
-            r"Foundation|Academ(?:y|ies)|Agency|Service|Commission|Universit(?:y|ies)|Committee|Reserve|Patrol")
-
-_SOURCE_PATTERNS = [
-    re.compile(r"\b\d+\s*U\.?\s?S\.?\s?C\.?"),                                    # statute: 8 U.S.C.
-    re.compile(r"\b(?:%s)\b" % _SRC_ACRONYMS),                                   # agency / think-tank acronyms
-    re.compile(r"\b[A-Z][A-Za-z.&'-]+(?:\s+(?:of|for|and|the|on|[A-Z][A-Za-z.&'-]+)){0,5}\s+(?:%s)\b" % _SRC_ORG),
-    re.compile(r"\b(?:%s)\s+(?:of|for|on)\s+[A-Z][A-Za-z.&'-]+(?:\s+(?:and\s+)?[A-Z][A-Za-z.&'-]+){0,4}" % _SRC_ORG),
-    re.compile(r"\b(?:19|20)\d\d\s+(?:%s)\b" % _SRC_DOC),                         # "2017 study"
-    re.compile(r"[A-Za-z.&'’-]+['’]s\s+(?:\d{4}\s+)?(?:[A-Z][A-Za-z.&'-]+\s+){0,4}(?:%s)\b" % _SRC_DOC),
-    re.compile(r"[Aa]ccording to\s+[A-Z][A-Za-z.&'-]+"),
-]
-
-
-def _count_sources(text: str, gap: int = 18) -> int:
-    spans = []
-    for pat in _SOURCE_PATTERNS:
-        for m in pat.finditer(text or ""):
-            if m.end() > m.start():
-                spans.append((m.start(), m.end()))
-    if not spans:
-        return 0
-    spans.sort()
-    groups = [list(spans[0])]
-    for s, e in spans[1:]:
-        if s <= groups[-1][1] + gap:  # overlapping / adjacent -> same citation
-            groups[-1][1] = max(groups[-1][1], e)
-        else:
-            groups.append([s, e])
-    return len(groups)
 
 
 # In-memory registry of debates: id -> dict(status, config, turns, error).
@@ -251,6 +211,10 @@ def _build_state(topic, num_agents, use_rag, baseline, total_rounds):
         debate_started=False,
         active_agents=active,
         agent_feedback={},
+        argument_quality_flags={},
+        round_trigger_last_fired={},
+        topic_trigger_reset={},
+        topic_trigger_checked={},
         round_directive="",
         baseline=baseline,
         use_moderator=baseline in (3, 4),  # derived; 3=error-checker, 4=full mediator
@@ -278,14 +242,11 @@ def _flatten_turns(state):
 # live scoring
 # ---------------------------------------------------------------------------
 def _score_debater_turn(turn, is_opening=False, diagnosis=None, moderator_on=True):
-    """Turn-level judge metrics (mirrors evaluation/scorer.score_turn), with two
-    UI-correctness fixes:
-      - responsiveness is N/A on the OPENING turn (it responds to nothing, so a
-        judge score there is meaningless);
-      - the fallacy / unsupported-claim readout comes from the MODERATOR's own
-        per-turn diagnosis when the moderator is on (so the agent box matches the
-        moderator box), and only falls back to an independent judge fallacy count
-        when there is no moderator.
+    """Turn-level judge metrics (mirrors evaluation/scorer.score_turn). The
+    argument-quality / factual-grounding / fallacy issue readout comes from the
+    MODERATOR's own per-turn diagnosis when the moderator is on (so the agent box
+    matches the moderator box), and only falls back to an independent judge fallacy
+    count when there is no moderator.
     """
     text = turn["content"]
     rag_chunks = [
@@ -293,10 +254,7 @@ def _score_debater_turn(turn, is_opening=False, diagnosis=None, moderator_on=Tru
         if isinstance(c, dict) and c.get("text")
     ]
     out = {}
-    for rubric in TURN_METRICS:  # argument_quality, factual_grounding, responsiveness
-        if rubric.name == "responsiveness" and is_opening:
-            out["responsiveness"] = None  # opening turn responds to nothing
-            continue
+    for rubric in TURN_METRICS:  # argument_quality (incl. responsiveness), factual_grounding
         if rubric.name == "factual_grounding" and rag_chunks:
             evidence = "\n".join(f"- {c}" for c in rag_chunks)
             ctx = f"{text}\n\nRETRIEVED EVIDENCE FOR THIS TURN:\n{evidence}"
@@ -304,24 +262,22 @@ def _score_debater_turn(turn, is_opening=False, diagnosis=None, moderator_on=Tru
             ctx = text
         out[rubric.name] = score_rubric_metric(rubric, "DEBATE TURN", ctx)["score"]
 
-    # Cheap no-API signal of how well-sourced the turn is.
-    out["sources_cited"] = _count_sources(text)
-
     # Issues readout -- keep it consistent with the moderator box.
     if diagnosis is not None:  # a freshly-diagnosed new-argument turn (moderator on)
         out["issue_source"] = "moderator"
         # Only surface the checks the moderator actually ran for this baseline:
-        # B4 checks fallacy + unsupported + factual; B3 (fact-checker) checks factual only.
+        # B4 checks fallacy + argument quality + factual grounding; B3 (fact-checker)
+        # checks factual grounding only.
         checked = []
         if "fallacy_detected" in diagnosis:
             out["fallacy"] = diagnosis.get("fallacy")  # fallacy type string, or None
             checked.append("fallacy")
-        if "unsupported_claim_detected" in diagnosis:
-            out["unsupported_claim"] = bool(diagnosis.get("unsupported_claim_detected"))
-            checked.append("unsupported")
-        if "factual_error_detected" in diagnosis:
-            out["factual_error"] = bool(diagnosis.get("factual_error_detected"))
-            checked.append("factual")
+        if "argument_quality_detected" in diagnosis:
+            out["aq_issue"] = bool(diagnosis.get("argument_quality_detected"))
+            checked.append("aq")
+        if "factual_grounding_detected" in diagnosis:
+            out["fg_issue"] = bool(diagnosis.get("factual_grounding_detected"))
+            checked.append("fg")
         out["checked"] = checked
     elif moderator_on:  # a resolution (DEFEND/REVISE/RETRACT) turn -- not diagnosed as a new claim
         out["issue_source"] = "resolution"
@@ -364,6 +320,8 @@ def _run_debate(debate_id, topic, num_agents, use_rag, baseline, total_rounds):
         seen = 0
         debater_count = 0  # to detect the opening (first debater turn overall)
         while state["current_round"] <= state["total_rounds"]:
+            if rec.get("stop_requested"):  # user hit "Stop debate" -- end cleanly
+                break
             state = agent_turn_node(state)
             all_turns = _flatten_turns(state)
             new_turns = all_turns[seen:]
@@ -379,6 +337,9 @@ def _run_debate(debate_id, topic, num_agents, use_rag, baseline, total_rounds):
                     "turn_number": t.get("turn_number"),
                     "round": t.get("_round"),  # for round dividers in the UI
                     "is_moderator": is_mod,
+                    "is_repair": bool(t.get("is_repair")),  # DEFEND/REVISE/RETRACT turn
+                    "mod_scope": t.get("mod_scope"),   # 'turn' | 'round' | 'summary' | None
+                    "mod_label": t.get("mod_label"),   # trigger dimension name for the tag
                     "color": AGENT_COLORS.get(t["agent_name"]),
                     "metrics": None,
                     "metrics_status": "n/a" if is_mod else "pending",  # live metrics always on
@@ -414,7 +375,7 @@ def _run_debate(debate_id, topic, num_agents, use_rag, baseline, total_rounds):
                             entry["metrics"] = {"error": str(e)[:120]}
 
         with _LOCK:
-            rec["status"] = "done"
+            rec["status"] = "stopped" if rec.get("stop_requested") else "done"
     except Exception as e:
         import traceback
         traceback.print_exc()
@@ -484,24 +445,19 @@ def _metrics_text(t):
         parts.append(f"Argument quality {m['argument_quality']}/5")
     if m.get("factual_grounding") is not None:
         parts.append(f"Factual grounding {m['factual_grounding']}/5")
-    if "responsiveness" in m:
-        parts.append("Responsiveness N/A (opening)" if m["responsiveness"] is None
-                     else f"Responsiveness {m['responsiveness']}/5")
     src = m.get("issue_source")
     if src == "moderator":
         checked = m.get("checked") or []
         if "fallacy" in checked:
             parts.append(f"Fallacy: {m['fallacy']}" if m.get("fallacy") else "No fallacy")
-        if "unsupported" in checked:
-            parts.append("Unsupported claim: yes" if m.get("unsupported_claim") else "Unsupported claim: no")
-        if "factual" in checked:
-            parts.append("Factual error: yes" if m.get("factual_error") else "Factual error: no")
+        if "aq" in checked:
+            parts.append("Argument-quality issue: yes" if m.get("aq_issue") else "Argument-quality issue: no")
+        if "fg" in checked:
+            parts.append("Factual-grounding issue: yes" if m.get("fg_issue") else "Factual-grounding issue: no")
     elif src == "judge":
         parts.append(f"Fallacies: {m.get('fallacy_count', 0)}")
     elif src == "resolution":
         parts.append("(repair turn)")
-    if m.get("sources_cited") is not None:
-        parts.append(f"Sources cited: {m['sources_cited']}")
     return "Metrics: " + " | ".join(parts)
 
 
@@ -591,12 +547,13 @@ def api_start():
     baseline = max(1, min(4, int(data.get("baseline", 4))))  # 1..4 (see expose section 4)
     use_moderator = baseline in (3, 4)
     use_rag = bool(data.get("use_rag", True))
-    total_rounds = max(1, min(3, int(data.get("total_rounds", 3))))
+    total_rounds = max(1, min(5, int(data.get("total_rounds", 5))))
 
     debate_id = uuid.uuid4().hex[:12]
     DEBATES[debate_id] = {
         "status": "running",
         "error": None,
+        "stop_requested": False,  # set by /api/stop -> loop halts after the current turn
         "turns": [],
         "config": {
             "topic": topic["name"],
@@ -642,6 +599,20 @@ def api_status(debate_id):
             "config": rec["config"],
             "turns": rec["turns"],
         })
+
+
+@app.route("/api/stop/<debate_id>", methods=["POST"])
+def api_stop(debate_id):
+    """Request the running debate to halt. The background loop checks this flag
+    and stops cleanly after the current turn (mid-turn LLM calls can't be
+    interrupted), leaving all turns so far intact for export."""
+    rec = DEBATES.get(debate_id)
+    if rec is None:
+        return jsonify({"error": "not found"}), 404
+    with _LOCK:
+        if rec["status"] == "running":
+            rec["stop_requested"] = True
+    return jsonify({"ok": True, "status": rec["status"]})
 
 
 @app.route("/api/transcript/<debate_id>")

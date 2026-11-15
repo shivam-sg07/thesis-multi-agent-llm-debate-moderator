@@ -48,11 +48,20 @@ from sqlalchemy import (
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.join(BASE_DIR, "data")
-TRANSCRIPT_PATH = os.path.join(DATA_DIR, "sample_transcript.json")
+TRANSCRIPT_PATH = os.environ.get("TRANSCRIPT_PATH") or os.path.join(DATA_DIR, "sample_transcript.json")
+# BLIND_MODE=1 hides the AI-judge score chips (blind cross-condition study; see revision/).
+BLIND_MODE = os.environ.get("BLIND_MODE", "").strip() == "1"
 
 # Token that gates /admin/export. MUST be set in production (empty => endpoint
 # refuses every request, so annotator data can never be downloaded anonymously).
 ADMIN_TOKEN = os.environ.get("ADMIN_TOKEN", "").strip()
+
+# CSV_DIR=<folder>: additionally append every saved annotation row to
+# <folder>/<table>.csv (e.g. turn_annotations.csv). For local studies without a
+# hosted database. Unset -> behaviour unchanged.
+CSV_DIR = (os.environ.get("CSV_DIR") or "").strip()
+if CSV_DIR:
+    os.makedirs(CSV_DIR, exist_ok=True)
 
 app = Flask(__name__)
 # Session just holds the annotator's profile + a per-session id. Override in prod.
@@ -257,6 +266,11 @@ FINAL_COLUMNS = [
 _metadata = MetaData()
 
 
+# Blind cross-condition study: rate only the dimensions the experiment's judge
+# scores (responsiveness is folded into argument quality there), so the
+# responsiveness question is not shown.
+BLIND_CONFIG = {**CONFIG, "turn_metrics": [m for m in CONFIG["turn_metrics"] if m["key"] != "responsiveness"]}
+
 def _make_table(name: str, columns: list) -> Table:
     return Table(
         name, _metadata,
@@ -303,6 +317,14 @@ def _save_row(table: Table, columns: list, row: dict) -> None:
     data = {c: ("" if row.get(c) is None else str(row.get(c))) for c in columns}
     with _db_lock, _engine.begin() as conn:
         conn.execute(insert(table).values(**data))
+        if CSV_DIR:  # local studies: also append every row to <CSV_DIR>/<table>.csv
+            path = os.path.join(CSV_DIR, f"{table.name}.csv")
+            new = not os.path.exists(path)
+            with open(path, "a", newline="", encoding="utf-8") as fh:
+                w = csv.DictWriter(fh, fieldnames=columns)
+                if new:
+                    w.writeheader()
+                w.writerow(data)
 
 
 def _annotator_row(annotator: dict) -> dict:
@@ -324,7 +346,7 @@ def _annotator_row(annotator: dict) -> dict:
 # ---------------------------------------------------------------------------
 @app.route("/")
 def home():
-    return render_template("home.html", unknown=request.args.get("unknown"))
+    return render_template("home.html", unknown=request.args.get("unknown"), blind=BLIND_MODE)
 
 
 @app.route("/start", methods=["POST"])
@@ -360,21 +382,21 @@ def intro():
     if "annotator" not in session:
         return redirect(url_for("home"))
     t = load_transcript()
-    return render_template("intro.html", topic=t["topic"], annotator=session["annotator"])
+    return render_template("intro.html", topic=t["topic"], annotator=session["annotator"], blind=BLIND_MODE)
 
 
 @app.route("/annotate")
 def annotate():
     if "annotator" not in session:
         return redirect(url_for("home"))
-    return render_template("annotate.html", annotator=session["annotator"])
+    return render_template("annotate.html", annotator=session["annotator"], blind=BLIND_MODE)
 
 
 @app.route("/done")
 def done():
     if "annotator" not in session:
         return redirect(url_for("home"))
-    return render_template("done.html", annotator=session["annotator"])
+    return render_template("done.html", annotator=session["annotator"], blind=BLIND_MODE)
 
 
 # ---------------------------------------------------------------------------
@@ -391,12 +413,22 @@ def api_items():
         start_index = 0
     if start_index >= n:  # already finished everything -> restart from the top
         start_index = 0
+    items = t["items"]
+    if BLIND_MODE:
+        # Don't even send the judge's scores to the browser (CSS hiding alone would
+        # leave them readable in dev tools). save_turn reads them server-side.
+        import copy
+        items = copy.deepcopy(items)
+        for it in items:
+            for ag in [it.get("agent")] + list(it.get("agents") or []):
+                if isinstance(ag, dict) and isinstance(ag.get("llm_scores"), dict):
+                    ag["llm_scores"] = {k: None for k in ag["llm_scores"]}
     return jsonify({
         "debate_id": t["debate_id"],
         "topic": t["topic"],
         "topic_name": t["topic"]["name"],
-        "items": t["items"],
-        "config": CONFIG,
+        "items": items,
+        "config": BLIND_CONFIG if BLIND_MODE else CONFIG,
         "start_index": start_index,
     })
 

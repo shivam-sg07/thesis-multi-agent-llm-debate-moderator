@@ -1,0 +1,141 @@
+{
+ "n": 50,
+ "human_fixed": {
+  "yes": 42,
+  "partly": 5,
+  "no": 3
+ },
+ "human_fixed_yes_pct": 84.0,
+ "human_fixed_yes_ci95": [
+  71.5,
+  91.7
+ ],
+ "human_fixed_or_partly_pct": 94.0,
+ "new_problem_pct": 16.0,
+ "new_problem_ci95": [
+  8.3,
+  28.5
+ ],
+ "fixed_and_no_new_problem_pct": 72.0,
+ "moderator_verdicts": {
+  "accepted": 40,
+  "second_attempt": 7,
+  "unresolved": 3
+ },
+ "moderator_accept_pct": 80.0,
+ "crosstab_moderator_x_human": {
+  "accepted": {
+   "no": 0,
+   "partly": 0,
+   "yes": 40
+  },
+  "second_attempt": {
+   "no": 2,
+   "partly": 4,
+   "yes": 1
+  },
+  "unresolved": {
+   "no": 1,
+   "partly": 1,
+   "yes": 1
+  }
+ },
+ "agreement_accept_vs_fixed_pct": 96.0,
+ "agreement_accept_vs_fixed_or_partly_pct": 86.0,
+ "human_fixed_among_moderator_accepted_pct": 100.0,
+ "human_fixed_among_moderator_rejected_pct": 20.0,
+ "fisher_p_accept_vs_fixed": 0.0,
+ "by_agent_model": {
+  "Llama-3.3-70B-Instruct": {
+   "n": 18,
+   "fixed_yes_pct": 77.8,
+   "new_problem_pct": 16.7
+  },
+  "gpt-oss-120b": {
+   "n": 32,
+   "fixed_yes_pct": 87.5,
+   "new_problem_pct": 15.6
+  }
+ },
+ "items_not_fixed": [
+  {
+   "item": "R11",
+   "agent": "Constitution",
+   "agent_model": "Llama-3.3-70B-Instruct",
+   "moderator_verdict": "unresolved",
+   "newprob": "yes"
+  },
+  {
+   "item": "R36",
+   "agent": "Republican",
+   "agent_model": "gpt-oss-120b",
+   "moderator_verdict": "second_attempt",
+   "newprob": "no"
+  },
+  {
+   "item": "R47",
+   "agent": "Republican",
+   "agent_model": "gpt-oss-120b",
+   "moderator_verdict": "second_attempt",
+   "newprob": "yes"
+  }
+ ],
+ "items_new_problem": [
+  {
+   "item": "R06",
+   "agent": "Constitution",
+   "agent_model": "gpt-oss-120b",
+   "moderator_verdict": "accepted",
+   "fixed": "yes"
+  },
+  {
+   "item": "R07",
+   "agent": "Constitution",
+   "agent_model": "gpt-oss-120b",
+   "moderator_verdict": "accepted",
+   "fixed": "yes"
+  },
+  {
+   "item": "R11",
+   "agent": "Constitution",
+   "agent_model": "Llama-3.3-70B-Instruct",
+   "moderator_verdict": "unresolved",
+   "fixed": "no"
+  },
+  {
+   "item": "R16",
+   "agent": "Republican",
+   "agent_model": "Llama-3.3-70B-Instruct",
+   "moderator_verdict": "accepted",
+   "fixed": "yes"
+  },
+  {
+   "item": "R18",
+   "agent": "Constitution",
+   "agent_model": "Llama-3.3-70B-Instruct",
+   "moderator_verdict": "accepted",
+   "fixed": "yes"
+  },
+  {
+   "item": "R40",
+   "agent": "Constitution",
+   "agent_model": "gpt-oss-120b",
+   "moderator_verdict": "accepted",
+   "fixed": "yes"
+  },
+  {
+   "item": "R41",
+   "agent": "Constitution",
+   "agent_model": "gpt-oss-120b",
+   "moderator_verdict": "accepted",
+   "fixed": "yes"
+  },
+  {
+   "item": "R47",
+   "agent": "Republican",
+   "agent_model": "gpt-oss-120b",
+   "moderator_verdict": "second_attempt",
+   "fixed": "no"
+  }
+ ]
+}

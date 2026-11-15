@@ -1,0 +1,47 @@
+{
+ "repair_turns": 253,
+ "issues": 324,
+ "issues_with_self_label": 324,
+ "label_matches_action_pct": 91.7,
+ "confusion_self_to_actual": {
+  "DEFEND": {
+   "DEFEND": 99,
+   "REVISE": 18,
+   "RETRACT": 0
+  },
+  "REVISE": {
+   "DEFEND": 7,
+   "REVISE": 131,
+   "RETRACT": 1
+  },
+  "RETRACT": {
+   "DEFEND": 0,
+   "REVISE": 1,
+   "RETRACT": 67
+  }
+ },
+ "actual_action_pct": {
+  "DEFEND": 32.7,
+  "REVISE": 46.3,
+  "RETRACT": 21.0
+ },
+ "moved_to_middle_pct": 38.3,
+ "moved_to_middle_by_self_label_pct": {
+  "DEFEND": 5.1,
+  "REVISE": 51.1,
+  "RETRACT": 69.1
+ },
+ "by_agent_model": {
+  "Llama-3.3-70B-Instruct": {
+   "issues": 107,
+   "label_match_pct": 86.0,
+   "moved_to_middle_pct": 29.9
+  },
+  "gpt-oss-120b": {
+   "issues": 217,
+   "label_match_pct": 94.5,
+   "moved_to_middle_pct": 42.4
+  }
+ },
+ "classifier": "meta-llama/Llama-3.3-70B-Instruct"
+}

@@ -55,7 +55,7 @@ NUM_RUNS_PER_TOPIC = 1
 # stagnation trigger fires, or at the Tmax safeguard if a round never stagnates.
 # The debate ends after the last round's close. See debate_graph._finish_round.
 # One topic per invocation (MAX_TOPICS).
-MAX_ROUNDS = 3
+MAX_ROUNDS = 5
 MAX_TOPICS = 1
 
 # Toggle for before/after comparison -- same topics/agents/rounds, only this changes.
@@ -92,9 +92,13 @@ def initialize_debate_state(
         debate_started=False,
         active_agents=None,  # None -> debate_graph._active falls back to all five agents (CLI default)
         agent_feedback={},
+        argument_quality_flags={},
+        round_trigger_last_fired={},
+        topic_trigger_reset={},
+        topic_trigger_checked={},
         round_directive="",
         baseline=baseline,
-        use_moderator=baseline in (3, 4),
+        use_moderator=baseline in (3, 4, 5),
         moderator=None,
         stagnation_level=0,
         debater_turns_this_round=0,
@@ -102,20 +106,23 @@ def initialize_debate_state(
     )
 
 
-def run_debate(topic: dict, run_id: int, use_rag: bool, use_moderator: bool) -> dict:
-    """Run a single debate and return results"""
+def run_debate(topic: dict, run_id: int, use_rag: bool, use_moderator: bool,
+               baseline: int = BASELINE) -> dict:
+    """Run a single debate and return results. `baseline` (1-4) sets the
+    moderation condition; use_moderator is derived from it downstream."""
+    use_moderator = baseline in (3, 4, 5)
     topic_name = topic["name"]
     print(f"\n{'=' * 70}")
     print(
         f"Running Debate: {topic_name} (Run {run_id}/{NUM_RUNS_PER_TOPIC}) "
-        f"[RAG={'on' if use_rag else 'off'}] [Moderator={'on' if use_moderator else 'off'}]"
+        f"[RAG={'on' if use_rag else 'off'}] [Baseline={baseline}]"
     )
     print(f"{'=' * 70}")
 
     # Initialize state
     state = initialize_debate_state(
         topic_name, topic["slug"], run_id, use_rag, use_moderator,
-        topic_description=topic.get("description", "")
+        topic_description=topic.get("description", ""), baseline=baseline,
     )
 
     # Build and run graph
@@ -140,6 +147,7 @@ def run_debate(topic: dict, run_id: int, use_rag: bool, use_moderator: bool) -> 
         "run_id": run_id,
         "use_rag": use_rag,
         "use_moderator": use_moderator,
+        "baseline": baseline,
         "num_rounds": len(final_state["all_rounds"]),
         "total_turns": sum(
             len(round_obj["turns"]) for round_obj in final_state["all_rounds"]

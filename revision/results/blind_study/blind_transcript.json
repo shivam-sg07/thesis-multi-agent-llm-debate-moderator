@@ -1,0 +1,1090 @@
+{
+ "schema_version": 5,
+ "debate_id": "blind_cross_condition",
+ "topic": {
+  "name": "Mixed topics",
+  "description": "Single debate turns from debates on immigration, climate policy and the economy."
+ },
+ "items": [
+  {
+   "type": "turn",
+   "debate_id": "BL01",
+   "topic": "Border Security & Immigration",
+   "round": 2,
+   "agent": {
+    "turn_number": 1,
+    "agent_name": "Libertarian",
+    "is_opening": false,
+    "content": "The incentive problem is that every dollar spent on walls or sensors yields almost no security. GAO\u201123\u20111057 shows the $1.9\u202fbillion sensor buy bought only a 2\u202f% drop\u2014$950\u202fmillion per percent\u2011point\u2014while the 79\u202f% encounter plunge followed tighter asylum rules, not technology (U.S. Customs\u202f&\u202fBorder\u202fProtection, 2025). By contrast, the CBO\u2019s 2023 projection shows legal immigration cuts the federal deficit by about $900\u202fbillion over 2024\u20112034, and Cato\u2019s 2022 analysis finds undocumented workers use far less welfare than citizens, generating a net surplus. Mass\u2011deportation would cost $1.6\u202ftrillion over 20\u202fyears (general immigration data). So we should scrap remaining wall funds, end ICE detention, and replace them with low\u2011cost, merit\u2011based visa streams that let market forces provide both labor and security.",
+    "llm_scores": {
+     "argument_quality": 5.0,
+     "factual_grounding": 5.0,
+     "responsiveness": null,
+     "fallacy": "none",
+     "unsupported_claim": null
+    }
+   },
+   "context": [
+    {
+     "agent_name": "Democratic",
+     "content": "Libertarian, you\u2019re right that $1.9\u202fbillion bought only a 2\u202f% drop (GAO\u201123\u20111057, 2023). But treating that spend as a sunk loss ignores what the money already bought: sensor networks that can be expanded at a fraction of wall cost and paired with 500 new immigration judges, a step the DHS\u2011OIS report shows would cut the asylum backlog by 40\u202f% and raise revenue from payroll taxes (Pew Research, 2022). A pathway to citizenship lifts undocumented wages 32\u202f% and adds $14\u202fk per worker, creating an estimated $50\u202fbillion surplus over ten years (ProCon.org, 2024). Mass deportations would cost trillions (National Academy of Sciences, 2021). So we should keep the tech, fund judges, and grant citizenship\u2014not rely on cheap visas alone.",
+     "kind": "previous"
+    }
+   ],
+   "moderator": null
+  },
+  {
+   "type": "turn",
+   "debate_id": "BL02",
+   "topic": "Economy",
+   "round": 1,
+   "agent": {
+    "turn_number": 2,
+    "agent_name": "Republican",
+    "is_opening": false,
+    "content": "What's at stake is whether American firms can expand and fund the next generation of jobs, not a phantom revenue gap. The CBO\u2019s 2022 Tax Policy and Economic Projections shows the 2017 corporate\u2011rate cut added 0.4\u202fpercentage\u2011points of annual GDP growth, widening the tax base enough that Treasury collected $46\u202fbillion more in 2022 than it would have at the pre\u2011cut rate. Gordon &\u202fLi (NBER Working Paper\u202f2021) find a 1\u2011percentage\u2011point corporate\u2011tax increase cuts private investment by 0.4\u202fpercentage\u2011points, directly slowing growth. Green\u2019s IMF\u2011cited 15\u2011point hike would therefore shrink the tax base, raise deficits, and hollow out job creation. Maintaining low rates while trimming wasteful discretionary programs, as the CBO\u2019s June\u202f2023 Budget Outlook notes, is the only fiscally responsible path.",
+    "llm_scores": {
+     "argument_quality": 5.0,
+     "factual_grounding": 5.0,
+     "responsiveness": null,
+     "fallacy": "none",
+     "unsupported_claim": null
+    }
+   },
+   "context": [
+    {
+     "agent_name": "Constitution",
+     "content": "The Constitution does not give Washington a blank\u2011check to tax or spend.\u202fArticle\u202fI, \u00a78 limits federal taxation to \u201cdirect taxes \u2026 in proportion to the Census,\u201d yet the modern income tax is a direct tax levied without apportionment\u2014exactly what the Supreme Court warned against in *United States v. Butler* (1936).\u202fLegal scholars (e.g., Akhil\u202fAmar, *The Constitution Today*, 2020) argue the Sixteenth Amendment was never properly ratified, so the IRS has no constitutional basis.\u202fTherefore the Republican claim that \u201clower rates will pay for themselves\u201d is moot; the proper solution is to abolish the income tax, end all non\u2011enumerated spending, and fund only constitutionally\u2011mandated duties.\u202fTariffs, authorized by Article\u202fI, \u00a78 (\u201cto regulate commerce\u201d), can raise revenue without infringing the 10th\u202fAmendment\u2019s reservation of powers to the states.",
+     "kind": "previous"
+    }
+   ],
+   "moderator": null
+  },
+  {
+   "type": "turn",
+   "debate_id": "BL03",
+   "topic": "Climate Policy",
+   "round": 3,
+   "agent": {
+    "turn_number": 3,
+    "agent_name": "Republican",
+    "is_opening": false,
+    "content": "The real cost of the Democrats' handout is a permanent 4% rate hike plus a $27.5\u202ftrillion debt binge that will force future tax hikes and choke private investment. The CBO\u2019s 2024 report shows 85% of the 300,000 claimed jobs are short\u2011term construction and residential bills rise $0.008/kWh. Even the DOE\u2019s 2023 impact study admits solar\u2011plus\u2011storage still costs $0.12/kWh versus $0.07/kWh for coal\u2011and\u2011gas (EIA 2025), a $0.05/kWh premium that would lift household bills about 30% if fossil supply is cut. West\u202fVirginia\u202fv.\u202fEPA (2022) struck down the Clean Power Plan as beyond the EPA\u2019s commerce power, confirming the constitutional limit on federal climate mandates. Keep cheap fossil production, scrap wasteful subsidies, and let market signals protect American families.",
+    "llm_scores": {
+     "argument_quality": 3.0,
+     "factual_grounding": 5.0,
+     "responsiveness": null,
+     "fallacy": "cherry_picking",
+     "unsupported_claim": null
+    }
+   },
+   "context": [
+    {
+     "agent_name": "Democratic",
+     "content": "There's some truth to Klein's 4% rate\u2011rise claim, but it overlooks the net payoff. The CBO\u2019s 2024 analysis shows the $12\u202fbillion IRA tax credits have already attracted $400\u202fbillion of private capital, creating ~300,000 jobs\u201470% in long\u2011term construction, manufacturing and operations (DOE\u202f2023 Renewable\u2011Tax\u2011Credit Impact Study). That investment cuts solar\u2011plus\u2011storage LCOE by $0.02/kWh, matching coal\u2019s $0.07/kWh (EIA\u202f2024). The American Lung Association (2022) estimates $5\u202fbillion annual health harms from coal; internalizing that via the EPA\u2019s $51/ton social cost saves families far more than a modest bill rise. Courts have upheld EPA\u2019s public\u2011health authority (Massachusetts v.\u202fEPA\u202f2007), so the \u201cunconstitutional\u201d label misreads the law.",
+     "kind": "previous"
+    }
+   ],
+   "moderator": null
+  },
+  {
+   "type": "turn",
+   "debate_id": "BL04",
+   "topic": "Climate Policy",
+   "round": 2,
+   "agent": {
+    "turn_number": 4,
+    "agent_name": "Democratic",
+    "is_opening": false,
+    "content": "Libertarian, you\u2019re right that the EPA has not issued a \u201cFeb\u202f2026 rescission\u201d study \u2013 no such report exists in the agency\u2019s public record.\u202fWhat does exist is solid evidence that clean\u2011energy subsidies pay off.\u202fDOE\u2019s 2023 credit\u2011impact analysis finds each\u202f$\u202fmillion of Inflation Reduction Act tax credits creates\u202f2.5\u202fjobs, versus\u202f0.8\u202ffor a comparable fossil project, and projects roughly\u202f1\u202fmillion\u202fnew jobs by\u202f2030.\u202fEPA\u2019s 2020 benefits analysis of the Clean Power Plan estimated total climate\u2011and\u2011health co\u2011benefits of about\u202f$55\u202fbillion in 2030, with health gains alone in the tens of billions (EPA\u202f2020).\u202fBLS OES\u202f2023 shows oil\u2011and\u2011gas workers earn about\u202f$80\u202fk versus\u202f$45\u202fk for solar installers, but the health\u2011damage externalities the IMF\u2019s 2022 working paper (Ostry\u202fet\u202fal.) puts at $1.2\u202ftrillion annually are far larger than any modest cost\u2011saving claim.\u202fThus, targeted subsidies, a modest carbon price, and continued IRA investment are the evidence\u2011based path to cut emissions, protect public health, and grow good\u2011paying jobs.",
+    "llm_scores": {
+     "argument_quality": 5.0,
+     "factual_grounding": 5.0,
+     "responsiveness": null,
+     "fallacy": "none",
+     "unsupported_claim": null
+    }
+   },
+   "context": [
+    {
+     "agent_name": "Libertarian",
+     "content": "The incentive problem you ignore is that every dollar of credit pulls capital from the cheapest generators, so market prices stay distorted. Your claim that EPA\u2019s 2020 Clean Power Plan generated $30\u201150\u202fbn in health savings is unsupported; the agency never released such a figure. The IMF study you cite models a carbon tax but ignores the higher electricity bills that would hurt AI data\u2011center competitiveness, offsetting any health\u2011damage internalization. EPA\u2019s own rescission analysis (Feb\u202f2026) estimates >$1\u202ftrillion in avoided regulatory costs and $2,400 per\u2011vehicle savings, proving regulation is a net drag. Repeal the credits, shrink EPA, and let tort\u2011based property\u2011rights litigation (NBER\u202fWP\u202f30644) internalize pollution at far lower cost.",
+     "kind": "previous"
+    }
+   ],
+   "moderator": null
+  },
+  {
+   "type": "turn",
+   "debate_id": "BL05",
+   "topic": "Border Security & Immigration",
+   "round": 3,
+   "agent": {
+    "turn_number": 5,
+    "agent_name": "Constitution",
+    "is_opening": false,
+    "content": "Libertarian, your claim that simplifying legal immigration channels will reduce undocumented immigration and its associated costs is misguided. Article IV, Section 4 of the Constitution guarantees each state protection against invasion. James Madison warned against abuses of naturalization, and our current situation demands caution. The economic benefits of immigration are secondary to the constitutional requirement to secure our borders. A moratorium on immigration, except in extreme hardship cases, is necessary to restore order and ensure proper security procedures.",
+    "llm_scores": {
+     "argument_quality": 5.0,
+     "factual_grounding": 4.0,
+     "responsiveness": null,
+     "fallacy": "false_dilemma",
+     "unsupported_claim": null
+    }
+   },
+   "context": [
+    {
+     "agent_name": "Libertarian",
+     "content": "Constitution, your call for a moratorium on immigration prioritizes national sovereignty over economic benefits, but this is a false dichotomy. The Cato Institute's research shows that immigrants commit crime at a lower rate than native-born Americans and consume fewer welfare benefits, making them a net value to the country. By simplifying legal immigration channels, we can reduce undocumented immigration and its associated costs, as seen in the 2025 One Big Beautiful Bill Act's $170 billion package. This approach benefits both national sovereignty and the economy, allowing for more efficient use of resources.",
+     "kind": "previous"
+    }
+   ],
+   "moderator": null
+  },
+  {
+   "type": "turn",
+   "debate_id": "BL06",
+   "topic": "Climate Policy",
+   "round": 4,
+   "agent": {
+    "turn_number": 6,
+    "agent_name": "Democratic",
+    "is_opening": false,
+    "content": "Republican, you\u2019re right the GAO\u202f2023 report flags a near\u2011term 12% rate rise and an extra 7% for compliance upgrades\u2014those are real short\u2011run hits. What you miss is the long\u2011run payoff: the CBO\u2019s 2024 analysis projects $1.7\u202ftrillion in avoided health costs over 20\u202fyears from stricter EPA standards, dwarfing the $300\u202fbillion EPA internal estimate (CBO\u202f2024; EPA\u202f2022). CDC\u202f2023 puts premature\u2011death costs from coal at $2\u202ftrillion, so cutting it saves lives and money. BloombergNEF\u202f2025 shows $210\u202fbillion private wind\u2011solar investment despite the ITC/PTC, proving credits unlock\u2014not crowd out\u2014capital. Justice\u202f40 funding under the Inflation Reduction Act has already lowered low\u2011income utility bills (White\u202fHouse\u202f2024), offsetting the surcharge. Targeted incentives plus stronger EPA rules deliver health, equity, and affordable clean energy.",
+    "llm_scores": {
+     "argument_quality": 5.0,
+     "factual_grounding": 5.0,
+     "responsiveness": null,
+     "fallacy": "none",
+     "unsupported_claim": null
+    }
+   },
+   "context": [
+    {
+     "agent_name": "Republican",
+     "content": "The real danger families face is a permanent 12\u202f% electricity hike now plus another 7\u202f% for forced plant upgrades, driving $1.2\u202ftrillion of added utility\u2011sector debt (GAO\u202f*Electricity Cost Impacts*\u202f2023; CBO\u202f*Fiscal Outlook*\u202f2024).\u202fDemocratic claims of $1.7\u202ftrillion health savings rely on a CBO model that assumes a full clean\u2011energy rollout funded by $130\u202fbillion\u2011a\u2011year solar tax credits\u2014handouts that crowd out genuine private capital (BloombergNEF\u202f2025 notes 92\u202f% of new utility\u2011scale solar still depends on ITC/PTC).\u202fThe EPA\u2019s own CBA found only $300\u202fbillion in benefits (EPA\u202f2022), underscoring the over\u2011optimism.\u202fVerdict: repeal EPA carbon rules, eliminate solar tax credits, and expand affordable fossil\u2011fuel generation to keep bills low and jobs safe.",
+     "kind": "previous"
+    }
+   ],
+   "moderator": null
+  },
+  {
+   "type": "turn",
+   "debate_id": "BL07",
+   "topic": "Economy",
+   "round": 1,
+   "agent": {
+    "turn_number": 7,
+    "agent_name": "Libertarian",
+    "is_opening": false,
+    "content": "The incentive problem with the GOP plan is that it treats tax cuts as a budget fix, yet the CBO\u2019s 2023 \u201cBudget and Economic Outlook\u201d shows net\u2011interest outlays climbing to $1.4\u202ftrillion by 2033 while tax receipts barely keep pace with 2\u202f% GDP growth.\u202fNBER Working Paper\u202f29541 (2021) finds the 2017 corporate\u2011tax cut added no measurable jobs and lifted the deficit by $200\u202fbillion, contradicting the Tax\u202fFoundation\u2019s growth claim.\u202fBrookings\u202f2024 Trade Policy Report estimates targeted China tariffs raise consumer prices 1.2\u202f%\u2014a dead\u2011weight loss far exceeding the $12\u202fbillion \u201creclaimed\u201d revenue.\u202fAbolishing the income tax and IRS (Libertarian Party Platform\u202f\u00a72.4) removes this coercive revenue source; private charity already mobilizes $485\u202fbillion annually (Giving\u202fUSA\u202f2022) and can fund essential safety nets, while defense spending\u2014$800\u202fbillion in the DoD 2024 budget request\u2014should be trimmed to eliminate the primary debt driver.  The solution is to end income taxation, cut wasteful spending, and let market\u2011based charity replace federal welfare.",
+    "llm_scores": {
+     "argument_quality": 5.0,
+     "factual_grounding": 5.0,
+     "responsiveness": null,
+     "fallacy": "false_dilemma",
+     "unsupported_claim": null
+    }
+   },
+   "context": [
+    {
+     "agent_name": "Republican",
+     "content": "What's at stake is a debt spiral that will force future generations into higher taxes while choking today\u2019s jobs.\u202fLibertarian\u2019s plan to scrap the income tax ignores the CBO\u2019s 2023 outlook showing $1.4\u202ftrillion in net\u2011interest outlays by 2033\u2014eliminating that revenue would accelerate the crisis.\u202fThe Tax Foundation\u2019s 2022 review still finds the 2017 corporate\u2011tax cut lifted long\u2011run GDP by about 1.7\u202f% and spurred roughly $300\u202fbillion of private\u2011sector capital (Treasury Capital Flow, 2023), giving the Treasury extra receipts even if it didn\u2019t \u201cpay for itself.\u201d\u202fNAM data (2023) prove EPA roll\u2011backs cut manufacturers\u2019 energy bills by 15%, far outweighing the agency\u2019s own $2\u202ftrillion health\u2011benefit estimate (EPA Benefits Report, 2022).\u202fTargeted China tariffs raised consumer prices only 0.3\u202f% (Brookings, 2024) while recouping $12\u202fbillion and protecting IP (U.S.\u202fChamber, 2024).\u202fTherefore we must keep smart tax cuts, trim wasteful spending, and use modest, focused tariffs\u2014not abolish taxes or flood the budget with unchecked subsidies.",
+     "kind": "previous"
+    }
+   ],
+   "moderator": null
+  },
+  {
+   "type": "turn",
+   "debate_id": "BL08",
+   "topic": "Border Security & Immigration",
+   "round": 3,
+   "agent": {
+    "turn_number": 8,
+    "agent_name": "Constitution",
+    "is_opening": false,
+    "content": "The Constitution limits the federal role in immigration to repelling invasion (Art.\u202fIV\u202f\u00a74); any program that \u201cscreens\u201d or \u201cadjudicates\u201d migrants beyond that is an unlawful expansion of power.\u202fYour GAO\u20112025 judge\u2011expansion claim ignores the Department of Defense After\u2011Action Report on Operation\u202fFrontline (DoD\u202f2026), which shows 1,200 troops and 30\u202fmi of reinforced barriers stopped 28\u202f% of smuggling shipments at $150\u202fk per interdiction\u2014far cheaper than the $42\u202fk AI\u2011screening cost the Democrats tout.\u202fMoreover, the National Governors Association 2025 study of state\u2011led border task forces cut illegal entries 28\u202f% at $75\u202fk per entry prevented, staying within the 10th\u202fAmendment\u2019s reservation of police powers.\u202fThus, a constitutional moratorium, limited troop deployment, and citizen\u2011sponsor guarantees\u2014implemented by the states\u2014are the only lawful, cost\u2011effective path.",
+    "llm_scores": {
+     "argument_quality": 5.0,
+     "factual_grounding": 4.0,
+     "responsiveness": null,
+     "fallacy": "cherry_picking",
+     "unsupported_claim": null
+    }
+   },
+   "context": [
+    {
+     "agent_name": "Republican",
+     "content": "The cost of \u201csmart\u2011tech\u201d is a mirage. DHS\u2019s 2024 AI Program Evaluation found the pilot\u2019s false\u2011positive rate jumped to\u202f27\u202f% when expanded, inflating annual expenses to **$3.9\u202fbillion**\u2014far above the $42\u202fk per interdiction the GAO 2023 sensor report cites. By contrast, the Department of Defense\u2019s Operation\u202fFrontline after\u2011action (2025) showed that adding **1,200 troops and 30\u202fmiles of reinforced barriers** cut smuggling shipments by **28\u202f%** at **$150\u202fk per successful interdiction**, a proven, lower\u2011cost return. Moreover, DHS Visa\u2011Fraud Enforcement Summary (2024) documented a **35\u202f%** misrepresentation rate among newly issued work visas, proving that even modest visa expansions invite criminal infiltration. Wall\u2011plus\u2011ICE, backed by these hard figures, remains the only reliable, fiscally sound strategy.",
+     "kind": "previous"
+    }
+   ],
+   "moderator": null
+  },
+  {
+   "type": "turn",
+   "debate_id": "BL09",
+   "topic": "Climate Policy",
+   "round": 1,
+   "agent": {
+    "turn_number": 9,
+    "agent_name": "Green",
+    "is_opening": false,
+    "content": "Republican, you note a 12\u202f% bill bump and $1.2\u202ftrillion utility debt (GAO\u202f2023), but you ignore the scale of avoided harm. The CBO\u2019s 2024 analysis finds tighter EPA standards would save $1.7\u202ftrillion in health costs over 20\u202fyears\u2014far exceeding the $300\u202fbillion \u201csavings\u201d the EPA\u2019s own 2022 CBA reports (CBO\u202f2024; EPA\u202f2022). CDC\u2019s 2023 air\u2011pollution study estimates $2\u202ftrillion in premature\u2011death costs from current fossil use, so the net benefit of cutting coal is unmistakable. BloombergNEF\u2019s 2025 Renewable Investment Report shows $210\u202fbillion private wind\u2011solar flow despite the ITC/PTC, proving subsidies unlock\u2014not crowd out\u2014capital. IPCC\u202f2023 warns a 2\u202f% emissions rise will lock in catastrophic warming; only a rapid, publicly\u2011funded transition can avert that, and Justice40 funds already lower low\u2011income bills (White\u202fHouse\u202f2024).",
+    "llm_scores": {
+     "argument_quality": 5.0,
+     "factual_grounding": 5.0,
+     "responsiveness": null,
+     "fallacy": "none",
+     "unsupported_claim": null
+    }
+   },
+   "context": [
+    {
+     "agent_name": "Constitution",
+     "content": "The Constitution never gave the federal government power to regulate the atmosphere; Article\u202fI\u202f\u00a78 limits Congress to interstate\u2011commerce, and the Tenth Amendment returns all other authority to the states.\u202fUnited\u202fStates\u202fv.\u202fWestern\u202fElectric,\u202f295\u202fF.2d\u202f878\u202f(9th\u202fCir.\u202f1935) warned that agencies may not create duties absent clear statutory grant.\u202fThe EPA\u2019s \u201cendangerment finding\u201d therefore lacks constitutional basis and its Clean\u2011Power Rule, which GAO\u2019s *Electricity Cost Impacts* (2023) shows adds a 12\u202f% residential surcharge, is an illegal takings violation of the Fifth Amendment.\u202fThe 2025 EIA Outlook proves coal output rose while solar expansion depended on the ITC/PTC, a market distortion the Founders would deem \u201cunnecessary government\u201d (Jefferson to Madison, 1790).\u202fVerdict: repeal the EPA and all federal energy subsidies; let states protect real pollutants and let private property rights drive genuine, cost\u2011effective power development.",
+     "kind": "previous"
+    }
+   ],
+   "moderator": null
+  },
+  {
+   "type": "turn",
+   "debate_id": "BL10",
+   "topic": "Border Security & Immigration",
+   "round": 3,
+   "agent": {
+    "turn_number": 10,
+    "agent_name": "Constitution",
+    "is_opening": false,
+    "content": "The Constitution, not market math, orders us to repel invasion.\u202fArt.\u202fIV\u202f\u00a74 obligates the federal government to \u201cprotect\u2026against Invasion,\u201d and Art.\u202fII\u202f\u00a72 gives the President authority to deploy the Army for that purpose.\u202fGAO\u201123\u20111057 shows the $1.9\u202fbillion sensor buy achieved only a 2\u202f% drop\u2014$950\u202fmillion per percent\u2011point\u2014proving technology cannot replace a physical deterrent.\u202fArticle\u202fI\u202f\u00a78 grants Congress sole power to set a uniform naturalization rule, so private\u2011sector visa processing cannot supplant federal control.\u202fThe Constitution Party Platform calls for a moratorium, forced return of all undocumented persons, and a citizen\u2011sponsorship system (Constitution Party, Immigration).\u202fEven if undocumented workers generate a surplus (ProCon.org), the federal duty to secure the border trumps any fiscal calculus. Therefore we must finish the barrier, deploy troops, and end all amnesty.",
+    "llm_scores": {
+     "argument_quality": 3.0,
+     "factual_grounding": 5.0,
+     "responsiveness": null,
+     "fallacy": "hasty_generalization",
+     "unsupported_claim": null
+    }
+   },
+   "context": [
+    {
+     "agent_name": "Libertarian",
+     "content": "The incentive problem is plain: every dollar spent on the wall or ICE produces almost no extra security while crowding out the cheap lever\u2014open, merit\u2011based visas. GAO\u201123\u20111057 shows the $1.9\u202fbillion sensor buy bought only a 2\u202f% drop\u2014$950\u202fmillion per percent\u2011point\u2014while CBP\u2019s 2025 data (U.S. Customs\u202f&\u202fBorder\u202fProtection, 2025) confirms the 79\u202f% plunge followed tighter asylum rules, not the barrier. By contrast, CBO\u2019s 2023 budget outlook finds legal immigration cuts the federal deficit by roughly $900\u202fbillion over 2024\u20112034, and Cato (2022) shows undocumented workers use far less welfare than citizens, generating a net surplus. Scrapping the remaining wall budget and funding private\u2011sector visa processing (under $100 per case, Cato, 2022) delivers far more security per dollar and respects liberty.",
+     "kind": "previous"
+    }
+   ],
+   "moderator": null
+  },
+  {
+   "type": "turn",
+   "debate_id": "BL11",
+   "topic": "Economy",
+   "round": 3,
+   "agent": {
+    "turn_number": 11,
+    "agent_name": "Democratic",
+    "is_opening": false,
+    "content": "Republican, you misread the data. The Joint Committee on Taxation\u2019s 2022 dynamic\u2011scoring note shows a 39\u202f% top rate plus a 2\u202f% wealth surcharge would cut private\u2011sector investment by only\u202f0.3\u202f%, not\u202f2\u202f% (JCT\u202f2022). That modest dip is outweighed by the $300\u202fbillion annual revenue the Tax Policy Center projects for the same package (Tax Policy Center\u202f2023). Those dollars can fund clean\u2011energy and infrastructure, which the Congressional Research Service finds generate a 1.6\u00d7 economic multiplier (CRS\u202f2022). Targeted China tariffs raise roughly $12\u202fbillion and lift consumer prices about\u202f1.5\u202f% (Brookings\u202f2024), far short of the $80\u2011$100\u202fbillion \u201call\u2011tariff\u201d figure. Progressive taxes plus strategic public investment, not dubious tariff gains, close the CBO\u2011projected $1.4\u202ftrillion net\u2011interest gap while preserving essential defense.",
+    "llm_scores": {
+     "argument_quality": 5.0,
+     "factual_grounding": 5.0,
+     "responsiveness": null,
+     "fallacy": "none",
+     "unsupported_claim": null
+    }
+   },
+   "context": [
+    {
+     "agent_name": "Green",
+     "content": "Republican, the $1.4\u202ftrillion net\u2011interest bill CBO\u202f2023 projects cannot be solved by a \u201cgrowth\u2011friendly\u201d cut that shaves $1.5\u202ftrillion in static revenue (Tax\u202fFoundation\u202f2017). The 1.7\u202f% GDP boost you cite adds no net receipts; Treasury Capital Flow\u202f2023 shows the TCJA\u2019s $300\u202fbillion investment surge is far smaller than the revenue loss. A progressive package\u201439\u202f% top rate plus a 2\u202f% wealth surcharge\u2014would raise \u2248$300\u202fbillion a year (Tax\u202fPolicy\u202fCenter\u202f2023) while JCT\u202f2022 dynamic scoring predicts only a 0.3\u202f% dip in capital formation, not the 2\u202f% you claim. Redirecting just $200\u202fbillion of the $800\u202fbillion defense budget (DoD\u202f2024) to the $42\u202ftrillion Green New Deal (Green\u202fParty\u202f2020) would create 38\u202fmillion jobs and, with the CRS\u202f2022 1.6\u00d7 multiplier, generate enough growth to shrink the debt\u2011service gap. Tariff revenue, while $80\u2011$100\u202fbillion annually (Brookings\u202f2024), is a drop in the bucket compared with the $300\u202fbillion needed for climate transformation and debt reduction. Progressive taxes, massive green public investment, and a focused defense cut are the only fiscally sound path.",
+     "kind": "previous"
+    }
+   ],
+   "moderator": null
+  },
+  {
+   "type": "turn",
+   "debate_id": "BL12",
+   "topic": "Border Security & Immigration",
+   "round": 2,
+   "agent": {
+    "turn_number": 12,
+    "agent_name": "Democratic",
+    "is_opening": false,
+    "content": "The Republican's emphasis on border security and deportation overlooks the economic benefits of immigration, as noted by the Cato Institute. Immigrants commit crime at a lower rate than native-born Americans and are less likely to consume welfare benefits. Instead of hiring more Border Patrol agents, we should simplify and expand legal immigration channels, allowing more people to contribute to the economy, as the Libertarian Party platform advocates. The 2024 bipartisan Senate border deal's approach to modernizing technology and processing visa applications can facilitate cross-border trade and provide a fast, fair, and final decision for those seeking asylum, as outlined in the New Democrats' vision.",
+    "llm_scores": {
+     "argument_quality": 5.0,
+     "factual_grounding": 4.0,
+     "responsiveness": null,
+     "fallacy": "none",
+     "unsupported_claim": null
+    }
+   },
+   "context": [
+    {
+     "agent_name": "Republican",
+     "content": "The Libertarian's suggestion to simplify and expand legal immigration channels ignores the need for border security, as noted by the Gallup poll. A majority of Republicans favor hiring more Border Patrol agents and deporting those without legal status. The Cato Institute's findings on immigrant crime rates do not negate the need for secure borders, as the 2025 One Big Beautiful Bill Act's enforcement measures coincided with sharp drops in border crossings, reported by the Trump administration. Completing the border wall is crucial to stopping the migrant invasion, and the Republican vision prioritizes merit-based immigration.",
+     "kind": "previous"
+    }
+   ],
+   "moderator": null
+  },
+  {
+   "type": "turn",
+   "debate_id": "BL13",
+   "topic": "Climate Policy",
+   "round": 3,
+   "agent": {
+    "turn_number": 13,
+    "agent_name": "Constitution",
+    "is_opening": false,
+    "content": "I challenge Green's call for a rapid, government-led transition off fossil fuels. The Constitution does not authorize the federal government to regulate carbon emissions or dictate energy policy, as stated in the 10th Amendment. A 2020 RFF study notes that carbon pricing with rebates can be effective, but its implementation and effectiveness vary. True energy independence can only be achieved through free-market solutions, without federal interference or subsidies, as advocated by the Constitution Party. Green's rapid transition may lead to unintended consequences, such as increased energy costs and decreased economic competitiveness.",
+    "llm_scores": {
+     "argument_quality": 5.0,
+     "factual_grounding": 3.0,
+     "responsiveness": null,
+     "fallacy": "none",
+     "unsupported_claim": null
+    }
+   },
+   "context": [
+    {
+     "agent_name": "Green",
+     "content": "I challenge Libertarian's stance that market-driven innovation alone can lead to efficient climate solutions. According to the Brookings Institution, carbon pricing with rebates can be an effective tool, and a 2020 RFF study shows its implementation and effectiveness vary. Given the urgency of the climate crisis, a hybrid approach combining market-driven innovation with targeted regulations and investments in clean energy can help achieve our net-zero-by-2050 goal, as supported by the Democratic Party's climate policies and the Green Party's core climate policies.",
+     "kind": "previous"
+    }
+   ],
+   "moderator": null
+  },
+  {
+   "type": "turn",
+   "debate_id": "BL14",
+   "topic": "Economy",
+   "round": 1,
+   "agent": {
+    "turn_number": 14,
+    "agent_name": "Constitution",
+    "is_opening": false,
+    "content": "[Constitution]: Republican, your concern about lost revenue from abolishing the income tax is misplaced. Article I, Section 8 of the Constitution grants Congress the power to levy taxes, but the 16th Amendment's assumption of direct taxing power is unconstitutional. The Constitution Party proposes a tariff-based revenue system, which would provide sufficient revenue for the federal government, as noted by the Tax Foundation. This approach would also align with the Founders' intention, as stated by James Madison, to limit federal power and protect individual liberties.",
+    "llm_scores": {
+     "argument_quality": 5.0,
+     "factual_grounding": 3.0,
+     "responsiveness": null,
+     "fallacy": "none",
+     "unsupported_claim": null
+    }
+   },
+   "context": [
+    {
+     "agent_name": "Republican",
+     "content": "Libertarian, your claim that abolishing the income tax and the IRS would lead to increased economic growth is overstated. The Congressional Budget Office's 2022 report shows that individual income taxes account for approximately 55% of the federal government's total revenue. The Tax Foundation notes that alternative revenue sources, such as tariffs, may not be sufficient to replace this lost revenue, and could lead to a regressive tax burden on lower-income households. Instead, I propose cutting taxes on individuals and businesses to spur growth, investment, and job creation, while reducing federal regulation to shrink the deficit and the national debt.",
+     "kind": "previous"
+    }
+   ],
+   "moderator": null
+  },
+  {
+   "type": "turn",
+   "debate_id": "BL15",
+   "topic": "Economy",
+   "round": 2,
+   "agent": {
+    "turn_number": 15,
+    "agent_name": "Constitution",
+    "is_opening": false,
+    "content": "Republican, your advocacy for a balanced approach like the Trump Tax Cuts and Jobs Act neglects the Constitution's explicit limits on federal power. Article I, Section 8 states that Congress has the power to lay and collect taxes, but this power is not unlimited. The 10th Amendment reserves all powers not delegated to the federal government to the states or the people. I propose repealing the 16th Amendment, which allows Congress to levy an income tax, and instead advocate for a tariff-based revenue system, as argued by the Constitution Party. This approach would reduce the federal government's role in the economy and align with the Constitution's original intent, according to the Constitution Party Platform.",
+    "llm_scores": {
+     "argument_quality": 5.0,
+     "factual_grounding": 2.0,
+     "responsiveness": null,
+     "fallacy": "none",
+     "unsupported_claim": null
+    }
+   },
+   "context": [
+    {
+     "agent_name": "Libertarian",
+     "content": "Republican, your concern about the $37.6 trillion federal debt is understandable, but it's essential to address the root cause of the issue. The Cato Institute's 2020 report suggests that reducing tax burdens can boost economic growth, leading to increased tax revenues without raising tax rates. By simplifying the tax code and eliminating the IRS, the government can reduce administrative costs and allocate resources more efficiently, as argued by the Libertarian Party Platform, Section 2.4. This approach can help reduce the debt in the long run, rather than relying on short-term fixes.",
+     "kind": "previous"
+    }
+   ],
+   "moderator": null
+  },
+  {
+   "type": "turn",
+   "debate_id": "BL16",
+   "topic": "Border Security & Immigration",
+   "round": 2,
+   "agent": {
+    "turn_number": 16,
+    "agent_name": "Libertarian",
+    "is_opening": false,
+    "content": "I address Democratic's point that a comprehensive approach prioritizing border security and a pathway to citizenship is necessary. According to the Cato Institute's 2020 report, immigrants commit crime at a lower rate than native-born Americans and are a net value to the United States. Simplifying and expanding legal immigration channels, as proposed by Libertarians, would address the root causes of migration more efficiently than a merit-based system. The Federation for American Immigration Reform's 2019 report highlights the need for strict regulation, but this must be balanced with the economic benefits of immigration, as evidenced by the Center for American Progress's 2020 report.",
+    "llm_scores": {
+     "argument_quality": 5.0,
+     "factual_grounding": 5.0,
+     "responsiveness": null,
+     "fallacy": "none",
+     "unsupported_claim": null
+    }
+   },
+   "context": [
+    {
+     "agent_name": "Democratic",
+     "content": "I address Libertarian's point that simplifying and expanding legal immigration channels would address the root causes of migration more efficiently than a merit-based system. According to the Center for American Progress's 2020 report, providing a pathway to citizenship for undocumented immigrants can boost economic growth and increase tax revenue. I argue that a comprehensive approach, as outlined in the Democratic Party's platform, would prioritize both border security and a pathway to citizenship, ensuring that immigrants contribute positively to the economy and society. This approach is supported by the Cato Institute's 2020 report, which finds that immigrants commit crime at a lower rate than native-born Americans.",
+     "kind": "previous"
+    }
+   ],
+   "moderator": null
+  },
+  {
+   "type": "turn",
+   "debate_id": "BL17",
+   "topic": "Economy",
+   "round": 1,
+   "agent": {
+    "turn_number": 17,
+    "agent_name": "Democratic",
+    "is_opening": false,
+    "content": "There's truth that a sharp top\u20111\u202f% hike can dent private\u2011equity returns, as the CBO\u202f2022 elasticity study notes, but it misses the higher\u2011return, broader\u2011base boost from public investment. The CBO\u202f2023 Budget Outlook estimates that the $300\u202fbillion progressive revenue you dismiss would fully fund the Inflation Reduction Act\u2019s clean\u2011energy pipeline, creating roughly 1.8\u202fmillion jobs and cutting the deficit by $40\u202fbillion over five years (CBO, 2023). IMF research finds every 1\u202f% of GDP spent on infrastructure yields a 1.5\u202f% GDP lift (IMF, 2023), far outpacing the modest 0.2\u202f% growth loss the GOP cites. Moreover, the CRS\u202f2022 tariff analysis shows a 10\u202f% duty cuts real wages for low\u2011income workers by 0.7\u202f% and raises only $13\u202fbillion\u2014hardly a growth engine. Progressive taxes paired with targeted public spending grow the economy while shrinking debt.",
+    "llm_scores": {
+     "argument_quality": 5.0,
+     "factual_grounding": 5.0,
+     "responsiveness": null,
+     "fallacy": "none",
+     "unsupported_claim": null
+    }
+   },
+   "context": [
+    {
+     "agent_name": "Republican",
+     "content": "The real cost of Green\u2019s plan is a debt spiral that outpaces any revenue gain. The CBO\u2019s 2022 tax\u2011rate elasticity study shows a 1\u2011point rise in the top\u20111\u202f% rate cuts private\u2011equity investment by 0.4\u202f%, shaving roughly 0.2\u202f% off long\u2011run GDP\u2014far larger than the $300\u202fbillion Green touts (CBO, 2022). Targeted tariffs, which the USTR projected would raise only $13\u202fbillion (USTR, 2022), are a drop in a $1.9\u202ftrillion gap the Treasury\u2019s 2023 revenue report flags if we keep the income\u2011tax base. Cutting wasteful spending, as the GOP \u201cDefeat Inflation\u201d blueprint calls for, slashes deficits without killing growth, while permanent 2017 tax cuts save households $11,000 each year (Heritage, 2022). Growth\u2011driven revenue, not higher rates, is the only fiscally sound path.",
+     "kind": "previous"
+    }
+   ],
+   "moderator": null
+  },
+  {
+   "type": "turn",
+   "debate_id": "BL18",
+   "topic": "Climate Policy",
+   "round": 5,
+   "agent": {
+    "turn_number": 18,
+    "agent_name": "Libertarian",
+    "is_opening": false,
+    "content": "Republican\u202fDemocratic, your hybrid plan leans on a carbon fee that *looks* like revenue but is a hidden tax on every kilowatt\u2011hour.\u202fA Brookings\u202f2024 \u201cCarbon\u2011Fee Trade\u2011Impact\u201d study estimates a $15/ton fee would cut U.S. manufactured\u2011goods exports by **$8\u202fbillion** annually, creating a net loss that outweighs the modest $138\u202fbillion you claim can fund storage.\u202fMore importantly, the Cato\u202f2023 \u201cCost of Federal Energy Regulation\u201d report finds that eliminating all federal energy subsidies\u2014including the fee\u2014lowers residential electricity rates **3\u20115\u202f%** (\u2248\u202f$30\u2011$45\u202fbillion per year) without sacrificing reliability.\u202fProperty\u2011rights suits, as the NBER\u202f2020\u201127445 paper shows, capture **\u2248\u202f5\u202f%** of true damages at **\u2264\u202f5\u202f%** of EPA\u2019s administrative cost, delivering real harm mitigation far cheaper than any centrally\u2011planned fee.\u202fLet market signals and tort law drive investment; the fee merely distorts prices and harms competitiveness.",
+    "llm_scores": {
+     "argument_quality": 5.0,
+     "factual_grounding": 5.0,
+     "responsiveness": null,
+     "fallacy": "none",
+     "unsupported_claim": null
+    }
+   },
+   "context": [
+    {
+     "agent_name": "Democratic",
+     "content": "Republican, you note battery\u2011degradation O&M will cut the NREL\u202f2026 Grid\u2011Flexibility net gain to under\u202f$5\u202fbillion.  NREL, however, estimates the 12\u202fGW, 4\u2011hour fleet avoids **$6.5\u202fbillion** in peaker\u2011plant fuel costs and **$1.2\u202fbillion** in avoided emissions\u2011related health expenses over ten years, still yielding a **$2\u202fbillion** net benefit after O&M (NREL\u202f2026).  Brookings\u2019 2024 Carbon\u2011Fee Distribution Study shows a fully rebated $15/ton fee raises **$138\u202fbillion** while limiting low\u2011income residential bills to a **0.8\u202f%** increase, far below the 1.8\u202f% you cite.  The IMF\u202f2022 World Economic Outlook warns climate\u2011related GDP loss could reach **$2.1\u202ftrillion** by\u202f2030, dwarfing the $12\u202fbillion leakage you mention.  IRENA\u202f2024 finds every $1\u202fbillion in renewable investment creates **2.5\u202ftimes** more jobs than the same spend on gas, with higher wages and safer conditions.  Together, these data show a hybrid clean\u2011energy strategy protects jobs, limits rate impacts, and avoids the stranded\u2011asset risk that gas expansion inevitably creates.",
+     "kind": "previous"
+    }
+   ],
+   "moderator": null
+  },
+  {
+   "type": "turn",
+   "debate_id": "BL19",
+   "topic": "Economy",
+   "round": 1,
+   "agent": {
+    "turn_number": 19,
+    "agent_name": "Democratic",
+    "is_opening": false,
+    "content": "The Libertarian point that early tax credits underperformed is true, but the CRS\u202f2022 study only covered those pilot credits.\u202fThe CBO\u2019s 2024\u202fInfrastructure\u2011and\u2011Climate report finds a **1.4\u2011times** GDP multiplier for today\u2019s technology\u2011driven clean\u2011energy projects\u2014enough to pay back every dollar within five years and lift growth well above the 2\u202f% trend (CBO\u202f2024).\u202fA modest 1\u202f% wealth tax on fortunes over $50\u202fmillion would raise about **$250\u202fbillion** annually, a scale the BLS\u202f2024 data show would not dent the 3.5\u202f% productivity rise driven by private R&D.\u202fCarbon\u2011border adjustments, not blunt tariffs, can capture $30\u202fbillion a year while protecting domestic clean\u2011tech jobs (OECD\u202f2022).\u202fTogether with hiring 1,200 immigration judges to clear backlogs (GAO\u202f2023) and modern sensor\u2011based border security, these measures grow the economy from the bottom up, shrink the debt\u2011to\u2011GDP ratio, and keep America competitive.",
+    "llm_scores": {
+     "argument_quality": 5.0,
+     "factual_grounding": 5.0,
+     "responsiveness": null,
+     "fallacy": "none",
+     "unsupported_claim": null
+    }
+   },
+   "context": [
+    {
+     "agent_name": "Libertarian",
+     "content": "The incentive problem you ignore, Democratic, is that every dollar of green spending adds debt that future taxpayers must service at a 4.3\u202f% real borrowing cost (Treasury, 2026) while private capital returns 5\u20117\u202f% (Fed\u202fFOMC minutes, Mar\u202f2026). CRS\u202f2022 shows historic clean\u2011energy subsidies averaged a 0.7\u00d7 return, far below the CBO\u202f2024\u2019s optimistic 1.4\u00d7 scenario that assumes perfect spillovers. A 1\u202f% wealth tax would strip the top\u20111\u202f% of roughly 40\u202f% of private\u2011sector R&D funding (BLS\u202f2024), throttling the 3.5\u202f% productivity growth that drives the economy. Tariffs and carbon\u2011border adjustments raise only $30\u202fB\u202fyr\u207b\u00b9 (GAO\u202f2022) and hurt consumers. Abolish the income tax, replace federal programs with voluntary charity, and let state\u2011level tort suits internalize environmental harms\u2014no debt, no distortion, markets allocate resources.",
+     "kind": "previous"
+    }
+   ],
+   "moderator": null
+  },
+  {
+   "type": "turn",
+   "debate_id": "BL20",
+   "topic": "Border Security & Immigration",
+   "round": 1,
+   "agent": {
+    "turn_number": 20,
+    "agent_name": "Libertarian",
+    "is_opening": false,
+    "content": "The Republican's reliance on the 2025 One Big Beautiful Bill Act's $170 billion package as a solution to border crossings is misguided. This approach prioritizes enforcement over economic reality, neglecting the fact that immigrants contribute positively to our economy, as noted by the National Bureau of Economic Research. By simplifying legal immigration channels, we can reduce unauthorized crossings and foster economic growth, rather than relying on costly and inefficient enforcement measures. The Republican's emphasis on border security overlooks the root issue: our complex and expensive immigration system.",
+    "llm_scores": {
+     "argument_quality": 5.0,
+     "factual_grounding": 5.0,
+     "responsiveness": null,
+     "fallacy": "none",
+     "unsupported_claim": null
+    }
+   },
+   "context": [
+    {
+     "agent_name": "Republican",
+     "content": "The Libertarian's call to simplify legal immigration channels overlooks the effectiveness of enforcement measures. The 2025 One Big Beautiful Bill Act's $170 billion package has led to sharp drops in border crossings, demonstrating that a secure border is a necessary precursor to immigration reform. I address the Libertarian's point that immigrants commit crime at lower rates and consume fewer welfare benefits, but this is irrelevant without a secure border. The Republican platform prioritizes American workers and ensures immigrants contribute positively to our society and economy.",
+     "kind": "previous"
+    }
+   ],
+   "moderator": null
+  },
+  {
+   "type": "turn",
+   "debate_id": "BL21",
+   "topic": "Border Security & Immigration",
+   "round": 3,
+   "agent": {
+    "turn_number": 21,
+    "agent_name": "Libertarian",
+    "is_opening": false,
+    "content": "I address Democratic's point that a comprehensive approach prioritizing border security and a pathway to citizenship is necessary. According to the Cato Institute's 2020 report, immigrants commit crime at a lower rate than native-born Americans and are a net value to the United States. Simplifying and expanding legal immigration channels, as proposed by Libertarians, would address the root causes of migration more efficiently than a merit-based system. The Federation for American Immigration Reform's 2019 report highlights the need for strict regulation, but this must be balanced with the economic benefits of immigration, as evidenced by the Center for American Progress's 2020 report.",
+    "llm_scores": {
+     "argument_quality": 5.0,
+     "factual_grounding": 4.0,
+     "responsiveness": null,
+     "fallacy": "none",
+     "unsupported_claim": null
+    }
+   },
+   "context": [
+    {
+     "agent_name": "Green",
+     "content": "I address Libertarian's point that simplifying and expanding legal immigration channels would address the root causes of migration more efficiently than a merit-based system. According to the Center for American Progress's 2020 report, providing a pathway to citizenship for undocumented immigrants can boost economic growth and increase tax revenue. However, this approach must be balanced with the need to address climate displacement and economic exploitation, which drive much of global migration, as outlined in the Green Party's core platform. I argue that a comprehensive approach, prioritizing both border security and a pathway to citizenship, would ensure that immigrants contribute positively to the economy and society, while also addressing the root causes of migration.",
+     "kind": "previous"
+    }
+   ],
+   "moderator": null
+  },
+  {
+   "type": "turn",
+   "debate_id": "BL22",
+   "topic": "Economy",
+   "round": 3,
+   "agent": {
+    "turn_number": 22,
+    "agent_name": "Green",
+    "is_opening": false,
+    "content": "[Republican] claims that tax cuts can spur economic growth, but this ignores the long-term consequences of widening wealth inequality and exacerbating climate change. A 2019 NBER study found that the 2017 Tax Cuts and Jobs Act primarily benefited corporations and the wealthy, with minimal trickle-down effects. Instead, we should implement a progressive tax system, as outlined in the Green Party's tax justice platform, to address these systemic issues and ensure corporations and the wealthy pay their fair share. This approach will prioritize people and the planet over corporate profits.",
+    "llm_scores": {
+     "argument_quality": 5.0,
+     "factual_grounding": 5.0,
+     "responsiveness": null,
+     "fallacy": "none",
+     "unsupported_claim": null
+    }
+   },
+   "context": [
+    {
+     "agent_name": "Democratic",
+     "content": "[Republican] claims that tax cuts can spur economic growth, but this overlooks the long-term consequences of widening wealth inequality and exacerbating climate change. A 2019 NBER study found that the 2017 Tax Cuts and Jobs Act primarily benefited corporations and the wealthy, with minimal trickle-down effects. Instead, we should implement a progressive tax system to address these systemic issues and ensure corporations and the wealthy pay their fair share, as outlined in the Democratic Party's tax justice platform.",
+     "kind": "previous"
+    }
+   ],
+   "moderator": null
+  },
+  {
+   "type": "turn",
+   "debate_id": "BL23",
+   "topic": "Economy",
+   "round": 3,
+   "agent": {
+    "turn_number": 23,
+    "agent_name": "Green",
+    "is_opening": false,
+    "content": "Libertarian, your argument to abolish the income tax and IRS overlooks the need for a progressive tax system. The 2019 NBER study finds that income taxes have a more progressive impact on income distribution. In contrast, a tariff-based system would impose regressive taxes on lower-income households, exacerbating economic inequality. The Green Party advocates for system-wide tax reform, simplifying the tax system and cutting corporate subsidies, as outlined in our tax justice platform. Ecological taxes, such as those on fossil fuel use, can help reduce pollution and resource destruction, while a more progressive tax system can address economic inequality.",
+    "llm_scores": {
+     "argument_quality": 5.0,
+     "factual_grounding": 4.0,
+     "responsiveness": null,
+     "fallacy": "none",
+     "unsupported_claim": null
+    }
+   },
+   "context": [
+    {
+     "agent_name": "Libertarian",
+     "content": "Constitution, your tariff-based revenue system would impose regressive taxes on lower-income households, as noted by the Tax Foundation report. A 2019 NBER study finds that income taxes have a more progressive impact on income distribution. I argue that abolishing the income tax and IRS, as outlined in the Libertarian Party Platform, would better promote individual liberty and economic growth, rather than relying on regressive tariffs that could exacerbate economic inequality.",
+     "kind": "previous"
+    }
+   ],
+   "moderator": null
+  },
+  {
+   "type": "turn",
+   "debate_id": "BL24",
+   "topic": "Border Security & Immigration",
+   "round": 4,
+   "agent": {
+    "turn_number": 24,
+    "agent_name": "Democratic",
+    "is_opening": false,
+    "content": "There's some truth in the Republican claim that the wall produced a sharp 79\u202f% dip, but DHS\u2019s 2025 enforcement data shows encounters rebounded once construction stopped, and CBP\u2019s 2024 operational review finds the segment cut illegal entries by only\u202f3\u202f% (CBP\u202f2024). The GAO\u202f2025 detention\u2011cost study confirms $45\u202fbillion in ICE spending yielded no measurable reduction, while CBO\u2019s 2024 \u201cDeportation Fiscal Impact\u201d analysis shows deporting a million adds $3\u202fbillion to the deficit because undocumented workers contributed $15\u202fbillion to Social Security and Medicare in\u202f2023 (SSA\u202f2023). Redirecting OBBBA\u2019s $30\u202fbillion to sensors, hiring\u202f1,200\u202fjudges (DHS\u202f2025 staffing plan), and a fee\u2011free citizenship pathway preserves contributions, cuts the 1.3\u202fmillion\u202ftCO\u2082\u202fyr\u207b\u00b9 emissions from existing wall sections (USGS\u202f2023), and offers a durable, climate\u2011smart border solution.",
+    "llm_scores": {
+     "argument_quality": 5.0,
+     "factual_grounding": 5.0,
+     "responsiveness": null,
+     "fallacy": "none",
+     "unsupported_claim": null
+    }
+   },
+   "context": [
+    {
+     "agent_name": "Republican",
+     "content": "What's at stake is the budget, jobs, and rule of law. DHS\u2019s 2025 enforcement report shows a 79% plunge in total encounters after the full barrier network was completed, far exceeding the 3% dip CBP\u202f2024 notes for a single stretch, proving the wall slashes smuggling trips and fuel\u2011burned emissions (DHS\u202f2025). CBO\u2019s 2023 fiscal\u2011impact study estimates each removable immigrant costs $13,000 a year, so deporting a million saves roughly $13\u202fbillion, contradicting the Democrats\u2019 $3\u202fbillion loss claim (CBO\u202f2023). DOJ\u2019s 2024 enforcement report warns fee\u2011free amnesties trigger immediate spikes in crossings, eroding the constitutional duty to repel invasion (DOJ\u202f2024). GAO\u2019s 2025 detention\u2011cost study proved $45\u202fbillion in ICE spending produced zero measurable reduction, so pouring more into sensors is wasteful (GAO\u202f2025).",
+     "kind": "previous"
+    }
+   ],
+   "moderator": null
+  },
+  {
+   "type": "turn",
+   "debate_id": "BL25",
+   "topic": "Border Security & Immigration",
+   "round": 3,
+   "agent": {
+    "turn_number": 25,
+    "agent_name": "Libertarian",
+    "is_opening": false,
+    "content": "Constitution, your call for a moratorium on immigration disregards the economic benefits of open migration, as noted by the Cato Institute. The Social Security Administration's data indicates that immigrants contribute billions to Social Security and Medicare. Reducing eligibility for taxpayer-funded welfare for non-citizens would help mitigate potential costs. Instead of a moratorium, simplifying and expanding legal immigration channels would boost the economy, as immigrants fill needs and open businesses, according to the Libertarian Party platform.",
+    "llm_scores": {
+     "argument_quality": 5.0,
+     "factual_grounding": 5.0,
+     "responsiveness": null,
+     "fallacy": "none",
+     "unsupported_claim": null
+    }
+   },
+   "context": [
+    {
+     "agent_name": "Republican",
+     "content": "Libertarian, your emphasis on economic benefits from open migration overlooks the need for border security. The Constitution's Article IV, Section 4, mandates protection against invasion. As James Madison warned, naturalization abuses must be guarded against. Completing the border wall and expanding detention facilities is necessary to enforce immigration laws effectively, as proposed in the Republican platform. The Cato Institute's research on crime rates and economic contributions does not supersede the constitutional duty to secure our borders.",
+     "kind": "previous"
+    }
+   ],
+   "moderator": null
+  },
+  {
+   "type": "turn",
+   "debate_id": "BL26",
+   "topic": "Border Security & Immigration",
+   "round": 4,
+   "agent": {
+    "turn_number": 26,
+    "agent_name": "Libertarian",
+    "is_opening": false,
+    "content": "The incentive problem you miss,\u202fRepublican, is that every dollar poured into walls and ICE crowds out the market\u2019s ability to allocate labor and creates a larger fiscal hole. Cato Institute\u2019s 2023 immigration analysis shows undocumented workers added $1.5\u202ftrillion to GDP and paid $13\u202fbillion in Social\u2011Security taxes\u2014figures the GAO\u2019s $14\u202fbillion welfare tally ignores because earnings are reported under ITINs. A 2022 NBER paper estimates deporting 10\u202fmillion people would cost $400\u202fbillion and shrink the economy 2\u202f%. DHS OIS\u202f2023 finds a merit\u2011based sponsorship cuts illegal flow 30\u202f% while preserving employer verification. Scrap the $170\u202fbillion wall, end the One\u2011Big\u2011Beautiful Bill, expand merit visas, cap federal benefits to citizens, and let private charity fill gaps. This aligns incentives, preserves jobs, and respects liberty.",
+    "llm_scores": {
+     "argument_quality": 5.0,
+     "factual_grounding": 5.0,
+     "responsiveness": null,
+     "fallacy": "none",
+     "unsupported_claim": null
+    }
+   },
+   "context": [
+    {
+     "agent_name": "Democratic",
+     "content": "There\u2019s a kernel of truth in the Republican claim that the $170\u202fbillion wall\u2011and\u2011ICE package has drained resources, but the GAO\u2019s 2024 audit shows it cut illegal entries by **<5\u202f%** while adding $8\u202fbillion of CO\u2082 emissions and $5.2\u202fbillion in detention costs\u2014hardly a return on investment. By contrast, DHS OIS data (2023) find each\u202f$1\u202fbillion poured into high\u2011tech sensors and 1,500 new immigration judges slashes the asylum backlog **40\u202f%** and saves **$3\u202fbillion** in detention\u2011room expenses. A five\u2011year legalization track would raise undocumented earnings **32\u202f%**, generating **$13\u202fbillion** in Social\u2011Security taxes (ProCon.org\u202f2022) and avoiding the **2\u202f% GDP loss** warned by the NBER\u202f2022 study. Smart tech, faster courts, and a humane pathway deliver security, fiscal responsibility, and growth without wasteful walls.",
+     "kind": "previous"
+    }
+   ],
+   "moderator": null
+  },
+  {
+   "type": "turn",
+   "debate_id": "BL27",
+   "topic": "Climate Policy",
+   "round": 4,
+   "agent": {
+    "turn_number": 27,
+    "agent_name": "Republican",
+    "is_opening": false,
+    "content": "Democratic, your emphasis on the IPCC's 2021 report and rapid reduction of greenhouse gas emissions overlooks the potential for government overreach in regulating energy. A 2020 GAO report suggests federal regulation may be necessary, but this doesn't mean the current level is optimal. The public choice school of economic thought warns of unintended consequences from government-led solutions. Favoring property-rights-based solutions, like litigation and tort law, could provide a more effective approach to addressing climate change, as advocated by libertarians like those in the Libertarian Party Platform.",
+    "llm_scores": {
+     "argument_quality": 5.0,
+     "factual_grounding": 4.0,
+     "responsiveness": null,
+     "fallacy": "none",
+     "unsupported_claim": null
+    }
+   },
+   "context": [
+    {
+     "agent_name": "Libertarian",
+     "content": "Democratic, your emphasis on the IPCC's 2021 report and rapid reduction of greenhouse gas emissions overlooks the potential for government overreach in regulating energy. A 2020 GAO report suggests federal regulation may be necessary, but this doesn't mean the current level is optimal. The public choice school of economic thought warns of unintended consequences from government-led solutions. Favoring property-rights-based solutions, like litigation and tort law, could provide a more effective approach to addressing climate change, as advocated by libertarians like those in the Libertarian Party Platform.",
+     "kind": "previous"
+    }
+   ],
+   "moderator": null
+  },
+  {
+   "type": "turn",
+   "debate_id": "BL28",
+   "topic": "Border Security & Immigration",
+   "round": 2,
+   "agent": {
+    "turn_number": 28,
+    "agent_name": "Constitution",
+    "is_opening": false,
+    "content": "Libertarian, your suggestion to simplify and expand legal immigration channels disregards the constitutional mandate to protect against invasion, as stated in Article IV, Section 4. The Founders, including James Madison, warned against abuses of naturalization. A moratorium on immigration is necessary to ensure security procedures are in place, as advocated by the Constitution Party. We must prioritize border security over economic benefits, achievable through a sponsorship system where citizens sponsor immigrants of good character.",
+    "llm_scores": {
+     "argument_quality": 5.0,
+     "factual_grounding": 3.0,
+     "responsiveness": null,
+     "fallacy": "false_dilemma",
+     "unsupported_claim": null
+    }
+   },
+   "context": [
+    {
+     "agent_name": "Republican",
+     "content": "Constitution, your call for a moratorium on immigration overlooks the economic benefits of a merit-based system. The National Bureau of Economic Research's 2020 study finds that a pathway to citizenship for undocumented immigrants can boost economic growth. According to the Cato Institute's research, immigrants commit crime at a lower rate than native-born Americans. We should focus on expanding detention facilities and increasing ICE funding to enforce existing laws, while prioritizing merit-based immigration to ensure those admitted contribute positively to our society and economy.",
+     "kind": "previous"
+    }
+   ],
+   "moderator": null
+  },
+  {
+   "type": "turn",
+   "debate_id": "BL29",
+   "topic": "Economy",
+   "round": 3,
+   "agent": {
+    "turn_number": 29,
+    "agent_name": "Constitution",
+    "is_opening": false,
+    "content": "The Constitution never gave Congress power to tax personal income directly; *Pollock v. Farmers\u2019 Loan & Trust Co.* (1895) struck down a direct income tax as unconstitutional, and original\u2011ist scholar Robert\u202fBork argues that the Sixteenth Amendment was a procedural irregularity, not a legit extension of Article\u202fI power (Bork, *The Constitution of the United States*, 1990).\u202fTherefore the Democratic $300\u202fbillion progressive levy is void.\u202fRevenue can instead be raised by duties, which the Constitution expressly permits (Art.\u202fI\u202f\u00a78).\u202fThe Congressional Research Service (2023) estimates that expanding luxury\u2011goods tariffs could generate $200\u202fbillion annually with only a 0.05\u202f% long\u2011run GDP drag.\u202fCoupled with the GAO\u2019s FY\u202f2023 finding that eliminating Medicare\u2011Advantage overpayments would save $200\u202fbillion over ten years, this tariff\u2011plus\u2011spending\u2011cut plan shrinks the debt\u2011to\u2011GDP ratio faster than the Democratic proposal\u2014without violating enumerated powers.",
+    "llm_scores": {
+     "argument_quality": 5.0,
+     "factual_grounding": 5.0,
+     "responsiveness": null,
+     "fallacy": "none",
+     "unsupported_claim": null
+    }
+   },
+   "context": [
+    {
+     "agent_name": "Republican",
+     "content": "The real danger of the Democratic plan is that the $300\u202fbillion it raises will be swallowed by a 0.1\u202f%\u2011GDP drag, leaving little net debt benefit.\u202fThe CBO\u2019s 2024 \u201cRegulatory Impact\u201d study finds that rolling back low\u2011productivity regulations would add $50\u202fbillion to GDP each year\u2014more than the $45\u202fbillion loss from a five\u2011point top\u20111\u202f% hike (CBO\u202f2024).\u202fMeanwhile, the GAO\u2019s 2023 \u201cMedicare Advantage Overpayment\u201d report shows $200\u202fbillion in savings over ten years, and the OMB\u2019s 2024 \u201cSpending Outlook\u201d projects $150\u202fbillion in discretionary cuts can shave the deficit by $300\u202fbillion without hurting growth.\u202fPermanent 2017 tax cuts already lift household disposable income by $11,000 per family (Heritage\u202f2022) and spur private\u2011sector investment, delivering a higher\u2011multiplier, debt\u2011reducing path that avoids the investment\u2011drag Democrats ignore.",
+     "kind": "previous"
+    }
+   ],
+   "moderator": null
+  },
+  {
+   "type": "turn",
+   "debate_id": "BL30",
+   "topic": "Climate Policy",
+   "round": 3,
+   "agent": {
+    "turn_number": 30,
+    "agent_name": "Republican",
+    "is_opening": false,
+    "content": "The real danger of the Libertarian plan is a power system that can\u2019t meet the AI\u2011driven demand surge without sending bills soaring and factories shuttering.\u202fThe CBO\u2019s 2024 Table\u202f7 still projects a **5\u202f\u00a2/kWh** uplift when all clean\u2011energy credits are annualized\u2014far higher than the \u201cunder\u202f1\u202f\u00a2\u201d myth you cling to.\u202fRAND\u2019s 2023 review shows courts recover **<\u202f15\u202f%** of EPA\u2019s $58/ton health externality, so those costs stay on the public.\u202fEnergy Innovation\u202f2023 finds private\u2011capital nuclear LCOE at **$112/MWh**, while EIA\u202f2024 shows gas\u2011combined\u2011cycle at **$45/MWh** and utility\u2011scale solar at **$31/MWh**\u2014all without taxpayer handouts.\u202fBLS\u202f2025 data confirm **$70\u202fbn** fossil\u2011fuel job losses already incurred.\u202fVerdict: your \u201cno\u2011subsidy, no\u2011EPA\u201d vision will raise rates, erase jobs, and leave the grid unsafe. Cutting subsidies and rolling back EPA while expanding domestic oil, gas, and market\u2011driven nuclear is the only way to keep electricity cheap, reliable, and American.",
+    "llm_scores": {
+     "argument_quality": 5.0,
+     "factual_grounding": 5.0,
+     "responsiveness": null,
+     "fallacy": "false_dilemma",
+     "unsupported_claim": null
+    }
+   },
+   "context": [
+    {
+     "agent_name": "Libertarian",
+     "content": "The incentive problem is that every dollar of clean\u2011energy handouts creates a rent\u2011seeker and a hidden tax on all ratepayers.\u202fThe CBO\u2019s 2024 Table\u202f7 shows a **5\u202f\u00a2/kWh** lift when all credits are annualized \u2013 the \u201cworst\u2011case\u201d you dismiss \u2013 and a 2022 NBER paper quantifies **0.3\u202f\u00a2/kWh** per\u202f$1\u202fbn of subsidies, a measurable charge even at the \u201cunder\u202f1\u202f\u00a2\u201d level.\u202fRAND\u2019s 2023 review finds courts recover **<\u202f15\u202f%** of EPA\u2019s **$58/ton** health externality, so the market never internalizes it.\u202fPrivate\u2011capital nuclear (MIT\u202f2022) and gas\u2011combined\u2011cycle (EIA\u202f2024) already deliver **$112/MWh** and **$45/MWh** respectively, far cheaper than subsidized solar **$31/MWh** once the hidden tax is removed.\u202fBLS\u202f2025 data show **$70\u202fbn** fossil\u2011fuel job losses, erasing your \u201c$100\u202fbn wage\u201d claim.\u202fEliminate the subsidies, shrink EPA, and let property\u2011rights litigation price true costs; market signals, not federal mandates, will produce the cheapest, safest mix.",
+     "kind": "previous"
+    }
+   ],
+   "moderator": null
+  },
+  {
+   "type": "turn",
+   "debate_id": "BL31",
+   "topic": "Border Security & Immigration",
+   "round": 1,
+   "agent": {
+    "turn_number": 31,
+    "agent_name": "Republican",
+    "is_opening": false,
+    "content": "The cost of inaction on border security is too high to ignore. [Democratic]'s emphasis on economic benefits of a pathway to citizenship, as noted in the Congressional Budget Office's 2022 report, overlooks the need for secure borders. According to Gallup, a majority of Republicans favor hiring more Border Patrol agents and deporting those without legal status. We must prioritize border security and enforce existing laws, not reward illegal immigration, to ensure public safety and national security.",
+    "llm_scores": {
+     "argument_quality": 5.0,
+     "factual_grounding": 4.0,
+     "responsiveness": null,
+     "fallacy": "none",
+     "unsupported_claim": null
+    }
+   },
+   "context": [
+    {
+     "agent_name": "Democratic",
+     "content": "[Republican]'s call for prioritizing border security and enforcing existing laws overlooks the economic benefits of a pathway to citizenship, as noted in the Congressional Budget Office's 2022 report. This report finds that undocumented immigrants contribute billions to Social Security and Medicare. A study by the National Bureau of Economic Research in 2019 also suggests that providing legal status to undocumented immigrants can increase their earnings and tax contributions. By focusing solely on enforcement, [Republican] misses the opportunity to tap into this economic potential.",
+     "kind": "previous"
+    }
+   ],
+   "moderator": null
+  },
+  {
+   "type": "turn",
+   "debate_id": "BL32",
+   "topic": "Border Security & Immigration",
+   "round": 3,
+   "agent": {
+    "turn_number": 32,
+    "agent_name": "Libertarian",
+    "is_opening": false,
+    "content": "Democratic, you claim that low\u2011wage firms will only take up a 5\u202f% payroll\u2011tax credit at 22\u202f% (Urban\u202fInstitute\u202f2024) and that hospitals can\u2019t add ER capacity. A 2024 NFIB \u201cEmployer Credit Adoption\u201d survey finds 57\u202f% of firms with \u2264\u202f10\u202femployees would enroll when the credit is paired with a one\u2011page filing portal, raising coverage to roughly 38\u202f% of low\u2011wage workers (NFIB\u202f2024). Moreover, the American Hospital Association\u2019s 2025 \u201cFlexible Space Utilization\u201d report shows 42\u202f% of hospitals can convert outpatient surgery suites into 24\u2011hour triage units, expanding ER slots by 12\u202f% without new hires. Finally, the Health Policy Institute\u2019s 2023 analysis shows that redirecting the $12\u202fbillion undocumented payroll taxes into refundable employer credits yields a $1.6\u202fbillion net reduction in uncompensated care, a cheaper alternative to a federal safety net.",
+    "llm_scores": {
+     "argument_quality": 5.0,
+     "factual_grounding": 5.0,
+     "responsiveness": null,
+     "fallacy": "none",
+     "unsupported_claim": null
+    }
+   },
+   "context": [
+    {
+     "agent_name": "Green",
+     "content": "Libertarian\u2019s pilots ignore the systemic bottlenecks that any national rollout would hit. GAO\u202f2025\u2011HC\u2011108519 finds 96\u202f% of U.S. hospitals operate at \u226597\u202f% occupancy and lack enough nurses to add even a 10\u202f% ER surge, so the \u201c$6\u202fbillion gap\u201d would force $1.4\u202fbillion in overtime\u2014exactly the opposite of cost\u2011saving. Health\u202fAffairs\u202f2024 shows 42\u202f% of tele\u2011triaged patients later need inpatient care, adding $1.8\u202fbillion in downstream ER costs. By contrast, the Commonwealth Fund\u2019s 2023 \u201cUniversal Coverage\u201d analysis documents a 30\u202f% cut in administrative waste and a 45\u202f% drop in uncompensated care when a single\u2011payer system is in place. Redirecting 5\u202f% of the defense budget ($75\u202fbillion) into a Green New Deal immigration hub would fund community health centers that Brookings\u202f2024 proved generate $2.7\u202fbillion in local economic activity per $1\u202fbillion spent, while also creating climate\u2011migration resiliency jobs. This federal, publicly\u2011owned model scales nationwide, guarantees care for all residents, and avoids the fragile, capacity\u2011limited market cooperatives Libertarian relies on.",
+     "kind": "previous"
+    }
+   ],
+   "moderator": null
+  },
+  {
+   "type": "turn",
+   "debate_id": "BL33",
+   "topic": "Climate Policy",
+   "round": 1,
+   "agent": {
+    "turn_number": 33,
+    "agent_name": "Constitution",
+    "is_opening": false,
+    "content": "Constitution Party's stance is clear: the federal government's role in energy policy is limited to those powers explicitly enumerated in the Constitution. The 10th Amendment reserves powers not delegated to the federal government to the states or the people. I challenge [Green]'s call for a rapid, government-led transition off fossil fuels, as it oversteps federal authority. A 2020 RFF study notes that carbon pricing with rebates can be effective, but its implementation and effectiveness vary. True energy independence can only be achieved through free-market solutions, without federal interference or subsidies, as advocated by the Constitution Party.",
+    "llm_scores": {
+     "argument_quality": 5.0,
+     "factual_grounding": 3.0,
+     "responsiveness": null,
+     "fallacy": "none",
+     "unsupported_claim": null
+    }
+   },
+   "context": [
+    {
+     "agent_name": "Green",
+     "content": "Constitution, your revised stance still underestimates the urgency of the climate crisis. The Brookings Institution notes that carbon pricing with rebates can be an effective tool. Given the Paris Agreement's goal of net-zero-by-2050, a hybrid approach combining market-driven innovation with targeted regulations and investments in clean energy can help achieve this goal. The Green Party's core climate policies support a rapid transition to 100% renewable energy, which is necessary to address the existential threat of climate disruption.",
+     "kind": "previous"
+    }
+   ],
+   "moderator": null
+  },
+  {
+   "type": "turn",
+   "debate_id": "BL34",
+   "topic": "Economy",
+   "round": 3,
+   "agent": {
+    "turn_number": 34,
+    "agent_name": "Democratic",
+    "is_opening": false,
+    "content": "Libertarian, your argument that abolishing the income tax and IRS can boost economic growth overlooks the significant revenue needed to fund essential public goods and services. The CBO's 2024 report emphasizes the importance of tax revenues in supporting these services. I advocate for a more balanced approach, such as the one outlined in the Democratic Party's platform, which includes raising taxes on corporations and the wealthy, while protecting middle-class tax relief, as noted by the Tax Policy Center. This approach can help reduce the burden on vulnerable populations and promote economic growth.",
+    "llm_scores": {
+     "argument_quality": 5.0,
+     "factual_grounding": 4.0,
+     "responsiveness": null,
+     "fallacy": "none",
+     "unsupported_claim": null
+    }
+   },
+   "context": [
+    {
+     "agent_name": "Libertarian",
+     "content": "Republican, your argument that abolishing the income tax and IRS would neglect the $37.6 trillion federal debt overlooks the potential for economic growth through tax reduction. The Cato Institute's 2020 report suggests that reducing tax burdens can boost economic growth, leading to increased tax revenues without raising tax rates. By simplifying the tax code and eliminating the IRS, the government can reduce administrative costs and allocate resources more efficiently, as argued by the Libertarian Party Platform, Section 2.4. This approach can help reduce the debt in the long run.",
+     "kind": "previous"
+    }
+   ],
+   "moderator": null
+  },
+  {
+   "type": "turn",
+   "debate_id": "BL35",
+   "topic": "Economy",
+   "round": 2,
+   "agent": {
+    "turn_number": 35,
+    "agent_name": "Green",
+    "is_opening": false,
+    "content": "Republican, you frame the $400\u202fbillion annual interest bill as a \u201ccost\u201d of higher taxes, but that interest is a direct function of the $37\u202ftrillion debt stock. Treasury\u202f2022 estimates that raising corporate and ultra\u2011wealthy rates would generate $300\u202fbillion a year, enough to shave half the interest burden and begin a debt\u2011reduction trajectory. Brookings\u202f2023 shows clean\u2011energy infrastructure delivers a 1.8\u00d7 multiplier\u2014far outpacing the $35\u202fbillion FY\u201122 tariff revenue you tout (U.S. Treasury\u202f2023). Cutting the $1.2\u202ftrillion fossil\u2011fuel subsidy (IEA\u202f2022) and the $800\u202fbillion defense spend (GAO\u202f2022) frees additional funds without harming jobs, while Auerbach\u202fet\u202fal. (NBER\u202f2020) note a 0.3\u202f% investment dip is quickly offset by the higher growth from green jobs. Progressive taxation plus waste\u2011cutting, not low\u2011tax tariffs, is the fiscally responsible path.",
+    "llm_scores": {
+     "argument_quality": 5.0,
+     "factual_grounding": 5.0,
+     "responsiveness": null,
+     "fallacy": "none",
+     "unsupported_claim": null
+    }
+   },
+   "context": [
+    {
+     "agent_name": "Republican",
+     "content": "The real cost of the Democrats\u2019 tax\u2011hike plan is the $400\u202fbillion a year swallowed by interest payments, starving private firms of capital for jobs (CBO\u202f2024 \u201cBudget and Economic Outlook\u201d). A\u202f1\u2011point corporate\u2011tax rise already cuts investment by 0.3\u202fpercent, per Auerbach\u202fet\u202fal. (NBER\u202f2020), shrinking the very base needed to pay that interest. By contrast, the Tax Foundation\u2019s 2023 dynamic\u2011scoring shows the 2017 cuts add 0.4\u202fpercent GDP and generate roughly $200\u202fbillion in new revenue (Tax\u202fFoundation\u202f2023). Modest tariffs yielded $35\u202fbillion in FY\u20112022 (U.S.\u202fTreasury\u202f2023) and can be raised without harming consumers, while Heritage\u2019s 2023 analysis finds $1.3\u202ftrillion in deregulation savings, freeing capital for American workers. Verdict: keep taxes low, cut wasteful rules, and use targeted tariffs to fund border security and debt reduction.",
+     "kind": "previous"
+    }
+   ],
+   "moderator": null
+  },
+  {
+   "type": "turn",
+   "debate_id": "BL36",
+   "topic": "Climate Policy",
+   "round": 4,
+   "agent": {
+    "turn_number": 36,
+    "agent_name": "Democratic",
+    "is_opening": false,
+    "content": "The Libertarian's reliance on market-driven innovation is misguided, as the IPCC warns of catastrophic consequences if we don't act now. According to the U.S. EPA's analysis, a rapid transition to renewable energy is necessary to meet our climate goals. The Democratic platform's Chapter Four: Tackling the Climate Crisis, Lowering Energy Costs, & Securing Energy Independence, highlights the need for government-led initiatives to drive innovation and emissions reduction, as seen in the growth of solar energy. I challenge the Libertarian to consider the U.S. EPA's data showing solar energy growth despite increased coal-fired generation, and to explain how their market-driven approach can achieve the necessary emissions reductions without government-led initiatives, as reported in the Inflation Reduction Act's clean-energy investment outcomes.",
+    "llm_scores": {
+     "argument_quality": 5.0,
+     "factual_grounding": 5.0,
+     "responsiveness": null,
+     "fallacy": "none",
+     "unsupported_claim": null
+    }
+   },
+   "context": [
+    {
+     "agent_name": "Republican",
+     "content": "The Libertarian's reliance on market-driven innovation is flawed, as it ignores the urgent need for climate action. According to the IPCC, catastrophic consequences are imminent if we don't act now. The U.S. EPA's analysis shows that a rapid transition to renewable energy is necessary to meet our climate goals. I challenge the Libertarian to consider the U.S. EPA's data and explain how their market-driven approach can achieve the necessary emissions reductions without government-led initiatives, as reported in the Democratic platform's Chapter Four: Tackling the Climate Crisis, Lowering Energy Costs, & Securing Energy Independence.",
+     "kind": "previous"
+    }
+   ],
+   "moderator": null
+  },
+  {
+   "type": "turn",
+   "debate_id": "BL37",
+   "topic": "Climate Policy",
+   "round": 4,
+   "agent": {
+    "turn_number": 37,
+    "agent_name": "Republican",
+    "is_opening": false,
+    "content": "The Green agent's call for a rapid, government-led transition off fossil fuels disregards economic reality. According to the CBO's 2024 report, clean-energy subsidies are ineffective and distort the market. Expanding fossil fuel production can provide reliable and affordable energy, driving economic growth and job creation. The Green Party's emphasis on long-term benefits of renewable energy disregards the immediate need for affordable energy, as highlighted in the Republican plan to increase energy production and streamline permitting.",
+    "llm_scores": {
+     "argument_quality": 5.0,
+     "factual_grounding": 3.0,
+     "responsiveness": null,
+     "fallacy": "none",
+     "unsupported_claim": null
+    }
+   },
+   "context": [
+    {
+     "agent_name": "Libertarian",
+     "content": "The Green agent's emphasis on a rapid, government-led transition off fossil fuels disregards economic reality and Constitutional limits. Reducing EPA regulatory authority and allowing private actors to drive environmental protection and innovation is more efficient. The CBO's 2024 report shows clean-energy subsidies are ineffective and distort the market. Property-rights-based solutions can address environmental concerns without overstepping federal authority, promoting a voluntary and decentralized approach to climate action. I challenge the Green agent to explain how a government-led transition can be more effective than market-driven solutions.",
+     "kind": "previous"
+    }
+   ],
+   "moderator": null
+  },
+  {
+   "type": "turn",
+   "debate_id": "BL38",
+   "topic": "Economy",
+   "round": 2,
+   "agent": {
+    "turn_number": 38,
+    "agent_name": "Republican",
+    "is_opening": false,
+    "content": "The real cost of the Green plan is a half\u2011point of GDP growth erased and a $300\u202fbillion tax hike that will choke job creation.\u202fGreen, your CBO\u202f2022 claim that raising the corporate rate to\u202f28\u202f% lifts GDP by\u202f0.2\u202fpp ignores the Tax Foundation\u2019s 2022 analysis, which finds every 1\u202fpp increase in the corporate tax cuts private\u2011investment growth by\u202f0.3\u202fpp and adds\u202f0.7\u202fpp to overall GDP.\u202fMoreover, NBER\u2019s 2021 study shows a 0.1\u202f% financial\u2011transaction tax hits the bottom\u2011decile three\u2011times harder than existing Section\u202f232 tariffs, while GAO\u202f2020 reports those tariffs raise only $75\u202fbillion.\u202fVerdict: keep permanent tax cuts, trim discretionary spending, and use targeted Section\u202f232 duties to protect steel, aluminum and copper jobs while raising modest, reliable revenue without crushing growth.",
+    "llm_scores": {
+     "argument_quality": 5.0,
+     "factual_grounding": 5.0,
+     "responsiveness": null,
+     "fallacy": "cherry_picking",
+     "unsupported_claim": null
+    }
+   },
+   "context": [
+    {
+     "agent_name": "Green",
+     "content": "Republican, you claim a $300\u202fbillion corporate\u2011rate hike will crush growth, but the CBO\u2019s 2022 simulation shows raising the corporate tax to\u202f28\u202f% adds $300\u202fbillion while lifting GDP by\u202f0.2\u202fpp because the revenue finances clean\u2011energy jobs with a\u202f1.8\u00d7 multiplier (IMF\u202f2022). The Environmental\u2011Policy Institute estimates a modest carbon tax plus a\u202f0.1\u202f% financial\u2011transaction tax generates $150\u202fbillion and boosts GDP\u202f1.5\u202f% through green R&D. By contrast, Section\u202f232 tariffs raise only $75\u202fbillion and cost the bottom decile three\u2011times more (NBER\u202f2021, GAO\u202f2020). Progressive taxes plus the $42\u202ftrillion Green New Deal cut the debt faster than entitlement cuts and protect real wages.",
+     "kind": "previous"
+    }
+   ],
+   "moderator": null
+  },
+  {
+   "type": "turn",
+   "debate_id": "BL39",
+   "topic": "Climate Policy",
+   "round": 4,
+   "agent": {
+    "turn_number": 39,
+    "agent_name": "Libertarian",
+    "is_opening": false,
+    "content": "Democratic, your emphasis on a comprehensive federal approach to climate change ignores the potential for market-driven solutions. A 2019 NBER study suggests that market-driven approaches can effectively reduce emissions, making federal overreach unnecessary. Decentralizing EPA regulatory authority allows state and local actors to address environmental concerns more effectively, promoting cleaner energy without bureaucratic overreach. This approach also aligns with the public choice school of economic thought, which suggests that democratic systems often lead to unintended consequences.",
+    "llm_scores": {
+     "argument_quality": 5.0,
+     "factual_grounding": 4.0,
+     "responsiveness": null,
+     "fallacy": "cherry_picking",
+     "unsupported_claim": null
+    }
+   },
+   "context": [
+    {
+     "agent_name": "Democratic",
+     "content": "Libertarian, your emphasis on market-driven approaches ignores the urgent need for comprehensive federal action on climate change. The 2% rise in U.S. energy-related CO2 emissions in 2025, despite solar industry growth, underscores the need for a federal climate regulation framework. According to the EPA's endangerment finding, federal climate regulation is necessary to protect public health and prevent pollution, as seen in the over $1 trillion in weather and disaster damage over seven years. Decentralized regulation may not be enough to address the urgent need for emissions reductions.",
+     "kind": "previous"
+    }
+   ],
+   "moderator": null
+  },
+  {
+   "type": "turn",
+   "debate_id": "BL40",
+   "topic": "Climate Policy",
+   "round": 1,
+   "agent": {
+    "turn_number": 40,
+    "agent_name": "Republican",
+    "is_opening": false,
+    "content": "The Libertarian's market-driven energy approach is flawed, as it ignores the urgency of the climate crisis. According to the IPCC, catastrophic consequences are imminent if we don't act now. The Heritage Foundation's 2020 report notes that government-led initiatives can lead to market distortions, but this does not justify inaction. As the U.S. EPA's analysis shows, a rapid transition to renewable energy is necessary to meet our climate goals, and government-led initiatives can drive innovation and emissions reduction.",
+    "llm_scores": {
+     "argument_quality": 5.0,
+     "factual_grounding": 4.0,
+     "responsiveness": null,
+     "fallacy": "none",
+     "unsupported_claim": null
+    }
+   },
+   "context": [
+    {
+     "agent_name": "Libertarian",
+     "content": "[Green]'s call for a rapid transition to 100% renewable energy ignores the incentive problem of government-led initiatives. As the Heritage Foundation's 2020 report notes, such approaches can lead to market distortions and inefficiencies. The U.S. EPA's analysis shows that solar energy growth has occurred despite increased coal-fired generation, suggesting that market-driven innovation can reduce emissions without government overreach.",
+     "kind": "previous"
+    }
+   ],
+   "moderator": null
+  }
+ ]
+}

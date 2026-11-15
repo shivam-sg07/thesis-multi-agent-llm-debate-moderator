@@ -1,0 +1,307 @@
+{
+ "n_annotators": 3,
+ "n_ratings": 120,
+ "items_rated": 40,
+ "argument_quality": {
+  "human_mean": {
+   "B1": 4.6,
+   "B2": 4.733,
+   "B3": 4.467,
+   "B4": 4.533
+  },
+  "judge_mean": {
+   "B1": 4.8,
+   "B2": 5.0,
+   "B3": 4.8,
+   "B4": 5.0
+  },
+  "judge_minus_human": {
+   "B1": 0.2,
+   "B2": 0.267,
+   "B3": 0.333,
+   "B4": 0.467
+  },
+  "human_tests": {
+   "B4_vs_B1": {
+    "delta": -0.08,
+    "p": 0.784,
+    "n": [
+     10,
+     10
+    ]
+   },
+   "B4_vs_B3": {
+    "delta": 0.05,
+    "p": 0.876,
+    "n": [
+     10,
+     10
+    ]
+   },
+   "B3_vs_B1": {
+    "delta": -0.11,
+    "p": 0.695,
+    "n": [
+     10,
+     10
+    ]
+   },
+   "B4_vs_B2": {
+    "delta": -0.22,
+    "p": 0.405,
+    "n": [
+     10,
+     10
+    ]
+   }
+  },
+  "agreement_rating_level": {
+   "mae": 0.383,
+   "within1": 96.667,
+   "spearman": 0.286
+  },
+  "agreement_by_condition_mae": {
+   "B1": 0.4,
+   "B2": 0.267,
+   "B3": 0.4,
+   "B4": 0.467
+  },
+  "krippendorff_alpha_humans": 0.157,
+  "krippendorff_alpha_with_judge": 0.207
+ },
+ "factual_grounding": {
+  "human_mean": {
+   "B1": 4.367,
+   "B2": 4.467,
+   "B3": 4.433,
+   "B4": 4.333
+  },
+  "judge_mean": {
+   "B1": 4.6,
+   "B2": 4.4,
+   "B3": 4.5,
+   "B4": 4.2
+  },
+  "judge_minus_human": {
+   "B1": 0.233,
+   "B2": -0.067,
+   "B3": 0.067,
+   "B4": -0.133
+  },
+  "human_tests": {
+   "B4_vs_B1": {
+    "delta": 0.08,
+    "p": 0.787,
+    "n": [
+     10,
+     10
+    ]
+   },
+   "B4_vs_B3": {
+    "delta": -0.01,
+    "p": 1.0,
+    "n": [
+     10,
+     10
+    ]
+   },
+   "B3_vs_B1": {
+    "delta": 0.23,
+    "p": 0.383,
+    "n": [
+     10,
+     10
+    ]
+   },
+   "B4_vs_B2": {
+    "delta": -0.01,
+    "p": 1.0,
+    "n": [
+     10,
+     10
+    ]
+   }
+  },
+  "agreement_rating_level": {
+   "mae": 0.375,
+   "within1": 95.833,
+   "spearman": 0.563
+  },
+  "agreement_by_condition_mae": {
+   "B1": 0.5,
+   "B2": 0.467,
+   "B3": 0.333,
+   "B4": 0.2
+  },
+  "krippendorff_alpha_humans": 0.284,
+  "krippendorff_alpha_with_judge": 0.451
+ },
+ "has_fallacy": {
+  "human_mean": {
+   "B1": 0.367,
+   "B2": 0.0,
+   "B3": 0.185,
+   "B4": 0.1
+  },
+  "judge_mean": {
+   "B1": 0.5,
+   "B2": 0.0,
+   "B3": 0.3,
+   "B4": 0.1
+  },
+  "judge_minus_human": {
+   "B1": 0.133,
+   "B2": 0.0,
+   "B3": 0.037,
+   "B4": 0.0
+  },
+  "human_tests": {
+   "B4_vs_B1": {
+    "delta": -0.37,
+    "p": 0.092,
+    "n": [
+     10,
+     10
+    ]
+   },
+   "B4_vs_B3": {
+    "delta": -0.211,
+    "p": 0.302,
+    "n": [
+     10,
+     9
+    ]
+   },
+   "B3_vs_B1": {
+    "delta": -0.222,
+    "p": 0.386,
+    "n": [
+     9,
+     10
+    ]
+   },
+   "B4_vs_B2": {
+    "delta": 0.1,
+    "p": 0.368,
+    "n": [
+     10,
+     10
+    ]
+   }
+  },
+  "agreement_rating_level": {
+   "mae": 0.064,
+   "within1": 90.833,
+   "spearman": 0.792
+  },
+  "agreement_by_condition_mae": {
+   "B1": 0.143,
+   "B2": 0.0,
+   "B3": 0.12,
+   "B4": 0.0
+  },
+  "krippendorff_alpha_humans": 0.654,
+  "krippendorff_alpha_with_judge": 0.729
+ },
+ "judge_inflation_B4_minus_B1": {
+  "argument_quality": 0.267,
+  "factual_grounding": -0.366,
+  "has_fallacy": -0.133
+ },
+ "extra": {
+  "fallacy_not_sure_ratings": 11,
+  "has_fallacy_human_mean_not_sure_as_none": {
+   "B1": 0.333,
+   "B2": 0.0,
+   "B3": 0.133,
+   "B4": 0.1
+  },
+  "fallacy_majority_vs_judge": {
+   "items": 39,
+   "agreement_pct": 94.872,
+   "cohen_kappa": 0.827,
+   "both_flag": 6,
+   "only_judge_flags": 2,
+   "only_humans_flag": 0,
+   "neither": 31,
+   "human_majority_flag_rate_by_condition": {
+    "B1": 0.4,
+    "B2": 0.0,
+    "B3": 0.111,
+    "B4": 0.1
+   }
+  },
+  "fallacy_type_match_when_both_flag": {
+   "ratings": 16,
+   "same_type_pct": 87.5
+  },
+  "unsupported_claim_pct": {
+   "B1": 20.0,
+   "B2": 20.0,
+   "B3": 33.333,
+   "B4": 26.667
+  },
+  "unsupported_claim_by_annotator_pct": {
+   "A7": 42.5,
+   "A8": 25.0,
+   "A9": 7.5
+  },
+  "unsupported_claim_alpha": 0.03,
+  "unsupported_claim_tests": {
+   "B4_vs_B1": {
+    "delta": 0.1,
+    "p": 0.711,
+    "n": [
+     10,
+     10
+    ]
+   },
+   "B4_vs_B2": {
+    "delta": 0.12,
+    "p": 0.645,
+    "n": [
+     10,
+     10
+    ]
+   },
+   "B4_vs_B3": {
+    "delta": -0.16,
+    "p": 0.546,
+    "n": [
+     10,
+     10
+    ]
+   }
+  },
+  "rating_distribution": {
+   "h_argument_quality": {
+    "3": 6,
+    "4": 38,
+    "5": 76
+   },
+   "h_factual_grounding": {
+    "2": 1,
+    "3": 11,
+    "4": 47,
+    "5": 61
+   }
+  },
+  "annotator_means": {
+   "A7": {
+    "h_argument_quality": 4.675,
+    "h_factual_grounding": 4.4,
+    "h_has_fallacy": 0.194
+   },
+   "A8": {
+    "h_argument_quality": 4.55,
+    "h_factual_grounding": 4.375,
+    "h_has_fallacy": 0.189
+   },
+   "A9": {
+    "h_argument_quality": 4.525,
+    "h_factual_grounding": 4.425,
+    "h_has_fallacy": 0.083
+   }
+  }
+ }
+}

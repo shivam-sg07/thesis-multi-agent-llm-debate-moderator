@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How this works</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="wrap wrap-narrow">
+    <div class="brand">AI-Moderated Debate <span class="dot">·</span> Round &amp; Whole-Debate Study</div>
+    <h1>How this works</h1>
+    <p class="sub">Hi <b>{{ annotator.name }}</b> — here's the plan. You'll judge things that only make sense once you've seen the <b>whole picture</b>, which the earlier turn-by-turn study couldn't show you.</p>
+
+    <div class="card">
+      <h2>The debates</h2>
+      <p style="color:var(--ink-soft)">You'll read <b>{{ n_debates }} full debates</b>, each on a different topic — <b>{{ topics|join(' and ') }}</b> — with the same <b>{{ agents|length }} parties</b> ({{ agents|join(', ') }}) across <b>{{ n_rounds }} rounds</b> each. An AI moderator can interrupt to flag weak arguments and wrap up each round.</p>
+    </div>
+
+    <div class="card">
+      <h2>What you'll do — for each topic</h2>
+      <ol class="steps">
+        <li><b>Read each round in full</b>, then rate <b>that round</b> on 3 things — factual consistency, stance integrity, and engagement depth.</li>
+        <li>After the last round, you'll see the <b>whole debate</b> and rate <b>each party</b> on 2 things — overall coherence and how distinct (vs. drifting to the middle) their position stayed.</li>
+        <li>Then a short “new topic” screen, and you repeat for the second debate.</li>
+      </ol>
+      <p class="meta">Per topic that's <b>5 round ratings + 5 party ratings</b> — across both topics, about <b>20 ratings</b>. The moderator's per-turn flags are tucked away under a “show” toggle so they don't get in your way — expand them only if helpful.</p>
+    </div>
+
+    <div class="card tip">
+      <b>Judge the debaters, not the moderator.</b> Use a 1–5 scale (1 = poor, 5 = excellent). There are no right answers — we're comparing how humans and our AI judge see the same debate. Please don't look anything up; go with your honest read.
+    </div>
+
+    <div class="btn-row">
+      <a class="btn btn-ghost" href="{{ url_for('home') }}">← Back</a>
+      <a class="btn" href="{{ url_for('annotate') }}">Start reading →</a>
+    </div>
+  </div>
+</body>
+</html>

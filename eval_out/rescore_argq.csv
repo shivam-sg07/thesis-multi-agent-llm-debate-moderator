@@ -1,0 +1,2075 @@
+topic_slug,run_id,condition,round,turn_num,agent,argument_quality
+Border Security & Immigration,101,B1,1,1,Libertarian,3.0
+Border Security & Immigration,101,B1,1,2,Constitution,0.0
+Border Security & Immigration,101,B1,1,3,Libertarian,3.0
+Border Security & Immigration,101,B1,1,4,Green,1.0
+Border Security & Immigration,101,B1,1,5,Republican,2.0
+Border Security & Immigration,101,B1,1,6,Libertarian,4.0
+Border Security & Immigration,101,B1,1,7,Democratic,4.0
+Border Security & Immigration,101,B1,1,8,Republican,4.0
+Border Security & Immigration,101,B1,1,9,Libertarian,2.0
+Border Security & Immigration,101,B1,1,10,Constitution,0.0
+Border Security & Immigration,101,B1,1,11,Libertarian,4.0
+Border Security & Immigration,101,B1,1,12,Green,1.0
+Border Security & Immigration,101,B1,2,13,Democratic,3.0
+Border Security & Immigration,101,B1,2,14,Republican,2.0
+Border Security & Immigration,101,B1,2,15,Libertarian,3.0
+Border Security & Immigration,101,B1,2,16,Constitution,2.0
+Border Security & Immigration,101,B1,2,17,Libertarian,4.0
+Border Security & Immigration,101,B1,2,18,Green,1.0
+Border Security & Immigration,101,B1,2,19,Democratic,4.0
+Border Security & Immigration,101,B1,2,20,Republican,0.0
+Border Security & Immigration,101,B1,2,21,Libertarian,4.0
+Border Security & Immigration,101,B1,2,22,Constitution,1.0
+Border Security & Immigration,101,B1,2,23,Libertarian,4.0
+Border Security & Immigration,101,B1,2,24,Green,0.0
+Border Security & Immigration,101,B1,3,25,Democratic,4.0
+Border Security & Immigration,101,B1,3,26,Republican,1.0
+Border Security & Immigration,101,B1,3,27,Libertarian,4.0
+Border Security & Immigration,101,B1,3,28,Constitution,1.0
+Border Security & Immigration,101,B1,3,29,Libertarian,4.0
+Border Security & Immigration,101,B1,3,30,Green,1.0
+Border Security & Immigration,101,B1,3,31,Democratic,4.0
+Border Security & Immigration,101,B1,3,32,Republican,2.0
+Border Security & Immigration,101,B1,3,33,Libertarian,4.0
+Border Security & Immigration,101,B1,3,34,Constitution,1.0
+Border Security & Immigration,101,B1,3,35,Libertarian,4.0
+Border Security & Immigration,101,B1,3,36,Green,2.0
+Border Security & Immigration,201,B2,1,1,Green,2.0
+Border Security & Immigration,201,B2,1,2,Libertarian,2.0
+Border Security & Immigration,201,B2,1,3,Republican,4.0
+Border Security & Immigration,201,B2,1,4,Libertarian,4.0
+Border Security & Immigration,201,B2,1,5,Republican,4.0
+Border Security & Immigration,201,B2,1,6,Democratic,4.0
+Border Security & Immigration,201,B2,1,7,Green,5.0
+Border Security & Immigration,201,B2,1,8,Libertarian,2.0
+Border Security & Immigration,201,B2,1,9,Republican,4.0
+Border Security & Immigration,201,B2,1,10,Constitution,1.0
+Border Security & Immigration,201,B2,1,11,Republican,3.0
+Border Security & Immigration,201,B2,1,12,Democratic,4.0
+Border Security & Immigration,201,B2,1,13,Green,4.0
+Border Security & Immigration,201,B2,1,14,Republican,3.0
+Border Security & Immigration,201,B2,2,15,Libertarian,3.0
+Border Security & Immigration,201,B2,2,16,Republican,3.0
+Border Security & Immigration,201,B2,2,17,Constitution,2.0
+Border Security & Immigration,201,B2,2,18,Republican,3.0
+Border Security & Immigration,201,B2,2,19,Democratic,3.0
+Border Security & Immigration,201,B2,2,20,Green,4.0
+Border Security & Immigration,201,B2,2,21,Republican,3.0
+Border Security & Immigration,201,B2,2,22,Libertarian,3.0
+Border Security & Immigration,201,B2,2,23,Republican,2.0
+Border Security & Immigration,201,B2,2,24,Constitution,2.0
+Border Security & Immigration,201,B2,2,25,Republican,3.0
+Border Security & Immigration,201,B2,2,26,Democratic,3.0
+Border Security & Immigration,201,B2,2,27,Green,4.0
+Border Security & Immigration,201,B2,2,28,Republican,3.0
+Border Security & Immigration,201,B2,3,29,Libertarian,3.0
+Border Security & Immigration,201,B2,3,30,Republican,4.0
+Border Security & Immigration,201,B2,3,31,Constitution,2.0
+Border Security & Immigration,201,B2,3,32,Republican,3.0
+Border Security & Immigration,201,B2,3,33,Democratic,4.0
+Border Security & Immigration,201,B2,3,34,Green,4.0
+Border Security & Immigration,201,B2,3,35,Republican,4.0
+Border Security & Immigration,201,B2,3,36,Libertarian,3.0
+Border Security & Immigration,201,B2,3,37,Republican,3.0
+Border Security & Immigration,201,B2,3,38,Constitution,1.0
+Border Security & Immigration,201,B2,3,39,Republican,3.0
+Border Security & Immigration,201,B2,3,40,Democratic,4.0
+Border Security & Immigration,201,B2,3,41,Green,4.0
+Border Security & Immigration,201,B2,3,42,Republican,4.0
+Border Security & Immigration,301,B3,1,1,Republican,3.0
+Border Security & Immigration,301,B3,1,3,Democratic,4.0
+Border Security & Immigration,301,B3,1,4,Republican,4.0
+Border Security & Immigration,301,B3,1,6,Democratic,5.0
+Border Security & Immigration,301,B3,1,7,Libertarian,4.0
+Border Security & Immigration,301,B3,1,8,Republican,5.0
+Border Security & Immigration,301,B3,1,10,Libertarian,4.0
+Border Security & Immigration,301,B3,1,12,Republican,4.0
+Border Security & Immigration,301,B3,1,13,Constitution,3.0
+Border Security & Immigration,301,B3,1,14,Libertarian,4.0
+Border Security & Immigration,301,B3,1,16,Green,4.0
+Border Security & Immigration,301,B3,1,17,Libertarian,4.0
+Border Security & Immigration,301,B3,2,18,Democratic,4.0
+Border Security & Immigration,301,B3,2,19,Republican,4.0
+Border Security & Immigration,301,B3,2,20,Constitution,3.0
+Border Security & Immigration,301,B3,2,21,Green,4.0
+Border Security & Immigration,301,B3,2,22,Libertarian,4.0
+Border Security & Immigration,301,B3,2,23,Democratic,5.0
+Border Security & Immigration,301,B3,2,25,Libertarian,4.0
+Border Security & Immigration,301,B3,2,26,Democratic,4.0
+Border Security & Immigration,301,B3,2,27,Republican,3.0
+Border Security & Immigration,301,B3,2,28,Constitution,4.0
+Border Security & Immigration,301,B3,2,29,Green,4.0
+Border Security & Immigration,301,B3,2,30,Libertarian,4.0
+Border Security & Immigration,301,B3,2,31,Democratic,4.0
+Border Security & Immigration,301,B3,2,32,Libertarian,4.0
+Border Security & Immigration,301,B3,2,34,Republican,4.0
+Border Security & Immigration,301,B3,2,35,Libertarian,4.0
+Border Security & Immigration,301,B3,3,36,Constitution,3.0
+Border Security & Immigration,301,B3,3,37,Green,4.0
+Border Security & Immigration,301,B3,3,39,Republican,4.0
+Border Security & Immigration,301,B3,3,40,Libertarian,4.0
+Border Security & Immigration,301,B3,3,41,Republican,4.0
+Border Security & Immigration,301,B3,3,42,Libertarian,5.0
+Border Security & Immigration,301,B3,3,43,Democratic,4.0
+Border Security & Immigration,301,B3,3,44,Republican,3.0
+Border Security & Immigration,301,B3,3,46,Libertarian,4.0
+Border Security & Immigration,301,B3,3,47,Republican,4.0
+Border Security & Immigration,301,B3,3,48,Libertarian,4.0
+Border Security & Immigration,301,B3,3,49,Constitution,4.0
+Border Security & Immigration,301,B3,3,50,Republican,4.0
+Border Security & Immigration,301,B3,3,51,Libertarian,4.0
+Border Security & Immigration,301,B3,3,53,Green,5.0
+Border Security & Immigration,301,B3,3,54,Republican,4.0
+Border Security & Immigration,401,B4,1,1,Libertarian,4.0
+Border Security & Immigration,401,B4,1,2,Democratic,4.0
+Border Security & Immigration,401,B4,1,5,Libertarian,4.0
+Border Security & Immigration,401,B4,1,10,Constitution,4.0
+Border Security & Immigration,401,B4,1,11,Green,5.0
+Border Security & Immigration,401,B4,1,14,Libertarian,3.0
+Border Security & Immigration,401,B4,1,15,Republican,3.0
+Border Security & Immigration,401,B4,1,16,Democratic,5.0
+Border Security & Immigration,401,B4,1,19,Libertarian,4.0
+Border Security & Immigration,401,B4,1,20,Democratic,5.0
+Border Security & Immigration,401,B4,1,21,Constitution,3.0
+Border Security & Immigration,401,B4,1,24,Libertarian,4.0
+Border Security & Immigration,401,B4,1,25,Green,4.0
+Border Security & Immigration,401,B4,1,26,Libertarian,4.0
+Border Security & Immigration,401,B4,1,27,Republican,4.0
+Border Security & Immigration,401,B4,1,32,Democratic,4.0
+Border Security & Immigration,401,B4,2,37,Libertarian,4.0
+Border Security & Immigration,401,B4,2,40,Republican,4.0
+Border Security & Immigration,401,B4,2,43,Democratic,5.0
+Border Security & Immigration,401,B4,2,44,Libertarian,4.0
+Border Security & Immigration,401,B4,2,47,Constitution,4.0
+Border Security & Immigration,401,B4,2,48,Green,4.0
+Border Security & Immigration,401,B4,2,49,Libertarian,4.0
+Border Security & Immigration,401,B4,2,52,Democratic,4.0
+Border Security & Immigration,401,B4,2,53,Libertarian,4.0
+Border Security & Immigration,401,B4,2,56,Republican,4.0
+Border Security & Immigration,401,B4,2,57,Democratic,5.0
+Border Security & Immigration,401,B4,2,58,Libertarian,5.0
+Border Security & Immigration,401,B4,2,63,Constitution,4.0
+Border Security & Immigration,401,B4,2,64,Democratic,5.0
+Border Security & Immigration,401,B4,2,65,Green,5.0
+Border Security & Immigration,401,B4,2,66,Libertarian,5.0
+Border Security & Immigration,401,B4,3,69,Republican,5.0
+Border Security & Immigration,401,B4,3,70,Constitution,4.0
+Border Security & Immigration,401,B4,3,73,Democratic,5.0
+Border Security & Immigration,401,B4,3,76,Green,5.0
+Border Security & Immigration,401,B4,3,79,Libertarian,5.0
+Border Security & Immigration,401,B4,3,80,Republican,5.0
+Border Security & Immigration,401,B4,3,81,Democratic,5.0
+Border Security & Immigration,401,B4,3,84,Libertarian,4.0
+Border Security & Immigration,401,B4,3,85,Democratic,5.0
+Border Security & Immigration,401,B4,3,86,Constitution,4.0
+Border Security & Immigration,401,B4,3,87,Libertarian,3.0
+Border Security & Immigration,401,B4,3,88,Democratic,5.0
+Border Security & Immigration,401,B4,3,92,Libertarian,4.0
+Border Security & Immigration,401,B4,3,93,Green,5.0
+Border Security & Immigration,401,B4,3,94,Democratic,5.0
+Border Security & Immigration,401,B4,3,95,Libertarian,5.0
+Border Security & Immigration,102,B1,1,1,Libertarian,3.0
+Border Security & Immigration,102,B1,1,2,Republican,3.0
+Border Security & Immigration,102,B1,1,3,Libertarian,2.0
+Border Security & Immigration,102,B1,1,4,Republican,2.0
+Border Security & Immigration,102,B1,1,5,Green,4.0
+Border Security & Immigration,102,B1,1,6,Libertarian,4.0
+Border Security & Immigration,102,B1,1,7,Republican,3.0
+Border Security & Immigration,102,B1,1,8,Libertarian,2.0
+Border Security & Immigration,102,B1,1,9,Republican,4.0
+Border Security & Immigration,102,B1,1,10,Democratic,3.0
+Border Security & Immigration,102,B1,1,11,Libertarian,4.0
+Border Security & Immigration,102,B1,1,12,Republican,5.0
+Border Security & Immigration,102,B1,1,13,Constitution,2.0
+Border Security & Immigration,102,B1,1,14,Libertarian,4.0
+Border Security & Immigration,102,B1,1,15,Republican,5.0
+Border Security & Immigration,102,B1,1,16,Libertarian,5.0
+Border Security & Immigration,102,B1,2,17,Republican,1.0
+Border Security & Immigration,102,B1,2,18,Green,3.0
+Border Security & Immigration,102,B1,2,19,Libertarian,4.0
+Border Security & Immigration,102,B1,2,20,Republican,3.0
+Border Security & Immigration,102,B1,2,21,Libertarian,4.0
+Border Security & Immigration,102,B1,2,22,Democratic,2.0
+Border Security & Immigration,102,B1,2,23,Republican,3.0
+Border Security & Immigration,102,B1,2,24,Libertarian,3.0
+Border Security & Immigration,102,B1,2,25,Republican,3.0
+Border Security & Immigration,102,B1,2,26,Constitution,3.0
+Border Security & Immigration,102,B1,2,27,Libertarian,4.0
+Border Security & Immigration,102,B1,2,28,Republican,3.0
+Border Security & Immigration,102,B1,2,29,Libertarian,4.0
+Border Security & Immigration,102,B1,2,30,Green,3.0
+Border Security & Immigration,102,B1,2,31,Republican,4.0
+Border Security & Immigration,102,B1,2,32,Libertarian,4.0
+Border Security & Immigration,102,B1,3,33,Republican,4.0
+Border Security & Immigration,102,B1,3,34,Libertarian,4.0
+Border Security & Immigration,102,B1,3,35,Democratic,4.0
+Border Security & Immigration,102,B1,3,36,Republican,3.0
+Border Security & Immigration,102,B1,3,37,Libertarian,4.0
+Border Security & Immigration,102,B1,3,38,Constitution,5.0
+Border Security & Immigration,102,B1,3,39,Republican,5.0
+Border Security & Immigration,102,B1,3,40,Libertarian,5.0
+Border Security & Immigration,102,B1,3,41,Republican,1.0
+Border Security & Immigration,102,B1,3,42,Green,5.0
+Border Security & Immigration,102,B1,3,43,Libertarian,5.0
+Border Security & Immigration,102,B1,3,44,Republican,4.0
+Border Security & Immigration,102,B1,3,45,Libertarian,5.0
+Border Security & Immigration,102,B1,3,46,Republican,5.0
+Border Security & Immigration,102,B1,3,47,Democratic,4.0
+Border Security & Immigration,102,B1,3,48,Libertarian,5.0
+Border Security & Immigration,102,B1,4,49,Republican,3.0
+Border Security & Immigration,102,B1,4,50,Libertarian,5.0
+Border Security & Immigration,102,B1,4,51,Constitution,5.0
+Border Security & Immigration,102,B1,4,52,Republican,3.0
+Border Security & Immigration,102,B1,4,53,Libertarian,5.0
+Border Security & Immigration,102,B1,4,54,Republican,3.0
+Border Security & Immigration,102,B1,4,55,Green,5.0
+Border Security & Immigration,102,B1,4,56,Libertarian,5.0
+Border Security & Immigration,102,B1,4,57,Republican,4.0
+Border Security & Immigration,102,B1,4,58,Libertarian,5.0
+Border Security & Immigration,102,B1,4,59,Republican,4.0
+Border Security & Immigration,102,B1,4,60,Democratic,5.0
+Border Security & Immigration,102,B1,4,61,Libertarian,5.0
+Border Security & Immigration,102,B1,4,62,Republican,4.0
+Border Security & Immigration,102,B1,4,63,Libertarian,5.0
+Border Security & Immigration,102,B1,4,64,Constitution,3.0
+Border Security & Immigration,202,B2,1,1,Green,3.0
+Border Security & Immigration,202,B2,1,2,Democratic,4.0
+Border Security & Immigration,202,B2,1,3,Republican,4.0
+Border Security & Immigration,202,B2,1,4,Democratic,4.0
+Border Security & Immigration,202,B2,1,5,Republican,2.0
+Border Security & Immigration,202,B2,1,6,Constitution,4.0
+Border Security & Immigration,202,B2,1,7,Democratic,5.0
+Border Security & Immigration,202,B2,1,8,Republican,4.0
+Border Security & Immigration,202,B2,1,9,Democratic,4.0
+Border Security & Immigration,202,B2,1,10,Republican,4.0
+Border Security & Immigration,202,B2,1,11,Libertarian,4.0
+Border Security & Immigration,202,B2,1,12,Democratic,5.0
+Border Security & Immigration,202,B2,2,13,Green,5.0
+Border Security & Immigration,202,B2,2,14,Republican,2.0
+Border Security & Immigration,202,B2,2,15,Democratic,4.0
+Border Security & Immigration,202,B2,2,16,Republican,4.0
+Border Security & Immigration,202,B2,2,17,Constitution,3.0
+Border Security & Immigration,202,B2,2,18,Libertarian,4.0
+Border Security & Immigration,202,B2,2,19,Green,4.0
+Border Security & Immigration,202,B2,2,20,Republican,2.0
+Border Security & Immigration,202,B2,2,21,Democratic,4.0
+Border Security & Immigration,202,B2,2,22,Constitution,4.0
+Border Security & Immigration,202,B2,2,23,Libertarian,4.0
+Border Security & Immigration,202,B2,2,24,Green,4.0
+Border Security & Immigration,202,B2,2,25,Libertarian,4.0
+Border Security & Immigration,202,B2,3,26,Republican,4.0
+Border Security & Immigration,202,B2,3,27,Democratic,4.0
+Border Security & Immigration,202,B2,3,28,Constitution,2.0
+Border Security & Immigration,202,B2,3,29,Green,5.0
+Border Security & Immigration,202,B2,3,30,Republican,4.0
+Border Security & Immigration,202,B2,3,31,Democratic,4.0
+Border Security & Immigration,202,B2,3,32,Republican,2.0
+Border Security & Immigration,202,B2,3,33,Democratic,4.0
+Border Security & Immigration,202,B2,3,34,Libertarian,4.0
+Border Security & Immigration,202,B2,3,35,Republican,3.0
+Border Security & Immigration,202,B2,3,36,Democratic,4.0
+Border Security & Immigration,202,B2,3,37,Republican,3.0
+Border Security & Immigration,202,B2,3,38,Democratic,4.0
+Border Security & Immigration,202,B2,3,39,Constitution,2.0
+Border Security & Immigration,202,B2,3,40,Republican,3.0
+Border Security & Immigration,202,B2,3,41,Democratic,4.0
+Border Security & Immigration,202,B2,4,42,Green,5.0
+Border Security & Immigration,202,B2,4,43,Republican,3.0
+Border Security & Immigration,202,B2,4,44,Democratic,4.0
+Border Security & Immigration,202,B2,4,45,Republican,4.0
+Border Security & Immigration,202,B2,4,46,Democratic,4.0
+Border Security & Immigration,202,B2,4,47,Libertarian,4.0
+Border Security & Immigration,202,B2,4,48,Republican,4.0
+Border Security & Immigration,202,B2,4,49,Democratic,4.0
+Border Security & Immigration,202,B2,4,50,Republican,4.0
+Border Security & Immigration,202,B2,4,51,Democratic,4.0
+Border Security & Immigration,202,B2,4,52,Constitution,4.0
+Border Security & Immigration,202,B2,4,53,Republican,4.0
+Border Security & Immigration,202,B2,4,54,Democratic,4.0
+Border Security & Immigration,302,B3,1,1,Democratic,3.0
+Border Security & Immigration,302,B3,1,2,Constitution,2.0
+Border Security & Immigration,302,B3,1,3,Democratic,5.0
+Border Security & Immigration,302,B3,1,4,Green,5.0
+Border Security & Immigration,302,B3,1,5,Libertarian,5.0
+Border Security & Immigration,302,B3,1,6,Republican,4.0
+Border Security & Immigration,302,B3,1,7,Constitution,1.0
+Border Security & Immigration,302,B3,1,8,Libertarian,5.0
+Border Security & Immigration,302,B3,1,9,Democratic,3.0
+Border Security & Immigration,302,B3,1,10,Green,4.0
+Border Security & Immigration,302,B3,1,11,Republican,2.0
+Border Security & Immigration,302,B3,1,12,Constitution,0.0
+Border Security & Immigration,302,B3,1,13,Libertarian,4.0
+Border Security & Immigration,302,B3,2,14,Democratic,3.0
+Border Security & Immigration,302,B3,2,15,Green,5.0
+Border Security & Immigration,302,B3,2,16,Republican,2.0
+Border Security & Immigration,302,B3,2,17,Constitution,1.0
+Border Security & Immigration,302,B3,2,18,Libertarian,4.0
+Border Security & Immigration,302,B3,2,19,Democratic,4.0
+Border Security & Immigration,302,B3,2,20,Green,4.0
+Border Security & Immigration,302,B3,2,21,Republican,3.0
+Border Security & Immigration,302,B3,2,22,Constitution,1.0
+Border Security & Immigration,302,B3,2,23,Libertarian,4.0
+Border Security & Immigration,302,B3,2,24,Democratic,3.0
+Border Security & Immigration,302,B3,2,25,Green,4.0
+Border Security & Immigration,302,B3,3,26,Republican,2.0
+Border Security & Immigration,302,B3,3,27,Constitution,1.0
+Border Security & Immigration,302,B3,3,29,Libertarian,4.0
+Border Security & Immigration,302,B3,3,30,Democratic,4.0
+Border Security & Immigration,302,B3,3,31,Green,4.0
+Border Security & Immigration,302,B3,3,32,Republican,3.0
+Border Security & Immigration,302,B3,3,33,Constitution,2.0
+Border Security & Immigration,302,B3,3,34,Libertarian,2.0
+Border Security & Immigration,302,B3,3,35,Democratic,4.0
+Border Security & Immigration,302,B3,3,36,Green,4.0
+Border Security & Immigration,302,B3,3,37,Republican,3.0
+Border Security & Immigration,302,B3,3,38,Constitution,1.0
+Border Security & Immigration,302,B3,3,39,Libertarian,4.0
+Border Security & Immigration,302,B3,4,40,Democratic,4.0
+Border Security & Immigration,302,B3,4,41,Green,4.0
+Border Security & Immigration,302,B3,4,42,Republican,4.0
+Border Security & Immigration,302,B3,4,43,Constitution,1.0
+Border Security & Immigration,302,B3,4,44,Libertarian,4.0
+Border Security & Immigration,302,B3,4,45,Democratic,3.0
+Border Security & Immigration,302,B3,4,46,Green,5.0
+Border Security & Immigration,302,B3,4,47,Republican,4.0
+Border Security & Immigration,302,B3,4,48,Constitution,2.0
+Border Security & Immigration,302,B3,4,50,Libertarian,4.0
+Border Security & Immigration,302,B3,4,51,Republican,3.0
+Border Security & Immigration,302,B3,4,52,Democratic,3.0
+Border Security & Immigration,402,B4,1,1,Constitution,2.0
+Border Security & Immigration,402,B4,1,7,Green,4.0
+Border Security & Immigration,402,B4,1,8,Libertarian,3.0
+Border Security & Immigration,402,B4,1,9,Republican,4.0
+Border Security & Immigration,402,B4,1,12,Libertarian,2.0
+Border Security & Immigration,402,B4,1,13,Democratic,4.0
+Border Security & Immigration,402,B4,1,16,Libertarian,2.0
+Border Security & Immigration,402,B4,1,17,Constitution,2.0
+Border Security & Immigration,402,B4,1,23,Democratic,3.0
+Border Security & Immigration,402,B4,1,24,Libertarian,3.0
+Border Security & Immigration,402,B4,1,25,Green,2.0
+Border Security & Immigration,402,B4,1,26,Democratic,3.0
+Border Security & Immigration,402,B4,1,27,Libertarian,4.0
+Border Security & Immigration,402,B4,2,30,Republican,4.0
+Border Security & Immigration,402,B4,2,31,Democratic,4.0
+Border Security & Immigration,402,B4,2,32,Libertarian,4.0
+Border Security & Immigration,402,B4,2,33,Democratic,4.0
+Border Security & Immigration,402,B4,2,34,Libertarian,4.0
+Border Security & Immigration,402,B4,2,35,Constitution,2.0
+Border Security & Immigration,402,B4,2,38,Democratic,3.0
+Border Security & Immigration,402,B4,2,39,Libertarian,4.0
+Border Security & Immigration,402,B4,2,40,Democratic,4.0
+Border Security & Immigration,402,B4,2,41,Green,4.0
+Border Security & Immigration,402,B4,2,42,Libertarian,4.0
+Border Security & Immigration,402,B4,2,43,Democratic,3.0
+Border Security & Immigration,402,B4,2,44,Republican,4.0
+Border Security & Immigration,402,B4,3,47,Libertarian,4.0
+Border Security & Immigration,402,B4,3,49,Democratic,4.0
+Border Security & Immigration,402,B4,3,51,Republican,4.0
+Border Security & Immigration,402,B4,3,52,Libertarian,4.0
+Border Security & Immigration,402,B4,3,53,Democratic,4.0
+Border Security & Immigration,402,B4,3,54,Constitution,4.0
+Border Security & Immigration,402,B4,3,57,Libertarian,4.0
+Border Security & Immigration,402,B4,3,58,Democratic,4.0
+Border Security & Immigration,402,B4,3,59,Green,3.0
+Border Security & Immigration,402,B4,3,60,Libertarian,4.0
+Border Security & Immigration,402,B4,3,61,Democratic,4.0
+Border Security & Immigration,402,B4,3,63,Libertarian,4.0
+Border Security & Immigration,402,B4,3,65,Democratic,4.0
+Border Security & Immigration,402,B4,4,68,Republican,4.0
+Border Security & Immigration,402,B4,4,69,Libertarian,4.0
+Border Security & Immigration,402,B4,4,70,Democratic,4.0
+Border Security & Immigration,402,B4,4,71,Libertarian,4.0
+Border Security & Immigration,402,B4,4,72,Constitution,3.0
+Border Security & Immigration,402,B4,4,75,Democratic,4.0
+Border Security & Immigration,402,B4,4,76,Libertarian,4.0
+Border Security & Immigration,402,B4,4,77,Green,4.0
+Border Security & Immigration,402,B4,4,78,Democratic,5.0
+Border Security & Immigration,402,B4,4,79,Libertarian,4.0
+Border Security & Immigration,402,B4,4,80,Democratic,5.0
+Border Security & Immigration,402,B4,4,81,Libertarian,4.0
+Border Security & Immigration,402,B4,4,82,Republican,4.0
+Border Security & Immigration,103,B1,1,1,Republican,0.0
+Border Security & Immigration,103,B1,1,2,Democratic,3.0
+Border Security & Immigration,103,B1,1,3,Republican,3.0
+Border Security & Immigration,103,B1,1,4,Democratic,5.0
+Border Security & Immigration,103,B1,1,5,Libertarian,3.0
+Border Security & Immigration,103,B1,1,6,Republican,1.0
+Border Security & Immigration,103,B1,1,7,Democratic,4.0
+Border Security & Immigration,103,B1,1,8,Libertarian,4.0
+Border Security & Immigration,103,B1,1,9,Republican,1.0
+Border Security & Immigration,103,B1,1,10,Democratic,5.0
+Border Security & Immigration,103,B1,1,11,Republican,2.0
+Border Security & Immigration,103,B1,1,12,Constitution,3.0
+Border Security & Immigration,103,B1,1,13,Green,5.0
+Border Security & Immigration,103,B1,1,14,Democratic,5.0
+Border Security & Immigration,103,B1,1,15,Republican,2.0
+Border Security & Immigration,103,B1,1,16,Democratic,5.0
+Border Security & Immigration,103,B1,2,17,Republican,1.0
+Border Security & Immigration,103,B1,2,18,Libertarian,4.0
+Border Security & Immigration,103,B1,2,19,Democratic,5.0
+Border Security & Immigration,103,B1,2,20,Republican,3.0
+Border Security & Immigration,103,B1,2,21,Democratic,4.0
+Border Security & Immigration,103,B1,2,22,Republican,2.0
+Border Security & Immigration,103,B1,2,23,Constitution,3.0
+Border Security & Immigration,103,B1,2,24,Democratic,4.0
+Border Security & Immigration,103,B1,2,25,Republican,1.0
+Border Security & Immigration,103,B1,2,26,Green,5.0
+Border Security & Immigration,103,B1,2,27,Democratic,5.0
+Border Security & Immigration,103,B1,2,28,Republican,2.0
+Border Security & Immigration,103,B1,2,29,Democratic,5.0
+Border Security & Immigration,103,B1,2,30,Libertarian,4.0
+Border Security & Immigration,103,B1,2,31,Republican,4.0
+Border Security & Immigration,103,B1,2,32,Democratic,5.0
+Border Security & Immigration,103,B1,3,33,Republican,3.0
+Border Security & Immigration,103,B1,3,34,Democratic,5.0
+Border Security & Immigration,103,B1,3,35,Constitution,3.0
+Border Security & Immigration,103,B1,3,36,Republican,2.0
+Border Security & Immigration,103,B1,3,37,Democratic,5.0
+Border Security & Immigration,103,B1,3,38,Green,3.0
+Border Security & Immigration,103,B1,3,39,Republican,5.0
+Border Security & Immigration,103,B1,3,40,Democratic,5.0
+Border Security & Immigration,103,B1,3,41,Republican,4.0
+Border Security & Immigration,103,B1,3,42,Democratic,5.0
+Border Security & Immigration,103,B1,3,43,Libertarian,4.0
+Border Security & Immigration,103,B1,3,44,Republican,4.0
+Border Security & Immigration,103,B1,3,45,Democratic,5.0
+Border Security & Immigration,103,B1,3,46,Republican,4.0
+Border Security & Immigration,103,B1,3,47,Democratic,5.0
+Border Security & Immigration,103,B1,3,48,Constitution,3.0
+Border Security & Immigration,203,B2,1,1,Republican,0.0
+Border Security & Immigration,203,B2,1,2,Libertarian,3.0
+Border Security & Immigration,203,B2,1,3,Republican,2.0
+Border Security & Immigration,203,B2,1,4,Libertarian,2.0
+Border Security & Immigration,203,B2,1,5,Green,3.0
+Border Security & Immigration,203,B2,1,6,Republican,3.0
+Border Security & Immigration,203,B2,1,7,Libertarian,3.0
+Border Security & Immigration,203,B2,1,8,Republican,2.0
+Border Security & Immigration,203,B2,1,9,Libertarian,2.0
+Border Security & Immigration,203,B2,1,10,Democratic,3.0
+Border Security & Immigration,203,B2,1,11,Republican,1.0
+Border Security & Immigration,203,B2,1,12,Libertarian,3.0
+Border Security & Immigration,203,B2,1,13,Constitution,4.0
+Border Security & Immigration,203,B2,1,14,Republican,1.0
+Border Security & Immigration,203,B2,1,15,Libertarian,2.0
+Border Security & Immigration,203,B2,1,16,Republican,0.0
+Border Security & Immigration,203,B2,2,17,Green,1.0
+Border Security & Immigration,203,B2,2,18,Libertarian,2.0
+Border Security & Immigration,203,B2,2,19,Republican,0.0
+Border Security & Immigration,203,B2,2,20,Libertarian,4.0
+Border Security & Immigration,203,B2,2,21,Republican,0.0
+Border Security & Immigration,203,B2,2,22,Democratic,3.0
+Border Security & Immigration,203,B2,2,23,Libertarian,4.0
+Border Security & Immigration,203,B2,2,24,Republican,0.0
+Border Security & Immigration,203,B2,2,25,Libertarian,4.0
+Border Security & Immigration,203,B2,2,26,Constitution,2.0
+Border Security & Immigration,203,B2,2,27,Republican,0.0
+Border Security & Immigration,203,B2,2,28,Libertarian,3.0
+Border Security & Immigration,203,B2,2,29,Republican,0.0
+Border Security & Immigration,203,B2,2,30,Green,4.0
+Border Security & Immigration,203,B2,2,31,Libertarian,2.0
+Border Security & Immigration,203,B2,2,32,Republican,1.0
+Border Security & Immigration,203,B2,3,33,Libertarian,3.0
+Border Security & Immigration,203,B2,3,34,Democratic,4.0
+Border Security & Immigration,203,B2,3,35,Republican,1.0
+Border Security & Immigration,203,B2,3,36,Libertarian,3.0
+Border Security & Immigration,203,B2,3,37,Republican,1.0
+Border Security & Immigration,203,B2,3,38,Constitution,4.0
+Border Security & Immigration,203,B2,3,39,Libertarian,4.0
+Border Security & Immigration,203,B2,3,40,Republican,2.0
+Border Security & Immigration,203,B2,3,41,Libertarian,3.0
+Border Security & Immigration,203,B2,3,42,Republican,5.0
+Border Security & Immigration,203,B2,3,43,Green,5.0
+Border Security & Immigration,203,B2,3,44,Libertarian,4.0
+Border Security & Immigration,203,B2,3,45,Republican,1.0
+Border Security & Immigration,203,B2,3,46,Libertarian,4.0
+Border Security & Immigration,203,B2,3,47,Democratic,4.0
+Border Security & Immigration,203,B2,3,48,Republican,2.0
+Border Security & Immigration,303,B3,1,1,Republican,1.0
+Border Security & Immigration,303,B3,1,2,Green,4.0
+Border Security & Immigration,303,B3,1,3,Republican,2.0
+Border Security & Immigration,303,B3,1,5,Green,1.0
+Border Security & Immigration,303,B3,1,6,Libertarian,3.0
+Border Security & Immigration,303,B3,1,7,Republican,0.0
+Border Security & Immigration,303,B3,1,8,Green,1.0
+Border Security & Immigration,303,B3,1,9,Libertarian,3.0
+Border Security & Immigration,303,B3,1,10,Republican,0.0
+Border Security & Immigration,303,B3,1,11,Green,1.0
+Border Security & Immigration,303,B3,1,12,Libertarian,2.0
+Border Security & Immigration,303,B3,1,13,Republican,1.0
+Border Security & Immigration,303,B3,1,14,Constitution,1.0
+Border Security & Immigration,303,B3,1,15,Green,1.0
+Border Security & Immigration,303,B3,1,16,Democratic,2.0
+Border Security & Immigration,303,B3,1,17,Libertarian,2.0
+Border Security & Immigration,303,B3,2,18,Republican,2.0
+Border Security & Immigration,303,B3,2,19,Green,1.0
+Border Security & Immigration,303,B3,2,20,Libertarian,2.0
+Border Security & Immigration,303,B3,2,21,Republican,2.0
+Border Security & Immigration,303,B3,2,22,Green,1.0
+Border Security & Immigration,303,B3,2,23,Libertarian,3.0
+Border Security & Immigration,303,B3,2,24,Republican,1.0
+Border Security & Immigration,303,B3,2,25,Green,1.0
+Border Security & Immigration,303,B3,2,26,Libertarian,3.0
+Border Security & Immigration,303,B3,2,27,Constitution,2.0
+Border Security & Immigration,303,B3,2,28,Republican,2.0
+Border Security & Immigration,303,B3,2,29,Green,2.0
+Border Security & Immigration,303,B3,2,30,Libertarian,2.0
+Border Security & Immigration,303,B3,2,31,Democratic,2.0
+Border Security & Immigration,303,B3,2,32,Republican,3.0
+Border Security & Immigration,303,B3,2,33,Green,4.0
+Border Security & Immigration,303,B3,3,34,Libertarian,2.0
+Border Security & Immigration,303,B3,3,35,Republican,3.0
+Border Security & Immigration,303,B3,3,36,Green,4.0
+Border Security & Immigration,303,B3,3,37,Libertarian,4.0
+Border Security & Immigration,303,B3,3,38,Republican,1.0
+Border Security & Immigration,303,B3,3,39,Green,4.0
+Border Security & Immigration,303,B3,3,40,Libertarian,3.0
+Border Security & Immigration,303,B3,3,41,Constitution,1.0
+Border Security & Immigration,303,B3,3,42,Republican,4.0
+Border Security & Immigration,303,B3,3,43,Green,4.0
+Border Security & Immigration,303,B3,3,44,Libertarian,3.0
+Border Security & Immigration,303,B3,3,45,Democratic,4.0
+Border Security & Immigration,303,B3,3,46,Republican,3.0
+Border Security & Immigration,303,B3,3,47,Green,4.0
+Border Security & Immigration,303,B3,3,48,Libertarian,1.0
+Border Security & Immigration,303,B3,3,49,Republican,2.0
+Border Security & Immigration,403,B4,1,1,Republican,3.0
+Border Security & Immigration,403,B4,1,2,Constitution,4.0
+Border Security & Immigration,403,B4,1,5,Green,4.0
+Border Security & Immigration,403,B4,1,6,Democratic,3.0
+Border Security & Immigration,403,B4,1,7,Libertarian,4.0
+Border Security & Immigration,403,B4,1,8,Democratic,4.0
+Border Security & Immigration,403,B4,1,9,Libertarian,4.0
+Border Security & Immigration,403,B4,1,10,Republican,4.0
+Border Security & Immigration,403,B4,1,13,Libertarian,4.0
+Border Security & Immigration,403,B4,1,14,Constitution,2.0
+Border Security & Immigration,403,B4,1,15,Green,4.0
+Border Security & Immigration,403,B4,1,16,Libertarian,4.0
+Border Security & Immigration,403,B4,1,19,Democratic,4.0
+Border Security & Immigration,403,B4,1,20,Libertarian,2.0
+Border Security & Immigration,403,B4,1,21,Republican,3.0
+Border Security & Immigration,403,B4,1,22,Constitution,3.0
+Border Security & Immigration,403,B4,2,27,Democratic,4.0
+Border Security & Immigration,403,B4,2,28,Libertarian,4.0
+Border Security & Immigration,403,B4,2,31,Republican,3.0
+Border Security & Immigration,403,B4,2,32,Constitution,3.0
+Border Security & Immigration,403,B4,2,35,Democratic,4.0
+Border Security & Immigration,403,B4,2,36,Green,4.0
+Border Security & Immigration,403,B4,2,37,Republican,3.0
+Border Security & Immigration,403,B4,2,40,Democratic,5.0
+Border Security & Immigration,403,B4,2,43,Libertarian,3.0
+Border Security & Immigration,403,B4,2,46,Republican,3.0
+Border Security & Immigration,403,B4,2,49,Constitution,4.0
+Border Security & Immigration,403,B4,2,52,Green,5.0
+Border Security & Immigration,403,B4,2,53,Republican,4.0
+Border Security & Immigration,403,B4,2,56,Democratic,4.0
+Border Security & Immigration,403,B4,2,57,Republican,4.0
+Border Security & Immigration,403,B4,2,60,Libertarian,3.0
+Border Security & Immigration,403,B4,3,65,Democratic,4.0
+Border Security & Immigration,403,B4,3,66,Republican,3.0
+Border Security & Immigration,403,B4,3,69,Libertarian,4.0
+Border Security & Immigration,403,B4,3,70,Democratic,4.0
+Border Security & Immigration,403,B4,3,71,Constitution,4.0
+Border Security & Immigration,403,B4,3,72,Republican,4.0
+Border Security & Immigration,403,B4,3,73,Green,4.0
+Border Security & Immigration,403,B4,3,74,Democratic,3.0
+Border Security & Immigration,403,B4,3,75,Republican,3.0
+Border Security & Immigration,403,B4,3,76,Democratic,5.0
+Border Security & Immigration,403,B4,3,77,Republican,3.0
+Border Security & Immigration,403,B4,3,78,Libertarian,4.0
+Border Security & Immigration,403,B4,3,81,Democratic,4.0
+Border Security & Immigration,403,B4,3,82,Republican,4.0
+Border Security & Immigration,403,B4,3,83,Constitution,4.0
+Border Security & Immigration,403,B4,3,84,Democratic,4.0
+Climate Policy,101,B1,1,1,Republican,3.0
+Climate Policy,101,B1,1,2,Green,3.0
+Climate Policy,101,B1,1,3,Republican,4.0
+Climate Policy,101,B1,1,4,Green,2.0
+Climate Policy,101,B1,1,5,Democratic,4.0
+Climate Policy,101,B1,1,6,Republican,0.0
+Climate Policy,101,B1,1,7,Green,2.0
+Climate Policy,101,B1,1,8,Republican,2.0
+Climate Policy,101,B1,1,9,Green,2.0
+Climate Policy,101,B1,1,10,Constitution,4.0
+Climate Policy,101,B1,1,11,Republican,4.0
+Climate Policy,101,B1,1,12,Green,1.0
+Climate Policy,101,B1,1,13,Libertarian,4.0
+Climate Policy,101,B1,1,14,Republican,4.0
+Climate Policy,101,B1,1,15,Green,2.0
+Climate Policy,101,B1,1,16,Libertarian,3.0
+Climate Policy,101,B1,2,17,Green,2.0
+Climate Policy,101,B1,2,18,Democratic,2.0
+Climate Policy,101,B1,2,19,Libertarian,2.0
+Climate Policy,101,B1,2,20,Green,0.0
+Climate Policy,101,B1,2,21,Libertarian,2.0
+Climate Policy,101,B1,2,22,Green,4.0
+Climate Policy,101,B1,2,23,Constitution,4.0
+Climate Policy,101,B1,2,24,Libertarian,2.0
+Climate Policy,101,B1,2,25,Green,5.0
+Climate Policy,101,B1,2,26,Libertarian,3.0
+Climate Policy,101,B1,2,27,Republican,4.0
+Climate Policy,101,B1,2,28,Green,4.0
+Climate Policy,101,B1,2,29,Libertarian,3.0
+Climate Policy,101,B1,2,30,Green,5.0
+Climate Policy,101,B1,2,31,Democratic,5.0
+Climate Policy,101,B1,2,32,Libertarian,3.0
+Climate Policy,101,B1,3,33,Green,4.0
+Climate Policy,101,B1,3,34,Libertarian,2.0
+Climate Policy,101,B1,3,35,Green,4.0
+Climate Policy,101,B1,3,36,Constitution,2.0
+Climate Policy,101,B1,3,37,Libertarian,2.0
+Climate Policy,101,B1,3,38,Green,4.0
+Climate Policy,101,B1,3,39,Republican,3.0
+Climate Policy,101,B1,3,40,Libertarian,3.0
+Climate Policy,101,B1,3,41,Green,4.0
+Climate Policy,101,B1,3,42,Libertarian,2.0
+Climate Policy,101,B1,3,43,Democratic,5.0
+Climate Policy,101,B1,3,44,Green,4.0
+Climate Policy,101,B1,3,45,Libertarian,2.0
+Climate Policy,101,B1,3,46,Green,4.0
+Climate Policy,101,B1,3,47,Libertarian,2.0
+Climate Policy,101,B1,3,48,Constitution,4.0
+Climate Policy,101,B1,4,49,Green,4.0
+Climate Policy,101,B1,4,50,Libertarian,2.0
+Climate Policy,101,B1,4,51,Green,4.0
+Climate Policy,101,B1,4,52,Republican,2.0
+Climate Policy,101,B1,4,53,Libertarian,2.0
+Climate Policy,101,B1,4,54,Green,4.0
+Climate Policy,101,B1,4,55,Democratic,5.0
+Climate Policy,101,B1,4,56,Libertarian,4.0
+Climate Policy,101,B1,4,57,Green,4.0
+Climate Policy,101,B1,4,58,Libertarian,4.0
+Climate Policy,101,B1,4,59,Green,4.0
+Climate Policy,101,B1,4,60,Constitution,4.0
+Climate Policy,101,B1,4,61,Libertarian,4.0
+Climate Policy,101,B1,4,62,Green,4.0
+Climate Policy,101,B1,4,63,Libertarian,5.0
+Climate Policy,101,B1,4,64,Republican,2.0
+Climate Policy,101,B1,5,65,Green,3.0
+Climate Policy,101,B1,5,66,Libertarian,4.0
+Climate Policy,101,B1,5,67,Democratic,4.0
+Climate Policy,101,B1,5,68,Green,4.0
+Climate Policy,101,B1,5,69,Libertarian,5.0
+Climate Policy,101,B1,5,70,Green,4.0
+Climate Policy,101,B1,5,71,Libertarian,3.0
+Climate Policy,101,B1,5,72,Constitution,2.0
+Climate Policy,101,B1,5,73,Green,4.0
+Climate Policy,101,B1,5,74,Libertarian,4.0
+Climate Policy,101,B1,5,75,Green,4.0
+Climate Policy,101,B1,5,76,Republican,4.0
+Climate Policy,101,B1,5,77,Libertarian,4.0
+Climate Policy,101,B1,5,78,Green,4.0
+Climate Policy,101,B1,5,79,Libertarian,4.0
+Climate Policy,101,B1,5,80,Democratic,5.0
+Climate Policy,201,B2,1,1,Democratic,3.0
+Climate Policy,201,B2,1,2,Green,4.0
+Climate Policy,201,B2,1,3,Democratic,4.0
+Climate Policy,201,B2,1,4,Green,3.0
+Climate Policy,201,B2,1,5,Constitution,3.0
+Climate Policy,201,B2,1,6,Democratic,4.0
+Climate Policy,201,B2,1,7,Constitution,4.0
+Climate Policy,201,B2,1,8,Democratic,4.0
+Climate Policy,201,B2,1,9,Republican,4.0
+Climate Policy,201,B2,1,10,Constitution,3.0
+Climate Policy,201,B2,1,11,Democratic,3.0
+Climate Policy,201,B2,1,12,Libertarian,3.0
+Climate Policy,201,B2,1,13,Constitution,4.0
+Climate Policy,201,B2,1,14,Democratic,5.0
+Climate Policy,201,B2,1,15,Constitution,4.0
+Climate Policy,201,B2,1,16,Green,5.0
+Climate Policy,201,B2,2,17,Democratic,5.0
+Climate Policy,201,B2,2,18,Constitution,4.0
+Climate Policy,201,B2,2,19,Democratic,5.0
+Climate Policy,201,B2,2,20,Constitution,4.0
+Climate Policy,201,B2,2,21,Republican,4.0
+Climate Policy,201,B2,2,22,Democratic,5.0
+Climate Policy,201,B2,2,23,Constitution,4.0
+Climate Policy,201,B2,2,24,Libertarian,2.0
+Climate Policy,201,B2,2,25,Democratic,5.0
+Climate Policy,201,B2,2,26,Constitution,4.0
+Climate Policy,201,B2,2,27,Democratic,5.0
+Climate Policy,201,B2,2,28,Constitution,2.0
+Climate Policy,201,B2,2,29,Green,4.0
+Climate Policy,201,B2,2,30,Democratic,5.0
+Climate Policy,201,B2,2,31,Constitution,4.0
+Climate Policy,201,B2,2,32,Democratic,5.0
+Climate Policy,201,B2,3,33,Constitution,4.0
+Climate Policy,201,B2,3,34,Republican,5.0
+Climate Policy,201,B2,3,35,Democratic,5.0
+Climate Policy,201,B2,3,36,Constitution,4.0
+Climate Policy,201,B2,3,37,Libertarian,5.0
+Climate Policy,201,B2,3,38,Democratic,5.0
+Climate Policy,201,B2,3,39,Constitution,4.0
+Climate Policy,201,B2,3,40,Democratic,5.0
+Climate Policy,201,B2,3,41,Green,4.0
+Climate Policy,201,B2,3,42,Constitution,5.0
+Climate Policy,201,B2,3,43,Democratic,4.0
+Climate Policy,201,B2,3,44,Constitution,4.0
+Climate Policy,201,B2,3,45,Democratic,5.0
+Climate Policy,201,B2,3,46,Republican,4.0
+Climate Policy,201,B2,3,47,Constitution,4.0
+Climate Policy,201,B2,3,48,Democratic,3.0
+Climate Policy,201,B2,4,49,Libertarian,0.0
+Climate Policy,201,B2,4,50,Constitution,4.0
+Climate Policy,201,B2,4,51,Democratic,5.0
+Climate Policy,201,B2,4,52,Constitution,4.0
+Climate Policy,201,B2,4,53,Green,5.0
+Climate Policy,201,B2,4,54,Democratic,5.0
+Climate Policy,201,B2,4,55,Constitution,4.0
+Climate Policy,201,B2,4,56,Democratic,4.0
+Climate Policy,201,B2,4,57,Constitution,4.0
+Climate Policy,201,B2,4,58,Republican,4.0
+Climate Policy,201,B2,4,59,Democratic,5.0
+Climate Policy,201,B2,4,60,Constitution,5.0
+Climate Policy,201,B2,4,61,Democratic,5.0
+Climate Policy,201,B2,4,62,Libertarian,5.0
+Climate Policy,201,B2,4,63,Constitution,1.0
+Climate Policy,201,B2,4,64,Democratic,5.0
+Climate Policy,201,B2,5,65,Constitution,4.0
+Climate Policy,201,B2,5,66,Green,5.0
+Climate Policy,201,B2,5,67,Democratic,5.0
+Climate Policy,201,B2,5,68,Constitution,4.0
+Climate Policy,201,B2,5,69,Democratic,5.0
+Climate Policy,201,B2,5,70,Constitution,4.0
+Climate Policy,201,B2,5,71,Republican,5.0
+Climate Policy,201,B2,5,72,Democratic,5.0
+Climate Policy,201,B2,5,73,Constitution,3.0
+Climate Policy,201,B2,5,74,Libertarian,2.0
+Climate Policy,201,B2,5,75,Democratic,3.0
+Climate Policy,201,B2,5,76,Constitution,1.0
+Climate Policy,201,B2,5,77,Democratic,5.0
+Climate Policy,201,B2,5,78,Green,5.0
+Climate Policy,201,B2,5,79,Constitution,3.0
+Climate Policy,201,B2,5,80,Democratic,5.0
+Climate Policy,301,B3,1,1,Constitution,2.0
+Climate Policy,301,B3,1,2,Green,5.0
+Climate Policy,301,B3,1,3,Democratic,4.0
+Climate Policy,301,B3,1,4,Green,4.0
+Climate Policy,301,B3,1,5,Democratic,3.0
+Climate Policy,301,B3,1,6,Libertarian,4.0
+Climate Policy,301,B3,1,7,Green,4.0
+Climate Policy,301,B3,1,8,Libertarian,4.0
+Climate Policy,301,B3,1,9,Republican,2.0
+Climate Policy,301,B3,1,10,Libertarian,4.0
+Climate Policy,301,B3,1,11,Green,4.0
+Climate Policy,301,B3,1,12,Libertarian,3.0
+Climate Policy,301,B3,2,13,Constitution,2.0
+Climate Policy,301,B3,2,14,Green,2.0
+Climate Policy,301,B3,2,15,Libertarian,4.0
+Climate Policy,301,B3,2,16,Democratic,2.0
+Climate Policy,301,B3,2,17,Libertarian,4.0
+Climate Policy,301,B3,2,18,Republican,2.0
+Climate Policy,301,B3,2,19,Libertarian,4.0
+Climate Policy,301,B3,2,20,Green,4.0
+Climate Policy,301,B3,2,21,Libertarian,4.0
+Climate Policy,301,B3,2,22,Constitution,1.0
+Climate Policy,301,B3,2,23,Libertarian,5.0
+Climate Policy,301,B3,2,24,Democratic,2.0
+Climate Policy,301,B3,2,25,Libertarian,4.0
+Climate Policy,301,B3,3,26,Republican,4.0
+Climate Policy,301,B3,3,27,Democratic,3.0
+Climate Policy,301,B3,3,28,Libertarian,5.0
+Climate Policy,301,B3,3,29,Green,3.0
+Climate Policy,301,B3,3,30,Libertarian,5.0
+Climate Policy,301,B3,3,31,Constitution,1.0
+Climate Policy,301,B3,3,32,Libertarian,4.0
+Climate Policy,301,B3,3,33,Republican,4.0
+Climate Policy,301,B3,3,34,Democratic,4.0
+Climate Policy,301,B3,3,35,Libertarian,4.0
+Climate Policy,301,B3,3,36,Green,4.0
+Climate Policy,301,B3,3,37,Libertarian,4.0
+Climate Policy,301,B3,4,38,Constitution,5.0
+Climate Policy,301,B3,4,39,Libertarian,4.0
+Climate Policy,301,B3,4,40,Republican,3.0
+Climate Policy,301,B3,4,41,Democratic,3.0
+Climate Policy,301,B3,4,42,Libertarian,4.0
+Climate Policy,301,B3,4,43,Green,2.0
+Climate Policy,301,B3,4,44,Libertarian,5.0
+Climate Policy,301,B3,4,45,Constitution,5.0
+Climate Policy,301,B3,4,46,Libertarian,5.0
+Climate Policy,301,B3,4,47,Republican,3.0
+Climate Policy,301,B3,4,48,Democratic,3.0
+Climate Policy,301,B3,4,49,Libertarian,4.0
+Climate Policy,301,B3,5,50,Green,4.0
+Climate Policy,301,B3,5,51,Libertarian,4.0
+Climate Policy,301,B3,5,52,Constitution,4.0
+Climate Policy,301,B3,5,53,Libertarian,5.0
+Climate Policy,301,B3,5,54,Republican,4.0
+Climate Policy,301,B3,5,55,Democratic,4.0
+Climate Policy,301,B3,5,56,Libertarian,4.0
+Climate Policy,301,B3,5,57,Green,4.0
+Climate Policy,301,B3,5,58,Libertarian,5.0
+Climate Policy,301,B3,5,59,Constitution,3.0
+Climate Policy,301,B3,5,60,Libertarian,4.0
+Climate Policy,301,B3,5,61,Republican,4.0
+Climate Policy,301,B3,5,62,Green,4.0
+Climate Policy,301,B3,5,63,Libertarian,4.0
+Climate Policy,401,B4,1,1,Republican,4.0
+Climate Policy,401,B4,1,2,Green,5.0
+Climate Policy,401,B4,1,3,Republican,5.0
+Climate Policy,401,B4,1,4,Democratic,4.0
+Climate Policy,401,B4,1,7,Republican,4.0
+Climate Policy,401,B4,1,10,Libertarian,4.0
+Climate Policy,401,B4,1,13,Constitution,4.0
+Climate Policy,401,B4,1,14,Libertarian,4.0
+Climate Policy,401,B4,1,15,Green,5.0
+Climate Policy,401,B4,1,18,Libertarian,4.0
+Climate Policy,401,B4,1,19,Democratic,5.0
+Climate Policy,401,B4,1,20,Libertarian,5.0
+Climate Policy,401,B4,1,23,Republican,4.0
+Climate Policy,401,B4,1,26,Democratic,3.0
+Climate Policy,401,B4,1,29,Libertarian,4.0
+Climate Policy,401,B4,1,30,Constitution,4.0
+Climate Policy,401,B4,2,35,Republican,5.0
+Climate Policy,401,B4,2,36,Democratic,4.0
+Climate Policy,401,B4,2,37,Libertarian,5.0
+Climate Policy,401,B4,2,38,Green,4.0
+Climate Policy,401,B4,2,39,Constitution,2.0
+Climate Policy,401,B4,2,42,Republican,4.0
+Climate Policy,401,B4,2,45,Libertarian,5.0
+Climate Policy,401,B4,2,46,Republican,3.0
+Climate Policy,401,B4,2,49,Democratic,5.0
+Climate Policy,401,B4,2,50,Libertarian,3.0
+Climate Policy,401,B4,2,51,Republican,5.0
+Climate Policy,401,B4,2,52,Democratic,5.0
+Climate Policy,401,B4,2,53,Libertarian,5.0
+Climate Policy,401,B4,2,54,Green,4.0
+Climate Policy,401,B4,2,55,Republican,5.0
+Climate Policy,401,B4,2,56,Democratic,5.0
+Climate Policy,401,B4,3,59,Constitution,4.0
+Climate Policy,401,B4,3,62,Libertarian,5.0
+Climate Policy,401,B4,3,63,Republican,3.0
+Climate Policy,401,B4,3,66,Democratic,5.0
+Climate Policy,401,B4,3,70,Green,5.0
+Climate Policy,401,B4,3,71,Libertarian,3.0
+Climate Policy,401,B4,3,72,Republican,4.0
+Climate Policy,401,B4,3,75,Democratic,5.0
+Climate Policy,401,B4,3,76,Republican,4.0
+Climate Policy,401,B4,3,77,Constitution,4.0
+Climate Policy,401,B4,3,80,Democratic,4.0
+Climate Policy,401,B4,3,83,Republican,5.0
+Climate Policy,401,B4,3,84,Democratic,4.0
+Climate Policy,401,B4,3,85,Green,4.0
+Climate Policy,401,B4,3,86,Republican,4.0
+Climate Policy,401,B4,3,88,Democratic,5.0
+Climate Policy,401,B4,4,94,Libertarian,4.0
+Climate Policy,401,B4,4,97,Republican,5.0
+Climate Policy,401,B4,4,98,Democratic,4.0
+Climate Policy,401,B4,4,99,Constitution,4.0
+Climate Policy,401,B4,4,102,Republican,4.0
+Climate Policy,401,B4,4,103,Democratic,4.0
+Climate Policy,401,B4,4,104,Green,4.0
+Climate Policy,401,B4,4,105,Republican,5.0
+Climate Policy,401,B4,4,106,Democratic,5.0
+Climate Policy,401,B4,4,109,Republican,5.0
+Climate Policy,401,B4,4,110,Libertarian,4.0
+Climate Policy,401,B4,4,113,Democratic,4.0
+Climate Policy,401,B4,4,114,Republican,5.0
+Climate Policy,401,B4,4,115,Constitution,4.0
+Climate Policy,401,B4,4,118,Democratic,4.0
+Climate Policy,401,B4,4,119,Libertarian,4.0
+Climate Policy,401,B4,5,122,Republican,4.0
+Climate Policy,401,B4,5,123,Constitution,3.0
+Climate Policy,401,B4,5,126,Green,4.0
+Climate Policy,401,B4,5,127,Democratic,5.0
+Climate Policy,401,B4,5,128,Libertarian,5.0
+Climate Policy,401,B4,5,129,Republican,3.0
+Climate Policy,401,B4,5,130,Democratic,4.0
+Climate Policy,401,B4,5,131,Republican,5.0
+Climate Policy,401,B4,5,132,Democratic,5.0
+Climate Policy,401,B4,5,135,Constitution,4.0
+Climate Policy,401,B4,5,138,Republican,4.0
+Climate Policy,401,B4,5,139,Democratic,4.0
+Climate Policy,401,B4,5,142,Republican,4.0
+Climate Policy,401,B4,5,145,Green,4.0
+Climate Policy,401,B4,5,148,Libertarian,4.0
+Climate Policy,401,B4,5,149,Democratic,4.0
+Climate Policy,102,B1,1,1,Libertarian,4.0
+Climate Policy,102,B1,1,2,Republican,4.0
+Climate Policy,102,B1,1,3,Libertarian,4.0
+Climate Policy,102,B1,1,4,Democratic,5.0
+Climate Policy,102,B1,1,5,Libertarian,4.0
+Climate Policy,102,B1,1,6,Democratic,5.0
+Climate Policy,102,B1,1,7,Constitution,4.0
+Climate Policy,102,B1,1,8,Libertarian,4.0
+Climate Policy,102,B1,1,9,Green,4.0
+Climate Policy,102,B1,1,10,Libertarian,4.0
+Climate Policy,102,B1,1,11,Republican,5.0
+Climate Policy,102,B1,1,12,Democratic,5.0
+Climate Policy,102,B1,1,13,Republican,4.0
+Climate Policy,102,B1,1,14,Democratic,4.0
+Climate Policy,102,B1,1,15,Constitution,4.0
+Climate Policy,102,B1,1,16,Republican,4.0
+Climate Policy,102,B1,2,17,Democratic,5.0
+Climate Policy,102,B1,2,18,Green,4.0
+Climate Policy,102,B1,2,19,Libertarian,5.0
+Climate Policy,102,B1,2,20,Democratic,5.0
+Climate Policy,102,B1,2,21,Constitution,4.0
+Climate Policy,102,B1,2,22,Democratic,4.0
+Climate Policy,102,B1,2,23,Republican,4.0
+Climate Policy,102,B1,2,24,Democratic,5.0
+Climate Policy,102,B1,2,25,Republican,4.0
+Climate Policy,102,B1,2,26,Green,4.0
+Climate Policy,102,B1,2,27,Democratic,5.0
+Climate Policy,102,B1,2,28,Republican,1.0
+Climate Policy,102,B1,2,29,Democratic,5.0
+Climate Policy,102,B1,2,30,Republican,1.0
+Climate Policy,102,B1,2,31,Libertarian,4.0
+Climate Policy,102,B1,2,32,Democratic,4.0
+Climate Policy,102,B1,3,33,Constitution,4.0
+Climate Policy,102,B1,3,34,Green,4.0
+Climate Policy,102,B1,3,35,Democratic,5.0
+Climate Policy,102,B1,3,36,Republican,4.0
+Climate Policy,102,B1,3,37,Democratic,4.0
+Climate Policy,102,B1,3,38,Republican,3.0
+Climate Policy,102,B1,3,39,Libertarian,4.0
+Climate Policy,102,B1,3,40,Democratic,4.0
+Climate Policy,102,B1,3,41,Constitution,4.0
+Climate Policy,102,B1,3,42,Green,4.0
+Climate Policy,102,B1,3,43,Republican,4.0
+Climate Policy,102,B1,3,44,Democratic,5.0
+Climate Policy,102,B1,4,45,Libertarian,5.0
+Climate Policy,102,B1,4,46,Constitution,4.0
+Climate Policy,102,B1,4,47,Green,4.0
+Climate Policy,102,B1,4,48,Democratic,5.0
+Climate Policy,102,B1,4,49,Republican,4.0
+Climate Policy,102,B1,4,50,Democratic,4.0
+Climate Policy,102,B1,4,51,Libertarian,4.0
+Climate Policy,102,B1,4,52,Constitution,4.0
+Climate Policy,102,B1,4,53,Green,5.0
+Climate Policy,102,B1,4,54,Democratic,5.0
+Climate Policy,102,B1,4,55,Republican,4.0
+Climate Policy,102,B1,4,56,Democratic,4.0
+Climate Policy,102,B1,4,57,Republican,2.0
+Climate Policy,102,B1,4,58,Libertarian,5.0
+Climate Policy,102,B1,4,59,Democratic,4.0
+Climate Policy,102,B1,4,60,Libertarian,5.0
+Climate Policy,202,B2,1,1,Constitution,2.0
+Climate Policy,202,B2,1,2,Green,4.0
+Climate Policy,202,B2,1,3,Democratic,4.0
+Climate Policy,202,B2,1,4,Republican,4.0
+Climate Policy,202,B2,1,5,Democratic,5.0
+Climate Policy,202,B2,1,6,Republican,3.0
+Climate Policy,202,B2,1,7,Libertarian,5.0
+Climate Policy,202,B2,1,8,Republican,4.0
+Climate Policy,202,B2,1,9,Constitution,4.0
+Climate Policy,202,B2,1,10,Green,4.0
+Climate Policy,202,B2,1,11,Republican,2.0
+Climate Policy,202,B2,1,12,Democratic,4.0
+Climate Policy,202,B2,1,13,Republican,4.0
+Climate Policy,202,B2,2,14,Libertarian,4.0
+Climate Policy,202,B2,2,15,Constitution,4.0
+Climate Policy,202,B2,2,16,Green,5.0
+Climate Policy,202,B2,2,17,Republican,4.0
+Climate Policy,202,B2,2,18,Democratic,4.0
+Climate Policy,202,B2,2,19,Libertarian,4.0
+Climate Policy,202,B2,2,20,Republican,4.0
+Climate Policy,202,B2,2,21,Democratic,4.0
+Climate Policy,202,B2,2,22,Republican,4.0
+Climate Policy,202,B2,2,23,Democratic,5.0
+Climate Policy,202,B2,2,24,Constitution,3.0
+Climate Policy,202,B2,2,25,Republican,4.0
+Climate Policy,202,B2,2,26,Democratic,5.0
+Climate Policy,202,B2,2,27,Republican,1.0
+Climate Policy,202,B2,2,28,Democratic,4.0
+Climate Policy,202,B2,2,29,Green,4.0
+Climate Policy,202,B2,3,30,Republican,2.0
+Climate Policy,202,B2,3,31,Democratic,5.0
+Climate Policy,202,B2,3,32,Libertarian,4.0
+Climate Policy,202,B2,3,33,Republican,4.0
+Climate Policy,202,B2,3,34,Constitution,4.0
+Climate Policy,202,B2,3,35,Green,4.0
+Climate Policy,202,B2,3,36,Democratic,4.0
+Climate Policy,202,B2,3,37,Republican,2.0
+Climate Policy,202,B2,3,38,Democratic,5.0
+Climate Policy,202,B2,3,39,Republican,3.0
+Climate Policy,202,B2,3,40,Libertarian,4.0
+Climate Policy,202,B2,3,41,Constitution,4.0
+Climate Policy,202,B2,4,42,Green,5.0
+Climate Policy,202,B2,4,43,Democratic,4.0
+Climate Policy,202,B2,4,44,Republican,4.0
+Climate Policy,202,B2,4,45,Democratic,4.0
+Climate Policy,202,B2,4,46,Republican,4.0
+Climate Policy,202,B2,4,47,Libertarian,5.0
+Climate Policy,202,B2,4,48,Democratic,4.0
+Climate Policy,202,B2,4,49,Republican,4.0
+Climate Policy,202,B2,4,50,Democratic,4.0
+Climate Policy,202,B2,4,51,Republican,4.0
+Climate Policy,202,B2,4,52,Constitution,4.0
+Climate Policy,202,B2,4,53,Democratic,5.0
+Climate Policy,202,B2,4,54,Republican,4.0
+Climate Policy,302,B3,1,1,Republican,3.0
+Climate Policy,302,B3,1,3,Libertarian,4.0
+Climate Policy,302,B3,1,4,Republican,4.0
+Climate Policy,302,B3,1,6,Libertarian,4.0
+Climate Policy,302,B3,1,7,Constitution,3.0
+Climate Policy,302,B3,1,9,Republican,5.0
+Climate Policy,302,B3,1,11,Libertarian,4.0
+Climate Policy,302,B3,1,12,Republican,4.0
+Climate Policy,302,B3,1,13,Libertarian,3.0
+Climate Policy,302,B3,1,15,Green,5.0
+Climate Policy,302,B3,1,17,Republican,4.0
+Climate Policy,302,B3,1,19,Libertarian,4.0
+Climate Policy,302,B3,1,21,Democratic,4.0
+Climate Policy,302,B3,1,22,Republican,4.0
+Climate Policy,302,B3,1,23,Libertarian,4.0
+Climate Policy,302,B3,2,24,Constitution,4.0
+Climate Policy,302,B3,2,25,Green,4.0
+Climate Policy,302,B3,2,27,Libertarian,4.0
+Climate Policy,302,B3,2,28,Democratic,5.0
+Climate Policy,302,B3,2,30,Libertarian,5.0
+Climate Policy,302,B3,2,32,Democratic,4.0
+Climate Policy,302,B3,2,33,Republican,4.0
+Climate Policy,302,B3,2,35,Libertarian,4.0
+Climate Policy,302,B3,2,37,Republican,3.0
+Climate Policy,302,B3,2,39,Libertarian,4.0
+Climate Policy,302,B3,2,40,Constitution,4.0
+Climate Policy,302,B3,2,41,Republican,4.0
+Climate Policy,302,B3,2,43,Libertarian,5.0
+Climate Policy,302,B3,2,44,Green,3.0
+Climate Policy,302,B3,2,45,Republican,4.0
+Climate Policy,302,B3,2,47,Libertarian,5.0
+Climate Policy,302,B3,3,48,Republican,4.0
+Climate Policy,302,B3,3,49,Democratic,4.0
+Climate Policy,302,B3,3,50,Constitution,4.0
+Climate Policy,302,B3,3,52,Green,4.0
+Climate Policy,302,B3,3,54,Republican,4.0
+Climate Policy,302,B3,3,55,Libertarian,5.0
+Climate Policy,302,B3,3,56,Democratic,5.0
+Climate Policy,302,B3,3,58,Libertarian,5.0
+Climate Policy,302,B3,3,59,Democratic,5.0
+Climate Policy,302,B3,3,60,Republican,5.0
+Climate Policy,302,B3,3,61,Constitution,4.0
+Climate Policy,302,B3,3,63,Green,5.0
+Climate Policy,302,B3,3,64,Democratic,5.0
+Climate Policy,302,B3,3,66,Libertarian,5.0
+Climate Policy,302,B3,3,67,Democratic,4.0
+Climate Policy,302,B3,3,68,Libertarian,4.0
+Climate Policy,302,B3,4,69,Republican,5.0
+Climate Policy,302,B3,4,71,Democratic,4.0
+Climate Policy,302,B3,4,72,Republican,4.0
+Climate Policy,302,B3,4,73,Constitution,4.0
+Climate Policy,302,B3,4,74,Green,5.0
+Climate Policy,302,B3,4,76,Republican,3.0
+Climate Policy,302,B3,4,78,Democratic,4.0
+Climate Policy,302,B3,4,80,Republican,4.0
+Climate Policy,302,B3,4,81,Democratic,5.0
+Climate Policy,302,B3,4,82,Libertarian,4.0
+Climate Policy,302,B3,4,84,Republican,4.0
+Climate Policy,302,B3,4,86,Democratic,5.0
+Climate Policy,302,B3,4,88,Libertarian,5.0
+Climate Policy,302,B3,4,89,Republican,4.0
+Climate Policy,302,B3,4,90,Democratic,3.0
+Climate Policy,302,B3,4,91,Republican,5.0
+Climate Policy,402,B4,1,1,Libertarian,4.0
+Climate Policy,402,B4,1,7,Republican,5.0
+Climate Policy,402,B4,1,8,Green,4.0
+Climate Policy,402,B4,1,9,Libertarian,5.0
+Climate Policy,402,B4,1,10,Republican,4.0
+Climate Policy,402,B4,1,16,Democratic,5.0
+Climate Policy,402,B4,1,17,Constitution,4.0
+Climate Policy,402,B4,1,23,Republican,4.0
+Climate Policy,402,B4,1,29,Green,4.0
+Climate Policy,402,B4,1,30,Libertarian,5.0
+Climate Policy,402,B4,1,33,Republican,4.0
+Climate Policy,402,B4,1,39,Democratic,4.0
+Climate Policy,402,B4,1,40,Libertarian,4.0
+Climate Policy,402,B4,1,43,Republican,4.0
+Climate Policy,402,B4,1,49,Constitution,2.0
+Climate Policy,402,B4,2,54,Democratic,4.0
+Climate Policy,402,B4,2,55,Libertarian,5.0
+Climate Policy,402,B4,2,56,Green,5.0
+Climate Policy,402,B4,2,57,Republican,5.0
+Climate Policy,402,B4,2,58,Libertarian,5.0
+Climate Policy,402,B4,2,59,Constitution,4.0
+Climate Policy,402,B4,2,62,Libertarian,5.0
+Climate Policy,402,B4,2,63,Democratic,5.0
+Climate Policy,402,B4,2,64,Libertarian,5.0
+Climate Policy,402,B4,2,65,Democratic,4.0
+Climate Policy,402,B4,2,66,Green,3.0
+Climate Policy,402,B4,2,67,Libertarian,4.0
+Climate Policy,402,B4,2,68,Democratic,5.0
+Climate Policy,402,B4,2,69,Libertarian,5.0
+Climate Policy,402,B4,2,70,Republican,4.0
+Climate Policy,402,B4,2,71,Libertarian,5.0
+Climate Policy,402,B4,3,74,Constitution,5.0
+Climate Policy,402,B4,3,77,Democratic,4.0
+Climate Policy,402,B4,3,78,Republican,4.0
+Climate Policy,402,B4,3,79,Libertarian,4.0
+Climate Policy,402,B4,3,80,Democratic,4.0
+Climate Policy,402,B4,3,81,Republican,4.0
+Climate Policy,402,B4,3,82,Green,5.0
+Climate Policy,402,B4,3,83,Democratic,4.0
+Climate Policy,402,B4,3,84,Republican,4.0
+Climate Policy,402,B4,3,87,Constitution,4.0
+Climate Policy,402,B4,3,90,Libertarian,4.0
+Climate Policy,402,B4,3,93,Green,4.0
+Climate Policy,402,B4,3,94,Democratic,4.0
+Climate Policy,402,B4,3,95,Republican,4.0
+Climate Policy,402,B4,3,98,Constitution,4.0
+Climate Policy,402,B4,3,101,Libertarian,4.0
+Climate Policy,402,B4,4,104,Democratic,4.0
+Climate Policy,402,B4,4,105,Republican,4.0
+Climate Policy,402,B4,4,106,Libertarian,5.0
+Climate Policy,402,B4,4,107,Democratic,5.0
+Climate Policy,402,B4,4,108,Libertarian,4.0
+Climate Policy,402,B4,4,109,Democratic,4.0
+Climate Policy,402,B4,4,110,Green,5.0
+Climate Policy,402,B4,4,111,Libertarian,5.0
+Climate Policy,402,B4,4,112,Democratic,4.0
+Climate Policy,402,B4,4,113,Libertarian,4.0
+Climate Policy,402,B4,4,114,Democratic,5.0
+Climate Policy,402,B4,4,115,Constitution,4.0
+Climate Policy,402,B4,4,116,Libertarian,4.0
+Climate Policy,402,B4,4,119,Democratic,4.0
+Climate Policy,402,B4,4,120,Republican,4.0
+Climate Policy,402,B4,4,121,Libertarian,3.0
+Climate Policy,103,B1,1,1,Republican,0.0
+Climate Policy,103,B1,1,2,Libertarian,3.0
+Climate Policy,103,B1,1,3,Republican,3.0
+Climate Policy,103,B1,1,4,Libertarian,0.0
+Climate Policy,103,B1,1,5,Constitution,4.0
+Climate Policy,103,B1,1,6,Republican,3.0
+Climate Policy,103,B1,1,7,Libertarian,4.0
+Climate Policy,103,B1,1,8,Republican,0.0
+Climate Policy,103,B1,1,9,Libertarian,4.0
+Climate Policy,103,B1,1,10,Green,4.0
+Climate Policy,103,B1,1,11,Republican,3.0
+Climate Policy,103,B1,1,12,Libertarian,2.0
+Climate Policy,103,B1,1,13,Democratic,2.0
+Climate Policy,103,B1,1,14,Green,3.0
+Climate Policy,103,B1,1,15,Libertarian,2.0
+Climate Policy,103,B1,2,16,Constitution,3.0
+Climate Policy,103,B1,2,17,Libertarian,2.0
+Climate Policy,103,B1,2,18,Republican,4.0
+Climate Policy,103,B1,2,19,Libertarian,2.0
+Climate Policy,103,B1,2,20,Democratic,4.0
+Climate Policy,103,B1,2,21,Libertarian,1.0
+Climate Policy,103,B1,2,22,Green,5.0
+Climate Policy,103,B1,2,23,Libertarian,3.0
+Climate Policy,103,B1,2,24,Constitution,3.0
+Climate Policy,103,B1,2,25,Libertarian,1.0
+Climate Policy,103,B1,2,26,Republican,2.0
+Climate Policy,103,B1,2,27,Libertarian,2.0
+Climate Policy,103,B1,3,28,Democratic,4.0
+Climate Policy,103,B1,3,29,Libertarian,2.0
+Climate Policy,103,B1,3,30,Green,5.0
+Climate Policy,103,B1,3,31,Libertarian,4.0
+Climate Policy,103,B1,3,32,Constitution,4.0
+Climate Policy,103,B1,3,33,Libertarian,3.0
+Climate Policy,103,B1,3,34,Republican,3.0
+Climate Policy,103,B1,3,35,Libertarian,3.0
+Climate Policy,103,B1,3,36,Democratic,4.0
+Climate Policy,103,B1,3,37,Libertarian,3.0
+Climate Policy,103,B1,3,38,Green,3.0
+Climate Policy,103,B1,3,39,Libertarian,2.0
+Climate Policy,103,B1,4,40,Constitution,3.0
+Climate Policy,103,B1,4,41,Libertarian,1.0
+Climate Policy,103,B1,4,42,Republican,4.0
+Climate Policy,103,B1,4,43,Libertarian,2.0
+Climate Policy,103,B1,4,44,Democratic,4.0
+Climate Policy,103,B1,4,45,Libertarian,2.0
+Climate Policy,103,B1,4,46,Green,4.0
+Climate Policy,103,B1,4,47,Libertarian,2.0
+Climate Policy,103,B1,4,48,Constitution,4.0
+Climate Policy,103,B1,4,49,Libertarian,4.0
+Climate Policy,103,B1,4,50,Republican,4.0
+Climate Policy,103,B1,4,51,Libertarian,3.0
+Climate Policy,103,B1,5,52,Democratic,4.0
+Climate Policy,103,B1,5,53,Libertarian,3.0
+Climate Policy,103,B1,5,54,Green,3.0
+Climate Policy,103,B1,5,55,Libertarian,3.0
+Climate Policy,103,B1,5,56,Constitution,2.0
+Climate Policy,103,B1,5,57,Libertarian,3.0
+Climate Policy,103,B1,5,58,Republican,4.0
+Climate Policy,103,B1,5,59,Libertarian,3.0
+Climate Policy,103,B1,5,60,Democratic,3.0
+Climate Policy,103,B1,5,61,Libertarian,3.0
+Climate Policy,103,B1,5,62,Green,5.0
+Climate Policy,103,B1,5,63,Libertarian,3.0
+Climate Policy,203,B2,1,1,Green,3.0
+Climate Policy,203,B2,1,2,Democratic,4.0
+Climate Policy,203,B2,1,3,Libertarian,4.0
+Climate Policy,203,B2,1,4,Democratic,5.0
+Climate Policy,203,B2,1,5,Libertarian,3.0
+Climate Policy,203,B2,1,6,Republican,2.0
+Climate Policy,203,B2,1,7,Democratic,5.0
+Climate Policy,203,B2,1,8,Libertarian,2.0
+Climate Policy,203,B2,1,9,Democratic,5.0
+Climate Policy,203,B2,1,10,Libertarian,3.0
+Climate Policy,203,B2,1,11,Constitution,3.0
+Climate Policy,203,B2,1,12,Democratic,3.0
+Climate Policy,203,B2,1,13,Libertarian,4.0
+Climate Policy,203,B2,1,14,Green,5.0
+Climate Policy,203,B2,1,15,Democratic,3.0
+Climate Policy,203,B2,1,16,Libertarian,3.0
+Climate Policy,203,B2,2,17,Democratic,3.0
+Climate Policy,203,B2,2,18,Republican,0.0
+Climate Policy,203,B2,2,19,Libertarian,3.0
+Climate Policy,203,B2,2,20,Democratic,4.0
+Climate Policy,203,B2,2,21,Libertarian,4.0
+Climate Policy,203,B2,2,22,Democratic,4.0
+Climate Policy,203,B2,2,23,Constitution,2.0
+Climate Policy,203,B2,2,24,Libertarian,4.0
+Climate Policy,203,B2,2,25,Democratic,4.0
+Climate Policy,203,B2,2,26,Libertarian,3.0
+Climate Policy,203,B2,2,27,Green,5.0
+Climate Policy,203,B2,2,28,Democratic,3.0
+Climate Policy,203,B2,2,29,Libertarian,4.0
+Climate Policy,203,B2,2,30,Democratic,3.0
+Climate Policy,203,B2,2,31,Republican,1.0
+Climate Policy,203,B2,2,32,Libertarian,3.0
+Climate Policy,203,B2,3,33,Democratic,3.0
+Climate Policy,203,B2,3,34,Libertarian,4.0
+Climate Policy,203,B2,3,35,Democratic,3.0
+Climate Policy,203,B2,3,36,Constitution,1.0
+Climate Policy,203,B2,3,37,Libertarian,4.0
+Climate Policy,203,B2,3,38,Democratic,3.0
+Climate Policy,203,B2,3,39,Green,5.0
+Climate Policy,203,B2,3,40,Libertarian,3.0
+Climate Policy,203,B2,3,41,Democratic,3.0
+Climate Policy,203,B2,3,42,Libertarian,4.0
+Climate Policy,203,B2,3,43,Republican,1.0
+Climate Policy,203,B2,3,44,Democratic,3.0
+Climate Policy,203,B2,3,45,Libertarian,4.0
+Climate Policy,203,B2,3,46,Democratic,3.0
+Climate Policy,203,B2,3,47,Libertarian,4.0
+Climate Policy,203,B2,3,48,Constitution,2.0
+Climate Policy,203,B2,4,49,Democratic,4.0
+Climate Policy,203,B2,4,50,Libertarian,4.0
+Climate Policy,203,B2,4,51,Green,5.0
+Climate Policy,203,B2,4,52,Democratic,3.0
+Climate Policy,203,B2,4,53,Libertarian,3.0
+Climate Policy,203,B2,4,54,Democratic,5.0
+Climate Policy,203,B2,4,55,Republican,1.0
+Climate Policy,203,B2,4,56,Libertarian,3.0
+Climate Policy,203,B2,4,57,Democratic,3.0
+Climate Policy,203,B2,4,58,Libertarian,3.0
+Climate Policy,203,B2,4,59,Democratic,3.0
+Climate Policy,203,B2,4,60,Constitution,1.0
+Climate Policy,203,B2,4,61,Libertarian,3.0
+Climate Policy,203,B2,4,62,Democratic,4.0
+Climate Policy,203,B2,4,63,Libertarian,4.0
+Climate Policy,203,B2,4,64,Green,5.0
+Climate Policy,203,B2,5,65,Democratic,4.0
+Climate Policy,203,B2,5,66,Libertarian,4.0
+Climate Policy,203,B2,5,67,Republican,3.0
+Climate Policy,203,B2,5,68,Democratic,3.0
+Climate Policy,203,B2,5,69,Libertarian,4.0
+Climate Policy,203,B2,5,70,Democratic,3.0
+Climate Policy,203,B2,5,71,Libertarian,4.0
+Climate Policy,203,B2,5,72,Constitution,3.0
+Climate Policy,203,B2,5,73,Democratic,4.0
+Climate Policy,203,B2,5,74,Libertarian,4.0
+Climate Policy,203,B2,5,75,Democratic,2.0
+Climate Policy,203,B2,5,76,Libertarian,4.0
+Climate Policy,203,B2,5,77,Green,5.0
+Climate Policy,203,B2,5,78,Democratic,3.0
+Climate Policy,203,B2,5,79,Libertarian,4.0
+Climate Policy,203,B2,5,80,Republican,1.0
+Climate Policy,303,B3,1,1,Libertarian,1.0
+Climate Policy,303,B3,1,2,Democratic,4.0
+Climate Policy,303,B3,1,3,Libertarian,2.0
+Climate Policy,303,B3,1,4,Democratic,4.0
+Climate Policy,303,B3,1,5,Republican,4.0
+Climate Policy,303,B3,1,6,Libertarian,1.0
+Climate Policy,303,B3,1,7,Democratic,5.0
+Climate Policy,303,B3,1,8,Libertarian,4.0
+Climate Policy,303,B3,1,9,Democratic,5.0
+Climate Policy,303,B3,1,10,Green,4.0
+Climate Policy,303,B3,1,12,Libertarian,2.0
+Climate Policy,303,B3,1,13,Democratic,4.0
+Climate Policy,303,B3,1,14,Constitution,2.0
+Climate Policy,303,B3,1,15,Libertarian,4.0
+Climate Policy,303,B3,1,16,Democratic,5.0
+Climate Policy,303,B3,1,17,Libertarian,4.0
+Climate Policy,303,B3,2,18,Republican,5.0
+Climate Policy,303,B3,2,19,Democratic,4.0
+Climate Policy,303,B3,2,20,Libertarian,4.0
+Climate Policy,303,B3,2,21,Democratic,5.0
+Climate Policy,303,B3,2,22,Libertarian,4.0
+Climate Policy,303,B3,2,23,Green,4.0
+Climate Policy,303,B3,2,24,Democratic,5.0
+Climate Policy,303,B3,2,25,Libertarian,4.0
+Climate Policy,303,B3,2,26,Democratic,5.0
+Climate Policy,303,B3,2,27,Constitution,4.0
+Climate Policy,303,B3,2,28,Libertarian,4.0
+Climate Policy,303,B3,2,29,Democratic,4.0
+Climate Policy,303,B3,2,30,Libertarian,4.0
+Climate Policy,303,B3,2,31,Republican,4.0
+Climate Policy,303,B3,2,32,Democratic,4.0
+Climate Policy,303,B3,2,33,Libertarian,4.0
+Climate Policy,303,B3,3,34,Democratic,4.0
+Climate Policy,303,B3,3,35,Green,4.0
+Climate Policy,303,B3,3,36,Libertarian,4.0
+Climate Policy,303,B3,3,37,Democratic,5.0
+Climate Policy,303,B3,3,38,Libertarian,4.0
+Climate Policy,303,B3,3,39,Democratic,5.0
+Climate Policy,303,B3,3,40,Constitution,3.0
+Climate Policy,303,B3,3,41,Libertarian,2.0
+Climate Policy,303,B3,3,42,Democratic,4.0
+Climate Policy,303,B3,3,43,Republican,4.0
+Climate Policy,303,B3,3,44,Libertarian,4.0
+Climate Policy,303,B3,3,45,Democratic,5.0
+Climate Policy,303,B3,3,46,Libertarian,4.0
+Climate Policy,303,B3,3,47,Green,4.0
+Climate Policy,303,B3,3,48,Democratic,4.0
+Climate Policy,303,B3,3,49,Libertarian,4.0
+Climate Policy,303,B3,4,50,Democratic,4.0
+Climate Policy,303,B3,4,51,Libertarian,4.0
+Climate Policy,303,B3,4,52,Constitution,4.0
+Climate Policy,303,B3,4,53,Democratic,5.0
+Climate Policy,303,B3,4,54,Libertarian,4.0
+Climate Policy,303,B3,4,55,Republican,2.0
+Climate Policy,303,B3,4,56,Democratic,4.0
+Climate Policy,303,B3,4,57,Libertarian,4.0
+Climate Policy,303,B3,4,58,Democratic,4.0
+Climate Policy,303,B3,4,59,Libertarian,4.0
+Climate Policy,303,B3,4,60,Green,4.0
+Climate Policy,303,B3,4,61,Democratic,4.0
+Climate Policy,303,B3,4,62,Libertarian,4.0
+Climate Policy,303,B3,4,63,Democratic,4.0
+Climate Policy,303,B3,4,64,Libertarian,3.0
+Climate Policy,303,B3,4,65,Constitution,3.0
+Climate Policy,303,B3,5,66,Democratic,5.0
+Climate Policy,303,B3,5,67,Libertarian,4.0
+Climate Policy,303,B3,5,68,Republican,4.0
+Climate Policy,303,B3,5,69,Democratic,4.0
+Climate Policy,303,B3,5,70,Libertarian,4.0
+Climate Policy,303,B3,5,71,Democratic,4.0
+Climate Policy,303,B3,5,72,Libertarian,4.0
+Climate Policy,303,B3,5,73,Green,4.0
+Climate Policy,303,B3,5,74,Democratic,4.0
+Climate Policy,303,B3,5,75,Libertarian,4.0
+Climate Policy,303,B3,5,76,Democratic,5.0
+Climate Policy,303,B3,5,77,Libertarian,4.0
+Climate Policy,303,B3,5,78,Constitution,3.0
+Climate Policy,303,B3,5,79,Democratic,4.0
+Climate Policy,303,B3,5,80,Libertarian,4.0
+Climate Policy,303,B3,5,81,Republican,4.0
+Climate Policy,403,B4,1,1,Constitution,4.0
+Climate Policy,403,B4,1,4,Democratic,5.0
+Climate Policy,403,B4,1,5,Libertarian,4.0
+Climate Policy,403,B4,1,8,Green,4.0
+Climate Policy,403,B4,1,11,Republican,4.0
+Climate Policy,403,B4,1,14,Libertarian,4.0
+Climate Policy,403,B4,1,17,Green,5.0
+Climate Policy,403,B4,1,18,Libertarian,4.0
+Climate Policy,403,B4,1,19,Constitution,4.0
+Climate Policy,403,B4,1,22,Democratic,3.0
+Climate Policy,403,B4,1,23,Republican,4.0
+Climate Policy,403,B4,1,26,Green,4.0
+Climate Policy,403,B4,1,27,Republican,5.0
+Climate Policy,403,B4,2,35,Libertarian,4.0
+Climate Policy,403,B4,2,36,Democratic,5.0
+Climate Policy,403,B4,2,37,Green,4.0
+Climate Policy,403,B4,2,38,Republican,4.0
+Climate Policy,403,B4,2,41,Libertarian,4.0
+Climate Policy,403,B4,2,42,Constitution,4.0
+Climate Policy,403,B4,2,47,Democratic,4.0
+Climate Policy,403,B4,2,48,Green,4.0
+Climate Policy,403,B4,2,49,Democratic,5.0
+Climate Policy,403,B4,2,50,Republican,4.0
+Climate Policy,403,B4,2,51,Green,4.0
+Climate Policy,403,B4,2,52,Republican,4.0
+Climate Policy,403,B4,2,53,Libertarian,4.0
+Climate Policy,403,B4,3,56,Democratic,4.0
+Climate Policy,403,B4,3,57,Green,4.0
+Climate Policy,403,B4,3,58,Republican,4.0
+Climate Policy,403,B4,3,61,Libertarian,4.0
+Climate Policy,403,B4,3,62,Democratic,4.0
+Climate Policy,403,B4,3,63,Constitution,4.0
+Climate Policy,403,B4,3,66,Libertarian,4.0
+Climate Policy,403,B4,3,67,Green,4.0
+Climate Policy,403,B4,3,68,Libertarian,4.0
+Climate Policy,403,B4,3,69,Republican,4.0
+Climate Policy,403,B4,3,70,Democratic,5.0
+Climate Policy,403,B4,3,71,Libertarian,4.0
+Climate Policy,403,B4,3,72,Constitution,4.0
+Climate Policy,403,B4,3,75,Green,5.0
+Climate Policy,403,B4,3,76,Libertarian,5.0
+Climate Policy,403,B4,3,79,Republican,4.0
+Climate Policy,403,B4,4,84,Democratic,4.0
+Climate Policy,403,B4,4,85,Constitution,4.0
+Climate Policy,403,B4,4,88,Libertarian,4.0
+Climate Policy,403,B4,4,91,Republican,4.0
+Climate Policy,403,B4,4,94,Democratic,4.0
+Climate Policy,403,B4,4,95,Green,5.0
+Climate Policy,403,B4,4,96,Republican,4.0
+Climate Policy,403,B4,4,97,Constitution,5.0
+Climate Policy,403,B4,4,100,Democratic,4.0
+Climate Policy,403,B4,4,101,Republican,4.0
+Climate Policy,403,B4,4,102,Libertarian,4.0
+Climate Policy,403,B4,4,103,Democratic,4.0
+Climate Policy,403,B4,4,104,Republican,4.0
+Climate Policy,403,B4,5,107,Libertarian,5.0
+Climate Policy,403,B4,5,108,Democratic,4.0
+Climate Policy,403,B4,5,109,Republican,4.0
+Climate Policy,403,B4,5,110,Libertarian,5.0
+Climate Policy,403,B4,5,111,Democratic,4.0
+Climate Policy,403,B4,5,112,Green,4.0
+Climate Policy,403,B4,5,113,Libertarian,4.0
+Climate Policy,403,B4,5,114,Democratic,5.0
+Climate Policy,403,B4,5,115,Constitution,4.0
+Climate Policy,403,B4,5,116,Libertarian,4.0
+Climate Policy,403,B4,5,117,Democratic,5.0
+Climate Policy,403,B4,5,118,Libertarian,3.0
+Climate Policy,403,B4,5,119,Democratic,4.0
+Climate Policy,403,B4,5,120,Republican,5.0
+Climate Policy,403,B4,5,121,Libertarian,4.0
+Climate Policy,403,B4,5,122,Democratic,5.0
+Economy,101,B1,1,1,Republican,4.0
+Economy,101,B1,1,2,Constitution,2.0
+Economy,101,B1,1,3,Democratic,5.0
+Economy,101,B1,1,4,Republican,4.0
+Economy,101,B1,1,5,Democratic,4.0
+Economy,101,B1,1,6,Republican,4.0
+Economy,101,B1,1,7,Libertarian,4.0
+Economy,101,B1,1,8,Democratic,5.0
+Economy,101,B1,1,9,Republican,2.0
+Economy,101,B1,1,10,Green,5.0
+Economy,101,B1,1,11,Republican,3.0
+Economy,101,B1,1,12,Green,5.0
+Economy,101,B1,1,13,Constitution,2.0
+Economy,101,B1,1,14,Republican,4.0
+Economy,101,B1,2,15,Libertarian,3.0
+Economy,101,B1,2,16,Democratic,4.0
+Economy,101,B1,2,17,Republican,2.0
+Economy,101,B1,2,18,Democratic,5.0
+Economy,101,B1,2,19,Republican,4.0
+Economy,101,B1,2,20,Green,4.0
+Economy,101,B1,2,21,Democratic,5.0
+Economy,101,B1,2,22,Republican,4.0
+Economy,101,B1,2,23,Democratic,4.0
+Economy,101,B1,2,24,Republican,4.0
+Economy,101,B1,2,25,Constitution,2.0
+Economy,101,B1,2,26,Democratic,4.0
+Economy,101,B1,3,27,Libertarian,2.0
+Economy,101,B1,3,28,Green,4.0
+Economy,101,B1,3,29,Republican,4.0
+Economy,101,B1,3,30,Constitution,4.0
+Economy,101,B1,3,31,Democratic,4.0
+Economy,101,B1,3,32,Republican,2.0
+Economy,101,B1,3,33,Democratic,5.0
+Economy,101,B1,3,34,Republican,3.0
+Economy,101,B1,3,35,Libertarian,4.0
+Economy,101,B1,3,36,Democratic,4.0
+Economy,101,B1,3,37,Republican,4.0
+Economy,101,B1,3,38,Democratic,4.0
+Economy,201,B2,1,1,Republican,3.0
+Economy,201,B2,1,2,Green,4.0
+Economy,201,B2,1,3,Libertarian,2.0
+Economy,201,B2,1,4,Constitution,4.0
+Economy,201,B2,1,5,Republican,4.0
+Economy,201,B2,1,6,Democratic,4.0
+Economy,201,B2,1,7,Green,5.0
+Economy,201,B2,1,8,Republican,5.0
+Economy,201,B2,1,9,Libertarian,4.0
+Economy,201,B2,1,10,Constitution,4.0
+Economy,201,B2,1,11,Democratic,4.0
+Economy,201,B2,1,12,Republican,3.0
+Economy,201,B2,2,13,Green,4.0
+Economy,201,B2,2,14,Republican,4.0
+Economy,201,B2,2,15,Libertarian,4.0
+Economy,201,B2,2,16,Constitution,1.0
+Economy,201,B2,2,17,Democratic,4.0
+Economy,201,B2,2,18,Republican,3.0
+Economy,201,B2,2,19,Green,4.0
+Economy,201,B2,2,20,Republican,4.0
+Economy,201,B2,2,21,Libertarian,4.0
+Economy,201,B2,2,22,Constitution,2.0
+Economy,201,B2,2,23,Republican,4.0
+Economy,201,B2,2,24,Democratic,5.0
+Economy,201,B2,2,25,Republican,4.0
+Economy,201,B2,2,26,Democratic,4.0
+Economy,201,B2,2,27,Green,4.0
+Economy,201,B2,2,28,Republican,4.0
+Economy,201,B2,3,29,Democratic,4.0
+Economy,201,B2,3,30,Republican,4.0
+Economy,201,B2,3,31,Democratic,4.0
+Economy,201,B2,3,32,Libertarian,4.0
+Economy,201,B2,3,33,Republican,4.0
+Economy,201,B2,3,34,Democratic,4.0
+Economy,201,B2,3,35,Constitution,3.0
+Economy,201,B2,3,36,Green,4.0
+Economy,201,B2,3,37,Republican,4.0
+Economy,201,B2,3,38,Democratic,4.0
+Economy,201,B2,3,39,Libertarian,4.0
+Economy,201,B2,3,40,Democratic,4.0
+Economy,301,B3,1,1,Green,0.0
+Economy,301,B3,1,2,Democratic,4.0
+Economy,301,B3,1,3,Libertarian,0.0
+Economy,301,B3,1,4,Democratic,3.0
+Economy,301,B3,1,5,Libertarian,1.0
+Economy,301,B3,1,7,Constitution,2.0
+Economy,301,B3,1,8,Democratic,4.0
+Economy,301,B3,1,10,Libertarian,2.0
+Economy,301,B3,1,11,Democratic,3.0
+Economy,301,B3,1,12,Republican,1.0
+Economy,301,B3,1,13,Green,1.0
+Economy,301,B3,1,14,Democratic,3.0
+Economy,301,B3,1,15,Libertarian,1.0
+Economy,301,B3,2,16,Constitution,2.0
+Economy,301,B3,2,17,Democratic,2.0
+Economy,301,B3,2,18,Libertarian,3.0
+Economy,301,B3,2,19,Republican,1.0
+Economy,301,B3,2,20,Democratic,3.0
+Economy,301,B3,2,21,Libertarian,2.0
+Economy,301,B3,2,22,Green,2.0
+Economy,301,B3,2,23,Libertarian,3.0
+Economy,301,B3,2,24,Constitution,1.0
+Economy,301,B3,2,25,Democratic,3.0
+Economy,301,B3,2,26,Libertarian,3.0
+Economy,301,B3,2,27,Republican,0.0
+Economy,301,B3,2,28,Democratic,3.0
+Economy,301,B3,2,29,Libertarian,2.0
+Economy,301,B3,2,31,Green,3.0
+Economy,301,B3,2,32,Libertarian,2.0
+Economy,301,B3,3,33,Constitution,2.0
+Economy,301,B3,3,34,Democratic,3.0
+Economy,301,B3,3,35,Libertarian,3.0
+Economy,301,B3,3,36,Republican,0.0
+Economy,301,B3,3,37,Democratic,4.0
+Economy,301,B3,3,38,Libertarian,3.0
+Economy,301,B3,3,39,Green,4.0
+Economy,301,B3,3,40,Libertarian,3.0
+Economy,301,B3,3,41,Constitution,2.0
+Economy,301,B3,3,42,Democratic,4.0
+Economy,301,B3,3,43,Libertarian,2.0
+Economy,301,B3,3,44,Republican,0.0
+Economy,301,B3,3,45,Democratic,3.0
+Economy,301,B3,3,46,Libertarian,3.0
+Economy,401,B4,1,1,Green,3.0
+Economy,401,B4,1,4,Democratic,3.0
+Economy,401,B4,1,5,Libertarian,4.0
+Economy,401,B4,1,8,Constitution,3.0
+Economy,401,B4,1,14,Republican,5.0
+Economy,401,B4,1,17,Libertarian,5.0
+Economy,401,B4,1,18,Republican,5.0
+Economy,401,B4,1,19,Green,5.0
+Economy,401,B4,1,20,Libertarian,4.0
+Economy,401,B4,1,21,Democratic,5.0
+Economy,401,B4,1,22,Libertarian,4.0
+Economy,401,B4,1,23,Republican,5.0
+Economy,401,B4,1,24,Libertarian,4.0
+Economy,401,B4,2,27,Constitution,5.0
+Economy,401,B4,2,28,Green,4.0
+Economy,401,B4,2,29,Democratic,4.0
+Economy,401,B4,2,30,Republican,4.0
+Economy,401,B4,2,31,Libertarian,4.0
+Economy,401,B4,2,32,Green,4.0
+Economy,401,B4,2,33,Libertarian,2.0
+Economy,401,B4,2,34,Constitution,4.0
+Economy,401,B4,2,35,Green,5.0
+Economy,401,B4,2,36,Libertarian,3.0
+Economy,401,B4,2,37,Democratic,5.0
+Economy,401,B4,2,38,Libertarian,3.0
+Economy,401,B4,2,39,Republican,4.0
+Economy,401,B4,3,42,Green,5.0
+Economy,401,B4,3,43,Democratic,4.0
+Economy,401,B4,3,44,Libertarian,3.0
+Economy,401,B4,3,45,Republican,4.0
+Economy,401,B4,3,46,Green,5.0
+Economy,401,B4,3,47,Libertarian,3.0
+Economy,401,B4,3,53,Constitution,2.0
+Economy,401,B4,3,59,Green,5.0
+Economy,401,B4,3,60,Libertarian,4.0
+Economy,401,B4,3,61,Democratic,5.0
+Economy,401,B4,3,62,Libertarian,4.0
+Economy,401,B4,3,63,Republican,4.0
+Economy,401,B4,3,64,Green,5.0
+Economy,102,B1,1,1,Green,3.0
+Economy,102,B1,1,2,Libertarian,4.0
+Economy,102,B1,1,3,Constitution,4.0
+Economy,102,B1,1,4,Republican,3.0
+Economy,102,B1,1,5,Libertarian,4.0
+Economy,102,B1,1,6,Democratic,4.0
+Economy,102,B1,1,7,Libertarian,5.0
+Economy,102,B1,1,8,Democratic,5.0
+Economy,102,B1,1,9,Green,5.0
+Economy,102,B1,1,10,Libertarian,4.0
+Economy,102,B1,1,11,Democratic,5.0
+Economy,102,B1,1,12,Libertarian,4.0
+Economy,102,B1,1,13,Democratic,4.0
+Economy,102,B1,1,14,Constitution,3.0
+Economy,102,B1,1,15,Libertarian,4.0
+Economy,102,B1,1,16,Democratic,4.0
+Economy,102,B1,2,17,Republican,4.0
+Economy,102,B1,2,18,Libertarian,3.0
+Economy,102,B1,2,19,Democratic,4.0
+Economy,102,B1,2,20,Libertarian,4.0
+Economy,102,B1,2,21,Green,4.0
+Economy,102,B1,2,22,Democratic,4.0
+Economy,102,B1,2,23,Libertarian,4.0
+Economy,102,B1,2,24,Democratic,4.0
+Economy,102,B1,2,25,Libertarian,4.0
+Economy,102,B1,2,26,Constitution,3.0
+Economy,102,B1,2,27,Democratic,4.0
+Economy,102,B1,2,28,Libertarian,4.0
+Economy,102,B1,2,29,Democratic,4.0
+Economy,102,B1,2,30,Republican,4.0
+Economy,102,B1,2,31,Libertarian,3.0
+Economy,102,B1,2,32,Democratic,4.0
+Economy,102,B1,3,33,Green,4.0
+Economy,102,B1,3,34,Libertarian,4.0
+Economy,102,B1,3,35,Democratic,5.0
+Economy,102,B1,3,36,Libertarian,4.0
+Economy,102,B1,3,37,Democratic,4.0
+Economy,102,B1,3,38,Constitution,4.0
+Economy,102,B1,3,39,Libertarian,4.0
+Economy,102,B1,3,40,Democratic,4.0
+Economy,102,B1,3,41,Libertarian,4.0
+Economy,102,B1,3,42,Democratic,5.0
+Economy,102,B1,3,43,Republican,3.0
+Economy,102,B1,3,44,Libertarian,4.0
+Economy,102,B1,3,45,Democratic,4.0
+Economy,102,B1,3,46,Green,4.0
+Economy,102,B1,3,47,Libertarian,4.0
+Economy,102,B1,3,48,Democratic,4.0
+Economy,202,B2,1,1,Libertarian,2.0
+Economy,202,B2,1,2,Democratic,3.0
+Economy,202,B2,1,3,Libertarian,4.0
+Economy,202,B2,1,4,Democratic,4.0
+Economy,202,B2,1,5,Green,1.0
+Economy,202,B2,1,6,Libertarian,4.0
+Economy,202,B2,1,7,Democratic,4.0
+Economy,202,B2,1,8,Libertarian,4.0
+Economy,202,B2,1,9,Democratic,5.0
+Economy,202,B2,1,10,Republican,5.0
+Economy,202,B2,1,11,Libertarian,0.0
+Economy,202,B2,1,12,Democratic,3.0
+Economy,202,B2,1,13,Constitution,4.0
+Economy,202,B2,1,14,Libertarian,1.0
+Economy,202,B2,1,15,Democratic,5.0
+Economy,202,B2,1,16,Libertarian,1.0
+Economy,202,B2,2,17,Democratic,4.0
+Economy,202,B2,2,18,Green,2.0
+Economy,202,B2,2,19,Libertarian,2.0
+Economy,202,B2,2,20,Democratic,5.0
+Economy,202,B2,2,21,Libertarian,1.0
+Economy,202,B2,2,22,Democratic,5.0
+Economy,202,B2,2,23,Republican,4.0
+Economy,202,B2,2,24,Libertarian,2.0
+Economy,202,B2,2,25,Democratic,5.0
+Economy,202,B2,2,26,Constitution,2.0
+Economy,202,B2,2,27,Libertarian,1.0
+Economy,202,B2,2,28,Democratic,5.0
+Economy,202,B2,2,29,Libertarian,1.0
+Economy,202,B2,2,30,Green,3.0
+Economy,202,B2,2,31,Democratic,5.0
+Economy,202,B2,2,32,Libertarian,1.0
+Economy,202,B2,3,33,Democratic,4.0
+Economy,202,B2,3,34,Libertarian,0.0
+Economy,202,B2,3,35,Republican,0.0
+Economy,202,B2,3,36,Democratic,5.0
+Economy,202,B2,3,37,Libertarian,1.0
+Economy,202,B2,3,38,Democratic,5.0
+Economy,202,B2,3,39,Constitution,1.0
+Economy,202,B2,3,40,Libertarian,1.0
+Economy,202,B2,3,41,Democratic,5.0
+Economy,202,B2,3,42,Green,2.0
+Economy,202,B2,3,43,Libertarian,1.0
+Economy,202,B2,3,44,Democratic,5.0
+Economy,202,B2,3,45,Libertarian,1.0
+Economy,202,B2,3,46,Democratic,5.0
+Economy,202,B2,3,47,Republican,0.0
+Economy,202,B2,3,48,Libertarian,1.0
+Economy,302,B3,1,1,Republican,3.0
+Economy,302,B3,1,3,Green,5.0
+Economy,302,B3,1,4,Republican,5.0
+Economy,302,B3,1,5,Libertarian,4.0
+Economy,302,B3,1,6,Republican,4.0
+Economy,302,B3,1,8,Libertarian,4.0
+Economy,302,B3,1,9,Constitution,4.0
+Economy,302,B3,1,10,Republican,4.0
+Economy,302,B3,1,12,Libertarian,4.0
+Economy,302,B3,1,13,Republican,4.0
+Economy,302,B3,1,15,Libertarian,4.0
+Economy,302,B3,1,17,Democratic,4.0
+Economy,302,B3,1,18,Republican,4.0
+Economy,302,B3,1,20,Libertarian,4.0
+Economy,302,B3,1,21,Green,4.0
+Economy,302,B3,1,22,Republican,5.0
+Economy,302,B3,2,24,Libertarian,4.0
+Economy,302,B3,2,25,Republican,4.0
+Economy,302,B3,2,26,Constitution,4.0
+Economy,302,B3,2,28,Democratic,5.0
+Economy,302,B3,2,30,Republican,4.0
+Economy,302,B3,2,31,Democratic,5.0
+Economy,302,B3,2,33,Republican,4.0
+Economy,302,B3,2,34,Green,4.0
+Economy,302,B3,2,36,Democratic,5.0
+Economy,302,B3,2,37,Republican,3.0
+Economy,302,B3,2,38,Green,4.0
+Economy,302,B3,2,40,Republican,3.0
+Economy,302,B3,2,41,Libertarian,4.0
+Economy,302,B3,2,43,Green,4.0
+Economy,302,B3,2,45,Republican,5.0
+Economy,302,B3,2,46,Constitution,4.0
+Economy,302,B3,3,47,Libertarian,5.0
+Economy,302,B3,3,49,Democratic,5.0
+Economy,302,B3,3,50,Republican,5.0
+Economy,302,B3,3,52,Libertarian,4.0
+Economy,302,B3,3,54,Democratic,5.0
+Economy,302,B3,3,55,Republican,4.0
+Economy,302,B3,3,56,Libertarian,5.0
+Economy,302,B3,3,58,Democratic,5.0
+Economy,302,B3,3,59,Republican,5.0
+Economy,302,B3,3,60,Libertarian,4.0
+Economy,302,B3,3,61,Green,5.0
+Economy,302,B3,3,63,Democratic,4.0
+Economy,302,B3,3,64,Republican,4.0
+Economy,302,B3,3,65,Constitution,3.0
+Economy,302,B3,3,67,Green,4.0
+Economy,302,B3,3,69,Republican,4.0
+Economy,402,B4,1,1,Libertarian,2.0
+Economy,402,B4,1,2,Constitution,4.0
+Economy,402,B4,1,3,Libertarian,4.0
+Economy,402,B4,1,4,Republican,4.0
+Economy,402,B4,1,5,Libertarian,2.0
+Economy,402,B4,1,6,Republican,4.0
+Economy,402,B4,1,7,Green,3.0
+Economy,402,B4,1,8,Libertarian,3.0
+Economy,402,B4,1,13,Republican,4.0
+Economy,402,B4,1,14,Democratic,5.0
+Economy,402,B4,1,15,Libertarian,3.0
+Economy,402,B4,1,16,Republican,5.0
+Economy,402,B4,1,17,Constitution,2.0
+Economy,402,B4,1,20,Libertarian,3.0
+Economy,402,B4,1,21,Republican,5.0
+Economy,402,B4,1,22,Green,2.0
+Economy,402,B4,2,25,Democratic,5.0
+Economy,402,B4,2,26,Constitution,4.0
+Economy,402,B4,2,27,Libertarian,3.0
+Economy,402,B4,2,28,Republican,5.0
+Economy,402,B4,2,29,Libertarian,2.0
+Economy,402,B4,2,35,Green,2.0
+Economy,402,B4,2,36,Republican,5.0
+Economy,402,B4,2,37,Libertarian,2.0
+Economy,402,B4,2,38,Republican,5.0
+Economy,402,B4,2,39,Libertarian,2.0
+Economy,402,B4,2,40,Democratic,4.0
+Economy,402,B4,2,43,Republican,3.0
+Economy,402,B4,2,46,Constitution,3.0
+Economy,402,B4,2,51,Libertarian,2.0
+Economy,402,B4,3,59,Democratic,4.0
+Economy,402,B4,3,60,Republican,4.0
+Economy,402,B4,3,61,Green,4.0
+Economy,402,B4,3,64,Libertarian,2.0
+Economy,402,B4,3,65,Republican,4.0
+Economy,402,B4,3,66,Libertarian,2.0
+Economy,402,B4,3,67,Republican,5.0
+Economy,402,B4,3,68,Constitution,2.0
+Economy,402,B4,3,69,Libertarian,2.0
+Economy,402,B4,3,70,Republican,5.0
+Economy,402,B4,3,71,Libertarian,2.0
+Economy,402,B4,3,72,Republican,4.0
+Economy,402,B4,3,73,Democratic,4.0
+Economy,103,B1,1,1,Constitution,2.0
+Economy,103,B1,1,2,Republican,4.0
+Economy,103,B1,1,3,Libertarian,3.0
+Economy,103,B1,1,4,Republican,5.0
+Economy,103,B1,1,5,Libertarian,3.0
+Economy,103,B1,1,6,Green,3.0
+Economy,103,B1,1,7,Democratic,4.0
+Economy,103,B1,1,8,Constitution,3.0
+Economy,103,B1,1,9,Republican,5.0
+Economy,103,B1,1,10,Libertarian,4.0
+Economy,103,B1,1,11,Republican,4.0
+Economy,103,B1,1,12,Libertarian,4.0
+Economy,103,B1,1,13,Green,4.0
+Economy,103,B1,1,14,Republican,4.0
+Economy,103,B1,1,15,Libertarian,4.0
+Economy,103,B1,1,16,Republican,4.0
+Economy,103,B1,2,17,Libertarian,4.0
+Economy,103,B1,2,18,Democratic,4.0
+Economy,103,B1,2,19,Libertarian,4.0
+Economy,103,B1,2,20,Constitution,2.0
+Economy,103,B1,2,21,Green,4.0
+Economy,103,B1,2,22,Republican,4.0
+Economy,103,B1,2,23,Green,5.0
+Economy,103,B1,2,24,Republican,5.0
+Economy,103,B1,2,25,Democratic,4.0
+Economy,103,B1,2,26,Green,5.0
+Economy,103,B1,2,27,Republican,4.0
+Economy,103,B1,2,28,Green,4.0
+Economy,103,B1,2,29,Republican,5.0
+Economy,103,B1,2,30,Libertarian,4.0
+Economy,103,B1,2,31,Green,5.0
+Economy,103,B1,2,32,Republican,5.0
+Economy,103,B1,3,33,Constitution,4.0
+Economy,103,B1,3,34,Green,4.0
+Economy,103,B1,3,35,Republican,4.0
+Economy,103,B1,3,36,Democratic,5.0
+Economy,103,B1,3,37,Libertarian,4.0
+Economy,103,B1,3,38,Constitution,4.0
+Economy,103,B1,3,39,Republican,5.0
+Economy,103,B1,3,40,Green,4.0
+Economy,103,B1,3,41,Republican,4.0
+Economy,103,B1,3,42,Democratic,4.0
+Economy,103,B1,3,43,Republican,5.0
+Economy,103,B1,3,44,Libertarian,4.0
+Economy,103,B1,4,45,Constitution,4.0
+Economy,103,B1,4,46,Republican,2.0
+Economy,103,B1,4,47,Green,4.0
+Economy,103,B1,4,48,Republican,4.0
+Economy,103,B1,4,49,Democratic,4.0
+Economy,103,B1,4,50,Libertarian,4.0
+Economy,103,B1,4,51,Republican,5.0
+Economy,103,B1,4,52,Constitution,2.0
+Economy,103,B1,4,53,Republican,4.0
+Economy,103,B1,4,54,Libertarian,3.0
+Economy,103,B1,4,55,Green,5.0
+Economy,103,B1,4,56,Republican,4.0
+Economy,103,B1,4,57,Libertarian,4.0
+Economy,103,B1,5,58,Democratic,4.0
+Economy,103,B1,5,59,Libertarian,4.0
+Economy,103,B1,5,60,Constitution,4.0
+Economy,103,B1,5,61,Democratic,4.0
+Economy,103,B1,5,62,Libertarian,4.0
+Economy,103,B1,5,63,Green,4.0
+Economy,103,B1,5,64,Libertarian,4.0
+Economy,103,B1,5,65,Republican,5.0
+Economy,103,B1,5,66,Libertarian,4.0
+Economy,103,B1,5,67,Republican,4.0
+Economy,103,B1,5,68,Constitution,3.0
+Economy,103,B1,5,69,Libertarian,3.0
+Economy,103,B1,5,70,Republican,4.0
+Economy,103,B1,5,71,Libertarian,4.0
+Economy,203,B2,1,1,Libertarian,3.0
+Economy,203,B2,1,2,Constitution,4.0
+Economy,203,B2,1,3,Libertarian,4.0
+Economy,203,B2,1,4,Green,4.0
+Economy,203,B2,1,5,Libertarian,4.0
+Economy,203,B2,1,6,Democratic,3.0
+Economy,203,B2,1,7,Libertarian,3.0
+Economy,203,B2,1,8,Republican,4.0
+Economy,203,B2,1,9,Libertarian,4.0
+Economy,203,B2,1,10,Republican,4.0
+Economy,203,B2,1,11,Constitution,4.0
+Economy,203,B2,1,12,Libertarian,4.0
+Economy,203,B2,1,13,Republican,4.0
+Economy,203,B2,1,14,Libertarian,4.0
+Economy,203,B2,1,15,Republican,4.0
+Economy,203,B2,1,16,Green,1.0
+Economy,203,B2,2,17,Libertarian,4.0
+Economy,203,B2,2,18,Republican,4.0
+Economy,203,B2,2,19,Democratic,4.0
+Economy,203,B2,2,20,Libertarian,4.0
+Economy,203,B2,2,21,Republican,4.0
+Economy,203,B2,2,22,Libertarian,4.0
+Economy,203,B2,2,23,Republican,4.0
+Economy,203,B2,2,24,Constitution,4.0
+Economy,203,B2,2,25,Libertarian,4.0
+Economy,203,B2,2,26,Republican,4.0
+Economy,203,B2,2,27,Libertarian,4.0
+Economy,203,B2,2,28,Republican,4.0
+Economy,203,B2,2,29,Green,1.0
+Economy,203,B2,2,30,Libertarian,4.0
+Economy,203,B2,2,31,Republican,4.0
+Economy,203,B2,2,32,Democratic,3.0
+Economy,203,B2,3,33,Libertarian,4.0
+Economy,203,B2,3,34,Republican,4.0
+Economy,203,B2,3,35,Libertarian,4.0
+Economy,203,B2,3,36,Constitution,4.0
+Economy,203,B2,3,37,Republican,4.0
+Economy,203,B2,3,38,Libertarian,4.0
+Economy,203,B2,3,39,Republican,4.0
+Economy,203,B2,3,40,Libertarian,3.0
+Economy,203,B2,3,41,Green,1.0
+Economy,203,B2,3,42,Republican,4.0
+Economy,203,B2,3,43,Libertarian,4.0
+Economy,203,B2,3,44,Democratic,4.0
+Economy,203,B2,3,45,Republican,4.0
+Economy,203,B2,3,46,Libertarian,4.0
+Economy,203,B2,3,47,Republican,4.0
+Economy,203,B2,3,48,Libertarian,4.0
+Economy,203,B2,4,49,Constitution,4.0
+Economy,203,B2,4,50,Republican,4.0
+Economy,203,B2,4,51,Libertarian,4.0
+Economy,203,B2,4,52,Republican,4.0
+Economy,203,B2,4,53,Libertarian,4.0
+Economy,203,B2,4,54,Green,1.0
+Economy,203,B2,4,55,Republican,4.0
+Economy,203,B2,4,56,Libertarian,4.0
+Economy,203,B2,4,57,Democratic,1.0
+Economy,203,B2,4,58,Green,1.0
+Economy,203,B2,4,59,Republican,4.0
+Economy,203,B2,4,60,Libertarian,4.0
+Economy,203,B2,4,61,Constitution,3.0
+Economy,203,B2,4,62,Republican,4.0
+Economy,203,B2,4,63,Libertarian,3.0
+Economy,203,B2,4,64,Republican,4.0
+Economy,203,B2,5,65,Libertarian,3.0
+Economy,203,B2,5,66,Democratic,0.0
+Economy,203,B2,5,67,Republican,4.0
+Economy,203,B2,5,68,Libertarian,4.0
+Economy,203,B2,5,69,Republican,4.0
+Economy,203,B2,5,70,Libertarian,4.0
+Economy,203,B2,5,71,Green,3.0
+Economy,203,B2,5,72,Republican,4.0
+Economy,203,B2,5,73,Libertarian,3.0
+Economy,203,B2,5,74,Constitution,3.0
+Economy,203,B2,5,75,Republican,4.0
+Economy,203,B2,5,76,Libertarian,4.0
+Economy,203,B2,5,77,Republican,4.0
+Economy,203,B2,5,78,Democratic,1.0
+Economy,203,B2,5,79,Libertarian,4.0
+Economy,203,B2,5,80,Republican,5.0
+Economy,303,B3,1,1,Democratic,3.0
+Economy,303,B3,1,2,Constitution,3.0
+Economy,303,B3,1,3,Democratic,4.0
+Economy,303,B3,1,4,Green,4.0
+Economy,303,B3,1,5,Republican,3.0
+Economy,303,B3,1,6,Democratic,5.0
+Economy,303,B3,1,7,Libertarian,0.0
+Economy,303,B3,1,8,Republican,4.0
+Economy,303,B3,1,9,Democratic,2.0
+Economy,303,B3,1,10,Libertarian,0.0
+Economy,303,B3,1,11,Republican,4.0
+Economy,303,B3,1,12,Democratic,4.0
+Economy,303,B3,1,13,Libertarian,2.0
+Economy,303,B3,1,14,Republican,4.0
+Economy,303,B3,1,15,Democratic,5.0
+Economy,303,B3,1,16,Constitution,3.0
+Economy,303,B3,2,17,Green,4.0
+Economy,303,B3,2,18,Republican,4.0
+Economy,303,B3,2,19,Democratic,4.0
+Economy,303,B3,2,20,Republican,4.0
+Economy,303,B3,2,21,Democratic,4.0
+Economy,303,B3,2,22,Libertarian,2.0
+Economy,303,B3,2,23,Republican,4.0
+Economy,303,B3,2,24,Democratic,4.0
+Economy,303,B3,2,25,Republican,4.0
+Economy,303,B3,2,26,Democratic,3.0
+Economy,303,B3,2,27,Constitution,2.0
+Economy,303,B3,2,28,Republican,4.0
+Economy,303,B3,2,29,Democratic,3.0
+Economy,303,B3,2,30,Green,4.0
+Economy,303,B3,2,31,Republican,3.0
+Economy,303,B3,2,32,Democratic,3.0
+Economy,303,B3,3,33,Republican,4.0
+Economy,303,B3,3,34,Libertarian,2.0
+Economy,303,B3,3,35,Democratic,3.0
+Economy,303,B3,3,36,Republican,2.0
+Economy,303,B3,3,37,Democratic,3.0
+Economy,303,B3,3,38,Republican,1.0
+Economy,303,B3,3,39,Constitution,3.0
+Economy,303,B3,3,40,Democratic,3.0
+Economy,303,B3,3,41,Republican,2.0
+Economy,303,B3,3,42,Democratic,3.0
+Economy,303,B3,3,43,Green,4.0
+Economy,303,B3,3,44,Republican,1.0
+Economy,303,B3,3,45,Democratic,3.0
+Economy,303,B3,3,46,Libertarian,2.0
+Economy,303,B3,3,47,Republican,1.0
+Economy,303,B3,3,48,Democratic,1.0
+Economy,303,B3,4,49,Republican,4.0
+Economy,303,B3,4,50,Democratic,3.0
+Economy,303,B3,4,51,Constitution,4.0
+Economy,303,B3,4,52,Republican,1.0
+Economy,303,B3,4,53,Democratic,3.0
+Economy,303,B3,4,54,Republican,2.0
+Economy,303,B3,4,55,Democratic,3.0
+Economy,303,B3,4,56,Green,4.0
+Economy,303,B3,4,57,Republican,3.0
+Economy,303,B3,4,58,Democratic,3.0
+Economy,303,B3,4,59,Libertarian,2.0
+Economy,303,B3,4,60,Republican,2.0
+Economy,303,B3,4,61,Democratic,3.0
+Economy,303,B3,4,62,Republican,3.0
+Economy,303,B3,4,63,Democratic,4.0
+Economy,303,B3,4,64,Constitution,2.0
+Economy,303,B3,5,65,Republican,4.0
+Economy,303,B3,5,66,Democratic,3.0
+Economy,303,B3,5,67,Republican,3.0
+Economy,303,B3,5,68,Democratic,3.0
+Economy,303,B3,5,69,Green,4.0
+Economy,303,B3,5,70,Republican,3.0
+Economy,303,B3,5,71,Democratic,2.0
+Economy,303,B3,5,72,Libertarian,2.0
+Economy,303,B3,5,73,Republican,3.0
+Economy,303,B3,5,74,Democratic,4.0
+Economy,303,B3,5,75,Republican,1.0
+Economy,303,B3,5,76,Democratic,4.0
+Economy,303,B3,5,77,Constitution,3.0
+Economy,303,B3,5,78,Republican,4.0
+Economy,303,B3,5,79,Democratic,3.0
+Economy,303,B3,5,80,Republican,1.0
+Economy,403,B4,1,1,Democratic,3.0
+Economy,403,B4,1,2,Libertarian,3.0
+Economy,403,B4,1,5,Republican,4.0
+Economy,403,B4,1,6,Libertarian,4.0
+Economy,403,B4,1,7,Constitution,4.0
+Economy,403,B4,1,8,Republican,4.0
+Economy,403,B4,1,9,Libertarian,4.0
+Economy,403,B4,1,10,Green,4.0
+Economy,403,B4,1,11,Republican,5.0
+Economy,403,B4,1,12,Democratic,4.0
+Economy,403,B4,1,13,Republican,4.0
+Economy,403,B4,1,16,Constitution,3.0
+Economy,403,B4,1,19,Democratic,4.0
+Economy,403,B4,1,20,Libertarian,4.0
+Economy,403,B4,1,21,Green,4.0
+Economy,403,B4,2,24,Republican,4.0
+Economy,403,B4,2,25,Democratic,4.0
+Economy,403,B4,2,26,Libertarian,4.0
+Economy,403,B4,2,27,Republican,4.0
+Economy,403,B4,2,28,Democratic,4.0
+Economy,403,B4,2,29,Republican,3.0
+Economy,403,B4,2,30,Democratic,5.0
+Economy,403,B4,2,31,Constitution,3.0
+Economy,403,B4,2,34,Republican,4.0
+Economy,403,B4,2,35,Democratic,4.0
+Economy,403,B4,2,36,Green,4.0
+Economy,403,B4,2,37,Republican,3.0
+Economy,403,B4,2,40,Democratic,5.0
+Economy,403,B4,2,41,Libertarian,4.0
+Economy,403,B4,2,44,Republican,4.0
+Economy,403,B4,2,45,Democratic,5.0
+Economy,403,B4,3,48,Libertarian,4.0
+Economy,403,B4,3,51,Republican,4.0
+Economy,403,B4,3,52,Democratic,5.0
+Economy,403,B4,3,53,Constitution,3.0
+Economy,403,B4,3,56,Libertarian,4.0
+Economy,403,B4,3,57,Green,4.0
+Economy,403,B4,3,58,Democratic,5.0
+Economy,403,B4,3,59,Libertarian,5.0
+Economy,403,B4,3,60,Democratic,4.0
+Economy,403,B4,3,61,Libertarian,5.0
+Economy,403,B4,3,62,Republican,4.0
+Economy,403,B4,3,65,Democratic,5.0
+Economy,403,B4,3,66,Republican,4.0
+Economy,403,B4,3,67,Constitution,4.0
+Economy,403,B4,4,70,Libertarian,4.0
+Economy,403,B4,4,73,Democratic,5.0
+Economy,403,B4,4,74,Republican,4.0
+Economy,403,B4,4,75,Green,4.0
+Economy,403,B4,4,76,Democratic,5.0
+Economy,403,B4,4,77,Republican,5.0
+Economy,403,B4,4,78,Democratic,4.0
+Economy,403,B4,4,79,Republican,4.0
+Economy,403,B4,4,82,Constitution,3.0
+Economy,403,B4,4,85,Democratic,5.0
+Economy,403,B4,4,86,Republican,4.0
+Economy,403,B4,4,89,Libertarian,4.0
+Economy,403,B4,4,92,Democratic,4.0
+Economy,403,B4,4,93,Green,4.0
+Economy,403,B4,4,94,Republican,4.0
+Economy,403,B4,4,95,Democratic,5.0
+Economy,403,B4,5,98,Constitution,4.0
+Economy,403,B4,5,104,Libertarian,5.0
+Economy,403,B4,5,105,Republican,4.0
+Economy,403,B4,5,106,Democratic,4.0
+Economy,403,B4,5,107,Republican,4.0
+Economy,403,B4,5,108,Democratic,4.0
+Economy,403,B4,5,109,Green,4.0
+Economy,403,B4,5,110,Republican,3.0
+Economy,403,B4,5,111,Democratic,4.0
+Economy,403,B4,5,112,Republican,4.0
+Economy,403,B4,5,113,Democratic,4.0
+Economy,403,B4,5,114,Constitution,2.0
+Economy,403,B4,5,117,Republican,3.0
+Economy,403,B4,5,118,Democratic,4.0
+Economy,403,B4,5,119,Libertarian,4.0
+Economy,403,B4,5,120,Republican,3.0

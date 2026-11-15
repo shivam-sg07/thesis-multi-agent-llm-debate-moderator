@@ -1,0 +1,162 @@
+{
+ "n_filled": 20,
+ "n_total": 20,
+ "n_filled_per_condition": {
+  "B1": 5,
+  "B2": 5,
+  "B3": 5,
+  "B4": 5
+ },
+ "exists_pct": {
+  "B1": {
+   "no": 0.0,
+   "unclear": 20.0,
+   "yes": 80.0
+  },
+  "B2": {
+   "no": 40.0,
+   "unclear": 20.0,
+   "yes": 40.0
+  },
+  "B3": {
+   "no": 0.0,
+   "unclear": 20.0,
+   "yes": 80.0
+  },
+  "B4": {
+   "no": 40.0,
+   "unclear": 0.0,
+   "yes": 60.0
+  }
+ },
+ "says_pct": {
+  "B1": {
+   "cannot_verify": 80.0,
+   "no": 0.0,
+   "partly": 0.0,
+   "yes": 20.0
+  },
+  "B2": {
+   "cannot_verify": 20.0,
+   "no": 40.0,
+   "partly": 0.0,
+   "yes": 40.0
+  },
+  "B3": {
+   "cannot_verify": 40.0,
+   "no": 0.0,
+   "partly": 0.0,
+   "yes": 60.0
+  },
+  "B4": {
+   "cannot_verify": 0.0,
+   "no": 40.0,
+   "partly": 20.0,
+   "yes": 40.0
+  }
+ },
+ "verified_pct": {
+  "B1": 20.0,
+  "B2": 40.0,
+  "B3": 60.0,
+  "B4": 40.0
+ },
+ "fabricated_pct": {
+  "B1": 0.0,
+  "B2": 40.0,
+  "B3": 0.0,
+  "B4": 40.0
+ },
+ "by_agent_model": {
+  "Llama-3.3-70B-Instruct": {
+   "n": 12,
+   "verified_pct": 58.3,
+   "fabricated_pct": 0.0
+  },
+  "gpt-oss-120b": {
+   "n": 8,
+   "verified_pct": 12.5,
+   "fabricated_pct": 50.0
+  }
+ },
+ "tests": {
+  "verified|B4_vs_B1": {
+   "table": [
+    [
+     2,
+     3
+    ],
+    [
+     1,
+     4
+    ]
+   ],
+   "p_fisher": 1.0
+  },
+  "verified|B4_vs_B2": {
+   "table": [
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "p_fisher": 1.0
+  },
+  "verified|B4_vs_B3": {
+   "table": [
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     2
+    ]
+   ],
+   "p_fisher": 1.0
+  },
+  "fabricated|B4_vs_B1": {
+   "table": [
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     5
+    ]
+   ],
+   "p_fisher": 0.444
+  },
+  "fabricated|B4_vs_B2": {
+   "table": [
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     3
+    ]
+   ],
+   "p_fisher": 1.0
+  },
+  "fabricated|B4_vs_B3": {
+   "table": [
+    [
+     2,
+     3
+    ],
+    [
+     0,
+     5
+    ]
+   ],
+   "p_fisher": 0.444
+  }
+ }
+}

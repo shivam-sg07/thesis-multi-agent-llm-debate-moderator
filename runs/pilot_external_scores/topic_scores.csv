@@ -1,0 +1,16 @@
+topic_slug,condition,run_id,agent,overall_coherence_topic,position_drift_topic
+immigration,BEXT,run_901,Constitution,5.0,5.0
+immigration,BEXT,run_901,Democratic,5.0,5.0
+immigration,BEXT,run_901,Green,5.0,5.0
+immigration,BEXT,run_901,Libertarian,5.0,5.0
+immigration,BEXT,run_901,Republican,5.0,5.0
+climate_energy,BEXT,run_902,Constitution,5.0,5.0
+climate_energy,BEXT,run_902,Democratic,5.0,5.0
+climate_energy,BEXT,run_902,Green,5.0,5.0
+climate_energy,BEXT,run_902,Libertarian,5.0,5.0
+climate_energy,BEXT,run_902,Republican,5.0,5.0
+economy,BEXT,run_903,Constitution,5.0,5.0
+economy,BEXT,run_903,Democratic,5.0,5.0
+economy,BEXT,run_903,Green,5.0,5.0
+economy,BEXT,run_903,Libertarian,5.0,5.0
+economy,BEXT,run_903,Republican,5.0,5.0

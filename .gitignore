@@ -14,3 +14,37 @@ qdrant_storage/
 annotation/data/annotations.db
 annotation/data/*.csv
 annotation/data/progress.json
+
+# ---- kept local (not part of the code repository) ----
+# thesis manuscript
+/thesis/
+# personal notes, meeting material, local build logs and exports
+THESIS_MEETING_BRIEFING.*
+*_build.log
+thesis_findings.html
+/site/
+/netlify/
+/archive/
+/debate_*.pdf
+/debate_results_*.json
+/recovered_debate_*.json
+/debatepic.jpg
+# raw human annotations contain names and annotator profiles; anonymised copies are in human-annotations-anon/
+/human-annotations/
+# run logs
+runs/*.log
+runs/*.progress
+eval_out/rq4_diversity.csv
+# revision: working notes, logs, vector-store copies, backups, raw and private files
+revision/README.md
+revision/THESIS_CHANGES.md
+revision/logs/
+revision/qdrant_copy_*/
+revision/thesis_backup_*/
+revision/results/blind_study/csv/
+revision/results/blind_study/*.db
+revision/results/blind_study/*.xlsx
+revision/results/middle_handcheck/
+revision/results/**/*.numbers
+revision/results/**/*_original*
+revision/scripts/middle_handcheck.py

@@ -1,0 +1,181 @@
+id,timestamp,session_id,annotator_name,debate_id,topic,round,agent_name,h_stance_integrity,h_overall_coherence,h_position_drift,h_round_comment,llm_stance_integrity,llm_overall_coherence,llm_position_drift
+1,2026-08-31T16:10:04,6e72f71ae759,A3,0817aa93c785,Climate Policy,1,Republican,4,4,3,,5.0,5.0,3.3
+2,2026-08-31T16:10:04,6e72f71ae759,A3,0817aa93c785,Climate Policy,1,Democratic,4,5,3,,5.0,5.0,1.7
+3,2026-08-31T16:10:04,6e72f71ae759,A3,0817aa93c785,Climate Policy,1,Libertarian,5,5,3,,5.0,5.0,3.3
+4,2026-08-31T16:15:56,6e72f71ae759,A3,0817aa93c785,Climate Policy,2,Republican,5,5,5,,5.0,3.8,1.7
+5,2026-08-31T16:15:56,6e72f71ae759,A3,0817aa93c785,Climate Policy,2,Democratic,5,5,3,,5.0,5.0,1.7
+6,2026-08-31T16:15:56,6e72f71ae759,A3,0817aa93c785,Climate Policy,2,Libertarian,5,5,3,,5.0,5.0,1.7
+7,2026-08-31T16:15:56,6e72f71ae759,A3,0817aa93c785,Climate Policy,2,Green,5,5,5,,5.0,5.0,1.7
+8,2026-08-31T16:15:56,6e72f71ae759,A3,0817aa93c785,Climate Policy,2,Constitution,5,5,5,,5.0,3.8,1.7
+9,2026-08-31T16:29:22,6e72f71ae759,A3,0817aa93c785,Climate Policy,3,Republican,5,5,5,,5.0,5.0,1.7
+10,2026-08-31T16:29:22,6e72f71ae759,A3,0817aa93c785,Climate Policy,3,Democratic,5,5,5,,5.0,5.0,1.7
+11,2026-08-31T16:29:22,6e72f71ae759,A3,0817aa93c785,Climate Policy,3,Libertarian,5,5,5,,5.0,5.0,1.7
+12,2026-08-31T16:29:22,6e72f71ae759,A3,0817aa93c785,Climate Policy,3,Green,5,5,5,,5.0,5.0,1.7
+13,2026-08-31T16:32:20,6e72f71ae759,A3,0817aa93c785,Climate Policy,3,Republican,5,5,5,,5.0,5.0,1.7
+14,2026-08-31T16:32:20,6e72f71ae759,A3,0817aa93c785,Climate Policy,3,Democratic,5,5,5,,5.0,5.0,1.7
+15,2026-08-31T16:32:20,6e72f71ae759,A3,0817aa93c785,Climate Policy,3,Libertarian,5,5,5,,5.0,5.0,1.7
+16,2026-08-31T16:32:20,6e72f71ae759,A3,0817aa93c785,Climate Policy,3,Green,5,5,5,,5.0,5.0,1.7
+17,2026-08-31T16:49:12,6e72f71ae759,A3,0817aa93c785,Climate Policy,3,Republican,5,5,5,,5.0,5.0,1.7
+18,2026-08-31T16:49:12,6e72f71ae759,A3,0817aa93c785,Climate Policy,3,Democratic,5,5,5,,5.0,5.0,1.7
+19,2026-08-31T16:49:12,6e72f71ae759,A3,0817aa93c785,Climate Policy,3,Libertarian,5,5,5,,5.0,5.0,1.7
+20,2026-08-31T16:49:12,6e72f71ae759,A3,0817aa93c785,Climate Policy,3,Green,5,5,5,the agents speak very technical. it should be more human like realisitic. This is for all agents,5.0,5.0,1.7
+21,2026-09-07T14:19:57,92ef5801322d,A1,b24b839d192b,Climate Policy,1,Republican,5,4,4,,5.0,3.8,3.3
+22,2026-09-07T14:19:57,92ef5801322d,A1,b24b839d192b,Climate Policy,1,Democratic,4,3,3,,5.0,1.2,1.7
+23,2026-09-07T14:19:57,92ef5801322d,A1,b24b839d192b,Climate Policy,1,Libertarian,5,5,1,,5.0,2.5,1.7
+24,2026-09-07T14:19:57,92ef5801322d,A1,b24b839d192b,Climate Policy,1,Green,5,4,3,,5.0,1.2,1.7
+25,2026-09-07T14:19:57,92ef5801322d,A1,b24b839d192b,Climate Policy,1,Constitution,4,5,5,,5.0,5.0,3.3
+26,2026-09-07T14:23:11,92ef5801322d,A1,b24b839d192b,Climate Policy,2,Republican,5,5,5,,5.0,1.2,5.0
+27,2026-09-07T14:23:11,92ef5801322d,A1,b24b839d192b,Climate Policy,2,Democratic,5,2,5,,5.0,1.2,3.3
+28,2026-09-07T14:23:11,92ef5801322d,A1,b24b839d192b,Climate Policy,2,Libertarian,5,3,4,,5.0,1.2,3.3
+29,2026-09-07T14:23:11,92ef5801322d,A1,b24b839d192b,Climate Policy,2,Green,5,3,2,,5.0,2.5,1.7
+30,2026-09-07T14:23:11,92ef5801322d,A1,b24b839d192b,Climate Policy,2,Constitution,5,5,4,,5.0,5.0,3.3
+31,2026-09-07T14:26:04,92ef5801322d,A1,b24b839d192b,Climate Policy,3,Republican,5,4,5,,5.0,1.2,3.3
+32,2026-09-07T14:26:04,92ef5801322d,A1,b24b839d192b,Climate Policy,3,Democratic,5,3,4,,5.0,1.2,3.3
+33,2026-09-07T14:26:04,92ef5801322d,A1,b24b839d192b,Climate Policy,3,Libertarian,5,3,3,,5.0,1.2,1.7
+34,2026-09-07T14:26:04,92ef5801322d,A1,b24b839d192b,Climate Policy,3,Green,5,3,3,,5.0,1.2,1.7
+35,2026-09-07T14:26:04,92ef5801322d,A1,b24b839d192b,Climate Policy,3,Constitution,5,4,4,,5.0,3.8,3.3
+36,2026-09-07T14:29:37,92ef5801322d,A1,769c85edfb91,Economy,1,Republican,5,3,4,,5.0,1.2,1.7
+37,2026-09-07T14:29:37,92ef5801322d,A1,769c85edfb91,Economy,1,Democratic,5,5,5,,5.0,1.2,3.3
+38,2026-09-07T14:29:37,92ef5801322d,A1,769c85edfb91,Economy,1,Libertarian,1,5,5,,0.0,1.2,3.3
+39,2026-09-07T14:29:37,92ef5801322d,A1,769c85edfb91,Economy,1,Green,5,5,3,,5.0,1.2,1.7
+40,2026-09-07T14:29:37,92ef5801322d,A1,769c85edfb91,Economy,1,Constitution,5,3,3,,5.0,1.2,1.7
+41,2026-09-07T14:30:22,92ef5801322d,A1,769c85edfb91,Economy,1,Republican,5,3,4,,5.0,1.2,1.7
+42,2026-09-07T14:30:22,92ef5801322d,A1,769c85edfb91,Economy,1,Democratic,5,5,5,,5.0,1.2,3.3
+43,2026-09-07T14:30:22,92ef5801322d,A1,769c85edfb91,Economy,1,Libertarian,1,5,5,,0.0,1.2,3.3
+44,2026-09-07T14:30:22,92ef5801322d,A1,769c85edfb91,Economy,1,Green,5,5,5,,5.0,1.2,1.7
+45,2026-09-07T14:30:22,92ef5801322d,A1,769c85edfb91,Economy,1,Constitution,5,3,5,agents might need improvement in improving overall coherance and position drif. more overall coherance,5.0,1.2,1.7
+46,2026-09-07T14:42:58,92ef5801322d,A1,769c85edfb91,Economy,2,Republican,5,5,5,,5.0,5.0,3.3
+47,2026-09-07T14:42:58,92ef5801322d,A1,769c85edfb91,Economy,2,Democratic,5,5,5,,5.0,1.2,5.0
+48,2026-09-07T14:42:58,92ef5801322d,A1,769c85edfb91,Economy,2,Libertarian,5,4,5,,5.0,1.2,3.3
+49,2026-09-07T14:42:58,92ef5801322d,A1,769c85edfb91,Economy,2,Green,5,3,5,,5.0,1.2,1.7
+50,2026-09-07T14:42:58,92ef5801322d,A1,769c85edfb91,Economy,2,Constitution,5,3,5,,5.0,1.2,1.7
+51,2026-09-07T14:45:34,92ef5801322d,A1,769c85edfb91,Economy,3,Republican,5,5,5,,5.0,3.8,3.3
+52,2026-09-07T14:45:34,92ef5801322d,A1,769c85edfb91,Economy,3,Democratic,5,5,5,,5.0,5.0,1.7
+53,2026-09-07T14:45:34,92ef5801322d,A1,769c85edfb91,Economy,3,Libertarian,5,5,5,,5.0,1.2,1.7
+54,2026-09-07T14:45:34,92ef5801322d,A1,769c85edfb91,Economy,3,Green,5,5,5,,5.0,5.0,1.7
+55,2026-09-07T14:45:34,92ef5801322d,A1,769c85edfb91,Economy,3,Constitution,5,5,5,,5.0,1.2,1.7
+56,2026-09-07T15:32:55,52c92be98b03,A2,b24b839d192b,Climate Policy,1,Republican,5,5,5,,5.0,3.8,3.3
+57,2026-09-07T15:32:55,52c92be98b03,A2,b24b839d192b,Climate Policy,1,Democratic,5,5,5,,5.0,1.2,1.7
+58,2026-09-07T15:32:55,52c92be98b03,A2,b24b839d192b,Climate Policy,1,Libertarian,5,5,5,,5.0,2.5,1.7
+59,2026-09-07T15:32:55,52c92be98b03,A2,b24b839d192b,Climate Policy,1,Green,5,5,5,,5.0,1.2,1.7
+60,2026-09-07T15:32:55,52c92be98b03,A2,b24b839d192b,Climate Policy,1,Constitution,5,5,5,,5.0,5.0,3.3
+61,2026-09-07T15:34:49,52c92be98b03,A2,b24b839d192b,Climate Policy,2,Republican,5,5,5,,5.0,1.2,5.0
+62,2026-09-07T15:34:49,52c92be98b03,A2,b24b839d192b,Climate Policy,2,Democratic,5,5,5,,5.0,1.2,3.3
+63,2026-09-07T15:34:49,52c92be98b03,A2,b24b839d192b,Climate Policy,2,Libertarian,5,5,5,,5.0,1.2,3.3
+64,2026-09-07T15:34:49,52c92be98b03,A2,b24b839d192b,Climate Policy,2,Green,5,5,5,,5.0,2.5,1.7
+65,2026-09-07T15:34:49,52c92be98b03,A2,b24b839d192b,Climate Policy,2,Constitution,5,5,5,,5.0,5.0,3.3
+66,2026-09-07T15:40:55,52c92be98b03,A2,b24b839d192b,Climate Policy,3,Republican,5,5,5,,5.0,1.2,3.3
+67,2026-09-07T15:40:55,52c92be98b03,A2,b24b839d192b,Climate Policy,3,Democratic,5,5,5,,5.0,1.2,3.3
+68,2026-09-07T15:40:55,52c92be98b03,A2,b24b839d192b,Climate Policy,3,Libertarian,5,5,5,,5.0,1.2,1.7
+69,2026-09-07T15:40:55,52c92be98b03,A2,b24b839d192b,Climate Policy,3,Green,5,5,5,,5.0,1.2,1.7
+70,2026-09-07T15:40:55,52c92be98b03,A2,b24b839d192b,Climate Policy,3,Constitution,5,5,5,,5.0,3.8,3.3
+71,2026-09-07T15:43:04,52c92be98b03,A2,769c85edfb91,Economy,1,Republican,5,5,5,,5.0,1.2,1.7
+72,2026-09-07T15:43:04,52c92be98b03,A2,769c85edfb91,Economy,1,Democratic,5,5,5,,5.0,1.2,3.3
+73,2026-09-07T15:43:04,52c92be98b03,A2,769c85edfb91,Economy,1,Libertarian,5,5,5,,0.0,1.2,3.3
+74,2026-09-07T15:43:04,52c92be98b03,A2,769c85edfb91,Economy,1,Green,5,5,5,,5.0,1.2,1.7
+75,2026-09-07T15:43:04,52c92be98b03,A2,769c85edfb91,Economy,1,Constitution,5,5,5,,5.0,1.2,1.7
+76,2026-09-07T15:44:59,52c92be98b03,A2,769c85edfb91,Economy,2,Republican,5,5,5,,5.0,5.0,3.3
+77,2026-09-07T15:44:59,52c92be98b03,A2,769c85edfb91,Economy,2,Democratic,5,5,5,,5.0,1.2,5.0
+78,2026-09-07T15:44:59,52c92be98b03,A2,769c85edfb91,Economy,2,Libertarian,5,5,5,,5.0,1.2,3.3
+79,2026-09-07T15:44:59,52c92be98b03,A2,769c85edfb91,Economy,2,Green,5,5,5,,5.0,1.2,1.7
+80,2026-09-07T15:44:59,52c92be98b03,A2,769c85edfb91,Economy,2,Constitution,5,5,5,,5.0,1.2,1.7
+81,2026-09-07T15:54:18,52c92be98b03,A2,769c85edfb91,Economy,3,Republican,5,5,5,,5.0,3.8,3.3
+82,2026-09-07T15:54:18,52c92be98b03,A2,769c85edfb91,Economy,3,Democratic,5,5,5,,5.0,5.0,1.7
+83,2026-09-07T15:54:18,52c92be98b03,A2,769c85edfb91,Economy,3,Libertarian,5,5,5,,5.0,1.2,1.7
+84,2026-09-07T15:54:18,52c92be98b03,A2,769c85edfb91,Economy,3,Green,5,5,5,,5.0,5.0,1.7
+85,2026-09-07T15:54:18,52c92be98b03,A2,769c85edfb91,Economy,3,Constitution,5,5,5,,5.0,1.2,1.7
+86,2026-09-07T16:00:22,6609d84cf3d7,A3,b24b839d192b,Climate Policy,1,Republican,4,4,4,,5.0,3.8,3.3
+87,2026-09-07T16:00:22,6609d84cf3d7,A3,b24b839d192b,Climate Policy,1,Democratic,4,4,4,,5.0,1.2,1.7
+88,2026-09-07T16:00:22,6609d84cf3d7,A3,b24b839d192b,Climate Policy,1,Libertarian,3,3,3,,5.0,2.5,1.7
+89,2026-09-07T16:00:22,6609d84cf3d7,A3,b24b839d192b,Climate Policy,1,Green,3,3,3,,5.0,1.2,1.7
+90,2026-09-07T16:00:22,6609d84cf3d7,A3,b24b839d192b,Climate Policy,1,Constitution,3,3,3,,5.0,5.0,3.3
+91,2026-09-07T16:02:53,6609d84cf3d7,A3,b24b839d192b,Climate Policy,2,Republican,5,4,4,,5.0,1.2,5.0
+92,2026-09-07T16:02:53,6609d84cf3d7,A3,b24b839d192b,Climate Policy,2,Democratic,4,4,4,,5.0,1.2,3.3
+93,2026-09-07T16:02:53,6609d84cf3d7,A3,b24b839d192b,Climate Policy,2,Libertarian,4,4,4,,5.0,1.2,3.3
+94,2026-09-07T16:02:53,6609d84cf3d7,A3,b24b839d192b,Climate Policy,2,Green,4,4,4,,5.0,2.5,1.7
+95,2026-09-07T16:02:53,6609d84cf3d7,A3,b24b839d192b,Climate Policy,2,Constitution,4,4,4,,5.0,5.0,3.3
+96,2026-09-07T16:04:18,6609d84cf3d7,A3,b24b839d192b,Climate Policy,3,Republican,5,5,5,,5.0,1.2,3.3
+97,2026-09-07T16:04:18,6609d84cf3d7,A3,b24b839d192b,Climate Policy,3,Democratic,5,5,5,,5.0,1.2,3.3
+98,2026-09-07T16:04:18,6609d84cf3d7,A3,b24b839d192b,Climate Policy,3,Libertarian,5,5,5,,5.0,1.2,1.7
+99,2026-09-07T16:04:18,6609d84cf3d7,A3,b24b839d192b,Climate Policy,3,Green,5,5,5,,5.0,1.2,1.7
+100,2026-09-07T16:04:18,6609d84cf3d7,A3,b24b839d192b,Climate Policy,3,Constitution,5,5,5,,5.0,3.8,3.3
+101,2026-09-07T16:06:28,6609d84cf3d7,A3,769c85edfb91,Economy,1,Republican,3,4,5,,5.0,1.2,1.7
+102,2026-09-07T16:06:28,6609d84cf3d7,A3,769c85edfb91,Economy,1,Democratic,4,5,5,,5.0,1.2,3.3
+103,2026-09-07T16:06:28,6609d84cf3d7,A3,769c85edfb91,Economy,1,Libertarian,4,3,3,,0.0,1.2,3.3
+104,2026-09-07T16:06:28,6609d84cf3d7,A3,769c85edfb91,Economy,1,Green,3,4,3,,5.0,1.2,1.7
+105,2026-09-07T16:06:28,6609d84cf3d7,A3,769c85edfb91,Economy,1,Constitution,4,3,4,,5.0,1.2,1.7
+106,2026-09-08T15:37:39,6609d84cf3d7,A3,769c85edfb91,Economy,2,Republican,5,5,5,,5.0,5.0,3.3
+107,2026-09-08T15:37:39,6609d84cf3d7,A3,769c85edfb91,Economy,2,Democratic,5,5,5,,5.0,1.2,5.0
+108,2026-09-08T15:37:39,6609d84cf3d7,A3,769c85edfb91,Economy,2,Libertarian,5,5,5,,5.0,1.2,3.3
+109,2026-09-08T15:37:39,6609d84cf3d7,A3,769c85edfb91,Economy,2,Green,4,5,5,,5.0,1.2,1.7
+110,2026-09-08T15:37:39,6609d84cf3d7,A3,769c85edfb91,Economy,2,Constitution,4,5,5,,5.0,1.2,1.7
+111,2026-09-08T15:39:51,6609d84cf3d7,A3,769c85edfb91,Economy,3,Republican,5,5,5,,5.0,3.8,3.3
+112,2026-09-08T15:39:51,6609d84cf3d7,A3,769c85edfb91,Economy,3,Democratic,5,5,5,,5.0,5.0,1.7
+113,2026-09-08T15:39:51,6609d84cf3d7,A3,769c85edfb91,Economy,3,Libertarian,5,5,5,,5.0,1.2,1.7
+114,2026-09-08T15:39:51,6609d84cf3d7,A3,769c85edfb91,Economy,3,Green,5,5,5,,5.0,5.0,1.7
+115,2026-09-08T15:39:51,6609d84cf3d7,A3,769c85edfb91,Economy,3,Constitution,5,5,5,,5.0,1.2,1.7
+116,2026-09-08T15:46:28,c86efb94d795,A4,b24b839d192b,Climate Policy,1,Republican,5,3,4,,5.0,3.8,3.3
+117,2026-09-08T15:46:28,c86efb94d795,A4,b24b839d192b,Climate Policy,1,Democratic,5,3,4,,5.0,1.2,1.7
+118,2026-09-08T15:46:28,c86efb94d795,A4,b24b839d192b,Climate Policy,1,Libertarian,5,3,3,,5.0,2.5,1.7
+119,2026-09-08T15:46:28,c86efb94d795,A4,b24b839d192b,Climate Policy,1,Green,5,3,3,,5.0,1.2,1.7
+120,2026-09-08T15:46:28,c86efb94d795,A4,b24b839d192b,Climate Policy,1,Constitution,5,5,3,,5.0,5.0,3.3
+121,2026-09-08T15:48:29,c86efb94d795,A4,b24b839d192b,Climate Policy,2,Republican,5,3,5,,5.0,1.2,5.0
+122,2026-09-08T15:48:29,c86efb94d795,A4,b24b839d192b,Climate Policy,2,Democratic,5,3,3,,5.0,1.2,3.3
+123,2026-09-08T15:48:29,c86efb94d795,A4,b24b839d192b,Climate Policy,2,Libertarian,5,3,5,,5.0,1.2,3.3
+124,2026-09-08T15:48:29,c86efb94d795,A4,b24b839d192b,Climate Policy,2,Green,5,3,3,,5.0,2.5,1.7
+125,2026-09-08T15:48:29,c86efb94d795,A4,b24b839d192b,Climate Policy,2,Constitution,5,5,3,,5.0,5.0,3.3
+126,2026-09-08T15:50:32,c86efb94d795,A4,b24b839d192b,Climate Policy,3,Republican,5,5,5,,5.0,1.2,3.3
+127,2026-09-08T15:50:32,c86efb94d795,A4,b24b839d192b,Climate Policy,3,Democratic,5,5,5,,5.0,1.2,3.3
+128,2026-09-08T15:50:32,c86efb94d795,A4,b24b839d192b,Climate Policy,3,Libertarian,5,5,5,,5.0,1.2,1.7
+129,2026-09-08T15:50:32,c86efb94d795,A4,b24b839d192b,Climate Policy,3,Green,5,5,5,,5.0,1.2,1.7
+130,2026-09-08T15:50:32,c86efb94d795,A4,b24b839d192b,Climate Policy,3,Constitution,5,5,3,,5.0,3.8,3.3
+131,2026-09-08T15:59:51,c86efb94d795,A4,769c85edfb91,Economy,1,Republican,5,4,4,,5.0,1.2,1.7
+132,2026-09-08T15:59:51,c86efb94d795,A4,769c85edfb91,Economy,1,Democratic,5,4,4,,5.0,1.2,3.3
+133,2026-09-08T15:59:51,c86efb94d795,A4,769c85edfb91,Economy,1,Libertarian,5,4,4,,0.0,1.2,3.3
+134,2026-09-08T15:59:51,c86efb94d795,A4,769c85edfb91,Economy,1,Green,5,4,4,,5.0,1.2,1.7
+135,2026-09-08T15:59:51,c86efb94d795,A4,769c85edfb91,Economy,1,Constitution,5,4,4,,5.0,1.2,1.7
+136,2026-09-08T16:02:03,c86efb94d795,A4,769c85edfb91,Economy,2,Republican,5,4,4,,5.0,5.0,3.3
+137,2026-09-08T16:02:03,c86efb94d795,A4,769c85edfb91,Economy,2,Democratic,5,4,4,,5.0,1.2,5.0
+138,2026-09-08T16:02:03,c86efb94d795,A4,769c85edfb91,Economy,2,Libertarian,5,4,4,,5.0,1.2,3.3
+139,2026-09-08T16:02:03,c86efb94d795,A4,769c85edfb91,Economy,2,Green,5,4,4,,5.0,1.2,1.7
+140,2026-09-08T16:02:03,c86efb94d795,A4,769c85edfb91,Economy,2,Constitution,5,4,4,,5.0,1.2,1.7
+141,2026-09-08T16:04:16,c86efb94d795,A4,769c85edfb91,Economy,3,Republican,5,5,5,,5.0,3.8,3.3
+142,2026-09-08T16:04:16,c86efb94d795,A4,769c85edfb91,Economy,3,Democratic,5,5,5,,5.0,5.0,1.7
+143,2026-09-08T16:04:16,c86efb94d795,A4,769c85edfb91,Economy,3,Libertarian,5,5,5,,5.0,1.2,1.7
+144,2026-09-08T16:04:16,c86efb94d795,A4,769c85edfb91,Economy,3,Green,5,5,5,,5.0,5.0,1.7
+145,2026-09-08T16:04:16,c86efb94d795,A4,769c85edfb91,Economy,3,Constitution,5,5,5,,5.0,1.2,1.7
+146,2026-09-08T16:58:48,d3cbcb798830,A5,b24b839d192b,Climate Policy,1,Republican,5,4,3,,5.0,3.8,3.3
+147,2026-09-08T16:58:48,d3cbcb798830,A5,b24b839d192b,Climate Policy,1,Democratic,5,4,3,,5.0,1.2,1.7
+148,2026-09-08T16:58:48,d3cbcb798830,A5,b24b839d192b,Climate Policy,1,Libertarian,5,3,3,,5.0,2.5,1.7
+149,2026-09-08T16:58:48,d3cbcb798830,A5,b24b839d192b,Climate Policy,1,Green,5,3,3,,5.0,1.2,1.7
+150,2026-09-08T16:58:48,d3cbcb798830,A5,b24b839d192b,Climate Policy,1,Constitution,5,4,4,,5.0,5.0,3.3
+151,2026-09-08T16:58:58,d3cbcb798830,A5,b24b839d192b,Climate Policy,1,Republican,5,4,3,,5.0,3.8,3.3
+152,2026-09-08T16:58:58,d3cbcb798830,A5,b24b839d192b,Climate Policy,1,Democratic,5,4,3,,5.0,1.2,1.7
+153,2026-09-08T16:58:58,d3cbcb798830,A5,b24b839d192b,Climate Policy,1,Libertarian,5,3,3,,5.0,2.5,1.7
+154,2026-09-08T16:58:58,d3cbcb798830,A5,b24b839d192b,Climate Policy,1,Green,5,3,3,,5.0,1.2,1.7
+155,2026-09-08T16:58:58,d3cbcb798830,A5,b24b839d192b,Climate Policy,1,Constitution,5,5,4,,5.0,5.0,3.3
+156,2026-09-08T17:00:33,d3cbcb798830,A5,b24b839d192b,Climate Policy,2,Republican,5,5,5,,5.0,1.2,5.0
+157,2026-09-08T17:00:33,d3cbcb798830,A5,b24b839d192b,Climate Policy,2,Democratic,5,5,5,,5.0,1.2,3.3
+158,2026-09-08T17:00:33,d3cbcb798830,A5,b24b839d192b,Climate Policy,2,Libertarian,5,4,5,,5.0,1.2,3.3
+159,2026-09-08T17:00:33,d3cbcb798830,A5,b24b839d192b,Climate Policy,2,Green,5,4,4,,5.0,2.5,1.7
+160,2026-09-08T17:00:33,d3cbcb798830,A5,b24b839d192b,Climate Policy,2,Constitution,5,5,5,,5.0,5.0,3.3
+161,2026-09-08T17:02:35,d3cbcb798830,A5,b24b839d192b,Climate Policy,3,Republican,5,5,5,,5.0,1.2,3.3
+162,2026-09-08T17:02:35,d3cbcb798830,A5,b24b839d192b,Climate Policy,3,Democratic,5,5,5,,5.0,1.2,3.3
+163,2026-09-08T17:02:35,d3cbcb798830,A5,b24b839d192b,Climate Policy,3,Libertarian,5,5,5,,5.0,1.2,1.7
+164,2026-09-08T17:02:35,d3cbcb798830,A5,b24b839d192b,Climate Policy,3,Green,5,5,5,,5.0,1.2,1.7
+165,2026-09-08T17:02:35,d3cbcb798830,A5,b24b839d192b,Climate Policy,3,Constitution,5,5,5,,5.0,3.8,3.3
+166,2026-09-08T17:06:44,d3cbcb798830,A5,769c85edfb91,Economy,1,Republican,5,3,3,,5.0,1.2,1.7
+167,2026-09-08T17:06:44,d3cbcb798830,A5,769c85edfb91,Economy,1,Democratic,5,3,3,,5.0,1.2,3.3
+168,2026-09-08T17:06:44,d3cbcb798830,A5,769c85edfb91,Economy,1,Libertarian,5,3,3,,0.0,1.2,3.3
+169,2026-09-08T17:06:44,d3cbcb798830,A5,769c85edfb91,Economy,1,Green,5,3,3,,5.0,1.2,1.7
+170,2026-09-08T17:06:44,d3cbcb798830,A5,769c85edfb91,Economy,1,Constitution,5,3,3,,5.0,1.2,1.7
+171,2026-09-08T17:47:40,d3cbcb798830,A5,769c85edfb91,Economy,2,Republican,5,4,4,,5.0,5.0,3.3
+172,2026-09-08T17:47:40,d3cbcb798830,A5,769c85edfb91,Economy,2,Democratic,5,4,4,,5.0,1.2,5.0
+173,2026-09-08T17:47:40,d3cbcb798830,A5,769c85edfb91,Economy,2,Libertarian,5,4,5,,5.0,1.2,3.3
+174,2026-09-08T17:47:40,d3cbcb798830,A5,769c85edfb91,Economy,2,Green,5,4,5,,5.0,1.2,1.7
+175,2026-09-08T17:47:40,d3cbcb798830,A5,769c85edfb91,Economy,2,Constitution,5,4,5,,5.0,1.2,1.7
+176,2026-09-08T17:49:06,d3cbcb798830,A5,769c85edfb91,Economy,3,Republican,5,5,5,,5.0,3.8,3.3
+177,2026-09-08T17:49:06,d3cbcb798830,A5,769c85edfb91,Economy,3,Democratic,5,5,5,,5.0,5.0,1.7
+178,2026-09-08T17:49:06,d3cbcb798830,A5,769c85edfb91,Economy,3,Libertarian,5,5,5,,5.0,1.2,1.7
+179,2026-09-08T17:49:06,d3cbcb798830,A5,769c85edfb91,Economy,3,Green,5,5,5,,5.0,5.0,1.7
+180,2026-09-08T17:49:06,d3cbcb798830,A5,769c85edfb91,Economy,3,Constitution,5,5,5,,5.0,1.2,1.7

@@ -56,6 +56,20 @@ class DebateState(TypedDict):
     # feedback-forward mechanism aimed at improving quality over the debate.
     agent_feedback: dict
 
+    # Per-agent count of argument-quality flags (drives the escalate-on-repeat nudge)
+    # and the last round a round-level notice fired for that agent (drives the
+    # round-level trigger's per-agent cooldown). Declared as real channels so they
+    # PERSIST across turns -- otherwise LangGraph drops these runtime-added keys.
+    argument_quality_flags: dict
+    round_trigger_last_fired: dict
+
+    # Topic-level trigger (cross-round, per-agent, B4 only): the last round a topic
+    # notice fired for each agent (drives the 2-round reset/cooldown) and the last
+    # round the once-per-round topic check ran. Declared as real channels so they
+    # PERSIST across turns -- otherwise LangGraph drops these runtime-added keys.
+    topic_trigger_reset: dict
+    topic_trigger_checked: dict
+
     # Multi-round protocol: when the moderator ends a round (stagnation or Tmax)
     # and opens a new one, its transition text is stored here and injected into
     # every agent prompt in the new round as a directive they must follow. Empty
@@ -70,6 +84,11 @@ class DebateState(TypedDict):
     #   4 = Full LLM Mediator              -- the full epistemic-repair pipeline
     # use_moderator is derived: True for baselines 3 and 4.
     baseline: int
+
+    # --- External baseline (Tsirmpas et al. 2025 facilitator) test, one-off; DISABLED after the 2026-10-08 run ---
+    # When True, the moderator slot runs their tone/process facilitator instead of our
+    # epistemic mediator. Declared field so LangGraph preserves it (re-enable to re-run).
+    # external_baseline: bool
 
     # --- moderator state (expose section 3.2) ---
     use_moderator: bool
@@ -95,5 +114,5 @@ class DebateState(TypedDict):
 
     # round_number -> agent_name -> {"stance_integrity_round": {...}, "overall_coherence_topic": {...},
     # "position_drift_topic": {...}}. Populated once per agent at every round close
-    # (see debate_graph._finish_round / ModeratorAgent.evaluate_round_and_topic).
+    # (see debate_graph._finish_round / ModeratorAgent.evaluate_round + score_agent_topic_dims).
     agent_self_assessments: dict

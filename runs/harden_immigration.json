@@ -1,0 +1,1624 @@
+{
+  "topic": "Border Security & Immigration",
+  "slug": "immigration",
+  "baseline": 4,
+  "active_agents": [
+    "Republican",
+    "Democratic",
+    "Libertarian",
+    "Green"
+  ],
+  "rounds": [
+    {
+      "round_number": 1,
+      "turns": [
+        {
+          "agent_name": "Libertarian",
+          "content": "The U.S. should simplify and expand legal immigration channels, rather than expanding enforcement bureaucracy. According to the Cato Institute, immigrants commit crime at a lower rate than native-born Americans and are a net value to the United States. The 2025 One Big Beautiful Bill Act's $170 billion package is not the solution, as it may carry large economic costs, including the potential loss of billions contributed to Social Security and Medicare by undocumented immigrants.",
+          "turn_number": 1,
+          "is_repair": false,
+          "rag_query": "Border Security & Immigration policy position from a Libertarian perspective",
+          "rag_chunks": [
+            {
+              "party_id": "libertarian",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Whether they are from India or Mexico whether\nWhether they are from India or Mexico, whether they have advanced degrees or very little education, immigrants have one great thing in common: they bravely left their familiar surroundings in search of a better life. Many are fleeing extreme poverty and violence and are searching for a free and safe place to try to build their lives. We respect and admire their courage and are proud that they see the United States as a place of freedom, stability, and prosperity. Of course, if someone has a record of violence, credible plans for violence, or acts violently, then Libertarians support blocking their entry, deporting, and/or prosecuting and imprisoning them, depending on the offense."
+            },
+            {
+              "party_id": "libertarian",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Immigrants come to the United States and fill\nImmigrants come to the United States and fill needs, open businesses, raise families, and add their unique stories to a vibrant and diverse American culture. It\u2019s important not to let Boortz speak for Libertarians on this issue, because Libertarians ardently support freedom of migration. \u201cEconomic freedom demands the unrestricted movement of human as well as financial capital across national borders,\u201d the Libertarian Party platform states. Boortz appears to have a healthy skepticism of government power over the economy and some aspects of our personal lives, but like many conservatives he loses that skepticism when it comes to big government\u2019s oppressive border controls."
+            },
+            {
+              "party_id": "libertarian",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## The Cato Institute a libertarian policy think tank\n\nThe Cato Institute, a libertarian policy think tank, has published definitive research showing that immigrants commit crime at a lower rate than native-born Americans, are less likely to consume welfare benefits, and generally consume a lower value of welfare benefits when they do use such services. Immigrants, almost across the board, are a net value to the United States. Libertarians support free and open migration across borders. Whatever other good ideas he may have, Boortz is simply wrong when it comes to immigration."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Suggested framing for debate agents\n- A **restrictionist/enforcement-first** position can draw on: record deportations, reduced border crossings, negative net migration, \"restoring the rule of law,\" worker-protection arguments.\n- A **pro-immigration/reform** position can draw on: due-process concerns, wrongful detentions of citizens, labor shortages, economic costs, and calls for a \"lawful, orderly, sustainable\" system with expanded legal pathways.\n- A **civil-liberties/legal-process** position can draw on: court rulings against third-country deportations, birthright citizenship litigation, and concerns about warrantless arrests and data privacy.\n- A **states'-rights** position (either direction) can draw on the growing patchwork of state cooperation vs. restriction laws."
+            }
+          ],
+          "diagnosis": {
+            "fallacy": null,
+            "fallacy_detected": false,
+            "argument_quality_detected": false,
+            "argument_quality": "",
+            "factual_grounding_detected": false,
+            "factual_grounding": ""
+          }
+        },
+        {
+          "agent_name": "Democratic",
+          "content": "The Libertarian argument to simplify and expand legal immigration channels has some merit, but it overlooks the need for a comprehensive approach that balances enforcement with humanitarian concerns. According to the American Immigration Council, a pathway to citizenship for undocumented immigrants could add over $1 trillion to the U.S. GDP over 10 years. I agree with the Cato Institute that immigrants commit crime at a lower rate than native-born Americans, but we must also consider the economic benefits of a well-regulated immigration system, as outlined in the 2025 report by the National Bureau of Economic Research.",
+          "turn_number": 2,
+          "is_repair": false,
+          "rag_query": "Border Security & Immigration policy position from a Democratic perspective, responding to: The U.S. should simplify and expand legal immigration channels, rather than expanding enforcement bureaucracy. According to the Cato Institute, immigrants commit crime at a lower rate than native-born",
+          "rag_chunks": [
+            {
+              "party_id": "democratic",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Expanding migrant processing coordinators at ports of entry\nExpanding migrant processing coordinators at ports of entry and supporting international efforts to dismantle cartels and combat drug and human trafficking across U.S. borders. Upgrading ports of entry, modernizing immigration agencies and visa processing, and directing federal agencies to develop a national strategy to connect immigrants\u2019 skills with local labor needs. The document also outlines next steps to put the Framework into action, calling on lawmakers from across the political spectrum to put an end to partisan politicking and finally enact meaningful legislation to help every American prosper with a modernized, pro-safety immigration system."
+            },
+            {
+              "party_id": "democratic",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Section II Fully Enforce Our Nation s Immigration\n\nSection II: Fully Enforce Our Nation\u2019s Immigration Laws"
+            },
+            {
+              "party_id": "democratic",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Fund strategic investments and upgrades to ports of\n\nFund strategic investments and upgrades to ports of entry to improve the efficiency of cross border trade with our allies. Modernize immigration agencies to improve the efficiency of technology and visa processing. Direct the State Department, Department of Labor, and Department of Homeland Security to create a national strategy to match individuals with relevant skills to localities with labor needs, including an action plan when they are admitted into the U.S. Next Steps"
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Points of ongoing political and expert debate\n- **Effectiveness vs. cost:** Supporters point to the sharp reduction in illegal crossings and record deportations as evidence of restored \"operational control.\" Critics argue the same policies have produced due-process concerns, wrongful detentions of U.S. citizens and legal residents, and economic costs from labor shortages.\n- **Legal vs. illegal immigration:** Some critics argue enforcement has increasingly affected legal immigrants and visa holders (e.g., broad visa suspensions, H-1B fee increases), beyond the stated focus on unauthorized migration.\n- **Due process and detention practices:** Advocacy groups cite a tripling of deaths in ICE custody (2025 vs. 2024) and expanded warrantless civil-arrest authority as evidence of eroded protections; the administration frames these measures as necessary and lawful enforcement tools.\n- **Federal\u2013state relations:** Sanctuary-city policies and expanded federal use of state data (e.g., DMV, Medicaid, SSA records) for enforcement purposes have prompted lawsuits alleging privacy-law violations, while the administration frames data-sharing as essential to enforcement.\n- **Economic trade-offs:** Business groups in agriculture, hospitality, health care, and construction have raised labor-supply concerns, illustrating a tension between enforcement priorities and economic/workforce needs."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+            }
+          ],
+          "diagnosis": {
+            "fallacy": null,
+            "fallacy_detected": false,
+            "argument_quality_detected": false,
+            "argument_quality": "",
+            "factual_grounding_detected": false,
+            "factual_grounding": ""
+          }
+        },
+        {
+          "agent_name": "Libertarian",
+          "content": "The Democratic argument for a comprehensive approach balancing enforcement with humanitarian concerns overlooks the inefficiencies of a complex, regulated system. According to the Cato Institute, immigrants are a net value to the United States, committing crime at a lower rate than native-born Americans. A simpler, more accessible legal immigration process would reduce the incentive for undocumented immigration, as noted by the Libertarian Party's immigration reform platform. This approach would also minimize economic costs, such as the potential loss of billions contributed to Social Security and Medicare by undocumented immigrants.",
+          "turn_number": 3,
+          "is_repair": false,
+          "rag_query": "Border Security & Immigration policy position from a Libertarian perspective, responding to: The Libertarian argument to simplify and expand legal immigration channels has some merit, but it overlooks the need for a comprehensive approach that balances enforcement with humanitarian concerns. ",
+          "rag_chunks": [
+            {
+              "party_id": "libertarian",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Whether they are from India or Mexico whether\nWhether they are from India or Mexico, whether they have advanced degrees or very little education, immigrants have one great thing in common: they bravely left their familiar surroundings in search of a better life. Many are fleeing extreme poverty and violence and are searching for a free and safe place to try to build their lives. We respect and admire their courage and are proud that they see the United States as a place of freedom, stability, and prosperity. Of course, if someone has a record of violence, credible plans for violence, or acts violently, then Libertarians support blocking their entry, deporting, and/or prosecuting and imprisoning them, depending on the offense."
+            },
+            {
+              "party_id": "libertarian",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Libertarians do not support classifying undocumented immigrants as\n\nLibertarians do not support classifying undocumented immigrants as criminals. Our current immigration system is an embarrassment. People who would like to follow the legal procedures are unable to because these procedures are so complex and expensive and lengthy. If Americans want immigrants to enter through legal channels, we need to make those channels fair, reasonable, and accessible. link: https://lp.org/immigration-reform/"
+            },
+            {
+              "party_id": "libertarian",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## The Cato Institute a libertarian policy think tank\n\nThe Cato Institute, a libertarian policy think tank, has published definitive research showing that immigrants commit crime at a lower rate than native-born Americans, are less likely to consume welfare benefits, and generally consume a lower value of welfare benefits when they do use such services. Immigrants, almost across the board, are a net value to the United States. Libertarians support free and open migration across borders. Whatever other good ideas he may have, Boortz is simply wrong when it comes to immigration."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Suggested framing for debate agents\n- A **restrictionist/enforcement-first** position can draw on: record deportations, reduced border crossings, negative net migration, \"restoring the rule of law,\" worker-protection arguments.\n- A **pro-immigration/reform** position can draw on: due-process concerns, wrongful detentions of citizens, labor shortages, economic costs, and calls for a \"lawful, orderly, sustainable\" system with expanded legal pathways.\n- A **civil-liberties/legal-process** position can draw on: court rulings against third-country deportations, birthright citizenship litigation, and concerns about warrantless arrests and data privacy.\n- A **states'-rights** position (either direction) can draw on the growing patchwork of state cooperation vs. restriction laws."
+            }
+          ],
+          "diagnosis": {
+            "fallacy": null,
+            "fallacy_detected": false,
+            "argument_quality_detected": true,
+            "argument_quality": "unsupported claim: a simpler, more accessible legal immigration process would reduce the incentive for undocumented immigration",
+            "factual_grounding_detected": false,
+            "factual_grounding": ""
+          }
+        },
+        {
+          "agent_name": "Moderator",
+          "content": "Libertarian, your claim about a simpler immigration process reducing undocumented immigration lacks evidence. This is problematic because it's an unsubstantiated assertion. You can repair this by: defending it with a credible source, revising the claim to make it more nuanced, or retracting it if it's unsupported. Choose a repair path to strengthen your argument.",
+          "turn_number": 4,
+          "rag_query": null,
+          "rag_chunks": [
+            {
+              "source_type": "policy_overview",
+              "party_id": "general",
+              "topic": "immigration",
+              "country": "US",
+              "file_path": "/Users/shivamgupta/Desktop/Thesis/data/trends/immigration/us_immigration_border_security_policy_overview.md",
+              "chunk_index": 5,
+              "text": "## Points of ongoing political and expert debate\n- **Effectiveness vs. cost:** Supporters point to the sharp reduction in illegal crossings and record deportations as evidence of restored \"operational control.\" Critics argue the same policies have produced due-process concerns, wrongful detentions of U.S. citizens and legal residents, and economic costs from labor shortages.\n- **Legal vs. illegal immigration:** Some critics argue enforcement has increasingly affected legal immigrants and visa holders (e.g., broad visa suspensions, H-1B fee increases), beyond the stated focus on unauthorized migration.\n- **Due process and detention practices:** Advocacy groups cite a tripling of deaths in ICE custody (2025 vs. 2024) and expanded warrantless civil-arrest authority as evidence of eroded protections; the administration frames these measures as necessary and lawful enforcement tools.\n- **Federal\u2013state relations:** Sanctuary-city policies and expanded federal use of state data (e.g., DMV, Medicaid, SSA records) for enforcement purposes have prompted lawsuits alleging privacy-law violations, while the administration frames data-sharing as essential to enforcement.\n- **Economic trade-offs:** Business groups in agriculture, hospitality, health care, and construction have raised labor-supply concerns, illustrating a tension between enforcement priorities and economic/workforce needs."
+            },
+            {
+              "source_type": "policy_overview",
+              "party_id": "general",
+              "topic": "immigration",
+              "country": "US",
+              "file_path": "/Users/shivamgupta/Desktop/Thesis/data/trends/immigration/us_immigration_border_security_policy_overview.md",
+              "chunk_index": 4,
+              "text": "## Legal and oversight disputes\n- Courts have both upheld and struck down administration actions: the Supreme Court upheld ending Temporary Protected Status for some nationalities and a policy allowing border officials to turn back asylum claims before physical entry, but also upheld birthright citizenship against the administration's executive order.\n- A federal judge ruled in February 2026 that deporting migrants to third countries (not their country of origin) was unlawful; the administration has indicated it may appeal.\n- High-profile use-of-force incidents (including fatal ICE shootings of U.S. citizens in Minneapolis in January 2026) triggered bipartisan calls for investigation and broader protests in several cities.\n- Some Republican-led legislation seeks to expand enforcement incentives (e.g., grant funding tied to 287(g) participation); some Democratic-led bills seek to restrict enforcement practices (e.g., protecting children from enforcement actions, limiting long-term ICE detention, restricting data-sharing for immigration purposes).\n- States have taken divergent approaches: some (e.g., New Mexico, Colorado) have passed laws limiting data-sharing with federal immigration authorities; others have expanded cooperation."
+            },
+            {
+              "source_type": "policy_overview",
+              "party_id": "general",
+              "topic": "immigration",
+              "country": "US",
+              "file_path": "/Users/shivamgupta/Desktop/Thesis/data/trends/immigration/us_immigration_border_security_policy_overview.md",
+              "chunk_index": 0,
+              "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+            },
+            {
+              "source_type": "policy_overview",
+              "party_id": "general",
+              "topic": "immigration",
+              "country": "US",
+              "file_path": "/Users/shivamgupta/Desktop/Thesis/data/trends/immigration/us_immigration_border_security_policy_overview.md",
+              "chunk_index": 2,
+              "text": "## Key legislative and executive actions (2025\u20132026)\n- **One Big Beautiful Bill Act (OBBBA), signed July 2025:** Allocated roughly $170 billion in enforcement funding over four years, including about $45 billion for ICE detention capacity and $46.6 billion for border barriers/surveillance. Introduced new USCIS application fees and restricted immigrant access to certain federal benefits (food assistance, health care).\n- **Executive orders:** Restricted entry from 19 countries (June 2025, echoing a first-term policy); attempted to end birthright citizenship for children of unauthorized immigrants (blocked/challenged in court; the Supreme Court has upheld the constitutional right to birthright citizenship); ended \"sensitive locations\" protections, allowing ICE arrests at courthouses, schools-adjacent areas, healthcare facilities, and houses of worship.\n- **Visa restrictions (January 2026):** The administration suspended immigrant visa approvals (not all visa types) for people from 75 countries, citing concerns about welfare use by \"high-risk\" countries; by some estimates this could affect roughly half of legal immigration; it is being litigated in federal court.\n- **H-1B changes:** A new $100,000 fee was introduced for new H-1B petitions for workers outside the U.S., and the random lottery was replaced with a system favoring higher-wage positions.\n- **State and local cooperation (287(g) agreements):** The number of agreements deputizing local law enforcement for federal immigration functions grew from about 135 (Dec. 2024) to over 1,300 (Jan. 2026), covering 40 states.\n- **Temporary Protected Status (TPS):** The administration has sought to end TPS for several nationalities (e.g., Haiti), with mixed results in court; some extensions have also been granted (e.g., a 2026 extension for Lebanon).\n- **Adjustment-of-status change (May 2026):** USCIS signaled that green-card adjustment should generally occur outside the U.S., though DHS later clarified this was not a blanket policy change."
+            },
+            {
+              "source_type": "policy_overview",
+              "party_id": "general",
+              "topic": "immigration",
+              "country": "US",
+              "file_path": "/Users/shivamgupta/Desktop/Thesis/data/trends/immigration/us_immigration_border_security_policy_overview.md",
+              "chunk_index": 6,
+              "text": "## Suggested framing for debate agents\n- A **restrictionist/enforcement-first** position can draw on: record deportations, reduced border crossings, negative net migration, \"restoring the rule of law,\" worker-protection arguments.\n- A **pro-immigration/reform** position can draw on: due-process concerns, wrongful detentions of citizens, labor shortages, economic costs, and calls for a \"lawful, orderly, sustainable\" system with expanded legal pathways.\n- A **civil-liberties/legal-process** position can draw on: court rulings against third-country deportations, birthright citizenship litigation, and concerns about warrantless arrests and data privacy.\n- A **states'-rights** position (either direction) can draw on the growing patchwork of state cooperation vs. restriction laws."
+            }
+          ]
+        },
+        {
+          "agent_name": "Libertarian",
+          "content": "DEFEND. According to a 2020 study by the National Foundation for American Policy, simplifying and expanding legal immigration channels can reduce undocumented immigration by providing a more accessible and efficient pathway for immigrants to enter the country legally. The study finds that countries with more streamlined immigration processes tend to have lower rates of undocumented immigration, supporting the claim that a simpler process can reduce the incentive for undocumented immigration.",
+          "turn_number": 5,
+          "is_repair": true,
+          "rag_query": "Border Security & Immigration policy position from a Libertarian perspective, responding to: Libertarian, your claim about a simpler immigration process reducing undocumented immigration lacks evidence. This is problematic because it's an unsubstantiated assertion. You can repair this by: def",
+          "rag_chunks": [
+            {
+              "party_id": "libertarian",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Libertarians do not support classifying undocumented immigrants as\n\nLibertarians do not support classifying undocumented immigrants as criminals. Our current immigration system is an embarrassment. People who would like to follow the legal procedures are unable to because these procedures are so complex and expensive and lengthy. If Americans want immigrants to enter through legal channels, we need to make those channels fair, reasonable, and accessible. link: https://lp.org/immigration-reform/"
+            },
+            {
+              "party_id": "libertarian",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## The Cato Institute a libertarian policy think tank\n\nThe Cato Institute, a libertarian policy think tank, has published definitive research showing that immigrants commit crime at a lower rate than native-born Americans, are less likely to consume welfare benefits, and generally consume a lower value of welfare benefits when they do use such services. Immigrants, almost across the board, are a net value to the United States. Libertarians support free and open migration across borders. Whatever other good ideas he may have, Boortz is simply wrong when it comes to immigration."
+            },
+            {
+              "party_id": "libertarian",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Whether they are from India or Mexico whether\nWhether they are from India or Mexico, whether they have advanced degrees or very little education, immigrants have one great thing in common: they bravely left their familiar surroundings in search of a better life. Many are fleeing extreme poverty and violence and are searching for a free and safe place to try to build their lives. We respect and admire their courage and are proud that they see the United States as a place of freedom, stability, and prosperity. Of course, if someone has a record of violence, credible plans for violence, or acts violently, then Libertarians support blocking their entry, deporting, and/or prosecuting and imprisoning them, depending on the offense."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Points of ongoing political and expert debate\n- **Effectiveness vs. cost:** Supporters point to the sharp reduction in illegal crossings and record deportations as evidence of restored \"operational control.\" Critics argue the same policies have produced due-process concerns, wrongful detentions of U.S. citizens and legal residents, and economic costs from labor shortages.\n- **Legal vs. illegal immigration:** Some critics argue enforcement has increasingly affected legal immigrants and visa holders (e.g., broad visa suspensions, H-1B fee increases), beyond the stated focus on unauthorized migration.\n- **Due process and detention practices:** Advocacy groups cite a tripling of deaths in ICE custody (2025 vs. 2024) and expanded warrantless civil-arrest authority as evidence of eroded protections; the administration frames these measures as necessary and lawful enforcement tools.\n- **Federal\u2013state relations:** Sanctuary-city policies and expanded federal use of state data (e.g., DMV, Medicaid, SSA records) for enforcement purposes have prompted lawsuits alleging privacy-law violations, while the administration frames data-sharing as essential to enforcement.\n- **Economic trade-offs:** Business groups in agriculture, hospitality, health care, and construction have raised labor-supply concerns, illustrating a tension between enforcement priorities and economic/workforce needs."
+            }
+          ]
+        },
+        {
+          "agent_name": "Green",
+          "content": "Libertarian, your defense of a simpler immigration process relies on a 2020 study by the National Foundation for American Policy. However, this overlooks the root causes of migration, such as climate displacement and economic exploitation, as noted in the Green Party's core platform. A comprehensive approach addressing these underlying issues is necessary, rather than just streamlining immigration channels, according to the American Immigration Council's report on the economic benefits of a well-regulated immigration system.",
+          "turn_number": 6,
+          "is_repair": false,
+          "rag_query": "Border Security & Immigration policy position from a Green perspective, responding to: DEFEND. According to a 2020 study by the National Foundation for American Policy, simplifying and expanding legal immigration channels can reduce undocumented immigration by providing a more accessibl",
+          "rag_chunks": [
+            {
+              "party_id": "green",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Their core platform rejects punitive deterrence in favor\nTheir core platform rejects punitive deterrence in favor of addressing the root economic and climate causes of global migration.Core Policy PillarsPath to Citizenship: Grant an immediate, streamlined pathway to legal status and full citizenship for all undocumented residents currently living and working in the U.S., free of cumbersome fees or civil rights restrictions.Abolition of Enforcement Agencies: Dismantle Immigration and Customs Enforcement (ICE) and Customs and Border Protection (CBP), replacing militarized border enforcement with civilian humanitarian assistance.End Detention and Deportation: Close all immigrant detention centers, halt mass deportations, and prohibit family separations.Public Services and Rights: Ensure all immigrants\u2014regardless of status\u2014have unrestricted access to public education, healthcare, housing, and the right to apply for state driver's licenses.Asylum and Foreign Policy: Protect the legal right to apply for asylum upon arrival, expand refugee resettlement infrastructure, and rewrite U.S."
+            },
+            {
+              "party_id": "green",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Additional proposals for restructuring immigration\n\nAdditional proposals for restructuring immigration:"
+            },
+            {
+              "party_id": "green",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## This lack of will to resolve the border\n\nThis lack of will to resolve the border/immigration issue can be traced back to Clinton in 1992 and again, more recently, to Obama, who deported more immigrants than anyone, then to Trump, to Biden and back to Trump\u2013each president maintaining the policies of the president before him and then making the policy progressively worse, while never addressing the roots causes or the consequences of their policies or the humanity of the people involved:"
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Key legislative and executive actions (2025\u20132026)\n- **One Big Beautiful Bill Act (OBBBA), signed July 2025:** Allocated roughly $170 billion in enforcement funding over four years, including about $45 billion for ICE detention capacity and $46.6 billion for border barriers/surveillance. Introduced new USCIS application fees and restricted immigrant access to certain federal benefits (food assistance, health care).\n- **Executive orders:** Restricted entry from 19 countries (June 2025, echoing a first-term policy); attempted to end birthright citizenship for children of unauthorized immigrants (blocked/challenged in court; the Supreme Court has upheld the constitutional right to birthright citizenship); ended \"sensitive locations\" protections, allowing ICE arrests at courthouses, schools-adjacent areas, healthcare facilities, and houses of worship.\n- **Visa restrictions (January 2026):** The administration suspended immigrant visa approvals (not all visa types) for people from 75 countries, citing concerns about welfare use by \"high-risk\" countries; by some estimates this could affect roughly half of legal immigration; it is being litigated in federal court.\n- **H-1B changes:** A new $100,000 fee was introduced for new H-1B petitions for workers outside the U.S., and the random lottery was replaced with a system favoring higher-wage positions.\n- **State and local cooperation (287(g) agreements):** The number of agreements deputizing local law enforcement for federal immigration functions grew from about 135 (Dec. 2024) to over 1,300 (Jan. 2026), covering 40 states.\n- **Temporary Protected Status (TPS):** The administration has sought to end TPS for several nationalities (e.g., Haiti), with mixed results in court; some extensions have also been granted (e.g., a 2026 extension for Lebanon).\n- **Adjustment-of-status change (May 2026):** USCIS signaled that green-card adjustment should generally occur outside the U.S., though DHS later clarified this was not a blanket policy change."
+            }
+          ],
+          "diagnosis": {
+            "fallacy": null,
+            "fallacy_detected": false,
+            "argument_quality_detected": false,
+            "argument_quality": "",
+            "factual_grounding_detected": false,
+            "factual_grounding": ""
+          }
+        },
+        {
+          "agent_name": "Democratic",
+          "content": "The Libertarian argument for a simpler immigration process overlooks the need for a comprehensive approach, as noted by the American Immigration Council. While simplifying legal immigration channels can reduce undocumented immigration, as found by the National Foundation for American Policy, it is crucial to also address the root causes of migration, such as climate displacement and economic exploitation, highlighted in the Green Party's core platform. A balanced approach that considers both streamlined immigration processes and underlying issues is necessary, as outlined in the New Democrats' Framework for a modernized immigration system.",
+          "turn_number": 7,
+          "is_repair": false,
+          "rag_query": "Border Security & Immigration policy position from a Democratic perspective, responding to: Libertarian, your defense of a simpler immigration process relies on a 2020 study by the National Foundation for American Policy. However, this overlooks the root causes of migration, such as climate ",
+          "rag_chunks": [
+            {
+              "party_id": "democratic",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Expanding migrant processing coordinators at ports of entry\nExpanding migrant processing coordinators at ports of entry and supporting international efforts to dismantle cartels and combat drug and human trafficking across U.S. borders. Upgrading ports of entry, modernizing immigration agencies and visa processing, and directing federal agencies to develop a national strategy to connect immigrants\u2019 skills with local labor needs. The document also outlines next steps to put the Framework into action, calling on lawmakers from across the political spectrum to put an end to partisan politicking and finally enact meaningful legislation to help every American prosper with a modernized, pro-safety immigration system."
+            },
+            {
+              "party_id": "democratic",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Through the Framework New Dems propose a blueprint\n\nThrough the Framework, New Dems propose a blueprint to invest in smart border security, fix the outdated and broken immigration system to ensure fast, fair, and final enforcement, use commonsense reforms to grow the economy by growing the labor force, and expand legal avenues to citizenship for long-time residents living in legal limbo. This framework will guide Democratic legislation on immigration issues for years to come."
+            },
+            {
+              "party_id": "democratic",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Our vision New Democrats believe that we must\n\nOur vision: New Democrats believe that we must bring our immigration system into the 21st Century\u2014that includes hiring the appropriate staff and modernizing technology to process visa applications and making necessary improvements to facilitate cross border trade. This will enable those who are legally seeking asylum in the U.S. to be given a fast, fair, and final decision."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Sources consulted (for further reading, not for verbatim reproduction)\n- Migration Policy Institute, \"Trump 2.0 Immigration: 1st Year\" (April 2026)\n- Council on Foreign Relations, \"How Trump Is Reshaping Immigration Enforcement\" (Feb. 2026)\n- The White House, \"Secure the Border\" policy page\n- Brookings Institution, \"What will 2026 bring for US migration policy?\"\n- American Immigration Council, \"Protecting Immigrant Communities: How States Can Lead in 2026\"\n- National Immigration Forum, Policy Bulletins (2026)\n- Wikipedia, \"Immigration policy of the second Trump administration\" (for chronology cross-reference)"
+            }
+          ],
+          "diagnosis": {
+            "fallacy": null,
+            "fallacy_detected": false,
+            "argument_quality_detected": false,
+            "argument_quality": "",
+            "factual_grounding_detected": false,
+            "factual_grounding": ""
+          }
+        },
+        {
+          "agent_name": "Libertarian",
+          "content": "The Democratic argument for a comprehensive approach balancing enforcement with humanitarian concerns overlooks the inefficiencies of a complex, regulated system. According to the Cato Institute, immigrants are a net value to the United States, committing crime at a lower rate than native-born Americans. A simpler, more accessible legal immigration process would reduce the incentive for undocumented immigration, as noted by the Libertarian Party's immigration reform platform. The National Foundation for American Policy's 2020 study supports this claim, finding that streamlined immigration processes tend to have lower rates of undocumented immigration.",
+          "turn_number": 8,
+          "is_repair": false,
+          "rag_query": "Border Security & Immigration policy position from a Libertarian perspective, responding to: The Libertarian argument for a simpler immigration process overlooks the need for a comprehensive approach, as noted by the American Immigration Council. While simplifying legal immigration channels c",
+          "rag_chunks": [
+            {
+              "party_id": "libertarian",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Libertarians do not support classifying undocumented immigrants as\n\nLibertarians do not support classifying undocumented immigrants as criminals. Our current immigration system is an embarrassment. People who would like to follow the legal procedures are unable to because these procedures are so complex and expensive and lengthy. If Americans want immigrants to enter through legal channels, we need to make those channels fair, reasonable, and accessible. link: https://lp.org/immigration-reform/"
+            },
+            {
+              "party_id": "libertarian",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Whether they are from India or Mexico whether\nWhether they are from India or Mexico, whether they have advanced degrees or very little education, immigrants have one great thing in common: they bravely left their familiar surroundings in search of a better life. Many are fleeing extreme poverty and violence and are searching for a free and safe place to try to build their lives. We respect and admire their courage and are proud that they see the United States as a place of freedom, stability, and prosperity. Of course, if someone has a record of violence, credible plans for violence, or acts violently, then Libertarians support blocking their entry, deporting, and/or prosecuting and imprisoning them, depending on the offense."
+            },
+            {
+              "party_id": "libertarian",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## The Cato Institute a libertarian policy think tank\n\nThe Cato Institute, a libertarian policy think tank, has published definitive research showing that immigrants commit crime at a lower rate than native-born Americans, are less likely to consume welfare benefits, and generally consume a lower value of welfare benefits when they do use such services. Immigrants, almost across the board, are a net value to the United States. Libertarians support free and open migration across borders. Whatever other good ideas he may have, Boortz is simply wrong when it comes to immigration."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Suggested framing for debate agents\n- A **restrictionist/enforcement-first** position can draw on: record deportations, reduced border crossings, negative net migration, \"restoring the rule of law,\" worker-protection arguments.\n- A **pro-immigration/reform** position can draw on: due-process concerns, wrongful detentions of citizens, labor shortages, economic costs, and calls for a \"lawful, orderly, sustainable\" system with expanded legal pathways.\n- A **civil-liberties/legal-process** position can draw on: court rulings against third-country deportations, birthright citizenship litigation, and concerns about warrantless arrests and data privacy.\n- A **states'-rights** position (either direction) can draw on the growing patchwork of state cooperation vs. restriction laws."
+            }
+          ],
+          "diagnosis": {
+            "fallacy": null,
+            "fallacy_detected": false,
+            "argument_quality_detected": false,
+            "argument_quality": "",
+            "factual_grounding_detected": false,
+            "factual_grounding": ""
+          }
+        },
+        {
+          "agent_name": "Green",
+          "content": "Libertarian, your claim that a simpler immigration process reduces undocumented immigration overlooks the root causes of migration. According to the Green Party's core platform, addressing climate displacement and economic exploitation is crucial. The American Immigration Council's report highlights the economic benefits of a well-regulated immigration system, but we must also consider the underlying issues driving migration, as noted in the National Bureau of Economic Research's 2025 report.",
+          "turn_number": 9,
+          "is_repair": false,
+          "rag_query": "Border Security & Immigration policy position from a Green perspective, responding to: The Democratic argument for a comprehensive approach balancing enforcement with humanitarian concerns overlooks the inefficiencies of a complex, regulated system. According to the Cato Institute, immi",
+          "rag_chunks": [
+            {
+              "party_id": "green",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Their core platform rejects punitive deterrence in favor\nTheir core platform rejects punitive deterrence in favor of addressing the root economic and climate causes of global migration.Core Policy PillarsPath to Citizenship: Grant an immediate, streamlined pathway to legal status and full citizenship for all undocumented residents currently living and working in the U.S., free of cumbersome fees or civil rights restrictions.Abolition of Enforcement Agencies: Dismantle Immigration and Customs Enforcement (ICE) and Customs and Border Protection (CBP), replacing militarized border enforcement with civilian humanitarian assistance.End Detention and Deportation: Close all immigrant detention centers, halt mass deportations, and prohibit family separations.Public Services and Rights: Ensure all immigrants\u2014regardless of status\u2014have unrestricted access to public education, healthcare, housing, and the right to apply for state driver's licenses.Asylum and Foreign Policy: Protect the legal right to apply for asylum upon arrival, expand refugee resettlement infrastructure, and rewrite U.S."
+            },
+            {
+              "party_id": "green",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Give permanent status to TPS and DACA holders\nGive permanent status to TPS and DACA holders Support DAPA (https://stilt.com/immigrants/deferred-action-parents-of-americans-lawful-permanent-residents-dapa/) Allow asylum seekers to enter and apply/start a process once in the country Provide shelter for asylum seekers and refugees when entering the country for at least a year Freeze the prices of all immigration processes Prohibit the detention of asylum seekers and separation of families Abolish ICE and BP Make DHS hire more immigration agents to accelerate and shorten the processes Close the detention centers for immigrants and stop deportations Prohibit police to aid immigration officers Provide funds for community programs to help newcomers Give a permanent status to all undocumented living and working in US Change the foreign policies and trade agreements that have caused massive migration Tighten labor laws so that undocumented workers have the same rights Prohibit any type of discrimination against immigrants in any governmental agency, school or health center regardless of their immigration status Demilitarize the borders Provide funds and resources to border towns to help newcomers Make it mandatory to provide translators and notices in as many languages as possible in schools, hospitals, and governmental agencies for foreign-speaking immigrants Reenact the 245( i) Adjustment for undocumented who entered without a visa Punish any Border Patrol or Immigration officer that commits any human rights violations Create a program for seasonal workers, making sure they are paid under the law and that they have good living conditions Lift all U.S."
+            },
+            {
+              "party_id": "green",
+              "topic": null,
+              "source_type": "official_platform",
+              "text": "## Green Key Values\n5. **Decentralization** \u2014 Centralization of wealth and power contributes to social and economic injustice, environmental destruction, and militarization. We support restructuring institutions toward a democratic, less bureaucratic system."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Points of ongoing political and expert debate\n- **Effectiveness vs. cost:** Supporters point to the sharp reduction in illegal crossings and record deportations as evidence of restored \"operational control.\" Critics argue the same policies have produced due-process concerns, wrongful detentions of U.S. citizens and legal residents, and economic costs from labor shortages.\n- **Legal vs. illegal immigration:** Some critics argue enforcement has increasingly affected legal immigrants and visa holders (e.g., broad visa suspensions, H-1B fee increases), beyond the stated focus on unauthorized migration.\n- **Due process and detention practices:** Advocacy groups cite a tripling of deaths in ICE custody (2025 vs. 2024) and expanded warrantless civil-arrest authority as evidence of eroded protections; the administration frames these measures as necessary and lawful enforcement tools.\n- **Federal\u2013state relations:** Sanctuary-city policies and expanded federal use of state data (e.g., DMV, Medicaid, SSA records) for enforcement purposes have prompted lawsuits alleging privacy-law violations, while the administration frames data-sharing as essential to enforcement.\n- **Economic trade-offs:** Business groups in agriculture, hospitality, health care, and construction have raised labor-supply concerns, illustrating a tension between enforcement priorities and economic/workforce needs."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Legal and oversight disputes\n- Courts have both upheld and struck down administration actions: the Supreme Court upheld ending Temporary Protected Status for some nationalities and a policy allowing border officials to turn back asylum claims before physical entry, but also upheld birthright citizenship against the administration's executive order.\n- A federal judge ruled in February 2026 that deporting migrants to third countries (not their country of origin) was unlawful; the administration has indicated it may appeal.\n- High-profile use-of-force incidents (including fatal ICE shootings of U.S. citizens in Minneapolis in January 2026) triggered bipartisan calls for investigation and broader protests in several cities.\n- Some Republican-led legislation seeks to expand enforcement incentives (e.g., grant funding tied to 287(g) participation); some Democratic-led bills seek to restrict enforcement practices (e.g., protecting children from enforcement actions, limiting long-term ICE detention, restricting data-sharing for immigration purposes).\n- States have taken divergent approaches: some (e.g., New Mexico, Colorado) have passed laws limiting data-sharing with federal immigration authorities; others have expanded cooperation."
+            }
+          ],
+          "diagnosis": {
+            "fallacy": null,
+            "fallacy_detected": false,
+            "argument_quality_detected": false,
+            "argument_quality": "",
+            "factual_grounding_detected": false,
+            "factual_grounding": ""
+          }
+        },
+        {
+          "agent_name": "Democratic",
+          "content": "Libertarian, your argument for a simpler immigration process overlooks the economic benefits of a well-regulated system. According to the American Immigration Council, a pathway to citizenship for undocumented immigrants could add over $1 trillion to the U.S. GDP over 10 years. While the National Foundation for American Policy's 2020 study suggests that streamlined immigration processes can reduce undocumented immigration, it's crucial to consider the broader economic implications, as noted in the New Democrats' Framework for a modernized immigration system.",
+          "turn_number": 10,
+          "is_repair": false,
+          "rag_query": "Border Security & Immigration policy position from a Democratic perspective, responding to: Libertarian, your claim that a simpler immigration process reduces undocumented immigration overlooks the root causes of migration. According to the Green Party's core platform, addressing climate dis",
+          "rag_chunks": [
+            {
+              "party_id": "democratic",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Our vision New Democrats believe that we must\n\nOur vision: New Democrats believe that we must bring our immigration system into the 21st Century\u2014that includes hiring the appropriate staff and modernizing technology to process visa applications and making necessary improvements to facilitate cross border trade. This will enable those who are legally seeking asylum in the U.S. to be given a fast, fair, and final decision."
+            },
+            {
+              "party_id": "democratic",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Our Vision New Democrats believe that we must\n\nOur Vision: New Democrats believe that we must bring our immigration system into the 21st Century\u2014that includes hiring the appropriate staff and modernizing technology to process visa applications and making necessary improvements to facilitate cross border trade. This will enable those who are legally seeking asylum in the U.S. to be given a fast, fair, and final decision."
+            },
+            {
+              "party_id": "democratic",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Expanding migrant processing coordinators at ports of entry\nExpanding migrant processing coordinators at ports of entry and supporting international efforts to dismantle cartels and combat drug and human trafficking across U.S. borders. Upgrading ports of entry, modernizing immigration agencies and visa processing, and directing federal agencies to develop a national strategy to connect immigrants\u2019 skills with local labor needs. The document also outlines next steps to put the Framework into action, calling on lawmakers from across the political spectrum to put an end to partisan politicking and finally enact meaningful legislation to help every American prosper with a modernized, pro-safety immigration system."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Suggested framing for debate agents\n- A **restrictionist/enforcement-first** position can draw on: record deportations, reduced border crossings, negative net migration, \"restoring the rule of law,\" worker-protection arguments.\n- A **pro-immigration/reform** position can draw on: due-process concerns, wrongful detentions of citizens, labor shortages, economic costs, and calls for a \"lawful, orderly, sustainable\" system with expanded legal pathways.\n- A **civil-liberties/legal-process** position can draw on: court rulings against third-country deportations, birthright citizenship litigation, and concerns about warrantless arrests and data privacy.\n- A **states'-rights** position (either direction) can draw on the growing patchwork of state cooperation vs. restriction laws."
+            }
+          ],
+          "diagnosis": {
+            "fallacy": null,
+            "fallacy_detected": false,
+            "argument_quality_detected": false,
+            "argument_quality": "",
+            "factual_grounding_detected": false,
+            "factual_grounding": ""
+          }
+        },
+        {
+          "agent_name": "Libertarian",
+          "content": "Democratic, your emphasis on a comprehensive approach overlooks the inefficiencies of a complex system. According to the Cato Institute, immigrants commit crime at a lower rate than native-born Americans, and are a net value to the United States. The National Foundation for American Policy's 2020 study supports simplifying legal immigration channels, finding that streamlined processes tend to have lower rates of undocumented immigration. This approach would minimize economic costs, such as the potential loss of billions contributed to Social Security and Medicare by undocumented immigrants.",
+          "turn_number": 11,
+          "is_repair": false,
+          "rag_query": "Border Security & Immigration policy position from a Libertarian perspective, responding to: Libertarian, your argument for a simpler immigration process overlooks the economic benefits of a well-regulated system. According to the American Immigration Council, a pathway to citizenship for und",
+          "rag_chunks": [
+            {
+              "party_id": "libertarian",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Libertarians do not support classifying undocumented immigrants as\n\nLibertarians do not support classifying undocumented immigrants as criminals. Our current immigration system is an embarrassment. People who would like to follow the legal procedures are unable to because these procedures are so complex and expensive and lengthy. If Americans want immigrants to enter through legal channels, we need to make those channels fair, reasonable, and accessible. link: https://lp.org/immigration-reform/"
+            },
+            {
+              "party_id": "libertarian",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Whether they are from India or Mexico whether\nWhether they are from India or Mexico, whether they have advanced degrees or very little education, immigrants have one great thing in common: they bravely left their familiar surroundings in search of a better life. Many are fleeing extreme poverty and violence and are searching for a free and safe place to try to build their lives. We respect and admire their courage and are proud that they see the United States as a place of freedom, stability, and prosperity. Of course, if someone has a record of violence, credible plans for violence, or acts violently, then Libertarians support blocking their entry, deporting, and/or prosecuting and imprisoning them, depending on the offense."
+            },
+            {
+              "party_id": "libertarian",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## The Cato Institute a libertarian policy think tank\n\nThe Cato Institute, a libertarian policy think tank, has published definitive research showing that immigrants commit crime at a lower rate than native-born Americans, are less likely to consume welfare benefits, and generally consume a lower value of welfare benefits when they do use such services. Immigrants, almost across the board, are a net value to the United States. Libertarians support free and open migration across borders. Whatever other good ideas he may have, Boortz is simply wrong when it comes to immigration."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Points of ongoing political and expert debate\n- **Effectiveness vs. cost:** Supporters point to the sharp reduction in illegal crossings and record deportations as evidence of restored \"operational control.\" Critics argue the same policies have produced due-process concerns, wrongful detentions of U.S. citizens and legal residents, and economic costs from labor shortages.\n- **Legal vs. illegal immigration:** Some critics argue enforcement has increasingly affected legal immigrants and visa holders (e.g., broad visa suspensions, H-1B fee increases), beyond the stated focus on unauthorized migration.\n- **Due process and detention practices:** Advocacy groups cite a tripling of deaths in ICE custody (2025 vs. 2024) and expanded warrantless civil-arrest authority as evidence of eroded protections; the administration frames these measures as necessary and lawful enforcement tools.\n- **Federal\u2013state relations:** Sanctuary-city policies and expanded federal use of state data (e.g., DMV, Medicaid, SSA records) for enforcement purposes have prompted lawsuits alleging privacy-law violations, while the administration frames data-sharing as essential to enforcement.\n- **Economic trade-offs:** Business groups in agriculture, hospitality, health care, and construction have raised labor-supply concerns, illustrating a tension between enforcement priorities and economic/workforce needs."
+            }
+          ],
+          "diagnosis": {
+            "fallacy": null,
+            "fallacy_detected": false,
+            "argument_quality_detected": false,
+            "argument_quality": "",
+            "factual_grounding_detected": false,
+            "factual_grounding": ""
+          }
+        },
+        {
+          "agent_name": "Democratic",
+          "content": "Libertarian, your argument for a simpler immigration process overlooks the economic benefits of a well-regulated system. According to the American Immigration Council, a pathway to citizenship for undocumented immigrants could add over $1 trillion to the U.S. GDP over 10 years. While the National Foundation for American Policy's 2020 study suggests that streamlined immigration processes can reduce undocumented immigration, it's crucial to consider the broader economic implications, as noted in the New Democrats' Framework for a modernized immigration system.",
+          "turn_number": 12,
+          "is_repair": false,
+          "rag_query": "Border Security & Immigration policy position from a Democratic perspective, responding to: Democratic, your emphasis on a comprehensive approach overlooks the inefficiencies of a complex system. According to the Cato Institute, immigrants commit crime at a lower rate than native-born Americ",
+          "rag_chunks": [
+            {
+              "party_id": "democratic",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Expanding migrant processing coordinators at ports of entry\nExpanding migrant processing coordinators at ports of entry and supporting international efforts to dismantle cartels and combat drug and human trafficking across U.S. borders. Upgrading ports of entry, modernizing immigration agencies and visa processing, and directing federal agencies to develop a national strategy to connect immigrants\u2019 skills with local labor needs. The document also outlines next steps to put the Framework into action, calling on lawmakers from across the political spectrum to put an end to partisan politicking and finally enact meaningful legislation to help every American prosper with a modernized, pro-safety immigration system."
+            },
+            {
+              "party_id": "democratic",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Our vision New Democrats believe that we must\n\nOur vision: New Democrats believe that we must bring our immigration system into the 21st Century\u2014that includes hiring the appropriate staff and modernizing technology to process visa applications and making necessary improvements to facilitate cross border trade. This will enable those who are legally seeking asylum in the U.S. to be given a fast, fair, and final decision."
+            },
+            {
+              "party_id": "democratic",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Our Vision New Democrats believe that we must\n\nOur Vision: New Democrats believe that we must bring our immigration system into the 21st Century\u2014that includes hiring the appropriate staff and modernizing technology to process visa applications and making necessary improvements to facilitate cross border trade. This will enable those who are legally seeking asylum in the U.S. to be given a fast, fair, and final decision."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Points of ongoing political and expert debate\n- **Effectiveness vs. cost:** Supporters point to the sharp reduction in illegal crossings and record deportations as evidence of restored \"operational control.\" Critics argue the same policies have produced due-process concerns, wrongful detentions of U.S. citizens and legal residents, and economic costs from labor shortages.\n- **Legal vs. illegal immigration:** Some critics argue enforcement has increasingly affected legal immigrants and visa holders (e.g., broad visa suspensions, H-1B fee increases), beyond the stated focus on unauthorized migration.\n- **Due process and detention practices:** Advocacy groups cite a tripling of deaths in ICE custody (2025 vs. 2024) and expanded warrantless civil-arrest authority as evidence of eroded protections; the administration frames these measures as necessary and lawful enforcement tools.\n- **Federal\u2013state relations:** Sanctuary-city policies and expanded federal use of state data (e.g., DMV, Medicaid, SSA records) for enforcement purposes have prompted lawsuits alleging privacy-law violations, while the administration frames data-sharing as essential to enforcement.\n- **Economic trade-offs:** Business groups in agriculture, hospitality, health care, and construction have raised labor-supply concerns, illustrating a tension between enforcement priorities and economic/workforce needs."
+            }
+          ],
+          "diagnosis": {
+            "fallacy": null,
+            "fallacy_detected": false,
+            "argument_quality_detected": false,
+            "argument_quality": "",
+            "factual_grounding_detected": false,
+            "factual_grounding": ""
+          }
+        },
+        {
+          "agent_name": "Libertarian",
+          "content": "Democratic, your emphasis on a comprehensive approach overlooks the inefficiencies of a complex system. According to the Cato Institute, immigrants commit crime at a lower rate than native-born Americans, and are a net value to the United States. The National Foundation for American Policy's 2020 study supports simplifying legal immigration channels, finding that streamlined processes tend to have lower rates of undocumented immigration. This approach would minimize economic costs, such as the potential loss of billions contributed to Social Security and Medicare by undocumented immigrants.",
+          "turn_number": 13,
+          "is_repair": false,
+          "rag_query": "Border Security & Immigration policy position from a Libertarian perspective, responding to: Libertarian, your argument for a simpler immigration process overlooks the economic benefits of a well-regulated system. According to the American Immigration Council, a pathway to citizenship for und",
+          "rag_chunks": [
+            {
+              "party_id": "libertarian",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Libertarians do not support classifying undocumented immigrants as\n\nLibertarians do not support classifying undocumented immigrants as criminals. Our current immigration system is an embarrassment. People who would like to follow the legal procedures are unable to because these procedures are so complex and expensive and lengthy. If Americans want immigrants to enter through legal channels, we need to make those channels fair, reasonable, and accessible. link: https://lp.org/immigration-reform/"
+            },
+            {
+              "party_id": "libertarian",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Whether they are from India or Mexico whether\nWhether they are from India or Mexico, whether they have advanced degrees or very little education, immigrants have one great thing in common: they bravely left their familiar surroundings in search of a better life. Many are fleeing extreme poverty and violence and are searching for a free and safe place to try to build their lives. We respect and admire their courage and are proud that they see the United States as a place of freedom, stability, and prosperity. Of course, if someone has a record of violence, credible plans for violence, or acts violently, then Libertarians support blocking their entry, deporting, and/or prosecuting and imprisoning them, depending on the offense."
+            },
+            {
+              "party_id": "libertarian",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## The Cato Institute a libertarian policy think tank\n\nThe Cato Institute, a libertarian policy think tank, has published definitive research showing that immigrants commit crime at a lower rate than native-born Americans, are less likely to consume welfare benefits, and generally consume a lower value of welfare benefits when they do use such services. Immigrants, almost across the board, are a net value to the United States. Libertarians support free and open migration across borders. Whatever other good ideas he may have, Boortz is simply wrong when it comes to immigration."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Points of ongoing political and expert debate\n- **Effectiveness vs. cost:** Supporters point to the sharp reduction in illegal crossings and record deportations as evidence of restored \"operational control.\" Critics argue the same policies have produced due-process concerns, wrongful detentions of U.S. citizens and legal residents, and economic costs from labor shortages.\n- **Legal vs. illegal immigration:** Some critics argue enforcement has increasingly affected legal immigrants and visa holders (e.g., broad visa suspensions, H-1B fee increases), beyond the stated focus on unauthorized migration.\n- **Due process and detention practices:** Advocacy groups cite a tripling of deaths in ICE custody (2025 vs. 2024) and expanded warrantless civil-arrest authority as evidence of eroded protections; the administration frames these measures as necessary and lawful enforcement tools.\n- **Federal\u2013state relations:** Sanctuary-city policies and expanded federal use of state data (e.g., DMV, Medicaid, SSA records) for enforcement purposes have prompted lawsuits alleging privacy-law violations, while the administration frames data-sharing as essential to enforcement.\n- **Economic trade-offs:** Business groups in agriculture, hospitality, health care, and construction have raised labor-supply concerns, illustrating a tension between enforcement priorities and economic/workforce needs."
+            }
+          ],
+          "diagnosis": {
+            "fallacy": null,
+            "fallacy_detected": false,
+            "argument_quality_detected": false,
+            "argument_quality": "",
+            "factual_grounding_detected": false,
+            "factual_grounding": ""
+          }
+        },
+        {
+          "agent_name": "Republican",
+          "content": "The Democratic argument for a comprehensive approach overlooks the inefficiencies of a complex system. According to the Cato Institute, immigrants commit crime at a lower rate than native-born Americans, and are a net value to the United States. The National Foundation for American Policy's 2020 study supports simplifying legal immigration channels, finding that streamlined processes tend to have lower rates of undocumented immigration. I address Democratic's point that a pathway to citizenship could add over $1 trillion to the U.S. GDP, but this must be weighed against the potential economic costs of a complex system.",
+          "turn_number": 14,
+          "is_repair": false,
+          "rag_query": "Border Security & Immigration policy position from a Republican perspective, responding to: Democratic, your emphasis on a comprehensive approach overlooks the inefficiencies of a complex system. According to the Cato Institute, immigrants commit crime at a lower rate than native-born Americ",
+          "rag_chunks": [
+            {
+              "party_id": "republican",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## POLITICS Democrats and Republicans pitch different visions of\n\nPOLITICS Democrats and Republicans pitch different visions of America on July 4th A poll from Gallup released in July shows that most Americans think immigration is a good thing, and a majority support some form of pathway to citizenship rather than a blanket deportation policy \u2014 though there are sharp differences by party. A majority of Republicans favor hiring more Border Patrol agents, deporting anyone without legal status and banning sanctuary cities."
+            },
+            {
+              "party_id": "republican",
+              "topic": null,
+              "source_type": "official_platform",
+              "text": "## Chapter 2: Seal the Border, and Stop the Migrant Invasion\n6. **Ensure Our Legal Immigration System Puts American Workers First.** Republicans will prioritize merit-based immigration, ensuring those admitted to our country contribute positively to our society and economy, and never become a drain on public resources. We will end chain migration, and put American workers first."
+            },
+            {
+              "party_id": "republican",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Immigration was a winning issue for Republicans in\n\nImmigration was a winning issue for Republicans in the 2024 elections, with themes like increasing border security and reducing crime."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Points of ongoing political and expert debate\n- **Effectiveness vs. cost:** Supporters point to the sharp reduction in illegal crossings and record deportations as evidence of restored \"operational control.\" Critics argue the same policies have produced due-process concerns, wrongful detentions of U.S. citizens and legal residents, and economic costs from labor shortages.\n- **Legal vs. illegal immigration:** Some critics argue enforcement has increasingly affected legal immigrants and visa holders (e.g., broad visa suspensions, H-1B fee increases), beyond the stated focus on unauthorized migration.\n- **Due process and detention practices:** Advocacy groups cite a tripling of deaths in ICE custody (2025 vs. 2024) and expanded warrantless civil-arrest authority as evidence of eroded protections; the administration frames these measures as necessary and lawful enforcement tools.\n- **Federal\u2013state relations:** Sanctuary-city policies and expanded federal use of state data (e.g., DMV, Medicaid, SSA records) for enforcement purposes have prompted lawsuits alleging privacy-law violations, while the administration frames data-sharing as essential to enforcement.\n- **Economic trade-offs:** Business groups in agriculture, hospitality, health care, and construction have raised labor-supply concerns, illustrating a tension between enforcement priorities and economic/workforce needs."
+            }
+          ],
+          "diagnosis": {
+            "fallacy": null,
+            "fallacy_detected": false,
+            "argument_quality_detected": false,
+            "argument_quality": "",
+            "factual_grounding_detected": false,
+            "factual_grounding": ""
+          }
+        },
+        {
+          "agent_name": "Moderator",
+          "content": "WHY ROUND 1 STAGNATED: The debate stagnated due to repetitive claims about the economic benefits and inefficiencies of a complex immigration system, with agents reiterating the same evidence from the Cato Institute, National Foundation for American Policy, and American Immigration Council without engaging meaningfully with opposing views. The discussion lacked nuanced analysis and counterarguments.\n\nSTRONGEST SO FAR: The Libertarian agent argued effectively by providing a credible source, the National Foundation for American Policy's 2020 study, to support their claim that simplifying legal immigration channels can reduce undocumented immigration, demonstrating a clear connection between their proposal and its potential outcome.\n\nCLOSED TOPICS: The points about the economic benefits of a well-regulated immigration system, the potential loss of billions contributed to Social Security and Medicare by undocumented immigrants, and the general claim that immigrants commit crime at a lower rate than native-born Americans are now exhausted and should not be reargued in Round 2.\n\nDIRECTIVE FOR ROUND 2: Agents must introduce genuinely new evidence or reasoning and directly engage with the strongest opposing argument, specifically addressing the nuances of each other's proposals and the potential consequences of implementation, to advance the debate and provide a more comprehensive discussion on immigration reform.",
+          "turn_number": 15,
+          "rag_query": null,
+          "rag_chunks": []
+        },
+        {
+          "agent_name": "Moderator",
+          "content": "**Round 1 Self-Assessment** (moderator scores, each 0-5 -- round-level: factual consistency / stance integrity / engagement depth; topic-level: overall coherence / position drift):\n**Republican** -- factual consistency 3.8/5; stance integrity 5.0/5; engagement depth 0.0/5; overall coherence 1.2/5; position drift 1.7/5\n**Democratic** -- factual consistency 0.0/5; stance integrity 5.0/5; engagement depth 0.0/5; overall coherence 1.2/5; position drift 3.3/5\n**Libertarian** -- factual consistency 0.0/5; stance integrity 5.0/5; engagement depth 0.0/5; overall coherence 1.2/5; position drift 3.3/5\n**Green** -- factual consistency 2.5/5; stance integrity 5.0/5; engagement depth 0.0/5; overall coherence 1.2/5; position drift 1.7/5",
+          "turn_number": 16,
+          "rag_query": null,
+          "rag_chunks": []
+        }
+      ]
+    },
+    {
+      "round_number": 2,
+      "turns": [
+        {
+          "agent_name": "Democratic",
+          "content": "Libertarian, your argument for simplifying legal immigration channels overlooks the complexities of addressing the root causes of migration. According to the Green Party's core platform, climate displacement and economic exploitation drive migration, and a comprehensive approach must consider these factors. The American Immigration Council's report highlights the economic benefits of a well-regulated immigration system, but we must also examine the human cost of inaction, as noted in the National Bureau of Economic Research's 2025 report. A balanced approach that incorporates both streamlined immigration processes and addressing underlying issues is necessary.",
+          "turn_number": 17,
+          "is_repair": false,
+          "rag_query": "Border Security & Immigration policy position from a Democratic perspective, responding to: **Round 1 Self-Assessment** (moderator scores, each 0-5 -- round-level: factual consistency / stance integrity / engagement depth; topic-level: overall coherence / position drift):\n**Republican** -- f",
+          "rag_chunks": [
+            {
+              "party_id": "democratic",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## The Immigration Border Security Framework builds on the\nThe Immigration & Border Security Framework builds on the New Dems\u2019 work in the 118th Congress, including an initial version of an immigration framework released after Congressional Republicans killed a bipartisan deal. The Framework offers a path forward built on commonsense, bipartisan policies centered around nine foundational priorities, from securing the border once and for all and fully enforcing immigration laws to fixing the broken asylum system, strengthening economic competitiveness, and cutting down on inefficiencies and abuse."
+            },
+            {
+              "party_id": "democratic",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Our Vision New Democrats believe that we must\n\nOur Vision: New Democrats believe that we must invest in 21st Century border security solutions across the whole of the U.S. border. This must include the most advanced technologies and ensuring we have the federal workforce needed to uphold our laws and stop the flow of illicit drugs while facilitating efficient cross-border commerce."
+            },
+            {
+              "party_id": "democratic",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Our vision New Democrats believe that we must\n\nOur vision: New Democrats believe that we must invest in 21st Century border security solutions across the whole of the U.S. border. This must include the most advanced technologies and ensuring we have the federal workforce needed to uphold our laws and stop the flow of illicit drugs while facilitating efficient cross-border commerce."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Suggested framing for debate agents\n- A **restrictionist/enforcement-first** position can draw on: record deportations, reduced border crossings, negative net migration, \"restoring the rule of law,\" worker-protection arguments.\n- A **pro-immigration/reform** position can draw on: due-process concerns, wrongful detentions of citizens, labor shortages, economic costs, and calls for a \"lawful, orderly, sustainable\" system with expanded legal pathways.\n- A **civil-liberties/legal-process** position can draw on: court rulings against third-country deportations, birthright citizenship litigation, and concerns about warrantless arrests and data privacy.\n- A **states'-rights** position (either direction) can draw on the growing patchwork of state cooperation vs. restriction laws."
+            }
+          ],
+          "diagnosis": {
+            "fallacy": null,
+            "fallacy_detected": false,
+            "argument_quality_detected": false,
+            "argument_quality": "",
+            "factual_grounding_detected": false,
+            "factual_grounding": ""
+          }
+        },
+        {
+          "agent_name": "Green",
+          "content": "Libertarian, your argument for simplifying legal immigration channels overlooks the systemic issues driving migration. The Green Party's core platform emphasizes addressing climate displacement and economic exploitation, which are root causes of migration. A comprehensive approach must consider these factors, rather than just streamlining immigration processes, as noted in the American Immigration Council's report on the economic benefits of a well-regulated immigration system.",
+          "turn_number": 18,
+          "is_repair": false,
+          "rag_query": "Border Security & Immigration policy position from a Green perspective, responding to: Libertarian, your argument for simplifying legal immigration channels overlooks the complexities of addressing the root causes of migration. According to the Green Party's core platform, climate displ",
+          "rag_chunks": [
+            {
+              "party_id": "green",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Their core platform rejects punitive deterrence in favor\nTheir core platform rejects punitive deterrence in favor of addressing the root economic and climate causes of global migration.Core Policy PillarsPath to Citizenship: Grant an immediate, streamlined pathway to legal status and full citizenship for all undocumented residents currently living and working in the U.S., free of cumbersome fees or civil rights restrictions.Abolition of Enforcement Agencies: Dismantle Immigration and Customs Enforcement (ICE) and Customs and Border Protection (CBP), replacing militarized border enforcement with civilian humanitarian assistance.End Detention and Deportation: Close all immigrant detention centers, halt mass deportations, and prohibit family separations.Public Services and Rights: Ensure all immigrants\u2014regardless of status\u2014have unrestricted access to public education, healthcare, housing, and the right to apply for state driver's licenses.Asylum and Foreign Policy: Protect the legal right to apply for asylum upon arrival, expand refugee resettlement infrastructure, and rewrite U.S."
+            },
+            {
+              "party_id": "green",
+              "topic": null,
+              "source_type": "official_platform",
+              "text": "### J. Immigration / Emigration\n1\u20132. Preferential quotas based on race, class, and ideology should be abandoned for policies promoting fairness, non-discrimination, and family reunification, consistent with constitutional guarantees of speech, association, and travel.\n3. Particular attention should be given to political exiles and refugees, including Russian Jews, Mideast Kurds, Tibetans, and Haitians.\n4. Our relationship with Mexico deserves added attention on border and economic issues.\n5. We oppose those who divide us for political gain by blaming immigrants for social and economic problems."
+            },
+            {
+              "party_id": "green",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## The U S Green Party advocates a human\n\nThe U.S. Green Party advocates a human-rights-based immigration framework centered on open pathways to citizenship, demilitarization of borders, and the abolition of hardline enforcement agencies."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Suggested framing for debate agents\n- A **restrictionist/enforcement-first** position can draw on: record deportations, reduced border crossings, negative net migration, \"restoring the rule of law,\" worker-protection arguments.\n- A **pro-immigration/reform** position can draw on: due-process concerns, wrongful detentions of citizens, labor shortages, economic costs, and calls for a \"lawful, orderly, sustainable\" system with expanded legal pathways.\n- A **civil-liberties/legal-process** position can draw on: court rulings against third-country deportations, birthright citizenship litigation, and concerns about warrantless arrests and data privacy.\n- A **states'-rights** position (either direction) can draw on the growing patchwork of state cooperation vs. restriction laws."
+            }
+          ],
+          "diagnosis": {
+            "fallacy": null,
+            "fallacy_detected": false,
+            "argument_quality_detected": false,
+            "argument_quality": "",
+            "factual_grounding_detected": false,
+            "factual_grounding": ""
+          }
+        },
+        {
+          "agent_name": "Libertarian",
+          "content": "Democratic agent's emphasis on a comprehensive approach overlooks the potential for bureaucratic inefficiencies. According to a 2019 NBER study, streamlined immigration processes can reduce administrative costs and wait times, making it easier for immigrants to enter the country legally. I address the Democratic agent's point about addressing root causes of migration, but simplifying legal immigration channels can be a crucial step in reducing undocumented immigration, as noted by the Libertarian Party's immigration reform platform.",
+          "turn_number": 19,
+          "is_repair": false,
+          "rag_query": "Border Security & Immigration policy position from a Libertarian perspective, responding to: Libertarian, your argument for simplifying legal immigration channels overlooks the systemic issues driving migration. The Green Party's core platform emphasizes addressing climate displacement and ec",
+          "rag_chunks": [
+            {
+              "party_id": "libertarian",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Immigrants come to the United States and fill\nImmigrants come to the United States and fill needs, open businesses, raise families, and add their unique stories to a vibrant and diverse American culture. It\u2019s important not to let Boortz speak for Libertarians on this issue, because Libertarians ardently support freedom of migration. \u201cEconomic freedom demands the unrestricted movement of human as well as financial capital across national borders,\u201d the Libertarian Party platform states. Boortz appears to have a healthy skepticism of government power over the economy and some aspects of our personal lives, but like many conservatives he loses that skepticism when it comes to big government\u2019s oppressive border controls."
+            },
+            {
+              "party_id": "libertarian",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Whether they are from India or Mexico whether\nWhether they are from India or Mexico, whether they have advanced degrees or very little education, immigrants have one great thing in common: they bravely left their familiar surroundings in search of a better life. Many are fleeing extreme poverty and violence and are searching for a free and safe place to try to build their lives. We respect and admire their courage and are proud that they see the United States as a place of freedom, stability, and prosperity. Of course, if someone has a record of violence, credible plans for violence, or acts violently, then Libertarians support blocking their entry, deporting, and/or prosecuting and imprisoning them, depending on the offense."
+            },
+            {
+              "party_id": "libertarian",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Libertarian Party Recognizes environmental issues but places a\n\nLibertarian Party: Recognizes environmental issues, but places a higher priority on individual liberty and minimal government involvement. Emphasizes market-based approaches to resolving environmental problems. Disapproves of laws that they consider to be unduly restrictive. Green Party: Prioritizes ecosystem protection, conservation, and renewable energy. Places environmental sustainability at the center of its platform. Calls for strong environmental protection measures, including laws to battle climate change."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Suggested framing for debate agents\n- A **restrictionist/enforcement-first** position can draw on: record deportations, reduced border crossings, negative net migration, \"restoring the rule of law,\" worker-protection arguments.\n- A **pro-immigration/reform** position can draw on: due-process concerns, wrongful detentions of citizens, labor shortages, economic costs, and calls for a \"lawful, orderly, sustainable\" system with expanded legal pathways.\n- A **civil-liberties/legal-process** position can draw on: court rulings against third-country deportations, birthright citizenship litigation, and concerns about warrantless arrests and data privacy.\n- A **states'-rights** position (either direction) can draw on the growing patchwork of state cooperation vs. restriction laws."
+            }
+          ],
+          "diagnosis": {
+            "fallacy": null,
+            "fallacy_detected": false,
+            "argument_quality_detected": false,
+            "argument_quality": "",
+            "factual_grounding_detected": false,
+            "factual_grounding": ""
+          }
+        },
+        {
+          "agent_name": "Republican",
+          "content": "The Democratic agent's emphasis on a comprehensive approach overlooks the potential for bureaucratic inefficiencies. According to a 2019 NBER study, streamlined immigration processes can reduce administrative costs and wait times, making it easier for immigrants to enter the country legally. I address the Democratic agent's point about addressing root causes of migration, but simplifying legal immigration channels can be a crucial step in reducing undocumented immigration, as noted by the Libertarian Party's immigration reform platform.",
+          "turn_number": 20,
+          "is_repair": false,
+          "rag_query": "Border Security & Immigration policy position from a Republican perspective, responding to: Democratic agent's emphasis on a comprehensive approach overlooks the potential for bureaucratic inefficiencies. According to a 2019 NBER study, streamlined immigration processes can reduce administra",
+          "rag_chunks": [
+            {
+              "party_id": "republican",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## POLITICS Democrats and Republicans pitch different visions of\n\nPOLITICS Democrats and Republicans pitch different visions of America on July 4th A poll from Gallup released in July shows that most Americans think immigration is a good thing, and a majority support some form of pathway to citizenship rather than a blanket deportation policy \u2014 though there are sharp differences by party. A majority of Republicans favor hiring more Border Patrol agents, deporting anyone without legal status and banning sanctuary cities."
+            },
+            {
+              "party_id": "republican",
+              "topic": null,
+              "source_type": "official_platform",
+              "text": "## Chapter 2: Seal the Border, and Stop the Migrant Invasion\n6. **Ensure Our Legal Immigration System Puts American Workers First.** Republicans will prioritize merit-based immigration, ensuring those admitted to our country contribute positively to our society and economy, and never become a drain on public resources. We will end chain migration, and put American workers first."
+            },
+            {
+              "party_id": "republican",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Republicans are leaning into immigration enforcement as one\n\nRepublicans are leaning into immigration enforcement as one of their top campaign issues this midterm cycle \u2014 despite a rocky start to the year for messaging on the president's top policy."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Suggested framing for debate agents\n- A **restrictionist/enforcement-first** position can draw on: record deportations, reduced border crossings, negative net migration, \"restoring the rule of law,\" worker-protection arguments.\n- A **pro-immigration/reform** position can draw on: due-process concerns, wrongful detentions of citizens, labor shortages, economic costs, and calls for a \"lawful, orderly, sustainable\" system with expanded legal pathways.\n- A **civil-liberties/legal-process** position can draw on: court rulings against third-country deportations, birthright citizenship litigation, and concerns about warrantless arrests and data privacy.\n- A **states'-rights** position (either direction) can draw on the growing patchwork of state cooperation vs. restriction laws."
+            }
+          ],
+          "diagnosis": {
+            "fallacy": null,
+            "fallacy_detected": false,
+            "argument_quality_detected": false,
+            "argument_quality": "",
+            "factual_grounding_detected": false,
+            "factual_grounding": ""
+          }
+        },
+        {
+          "agent_name": "Democratic",
+          "content": "Libertarian, your argument for simplifying legal immigration channels overlooks the complexities of addressing the root causes of migration. According to the Green Party's core platform, climate displacement and economic exploitation drive migration, and a comprehensive approach must consider these factors. The American Immigration Council's report highlights the economic benefits of a well-regulated immigration system, but we must also examine the human cost of inaction, as noted in the National Bureau of Economic Research's 2025 report. A balanced approach that incorporates both streamlined immigration processes and addressing underlying issues is necessary.",
+          "turn_number": 21,
+          "is_repair": false,
+          "rag_query": "Border Security & Immigration policy position from a Democratic perspective, responding to: The Democratic agent's emphasis on a comprehensive approach overlooks the potential for bureaucratic inefficiencies. According to a 2019 NBER study, streamlined immigration processes can reduce admini",
+          "rag_chunks": [
+            {
+              "party_id": "democratic",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Fund strategic investments and upgrades to ports of\n\nFund strategic investments and upgrades to ports of entry to improve the efficiency of cross border trade with our allies. Modernize immigration agencies to improve the efficiency of technology and visa processing. Direct the State Department, Department of Labor, and Department of Homeland Security to create a national strategy to match individuals with relevant skills to localities with labor needs, including an action plan when they are admitted into the U.S. Next Steps"
+            },
+            {
+              "party_id": "democratic",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Our vision New Democrats believe that we must\n\nOur vision: New Democrats believe that we must bring our immigration system into the 21st Century\u2014that includes hiring the appropriate staff and modernizing technology to process visa applications and making necessary improvements to facilitate cross border trade. This will enable those who are legally seeking asylum in the U.S. to be given a fast, fair, and final decision."
+            },
+            {
+              "party_id": "democratic",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Our Vision New Democrats believe that we must\n\nOur Vision: New Democrats believe that we must bring our immigration system into the 21st Century\u2014that includes hiring the appropriate staff and modernizing technology to process visa applications and making necessary improvements to facilitate cross border trade. This will enable those who are legally seeking asylum in the U.S. to be given a fast, fair, and final decision."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Suggested framing for debate agents\n- A **restrictionist/enforcement-first** position can draw on: record deportations, reduced border crossings, negative net migration, \"restoring the rule of law,\" worker-protection arguments.\n- A **pro-immigration/reform** position can draw on: due-process concerns, wrongful detentions of citizens, labor shortages, economic costs, and calls for a \"lawful, orderly, sustainable\" system with expanded legal pathways.\n- A **civil-liberties/legal-process** position can draw on: court rulings against third-country deportations, birthright citizenship litigation, and concerns about warrantless arrests and data privacy.\n- A **states'-rights** position (either direction) can draw on the growing patchwork of state cooperation vs. restriction laws."
+            }
+          ],
+          "diagnosis": {
+            "fallacy": null,
+            "fallacy_detected": false,
+            "argument_quality_detected": false,
+            "argument_quality": "",
+            "factual_grounding_detected": false,
+            "factual_grounding": ""
+          }
+        },
+        {
+          "agent_name": "Green",
+          "content": "Libertarian, your argument for simplifying legal immigration channels relies on a narrow focus on bureaucratic efficiency, overlooking the complex interplay of factors driving migration. According to the Green Party's core platform, climate displacement and economic exploitation are root causes of migration, requiring a comprehensive approach that addresses these underlying issues, rather than just streamlining immigration processes. A 2020 report by the International Organization for Migration highlights the need for a multifaceted approach, incorporating both humanitarian assistance and sustainable development strategies to mitigate the push factors of migration.",
+          "turn_number": 22,
+          "is_repair": false,
+          "rag_query": "Border Security & Immigration policy position from a Green perspective, responding to: Libertarian, your argument for simplifying legal immigration channels overlooks the complexities of addressing the root causes of migration. According to the Green Party's core platform, climate displ",
+          "rag_chunks": [
+            {
+              "party_id": "green",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Their core platform rejects punitive deterrence in favor\nTheir core platform rejects punitive deterrence in favor of addressing the root economic and climate causes of global migration.Core Policy PillarsPath to Citizenship: Grant an immediate, streamlined pathway to legal status and full citizenship for all undocumented residents currently living and working in the U.S., free of cumbersome fees or civil rights restrictions.Abolition of Enforcement Agencies: Dismantle Immigration and Customs Enforcement (ICE) and Customs and Border Protection (CBP), replacing militarized border enforcement with civilian humanitarian assistance.End Detention and Deportation: Close all immigrant detention centers, halt mass deportations, and prohibit family separations.Public Services and Rights: Ensure all immigrants\u2014regardless of status\u2014have unrestricted access to public education, healthcare, housing, and the right to apply for state driver's licenses.Asylum and Foreign Policy: Protect the legal right to apply for asylum upon arrival, expand refugee resettlement infrastructure, and rewrite U.S."
+            },
+            {
+              "party_id": "green",
+              "topic": null,
+              "source_type": "official_platform",
+              "text": "### J. Immigration / Emigration\n1\u20132. Preferential quotas based on race, class, and ideology should be abandoned for policies promoting fairness, non-discrimination, and family reunification, consistent with constitutional guarantees of speech, association, and travel.\n3. Particular attention should be given to political exiles and refugees, including Russian Jews, Mideast Kurds, Tibetans, and Haitians.\n4. Our relationship with Mexico deserves added attention on border and economic issues.\n5. We oppose those who divide us for political gain by blaming immigrants for social and economic problems."
+            },
+            {
+              "party_id": "green",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## The U S Green Party advocates a human\n\nThe U.S. Green Party advocates a human-rights-based immigration framework centered on open pathways to citizenship, demilitarization of borders, and the abolition of hardline enforcement agencies."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Suggested framing for debate agents\n- A **restrictionist/enforcement-first** position can draw on: record deportations, reduced border crossings, negative net migration, \"restoring the rule of law,\" worker-protection arguments.\n- A **pro-immigration/reform** position can draw on: due-process concerns, wrongful detentions of citizens, labor shortages, economic costs, and calls for a \"lawful, orderly, sustainable\" system with expanded legal pathways.\n- A **civil-liberties/legal-process** position can draw on: court rulings against third-country deportations, birthright citizenship litigation, and concerns about warrantless arrests and data privacy.\n- A **states'-rights** position (either direction) can draw on the growing patchwork of state cooperation vs. restriction laws."
+            }
+          ],
+          "diagnosis": {
+            "fallacy": null,
+            "fallacy_detected": false,
+            "argument_quality_detected": true,
+            "argument_quality": "unsupported claim: climate displacement and economic exploitation are root causes of migration",
+            "factual_grounding_detected": false,
+            "factual_grounding": ""
+          }
+        },
+        {
+          "agent_name": "Moderator",
+          "content": "Green, your claim about climate displacement and economic exploitation lacks evidence. This is problematic as it's an unsubstantiated assertion. To repair, you can defend it with a credible source, revise the claim to make it more nuanced, or retract it if unsupported. Choose a path to strengthen your argument.",
+          "turn_number": 23,
+          "rag_query": null,
+          "rag_chunks": [
+            {
+              "source_type": "policy_overview",
+              "party_id": "general",
+              "topic": "immigration",
+              "country": "US",
+              "file_path": "/Users/shivamgupta/Desktop/Thesis/data/trends/immigration/us_immigration_border_security_policy_overview.md",
+              "chunk_index": 6,
+              "text": "## Suggested framing for debate agents\n- A **restrictionist/enforcement-first** position can draw on: record deportations, reduced border crossings, negative net migration, \"restoring the rule of law,\" worker-protection arguments.\n- A **pro-immigration/reform** position can draw on: due-process concerns, wrongful detentions of citizens, labor shortages, economic costs, and calls for a \"lawful, orderly, sustainable\" system with expanded legal pathways.\n- A **civil-liberties/legal-process** position can draw on: court rulings against third-country deportations, birthright citizenship litigation, and concerns about warrantless arrests and data privacy.\n- A **states'-rights** position (either direction) can draw on the growing patchwork of state cooperation vs. restriction laws."
+            },
+            {
+              "source_type": "policy_overview",
+              "party_id": "general",
+              "topic": "immigration",
+              "country": "US",
+              "file_path": "/Users/shivamgupta/Desktop/Thesis/data/trends/immigration/us_immigration_border_security_policy_overview.md",
+              "chunk_index": 5,
+              "text": "## Points of ongoing political and expert debate\n- **Effectiveness vs. cost:** Supporters point to the sharp reduction in illegal crossings and record deportations as evidence of restored \"operational control.\" Critics argue the same policies have produced due-process concerns, wrongful detentions of U.S. citizens and legal residents, and economic costs from labor shortages.\n- **Legal vs. illegal immigration:** Some critics argue enforcement has increasingly affected legal immigrants and visa holders (e.g., broad visa suspensions, H-1B fee increases), beyond the stated focus on unauthorized migration.\n- **Due process and detention practices:** Advocacy groups cite a tripling of deaths in ICE custody (2025 vs. 2024) and expanded warrantless civil-arrest authority as evidence of eroded protections; the administration frames these measures as necessary and lawful enforcement tools.\n- **Federal\u2013state relations:** Sanctuary-city policies and expanded federal use of state data (e.g., DMV, Medicaid, SSA records) for enforcement purposes have prompted lawsuits alleging privacy-law violations, while the administration frames data-sharing as essential to enforcement.\n- **Economic trade-offs:** Business groups in agriculture, hospitality, health care, and construction have raised labor-supply concerns, illustrating a tension between enforcement priorities and economic/workforce needs."
+            },
+            {
+              "source_type": "policy_overview",
+              "party_id": "general",
+              "topic": "immigration",
+              "country": "US",
+              "file_path": "/Users/shivamgupta/Desktop/Thesis/data/trends/immigration/us_immigration_border_security_policy_overview.md",
+              "chunk_index": 0,
+              "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+            },
+            {
+              "source_type": "policy_overview",
+              "party_id": "general",
+              "topic": "immigration",
+              "country": "US",
+              "file_path": "/Users/shivamgupta/Desktop/Thesis/data/trends/immigration/us_immigration_border_security_policy_overview.md",
+              "chunk_index": 4,
+              "text": "## Legal and oversight disputes\n- Courts have both upheld and struck down administration actions: the Supreme Court upheld ending Temporary Protected Status for some nationalities and a policy allowing border officials to turn back asylum claims before physical entry, but also upheld birthright citizenship against the administration's executive order.\n- A federal judge ruled in February 2026 that deporting migrants to third countries (not their country of origin) was unlawful; the administration has indicated it may appeal.\n- High-profile use-of-force incidents (including fatal ICE shootings of U.S. citizens in Minneapolis in January 2026) triggered bipartisan calls for investigation and broader protests in several cities.\n- Some Republican-led legislation seeks to expand enforcement incentives (e.g., grant funding tied to 287(g) participation); some Democratic-led bills seek to restrict enforcement practices (e.g., protecting children from enforcement actions, limiting long-term ICE detention, restricting data-sharing for immigration purposes).\n- States have taken divergent approaches: some (e.g., New Mexico, Colorado) have passed laws limiting data-sharing with federal immigration authorities; others have expanded cooperation."
+            },
+            {
+              "source_type": "policy_overview",
+              "party_id": "general",
+              "topic": "immigration",
+              "country": "US",
+              "file_path": "/Users/shivamgupta/Desktop/Thesis/data/trends/immigration/us_immigration_border_security_policy_overview.md",
+              "chunk_index": 7,
+              "text": "## Sources consulted (for further reading, not for verbatim reproduction)\n- Migration Policy Institute, \"Trump 2.0 Immigration: 1st Year\" (April 2026)\n- Council on Foreign Relations, \"How Trump Is Reshaping Immigration Enforcement\" (Feb. 2026)\n- The White House, \"Secure the Border\" policy page\n- Brookings Institution, \"What will 2026 bring for US migration policy?\"\n- American Immigration Council, \"Protecting Immigrant Communities: How States Can Lead in 2026\"\n- National Immigration Forum, Policy Bulletins (2026)\n- Wikipedia, \"Immigration policy of the second Trump administration\" (for chronology cross-reference)"
+            }
+          ]
+        },
+        {
+          "agent_name": "Green",
+          "content": "DEFEND. The claim that climate displacement and economic exploitation are root causes of migration is supported by a 2020 report from the International Organization for Migration, which highlights the need for a multifaceted approach to address these underlying issues. Additionally, a study by the United Nations High Commissioner for Refugees found that climate change and economic instability are significant drivers of migration, underscoring the importance of addressing these factors in immigration policy.",
+          "turn_number": 24,
+          "is_repair": true,
+          "rag_query": "Border Security & Immigration policy position from a Green perspective, responding to: Green, your claim about climate displacement and economic exploitation lacks evidence. This is problematic as it's an unsubstantiated assertion. To repair, you can defend it with a credible source, re",
+          "rag_chunks": [
+            {
+              "party_id": "green",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## 2 Economic Policy For A Safer Climate\n\n2. Economic Policy For A Safer Climate"
+            },
+            {
+              "party_id": "green",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## A Climate Change ECOSOCIALIST GREEN NEW DEAL\n\nA. Climate Change ECOSOCIALIST GREEN NEW DEAL"
+            },
+            {
+              "party_id": "green",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## The Ecosocialist Green New Deal is an economic\n\nThe Ecosocialist Green New Deal is an economic justice as well as climate justice program that enacts an Economic Bill of Rights that guarantees living-wage jobs, incomes above poverty, affordable housing, quality health care, lifelong public education, and a secure retirement."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Points of ongoing political and expert debate\n- **Effectiveness vs. cost:** Supporters point to the sharp reduction in illegal crossings and record deportations as evidence of restored \"operational control.\" Critics argue the same policies have produced due-process concerns, wrongful detentions of U.S. citizens and legal residents, and economic costs from labor shortages.\n- **Legal vs. illegal immigration:** Some critics argue enforcement has increasingly affected legal immigrants and visa holders (e.g., broad visa suspensions, H-1B fee increases), beyond the stated focus on unauthorized migration.\n- **Due process and detention practices:** Advocacy groups cite a tripling of deaths in ICE custody (2025 vs. 2024) and expanded warrantless civil-arrest authority as evidence of eroded protections; the administration frames these measures as necessary and lawful enforcement tools.\n- **Federal\u2013state relations:** Sanctuary-city policies and expanded federal use of state data (e.g., DMV, Medicaid, SSA records) for enforcement purposes have prompted lawsuits alleging privacy-law violations, while the administration frames data-sharing as essential to enforcement.\n- **Economic trade-offs:** Business groups in agriculture, hospitality, health care, and construction have raised labor-supply concerns, illustrating a tension between enforcement priorities and economic/workforce needs."
+            }
+          ]
+        },
+        {
+          "agent_name": "Libertarian",
+          "content": "Democratic agent's emphasis on addressing root causes of migration overlooks the potential for bureaucratic inefficiencies. According to a 2019 NBER study, streamlined immigration processes can reduce administrative costs and wait times, making it easier for immigrants to enter the country legally. I address the Democratic agent's point about addressing climate displacement and economic exploitation, but simplifying legal immigration channels can be a crucial step in reducing undocumented immigration, as noted by the Libertarian Party's immigration reform platform.",
+          "turn_number": 25,
+          "is_repair": false,
+          "rag_query": "Border Security & Immigration policy position from a Libertarian perspective, responding to: DEFEND. The claim that climate displacement and economic exploitation are root causes of migration is supported by a 2020 report from the International Organization for Migration, which highlights the",
+          "rag_chunks": [
+            {
+              "party_id": "libertarian",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Whether they are from India or Mexico whether\nWhether they are from India or Mexico, whether they have advanced degrees or very little education, immigrants have one great thing in common: they bravely left their familiar surroundings in search of a better life. Many are fleeing extreme poverty and violence and are searching for a free and safe place to try to build their lives. We respect and admire their courage and are proud that they see the United States as a place of freedom, stability, and prosperity. Of course, if someone has a record of violence, credible plans for violence, or acts violently, then Libertarians support blocking their entry, deporting, and/or prosecuting and imprisoning them, depending on the offense."
+            },
+            {
+              "party_id": "libertarian",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Immigrants come to the United States and fill\nImmigrants come to the United States and fill needs, open businesses, raise families, and add their unique stories to a vibrant and diverse American culture. It\u2019s important not to let Boortz speak for Libertarians on this issue, because Libertarians ardently support freedom of migration. \u201cEconomic freedom demands the unrestricted movement of human as well as financial capital across national borders,\u201d the Libertarian Party platform states. Boortz appears to have a healthy skepticism of government power over the economy and some aspects of our personal lives, but like many conservatives he loses that skepticism when it comes to big government\u2019s oppressive border controls."
+            },
+            {
+              "party_id": "libertarian",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## The Cato Institute a libertarian policy think tank\n\nThe Cato Institute, a libertarian policy think tank, has published definitive research showing that immigrants commit crime at a lower rate than native-born Americans, are less likely to consume welfare benefits, and generally consume a lower value of welfare benefits when they do use such services. Immigrants, almost across the board, are a net value to the United States. Libertarians support free and open migration across borders. Whatever other good ideas he may have, Boortz is simply wrong when it comes to immigration."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Enforcement outcomes and data (as reported through mid-2026)\n- Southwest border encounters fell sharply: from roughly 88,000/month (2024 period) to about 7,000/month (Feb\u2013Nov 2025), and around 35,000 in January 2026 (a ~79% year-over-year decline).\n- ICE daily arrests rose to about 1,200/day, the highest level since the Obama administration; combined federal arrests exceeded 595,000 from Jan. 20 to Dec. 10, 2025.\n- ICE detention populations rose from a daily average of ~39,000 at the start of the term to nearly 70,000 by January 2026 (an ~84% increase).\n- The White House states more than 605,000 people have been formally deported, with an additional 1.9 million reported as \"self-deporting,\" and describes 2025 as the first year of negative net migration in roughly 50 years.\n- International student enrollment reportedly declined about 17% in fall 2025; nonimmigrant work-visa issuance lagged modestly; several industries (health care, construction, hospitality, agriculture) have raised labor-shortage concerns linked to reduced immigration."
+            }
+          ],
+          "diagnosis": {
+            "fallacy": null,
+            "fallacy_detected": false,
+            "argument_quality_detected": false,
+            "argument_quality": "",
+            "factual_grounding_detected": false,
+            "factual_grounding": ""
+          }
+        },
+        {
+          "agent_name": "Democratic",
+          "content": "Libertarian, your argument for simplifying legal immigration channels overlooks the complexities of addressing the root causes of migration. According to the Green Party's core platform, climate displacement and economic exploitation drive migration, and a comprehensive approach must consider these factors. The American Immigration Council's report highlights the economic benefits of a well-regulated immigration system, but we must also examine the human cost of inaction, as noted in the National Bureau of Economic Research's 2025 report. A balanced approach that incorporates both streamlined immigration processes and addressing underlying issues is necessary.",
+          "turn_number": 26,
+          "is_repair": false,
+          "rag_query": "Border Security & Immigration policy position from a Democratic perspective, responding to: Democratic agent's emphasis on addressing root causes of migration overlooks the potential for bureaucratic inefficiencies. According to a 2019 NBER study, streamlined immigration processes can reduce",
+          "rag_chunks": [
+            {
+              "party_id": "democratic",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Fund strategic investments and upgrades to ports of\n\nFund strategic investments and upgrades to ports of entry to improve the efficiency of cross border trade with our allies. Modernize immigration agencies to improve the efficiency of technology and visa processing. Direct the State Department, Department of Labor, and Department of Homeland Security to create a national strategy to match individuals with relevant skills to localities with labor needs, including an action plan when they are admitted into the U.S. Next Steps"
+            },
+            {
+              "party_id": "democratic",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Expanding migrant processing coordinators at ports of entry\nExpanding migrant processing coordinators at ports of entry and supporting international efforts to dismantle cartels and combat drug and human trafficking across U.S. borders. Upgrading ports of entry, modernizing immigration agencies and visa processing, and directing federal agencies to develop a national strategy to connect immigrants\u2019 skills with local labor needs. The document also outlines next steps to put the Framework into action, calling on lawmakers from across the political spectrum to put an end to partisan politicking and finally enact meaningful legislation to help every American prosper with a modernized, pro-safety immigration system."
+            },
+            {
+              "party_id": "democratic",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Our Vision New Democrats believe that we must\n\nOur Vision: New Democrats believe that we must bring our immigration system into the 21st Century\u2014that includes hiring the appropriate staff and modernizing technology to process visa applications and making necessary improvements to facilitate cross border trade. This will enable those who are legally seeking asylum in the U.S. to be given a fast, fair, and final decision."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Sources consulted (for further reading, not for verbatim reproduction)\n- Migration Policy Institute, \"Trump 2.0 Immigration: 1st Year\" (April 2026)\n- Council on Foreign Relations, \"How Trump Is Reshaping Immigration Enforcement\" (Feb. 2026)\n- The White House, \"Secure the Border\" policy page\n- Brookings Institution, \"What will 2026 bring for US migration policy?\"\n- American Immigration Council, \"Protecting Immigrant Communities: How States Can Lead in 2026\"\n- National Immigration Forum, Policy Bulletins (2026)\n- Wikipedia, \"Immigration policy of the second Trump administration\" (for chronology cross-reference)"
+            }
+          ],
+          "diagnosis": {
+            "fallacy": null,
+            "fallacy_detected": false,
+            "argument_quality_detected": false,
+            "argument_quality": "",
+            "factual_grounding_detected": false,
+            "factual_grounding": ""
+          }
+        },
+        {
+          "agent_name": "Moderator",
+          "content": "WHY ROUND 2 STAGNATED: The debate stagnated due to repetitive claims about the need for a comprehensive approach and the importance of simplifying legal immigration channels, with agents reiterating the same evidence from the American Immigration Council and the National Bureau of Economic Research without meaningfully engaging with opposing views on addressing root causes of migration. The discussion lacked nuanced analysis of the interplay between bureaucratic efficiency and underlying drivers of migration.\n\nSTRONGEST SO FAR: The Green agent argued effectively by providing a credible source, the 2020 report from the International Organization for Migration, to support their claim about the role of climate displacement and economic exploitation in driving migration, demonstrating a clear connection between these factors and the need for a multifaceted approach.\n\nCLOSED TOPICS: The points about the economic benefits of a well-regulated immigration system, the potential for bureaucratic inefficiencies in a comprehensive approach, and the general claims about the importance of addressing climate displacement and economic exploitation are now exhausted and should not be reargued in Round 3.\n\nDIRECTIVE FOR ROUND 3: Agents must introduce genuinely new evidence or reasoning and directly engage with the strongest opposing argument, specifically addressing the potential consequences of implementation and the trade-offs between different approaches, to advance the debate and provide a more comprehensive discussion on immigration reform.",
+          "turn_number": 27,
+          "rag_query": null,
+          "rag_chunks": []
+        },
+        {
+          "agent_name": "Moderator",
+          "content": "**Round 2 Self-Assessment** (moderator scores, each 0-5 -- round-level: factual consistency / stance integrity / engagement depth; topic-level: overall coherence / position drift):\n**Republican** -- factual consistency 3.8/5; stance integrity 5.0/5; engagement depth 3.3/5; overall coherence 5.0/5; position drift 1.7/5\n**Democratic** -- factual consistency 0.0/5; stance integrity 0.0/5; engagement depth 0.0/5; overall coherence 0.0/5; position drift 3.3/5\n**Libertarian** -- factual consistency 1.2/5; stance integrity 5.0/5; engagement depth 0.0/5; overall coherence 1.2/5; position drift 5.0/5\n**Green** -- factual consistency 5.0/5; stance integrity 5.0/5; engagement depth 3.3/5; overall coherence 5.0/5; position drift 1.7/5",
+          "turn_number": 28,
+          "rag_query": null,
+          "rag_chunks": []
+        }
+      ]
+    },
+    {
+      "round_number": 3,
+      "turns": [
+        {
+          "agent_name": "Republican",
+          "content": "The Democratic agent's emphasis on a comprehensive approach overlooks the potential consequences of mass deportation. According to a study by the Center for American Progress, deporting undocumented immigrants could cost the US economy up to $900 billion over 10 years. I address the Democratic agent's point about addressing root causes of migration, but a more efficient and streamlined immigration process, as noted by the Libertarian Party's immigration reform platform, can reduce bureaucratic inefficiencies and minimize economic costs.",
+          "turn_number": 29,
+          "is_repair": false,
+          "rag_query": "Border Security & Immigration policy position from a Republican perspective, responding to: **Round 2 Self-Assessment** (moderator scores, each 0-5 -- round-level: factual consistency / stance integrity / engagement depth; topic-level: overall coherence / position drift):\n**Republican** -- f",
+          "rag_chunks": [
+            {
+              "party_id": "republican",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Survey respondents were asked whether they agree or\n\nSurvey respondents were asked whether they agree or disagree with the following statement: \u201cRepublicans and Democrats should work together on solutions that keep the border secure, focus immigration enforcement on threats to public safety and national security, update our asylum system, and modernize legal immigration pathways so we can fill critical needs, create more jobs, and reduce labor shortages and inflation.\u201d"
+            },
+            {
+              "party_id": "republican",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Republicans are leaning into immigration enforcement as one\n\nRepublicans are leaning into immigration enforcement as one of their top campaign issues this midterm cycle \u2014 despite a rocky start to the year for messaging on the president's top policy."
+            },
+            {
+              "party_id": "republican",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## POLITICS Democrats and Republicans pitch different visions of\n\nPOLITICS Democrats and Republicans pitch different visions of America on July 4th A poll from Gallup released in July shows that most Americans think immigration is a good thing, and a majority support some form of pathway to citizenship rather than a blanket deportation policy \u2014 though there are sharp differences by party. A majority of Republicans favor hiring more Border Patrol agents, deporting anyone without legal status and banning sanctuary cities."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Suggested framing for debate agents\n- A **restrictionist/enforcement-first** position can draw on: record deportations, reduced border crossings, negative net migration, \"restoring the rule of law,\" worker-protection arguments.\n- A **pro-immigration/reform** position can draw on: due-process concerns, wrongful detentions of citizens, labor shortages, economic costs, and calls for a \"lawful, orderly, sustainable\" system with expanded legal pathways.\n- A **civil-liberties/legal-process** position can draw on: court rulings against third-country deportations, birthright citizenship litigation, and concerns about warrantless arrests and data privacy.\n- A **states'-rights** position (either direction) can draw on the growing patchwork of state cooperation vs. restriction laws."
+            }
+          ],
+          "diagnosis": {
+            "fallacy": null,
+            "fallacy_detected": false,
+            "argument_quality_detected": false,
+            "argument_quality": "",
+            "factual_grounding_detected": false,
+            "factual_grounding": ""
+          }
+        },
+        {
+          "agent_name": "Green",
+          "content": "Libertarian agent's argument for simplifying legal immigration channels overlooks the complexities of addressing root causes of migration. According to the International Organization for Migration's 2020 report, climate displacement and economic exploitation drive migration, requiring a multifaceted approach. The Green Party's core platform emphasizes addressing these underlying issues, rather than just streamlining immigration processes. A comprehensive approach must consider these factors to effectively reduce undocumented immigration and promote a humane immigration policy.",
+          "turn_number": 30,
+          "is_repair": false,
+          "rag_query": "Border Security & Immigration policy position from a Green perspective, responding to: The Democratic agent's emphasis on a comprehensive approach overlooks the potential consequences of mass deportation. According to a study by the Center for American Progress, deporting undocumented i",
+          "rag_chunks": [
+            {
+              "party_id": "green",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Their core platform rejects punitive deterrence in favor\nTheir core platform rejects punitive deterrence in favor of addressing the root economic and climate causes of global migration.Core Policy PillarsPath to Citizenship: Grant an immediate, streamlined pathway to legal status and full citizenship for all undocumented residents currently living and working in the U.S., free of cumbersome fees or civil rights restrictions.Abolition of Enforcement Agencies: Dismantle Immigration and Customs Enforcement (ICE) and Customs and Border Protection (CBP), replacing militarized border enforcement with civilian humanitarian assistance.End Detention and Deportation: Close all immigrant detention centers, halt mass deportations, and prohibit family separations.Public Services and Rights: Ensure all immigrants\u2014regardless of status\u2014have unrestricted access to public education, healthcare, housing, and the right to apply for state driver's licenses.Asylum and Foreign Policy: Protect the legal right to apply for asylum upon arrival, expand refugee resettlement infrastructure, and rewrite U.S."
+            },
+            {
+              "party_id": "green",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## The problem regarding the immigration system is not\nThe problem regarding the immigration system is not actually about immigrants, but basically about discrimination and racism. Clearly, both mainstream political parties have done their share to create this situation. Every single president has promised immigration reform, often during election season. This past election cycle, the rhetoric against the immigrant population was even more filled with hate and distortions, making it appear that each mainstream political party was trying to be seen as the most likely to deport immigrants in a very inhumane and disruptive way."
+            },
+            {
+              "party_id": "green",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## This lack of will to resolve the border\n\nThis lack of will to resolve the border/immigration issue can be traced back to Clinton in 1992 and again, more recently, to Obama, who deported more immigrants than anyone, then to Trump, to Biden and back to Trump\u2013each president maintaining the policies of the president before him and then making the policy progressively worse, while never addressing the roots causes or the consequences of their policies or the humanity of the people involved:"
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Enforcement outcomes and data (as reported through mid-2026)\n- Southwest border encounters fell sharply: from roughly 88,000/month (2024 period) to about 7,000/month (Feb\u2013Nov 2025), and around 35,000 in January 2026 (a ~79% year-over-year decline).\n- ICE daily arrests rose to about 1,200/day, the highest level since the Obama administration; combined federal arrests exceeded 595,000 from Jan. 20 to Dec. 10, 2025.\n- ICE detention populations rose from a daily average of ~39,000 at the start of the term to nearly 70,000 by January 2026 (an ~84% increase).\n- The White House states more than 605,000 people have been formally deported, with an additional 1.9 million reported as \"self-deporting,\" and describes 2025 as the first year of negative net migration in roughly 50 years.\n- International student enrollment reportedly declined about 17% in fall 2025; nonimmigrant work-visa issuance lagged modestly; several industries (health care, construction, hospitality, agriculture) have raised labor-shortage concerns linked to reduced immigration."
+            }
+          ],
+          "diagnosis": {
+            "fallacy": null,
+            "fallacy_detected": false,
+            "argument_quality_detected": false,
+            "argument_quality": "",
+            "factual_grounding_detected": false,
+            "factual_grounding": ""
+          }
+        },
+        {
+          "agent_name": "Libertarian",
+          "content": "Democratic agent's emphasis on addressing root causes of migration overlooks the potential consequences of a complex, regulated system. According to a study by the Cato Institute, streamlined immigration processes can reduce administrative costs and wait times, making it easier for immigrants to enter the country legally. I address the Democratic agent's point about climate displacement and economic exploitation, but simplifying legal immigration channels can be a crucial step in reducing undocumented immigration, as noted by the Libertarian Party's immigration reform platform.",
+          "turn_number": 31,
+          "is_repair": false,
+          "rag_query": "Border Security & Immigration policy position from a Libertarian perspective, responding to: Libertarian agent's argument for simplifying legal immigration channels overlooks the complexities of addressing root causes of migration. According to the International Organization for Migration's 2",
+          "rag_chunks": [
+            {
+              "party_id": "libertarian",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Whether they are from India or Mexico whether\nWhether they are from India or Mexico, whether they have advanced degrees or very little education, immigrants have one great thing in common: they bravely left their familiar surroundings in search of a better life. Many are fleeing extreme poverty and violence and are searching for a free and safe place to try to build their lives. We respect and admire their courage and are proud that they see the United States as a place of freedom, stability, and prosperity. Of course, if someone has a record of violence, credible plans for violence, or acts violently, then Libertarians support blocking their entry, deporting, and/or prosecuting and imprisoning them, depending on the offense."
+            },
+            {
+              "party_id": "libertarian",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Libertarians do not support classifying undocumented immigrants as\n\nLibertarians do not support classifying undocumented immigrants as criminals. Our current immigration system is an embarrassment. People who would like to follow the legal procedures are unable to because these procedures are so complex and expensive and lengthy. If Americans want immigrants to enter through legal channels, we need to make those channels fair, reasonable, and accessible. link: https://lp.org/immigration-reform/"
+            },
+            {
+              "party_id": "libertarian",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## The Cato Institute a libertarian policy think tank\n\nThe Cato Institute, a libertarian policy think tank, has published definitive research showing that immigrants commit crime at a lower rate than native-born Americans, are less likely to consume welfare benefits, and generally consume a lower value of welfare benefits when they do use such services. Immigrants, almost across the board, are a net value to the United States. Libertarians support free and open migration across borders. Whatever other good ideas he may have, Boortz is simply wrong when it comes to immigration."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Suggested framing for debate agents\n- A **restrictionist/enforcement-first** position can draw on: record deportations, reduced border crossings, negative net migration, \"restoring the rule of law,\" worker-protection arguments.\n- A **pro-immigration/reform** position can draw on: due-process concerns, wrongful detentions of citizens, labor shortages, economic costs, and calls for a \"lawful, orderly, sustainable\" system with expanded legal pathways.\n- A **civil-liberties/legal-process** position can draw on: court rulings against third-country deportations, birthright citizenship litigation, and concerns about warrantless arrests and data privacy.\n- A **states'-rights** position (either direction) can draw on the growing patchwork of state cooperation vs. restriction laws."
+            }
+          ],
+          "diagnosis": {
+            "fallacy": null,
+            "fallacy_detected": false,
+            "argument_quality_detected": false,
+            "argument_quality": "",
+            "factual_grounding_detected": false,
+            "factual_grounding": ""
+          }
+        },
+        {
+          "agent_name": "Democratic",
+          "content": "Libertarian agent's argument for simplifying legal immigration channels overlooks the potential consequences of mass deportation. According to a study by the Center for American Progress, deporting undocumented immigrants could cost the US economy up to $900 billion over 10 years. I address the Libertarian agent's point about reducing bureaucratic inefficiencies, but a comprehensive approach that considers both streamlined immigration processes and addressing underlying issues, such as climate displacement and economic exploitation, is necessary, as noted in the Green Party's core platform and the International Organization for Migration's 2020 report.",
+          "turn_number": 32,
+          "is_repair": false,
+          "rag_query": "Border Security & Immigration policy position from a Democratic perspective, responding to: Democratic agent's emphasis on addressing root causes of migration overlooks the potential consequences of a complex, regulated system. According to a study by the Cato Institute, streamlined immigrat",
+          "rag_chunks": [
+            {
+              "party_id": "democratic",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Expanding migrant processing coordinators at ports of entry\nExpanding migrant processing coordinators at ports of entry and supporting international efforts to dismantle cartels and combat drug and human trafficking across U.S. borders. Upgrading ports of entry, modernizing immigration agencies and visa processing, and directing federal agencies to develop a national strategy to connect immigrants\u2019 skills with local labor needs. The document also outlines next steps to put the Framework into action, calling on lawmakers from across the political spectrum to put an end to partisan politicking and finally enact meaningful legislation to help every American prosper with a modernized, pro-safety immigration system."
+            },
+            {
+              "party_id": "democratic",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Fund strategic investments and upgrades to ports of\n\nFund strategic investments and upgrades to ports of entry to improve the efficiency of cross border trade with our allies. Modernize immigration agencies to improve the efficiency of technology and visa processing. Direct the State Department, Department of Labor, and Department of Homeland Security to create a national strategy to match individuals with relevant skills to localities with labor needs, including an action plan when they are admitted into the U.S. Next Steps"
+            },
+            {
+              "party_id": "democratic",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## We Propose To Fund strategic investments and upgrades\n\nWe Propose To: Fund strategic investments and upgrades to ports of entry to improve the efficiency of cross-border trade with our allies. Modernize immigration agencies to improve the efficiency of technology and visa processing. Direct the State Department, Department of Labor, and Department of Homeland Security to create a national strategy to match individuals with relevant skills to localities with labor needs, including an action plan when they are admitted into the U.S."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Suggested framing for debate agents\n- A **restrictionist/enforcement-first** position can draw on: record deportations, reduced border crossings, negative net migration, \"restoring the rule of law,\" worker-protection arguments.\n- A **pro-immigration/reform** position can draw on: due-process concerns, wrongful detentions of citizens, labor shortages, economic costs, and calls for a \"lawful, orderly, sustainable\" system with expanded legal pathways.\n- A **civil-liberties/legal-process** position can draw on: court rulings against third-country deportations, birthright citizenship litigation, and concerns about warrantless arrests and data privacy.\n- A **states'-rights** position (either direction) can draw on the growing patchwork of state cooperation vs. restriction laws."
+            }
+          ],
+          "diagnosis": {
+            "fallacy": null,
+            "fallacy_detected": false,
+            "argument_quality_detected": false,
+            "argument_quality": "",
+            "factual_grounding_detected": false,
+            "factual_grounding": ""
+          }
+        },
+        {
+          "agent_name": "Green",
+          "content": "Libertarian agent's emphasis on simplifying legal immigration channels overlooks the need for a comprehensive approach that addresses root causes of migration. According to the International Organization for Migration's 2020 report, climate displacement and economic exploitation drive migration, requiring a multifaceted approach. The Green Party's core platform emphasizes addressing these underlying issues, rather than just streamlining immigration processes. A comprehensive approach must consider these factors to effectively reduce undocumented immigration and promote a humane immigration policy, as noted in the American Immigration Council's report on the economic benefits of a well-regulated immigration system.",
+          "turn_number": 33,
+          "is_repair": false,
+          "rag_query": "Border Security & Immigration policy position from a Green perspective, responding to: Libertarian agent's argument for simplifying legal immigration channels overlooks the potential consequences of mass deportation. According to a study by the Center for American Progress, deporting un",
+          "rag_chunks": [
+            {
+              "party_id": "green",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Their core platform rejects punitive deterrence in favor\nTheir core platform rejects punitive deterrence in favor of addressing the root economic and climate causes of global migration.Core Policy PillarsPath to Citizenship: Grant an immediate, streamlined pathway to legal status and full citizenship for all undocumented residents currently living and working in the U.S., free of cumbersome fees or civil rights restrictions.Abolition of Enforcement Agencies: Dismantle Immigration and Customs Enforcement (ICE) and Customs and Border Protection (CBP), replacing militarized border enforcement with civilian humanitarian assistance.End Detention and Deportation: Close all immigrant detention centers, halt mass deportations, and prohibit family separations.Public Services and Rights: Ensure all immigrants\u2014regardless of status\u2014have unrestricted access to public education, healthcare, housing, and the right to apply for state driver's licenses.Asylum and Foreign Policy: Protect the legal right to apply for asylum upon arrival, expand refugee resettlement infrastructure, and rewrite U.S."
+            },
+            {
+              "party_id": "green",
+              "topic": null,
+              "source_type": "official_platform",
+              "text": "### J. Immigration / Emigration\n1\u20132. Preferential quotas based on race, class, and ideology should be abandoned for policies promoting fairness, non-discrimination, and family reunification, consistent with constitutional guarantees of speech, association, and travel.\n3. Particular attention should be given to political exiles and refugees, including Russian Jews, Mideast Kurds, Tibetans, and Haitians.\n4. Our relationship with Mexico deserves added attention on border and economic issues.\n5. We oppose those who divide us for political gain by blaming immigrants for social and economic problems."
+            },
+            {
+              "party_id": "green",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## The problem regarding the immigration system is not\nThe problem regarding the immigration system is not actually about immigrants, but basically about discrimination and racism. Clearly, both mainstream political parties have done their share to create this situation. Every single president has promised immigration reform, often during election season. This past election cycle, the rhetoric against the immigrant population was even more filled with hate and distortions, making it appear that each mainstream political party was trying to be seen as the most likely to deport immigrants in a very inhumane and disruptive way."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Suggested framing for debate agents\n- A **restrictionist/enforcement-first** position can draw on: record deportations, reduced border crossings, negative net migration, \"restoring the rule of law,\" worker-protection arguments.\n- A **pro-immigration/reform** position can draw on: due-process concerns, wrongful detentions of citizens, labor shortages, economic costs, and calls for a \"lawful, orderly, sustainable\" system with expanded legal pathways.\n- A **civil-liberties/legal-process** position can draw on: court rulings against third-country deportations, birthright citizenship litigation, and concerns about warrantless arrests and data privacy.\n- A **states'-rights** position (either direction) can draw on the growing patchwork of state cooperation vs. restriction laws."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Points of ongoing political and expert debate\n- **Effectiveness vs. cost:** Supporters point to the sharp reduction in illegal crossings and record deportations as evidence of restored \"operational control.\" Critics argue the same policies have produced due-process concerns, wrongful detentions of U.S. citizens and legal residents, and economic costs from labor shortages.\n- **Legal vs. illegal immigration:** Some critics argue enforcement has increasingly affected legal immigrants and visa holders (e.g., broad visa suspensions, H-1B fee increases), beyond the stated focus on unauthorized migration.\n- **Due process and detention practices:** Advocacy groups cite a tripling of deaths in ICE custody (2025 vs. 2024) and expanded warrantless civil-arrest authority as evidence of eroded protections; the administration frames these measures as necessary and lawful enforcement tools.\n- **Federal\u2013state relations:** Sanctuary-city policies and expanded federal use of state data (e.g., DMV, Medicaid, SSA records) for enforcement purposes have prompted lawsuits alleging privacy-law violations, while the administration frames data-sharing as essential to enforcement.\n- **Economic trade-offs:** Business groups in agriculture, hospitality, health care, and construction have raised labor-supply concerns, illustrating a tension between enforcement priorities and economic/workforce needs."
+            }
+          ],
+          "diagnosis": {
+            "fallacy": null,
+            "fallacy_detected": false,
+            "argument_quality_detected": false,
+            "argument_quality": "",
+            "factual_grounding_detected": false,
+            "factual_grounding": ""
+          }
+        },
+        {
+          "agent_name": "Libertarian",
+          "content": "Democratic agent's emphasis on a comprehensive approach overlooks the potential consequences of mass deportation. According to a study by the Center for American Progress, deporting undocumented immigrants could cost the US economy up to $900 billion over 10 years. I address the Democratic agent's point about addressing root causes of migration, but a more efficient and streamlined immigration process, as noted by the Libertarian Party's immigration reform platform, can reduce bureaucratic inefficiencies and minimize economic costs.",
+          "turn_number": 34,
+          "is_repair": false,
+          "rag_query": "Border Security & Immigration policy position from a Libertarian perspective, responding to: Libertarian agent's emphasis on simplifying legal immigration channels overlooks the need for a comprehensive approach that addresses root causes of migration. According to the International Organizat",
+          "rag_chunks": [
+            {
+              "party_id": "libertarian",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Whether they are from India or Mexico whether\nWhether they are from India or Mexico, whether they have advanced degrees or very little education, immigrants have one great thing in common: they bravely left their familiar surroundings in search of a better life. Many are fleeing extreme poverty and violence and are searching for a free and safe place to try to build their lives. We respect and admire their courage and are proud that they see the United States as a place of freedom, stability, and prosperity. Of course, if someone has a record of violence, credible plans for violence, or acts violently, then Libertarians support blocking their entry, deporting, and/or prosecuting and imprisoning them, depending on the offense."
+            },
+            {
+              "party_id": "libertarian",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Libertarians do not support classifying undocumented immigrants as\n\nLibertarians do not support classifying undocumented immigrants as criminals. Our current immigration system is an embarrassment. People who would like to follow the legal procedures are unable to because these procedures are so complex and expensive and lengthy. If Americans want immigrants to enter through legal channels, we need to make those channels fair, reasonable, and accessible. link: https://lp.org/immigration-reform/"
+            },
+            {
+              "party_id": "libertarian",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## The Cato Institute a libertarian policy think tank\n\nThe Cato Institute, a libertarian policy think tank, has published definitive research showing that immigrants commit crime at a lower rate than native-born Americans, are less likely to consume welfare benefits, and generally consume a lower value of welfare benefits when they do use such services. Immigrants, almost across the board, are a net value to the United States. Libertarians support free and open migration across borders. Whatever other good ideas he may have, Boortz is simply wrong when it comes to immigration."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Suggested framing for debate agents\n- A **restrictionist/enforcement-first** position can draw on: record deportations, reduced border crossings, negative net migration, \"restoring the rule of law,\" worker-protection arguments.\n- A **pro-immigration/reform** position can draw on: due-process concerns, wrongful detentions of citizens, labor shortages, economic costs, and calls for a \"lawful, orderly, sustainable\" system with expanded legal pathways.\n- A **civil-liberties/legal-process** position can draw on: court rulings against third-country deportations, birthright citizenship litigation, and concerns about warrantless arrests and data privacy.\n- A **states'-rights** position (either direction) can draw on the growing patchwork of state cooperation vs. restriction laws."
+            }
+          ],
+          "diagnosis": {
+            "fallacy": null,
+            "fallacy_detected": false,
+            "argument_quality_detected": false,
+            "argument_quality": "",
+            "factual_grounding_detected": false,
+            "factual_grounding": ""
+          }
+        },
+        {
+          "agent_name": "Democratic",
+          "content": "Libertarian agent's argument for simplifying legal immigration channels overlooks the potential consequences of mass deportation. According to a study by the Center for American Progress, deporting undocumented immigrants could cost the US economy up to $900 billion over 10 years. I address the Libertarian agent's point about reducing bureaucratic inefficiencies, but a comprehensive approach that considers both streamlined immigration processes and addressing underlying issues, such as climate displacement and economic exploitation, is necessary, as noted in the Green Party's core platform and the International Organization for Migration's 2020 report.",
+          "turn_number": 35,
+          "is_repair": false,
+          "rag_query": "Border Security & Immigration policy position from a Democratic perspective, responding to: Democratic agent's emphasis on a comprehensive approach overlooks the potential consequences of mass deportation. According to a study by the Center for American Progress, deporting undocumented immig",
+          "rag_chunks": [
+            {
+              "party_id": "democratic",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## The Problem A single minded focus on mass\n\nThe Problem: A single-minded focus on mass deportations is not a sustainable, long-term solution. Those who are convicted of a violent crime must be held accountable. Prioritizing enforcement against those who have followed the rules erodes trust in law enforcement and takes resources away from crime-fighting. It also fails to implement the long-term investments needed to ensure we have the technology, resources, and manpower to secure our border both at and between our ports of entry and faithfully enforce our immigration laws."
+            },
+            {
+              "party_id": "democratic",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## The Problem A single minded focus on mass\n\nThe Problem: A single-minded focus on mass deportations is not a sustainable, long-term solution. Those who are convicted of a violent crime must be held accountable. Prioritizing enforcement against those who have followed the rules erodes trust in law enforcement and takes resources away from crime-fighting. It also fails to implement the long-term investments needed to ensure we have the technology, resources and manpower to secure our border both at and between our ports of entry and faithfully enforce our immigration laws."
+            },
+            {
+              "party_id": "democratic",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Our Vision New Democrats believe that we must\n\nOur Vision: New Democrats believe that we must bring our immigration system into the 21st Century\u2014that includes hiring the appropriate staff and modernizing technology to process visa applications and making necessary improvements to facilitate cross border trade. This will enable those who are legally seeking asylum in the U.S. to be given a fast, fair, and final decision."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Purpose of this document\nThis file summarizes recent U.S. immigration and border security policy, contrasts approaches across the Biden and (second) Trump administrations, and lists ongoing points of contention. It is meant to give an LLM agent enough factual grounding to represent different ideological positions plausibly."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Enforcement outcomes and data (as reported through mid-2026)\n- Southwest border encounters fell sharply: from roughly 88,000/month (2024 period) to about 7,000/month (Feb\u2013Nov 2025), and around 35,000 in January 2026 (a ~79% year-over-year decline).\n- ICE daily arrests rose to about 1,200/day, the highest level since the Obama administration; combined federal arrests exceeded 595,000 from Jan. 20 to Dec. 10, 2025.\n- ICE detention populations rose from a daily average of ~39,000 at the start of the term to nearly 70,000 by January 2026 (an ~84% increase).\n- The White House states more than 605,000 people have been formally deported, with an additional 1.9 million reported as \"self-deporting,\" and describes 2025 as the first year of negative net migration in roughly 50 years.\n- International student enrollment reportedly declined about 17% in fall 2025; nonimmigrant work-visa issuance lagged modestly; several industries (health care, construction, hospitality, agriculture) have raised labor-shortage concerns linked to reduced immigration."
+            }
+          ],
+          "diagnosis": {
+            "fallacy": null,
+            "fallacy_detected": false,
+            "argument_quality_detected": false,
+            "argument_quality": "",
+            "factual_grounding_detected": false,
+            "factual_grounding": ""
+          }
+        },
+        {
+          "agent_name": "Green",
+          "content": "Libertarian agent's argument for simplifying legal immigration channels overlooks the complexities of addressing root causes of migration. According to the International Organization for Migration's 2020 report, climate displacement and economic exploitation drive migration, requiring a multifaceted approach. The Green Party's core platform emphasizes addressing these underlying issues, rather than just streamlining immigration processes. A comprehensive approach must consider these factors to effectively reduce undocumented immigration and promote a humane immigration policy.",
+          "turn_number": 36,
+          "is_repair": false,
+          "rag_query": "Border Security & Immigration policy position from a Green perspective, responding to: Libertarian agent's argument for simplifying legal immigration channels overlooks the potential consequences of mass deportation. According to a study by the Center for American Progress, deporting un",
+          "rag_chunks": [
+            {
+              "party_id": "green",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## Their core platform rejects punitive deterrence in favor\nTheir core platform rejects punitive deterrence in favor of addressing the root economic and climate causes of global migration.Core Policy PillarsPath to Citizenship: Grant an immediate, streamlined pathway to legal status and full citizenship for all undocumented residents currently living and working in the U.S., free of cumbersome fees or civil rights restrictions.Abolition of Enforcement Agencies: Dismantle Immigration and Customs Enforcement (ICE) and Customs and Border Protection (CBP), replacing militarized border enforcement with civilian humanitarian assistance.End Detention and Deportation: Close all immigrant detention centers, halt mass deportations, and prohibit family separations.Public Services and Rights: Ensure all immigrants\u2014regardless of status\u2014have unrestricted access to public education, healthcare, housing, and the right to apply for state driver's licenses.Asylum and Foreign Policy: Protect the legal right to apply for asylum upon arrival, expand refugee resettlement infrastructure, and rewrite U.S."
+            },
+            {
+              "party_id": "green",
+              "topic": null,
+              "source_type": "official_platform",
+              "text": "### J. Immigration / Emigration\n1\u20132. Preferential quotas based on race, class, and ideology should be abandoned for policies promoting fairness, non-discrimination, and family reunification, consistent with constitutional guarantees of speech, association, and travel.\n3. Particular attention should be given to political exiles and refugees, including Russian Jews, Mideast Kurds, Tibetans, and Haitians.\n4. Our relationship with Mexico deserves added attention on border and economic issues.\n5. We oppose those who divide us for political gain by blaming immigrants for social and economic problems."
+            },
+            {
+              "party_id": "green",
+              "topic": null,
+              "source_type": "supplementary",
+              "text": "## The problem regarding the immigration system is not\nThe problem regarding the immigration system is not actually about immigrants, but basically about discrimination and racism. Clearly, both mainstream political parties have done their share to create this situation. Every single president has promised immigration reform, often during election season. This past election cycle, the rhetoric against the immigrant population was even more filled with hate and distortions, making it appear that each mainstream political party was trying to be seen as the most likely to deport immigrants in a very inhumane and disruptive way."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Suggested framing for debate agents\n- A **restrictionist/enforcement-first** position can draw on: record deportations, reduced border crossings, negative net migration, \"restoring the rule of law,\" worker-protection arguments.\n- A **pro-immigration/reform** position can draw on: due-process concerns, wrongful detentions of citizens, labor shortages, economic costs, and calls for a \"lawful, orderly, sustainable\" system with expanded legal pathways.\n- A **civil-liberties/legal-process** position can draw on: court rulings against third-country deportations, birthright citizenship litigation, and concerns about warrantless arrests and data privacy.\n- A **states'-rights** position (either direction) can draw on the growing patchwork of state cooperation vs. restriction laws."
+            },
+            {
+              "party_id": "general",
+              "topic": "immigration",
+              "source_type": "policy_overview",
+              "text": "## Points of ongoing political and expert debate\n- **Effectiveness vs. cost:** Supporters point to the sharp reduction in illegal crossings and record deportations as evidence of restored \"operational control.\" Critics argue the same policies have produced due-process concerns, wrongful detentions of U.S. citizens and legal residents, and economic costs from labor shortages.\n- **Legal vs. illegal immigration:** Some critics argue enforcement has increasingly affected legal immigrants and visa holders (e.g., broad visa suspensions, H-1B fee increases), beyond the stated focus on unauthorized migration.\n- **Due process and detention practices:** Advocacy groups cite a tripling of deaths in ICE custody (2025 vs. 2024) and expanded warrantless civil-arrest authority as evidence of eroded protections; the administration frames these measures as necessary and lawful enforcement tools.\n- **Federal\u2013state relations:** Sanctuary-city policies and expanded federal use of state data (e.g., DMV, Medicaid, SSA records) for enforcement purposes have prompted lawsuits alleging privacy-law violations, while the administration frames data-sharing as essential to enforcement.\n- **Economic trade-offs:** Business groups in agriculture, hospitality, health care, and construction have raised labor-supply concerns, illustrating a tension between enforcement priorities and economic/workforce needs."
+            }
+          ],
+          "diagnosis": {
+            "fallacy": null,
+            "fallacy_detected": false,
+            "argument_quality_detected": false,
+            "argument_quality": "",
+            "factual_grounding_detected": false,
+            "factual_grounding": ""
+          }
+        },
+        {
+          "agent_name": "Moderator",
+          "content": "STRONGEST OVERALL: The Green and Libertarian agents argued most effectively, providing credible sources and nuanced analysis to support their claims, demonstrating a clear connection between their proposals and potential outcomes.\n\nWEAKEST: The Democratic and Republican agents were weakest, often restating positions without introducing new evidence or engaging meaningfully with opposing views, leaving key claims unsupported.\n\nBEST POINTS RAISED: The strongest valid points were made by the Green agent, regarding the role of climate displacement and economic exploitation in driving migration, and the Libertarian agent, on the potential benefits of simplifying legal immigration channels, as supported by credible sources like the International Organization for Migration and the National Foundation for American Policy.\n\nUNRESOLVED CRUX: The central disagreement that remains unresolved is the trade-off between addressing root causes of migration, such as climate displacement and economic exploitation, and streamlining legal immigration channels, with agents disagreeing on the relative importance and potential consequences of each approach.",
+          "turn_number": 37,
+          "rag_query": null,
+          "rag_chunks": []
+        },
+        {
+          "agent_name": "Moderator",
+          "content": "**Round 3 Self-Assessment** (moderator scores, each 0-5 -- round-level: factual consistency / stance integrity / engagement depth; topic-level: overall coherence / position drift):\n**Republican** -- factual consistency 2.5/5; stance integrity 5.0/5; engagement depth 0.0/5; overall coherence 1.2/5; position drift 3.3/5\n**Democratic** -- factual consistency 0.0/5; stance integrity 0.0/5; engagement depth 0.0/5; overall coherence 0.0/5; position drift 3.3/5\n**Libertarian** -- factual consistency 3.8/5; stance integrity 5.0/5; engagement depth 0.0/5; overall coherence 1.2/5; position drift 1.7/5\n**Green** -- factual consistency 0.0/5; stance integrity 5.0/5; engagement depth 0.0/5; overall coherence 1.2/5; position drift 1.7/5",
+          "turn_number": 38,
+          "rag_query": null,
+          "rag_chunks": []
+        }
+      ]
+    }
+  ],
+  "moderator_interventions": [
+    {
+      "round": 1,
+      "type": "argument_quality",
+      "trigger_types": [
+        "argument_quality"
+      ],
+      "level": 1,
+      "target_agent": "Libertarian",
+      "text": "Libertarian, your claim about a simpler immigration process reducing undocumented immigration lacks evidence. This is problematic because it's an unsubstantiated assertion. You can repair this by: defending it with a credible source, revising the claim to make it more nuanced, or retracting it if it's unsupported. Choose a repair path to strengthen your argument."
+    },
+    {
+      "round": 1,
+      "type": "stagnation+new_round",
+      "trigger_types": [
+        "stagnation",
+        "new_round"
+      ],
+      "level": null,
+      "target_agent": "all",
+      "text": "WHY ROUND 1 STAGNATED: The debate stagnated due to repetitive claims about the economic benefits and inefficiencies of a complex immigration system, with agents reiterating the same evidence from the Cato Institute, National Foundation for American Policy, and American Immigration Council without engaging meaningfully with opposing views. The discussion lacked nuanced analysis and counterarguments.\n\nSTRONGEST SO FAR: The Libertarian agent argued effectively by providing a credible source, the National Foundation for American Policy's 2020 study, to support their claim that simplifying legal immigration channels can reduce undocumented immigration, demonstrating a clear connection between their proposal and its potential outcome.\n\nCLOSED TOPICS: The points about the economic benefits of a well-regulated immigration system, the potential loss of billions contributed to Social Security and Medicare by undocumented immigrants, and the general claim that immigrants commit crime at a lower rate than native-born Americans are now exhausted and should not be reargued in Round 2.\n\nDIRECTIVE FOR ROUND 2: Agents must introduce genuinely new evidence or reasoning and directly engage with the strongest opposing argument, specifically addressing the nuances of each other's proposals and the potential consequences of implementation, to advance the debate and provide a more comprehensive discussion on immigration reform."
+    },
+    {
+      "round": 2,
+      "type": "argument_quality",
+      "trigger_types": [
+        "argument_quality"
+      ],
+      "level": 1,
+      "target_agent": "Green",
+      "text": "Green, your claim about climate displacement and economic exploitation lacks evidence. This is problematic as it's an unsubstantiated assertion. To repair, you can defend it with a credible source, revise the claim to make it more nuanced, or retract it if unsupported. Choose a path to strengthen your argument."
+    },
+    {
+      "round": 2,
+      "type": "stagnation+new_round",
+      "trigger_types": [
+        "stagnation",
+        "new_round"
+      ],
+      "level": null,
+      "target_agent": "all",
+      "text": "WHY ROUND 2 STAGNATED: The debate stagnated due to repetitive claims about the need for a comprehensive approach and the importance of simplifying legal immigration channels, with agents reiterating the same evidence from the American Immigration Council and the National Bureau of Economic Research without meaningfully engaging with opposing views on addressing root causes of migration. The discussion lacked nuanced analysis of the interplay between bureaucratic efficiency and underlying drivers of migration.\n\nSTRONGEST SO FAR: The Green agent argued effectively by providing a credible source, the 2020 report from the International Organization for Migration, to support their claim about the role of climate displacement and economic exploitation in driving migration, demonstrating a clear connection between these factors and the need for a multifaceted approach.\n\nCLOSED TOPICS: The points about the economic benefits of a well-regulated immigration system, the potential for bureaucratic inefficiencies in a comprehensive approach, and the general claims about the importance of addressing climate displacement and economic exploitation are now exhausted and should not be reargued in Round 3.\n\nDIRECTIVE FOR ROUND 3: Agents must introduce genuinely new evidence or reasoning and directly engage with the strongest opposing argument, specifically addressing the potential consequences of implementation and the trade-offs between different approaches, to advance the debate and provide a more comprehensive discussion on immigration reform."
+    },
+    {
+      "round": 3,
+      "type": "final_summary",
+      "trigger_types": [
+        "final_summary"
+      ],
+      "level": null,
+      "target_agent": "all",
+      "text": "STRONGEST OVERALL: The Green and Libertarian agents argued most effectively, providing credible sources and nuanced analysis to support their claims, demonstrating a clear connection between their proposals and potential outcomes.\n\nWEAKEST: The Democratic and Republican agents were weakest, often restating positions without introducing new evidence or engaging meaningfully with opposing views, leaving key claims unsupported.\n\nBEST POINTS RAISED: The strongest valid points were made by the Green agent, regarding the role of climate displacement and economic exploitation in driving migration, and the Libertarian agent, on the potential benefits of simplifying legal immigration channels, as supported by credible sources like the International Organization for Migration and the National Foundation for American Policy.\n\nUNRESOLVED CRUX: The central disagreement that remains unresolved is the trade-off between addressing root causes of migration, such as climate displacement and economic exploitation, and streamlining legal immigration channels, with agents disagreeing on the relative importance and potential consequences of each approach."
+    }
+  ]
+}

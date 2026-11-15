@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>All done — thank you!</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="wrap wrap-narrow" style="text-align:center">
+    <div class="brand">AI-Moderated Debate <span class="dot">·</span> Round &amp; Whole-Debate Study</div>
+    <div class="card" style="margin-top:28px">
+      <div style="font-size:52px;line-height:1">🎉</div>
+      <h1 style="margin-top:8px">Thank you, {{ annotator.name }}!</h1>
+      <p class="sub" style="margin:10px auto 0">Your round and whole-debate scores are saved. This is exactly the human judgment we needed — the kind the turn-by-turn study couldn't capture. We really appreciate your time.</p>
+      <div class="btn-row" style="justify-content:center;margin-top:22px">
+        <a class="btn btn-ghost" href="{{ url_for('home') }}">Back to start</a>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

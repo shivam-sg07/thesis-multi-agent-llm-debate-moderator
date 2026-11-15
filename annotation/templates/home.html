@@ -8,9 +8,9 @@
 </head>
 <body>
   <div class="wrap wrap-narrow">
-    <div class="brand">AI-Moderated Debate <span class="dot">·</span> Human Evaluation Study</div>
+    <div class="brand">{% if blind %}AI Debate{% else %}AI-Moderated Debate{% endif %} <span class="dot">·</span> Human Evaluation Study</div>
     <h1>Welcome, and thank you for helping</h1>
-    <p class="sub">You'll read short excerpts from an AI-moderated political debate and score them, just like our automated judge does. First, a little about you — this helps us understand how different readers evaluate the same arguments.</p>
+    <p class="sub">You'll read short excerpts from {% if blind %}AI-generated political debates and score them.{% else %}an AI-moderated political debate and score them, just like our automated judge does.{% endif %} First, a little about you — this helps us understand how different readers evaluate the same arguments.</p>
 
     <div class="card resume-card">
       <h2 style="margin-bottom:4px;">🔄 Already started?</h2>

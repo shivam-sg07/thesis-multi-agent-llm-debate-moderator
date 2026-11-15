@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Round &amp; Whole-Debate Annotation</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <style>
+    .rt-turn{border-left:3px solid #ccc;padding:8px 12px;margin:10px 0;background:var(--card,#fff);border-radius:0 8px 8px 0}
+    .rt-turn .who{font-weight:700;font-size:13px;margin-bottom:3px}
+    .rt-turn.rev{opacity:.92}
+    .rev-badge{font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;background:#eee;color:#666;padding:1px 7px;border-radius:999px;margin-left:8px}
+    .flags-toggle{cursor:pointer;color:var(--ink-soft,#667);font-size:13px;font-weight:600;margin:6px 0;user-select:none}
+    .flags-box{display:none;background:#faf7f0;border:1px dashed #e0d5be;border-radius:8px;padding:6px 12px;margin:4px 0 10px}
+    .flags-box .fl{font-size:12.5px;color:#7a6a45;margin:7px 0;border-bottom:1px solid #efe7d4;padding-bottom:6px}
+    .flags-box .fl:last-child{border-bottom:none}
+    .flags-box .fl b{color:#8a5a12}
+    .round-sum{background:rgba(140,110,220,.07);border:1px solid rgba(140,110,220,.25);border-radius:10px;padding:10px 14px;margin:14px 0}
+    .round-sum .rs-h{font-weight:700;font-size:12.5px;color:#6b5bd0;text-transform:uppercase;letter-spacing:.05em;margin-bottom:4px}
+    .party-card{border:1px solid var(--line,#e6e6ea);border-radius:12px;padding:14px 16px;margin:14px 0}
+    .party-card .pc-h{font-weight:800;font-size:16px;margin-bottom:2px}
+    .rt-fulltext{display:none;margin-top:8px}
+    .rt-roundhdr{cursor:pointer;font-weight:700;padding:8px 0;border-top:1px solid var(--line,#e6e6ea)}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="brand">AI-Moderated Debate <span class="dot">·</span> Round &amp; Whole-Debate Study</div>
+    <div class="progress-outer"><div class="progress-inner" id="bar" style="width:0%"></div></div>
+    <div class="progress-label" id="plabel">—</div>
+    <div id="stage"></div>
+    <div class="err" id="err"></div>
+    <div class="btn-row">
+      <button class="btn btn-ghost" id="backBtn">← Back</button>
+      <button class="btn" id="nextBtn">Save &amp; continue →</button>
+    </div>
+  </div>
+
+<script>
+const AGENT_COLORS = { Republican:"var(--rep)", Democratic:"var(--dem)", Libertarian:"var(--lib)", Green:"var(--green)", Constitution:"var(--con)" };
+let T=null, CFG={}, IDX=0, N=0;
+const ANS={};  // ANS[idx] = round-item {factual_consistency,...,comment} OR topic-item {Agent:{...}}
+const stage=document.getElementById('stage'), err=document.getElementById('err');
+const bar=document.getElementById('bar'), plabel=document.getElementById('plabel');
+
+function esc(s){const d=document.createElement('div');d.textContent=s;return d.innerHTML;}
+function renderMd(s){
+  let h=(s||'').replace(/\r\n/g,'\n').trim();
+  h=h.replace(/([^.!?:;"'\)\]])\n+/g,'$1 ').replace(/[ \t]+/g,' ');
+  h=esc(h).replace(/\*\*([^*]+?)\*\*/g,'<strong>$1</strong>').replace(/(^|[^*])\*(?!\s)([^*\n]+?)\*/g,'$1<em>$2</em>');
+  return h.split(/\n+/).map(l=>l.trim()).filter(Boolean).map(l=>/^[-*•]\s+/.test(l)?'<p style="margin-left:14px">'+l.replace(/^[-*•]\s+/,'• ')+'</p>':'<p>'+l+'</p>').join('');
+}
+function roundLlmMean(ro,metric){
+  const xs=[]; for(const a in (ro.llm_scores||{})){const v=parseFloat(ro.llm_scores[a][metric]); if(!isNaN(v))xs.push(v);}
+  return xs.length?(xs.reduce((s,x)=>s+x,0)/xs.length).toFixed(1):null;
+}
+/* 1..5 scale; reveals the AI judge's score ONLY after the person picks (no anchoring) */
+function scaleControl(getVal,setVal,aiVal){
+  const wrap=document.createElement('div');wrap.className='scale';
+  const chip=document.createElement('span');chip.className='aichip';chip.style.display='none';
+  const ai=(aiVal===null||aiVal===undefined||aiVal==='')?'N/A':aiVal;
+  // AI scores here are decimals (round means / topic scores); a human picks an integer.
+  // "match" = the human's pick equals the AI score ROUNDED to the nearest whole number.
+  const isMatch=v=>(ai!=='N/A') && !isNaN(parseFloat(ai)) && Math.round(parseFloat(ai))===Number(v);
+  const btns=[];
+  for(let i=1;i<=5;i++){
+    const b=document.createElement('button');b.type='button';b.textContent=i;
+    if(getVal()===i)b.classList.add('sel');
+    b.onclick=()=>{setVal(i);btns.forEach(x=>x.classList.remove('sel'));b.classList.add('sel');
+      chip.style.display='';chip.textContent='AI judge: '+ai;chip.classList.toggle('match',isMatch(i));err.textContent='';};
+    btns.push(b);wrap.appendChild(b);
+  }
+  if(getVal()!==undefined){chip.style.display='';chip.textContent='AI judge: '+ai;chip.classList.toggle('match',isMatch(getVal()));}
+  wrap.appendChild(chip);return wrap;
+}
+function metricRow(m,getVal,setVal,aiVal){
+  const row=document.createElement('div');row.className='metric';
+  row.innerHTML=`<div class="mlabel">${esc(m.label)}</div><div class="mhelp">${esc(m.help)}</div>`;
+  row.appendChild(scaleControl(getVal,setVal,aiVal));return row;
+}
+function turnEl(t){
+  const col=AGENT_COLORS[t.agent_name]||'#888';
+  const d=document.createElement('div');d.className='rt-turn'+(t.is_repair?' rev':'');d.style.borderLeftColor=col;
+  d.innerHTML=`<div class="who" style="color:${col}">${esc(t.agent_name)}${t.is_repair?'<span class="rev-badge">revision</span>':''}</div><div class="body">${renderMd(t.content)}</div>`;
+  return d;
+}
+
+function renderRound(idx){
+  const it=T.items[idx]; const deb=T.debates[it.d]; const ro=deb.rounds[it.r];
+  const a=ANS[idx]||(ANS[idx]={});
+  const box=document.createElement('div');
+  box.innerHTML=`<div class="topic-banner">Topic: <b>${esc(deb.topic.name)}</b></div>
+    <div class="section-label">Round ${ro.round} of ${deb.rounds.length} — read the full round, then rate it</div>`;
+  ro.turns.forEach(t=>box.appendChild(turnEl(t)));
+  // collapsible moderator flags
+  if((ro.moderator_interventions||[]).length){
+    const tg=document.createElement('div');tg.className='flags-toggle';tg.textContent=`▸ Show moderator interventions this round (${ro.moderator_interventions.length})`;
+    const fb=document.createElement('div');fb.className='flags-box';
+    fb.innerHTML=ro.moderator_interventions.map(f=>`<div class="fl"><b>${esc(f.label||'Moderator')}</b> — ${renderMd(f.content)}</div>`).join('');
+    tg.onclick=()=>{const open=fb.style.display==='block';fb.style.display=open?'none':'block';tg.textContent=(open?'▸ Show':'▾ Hide')+` moderator interventions this round (${ro.moderator_interventions.length})`;};
+    box.appendChild(tg);box.appendChild(fb);
+  }
+  if(ro.round_summary){
+    const s=document.createElement('div');s.className='round-sum';
+    s.innerHTML=`<div class="rs-h">🎙️ Moderator — round wrap-up</div>${renderMd(ro.round_summary)}`;box.appendChild(s);
+  }
+  box.appendChild(Object.assign(document.createElement('div'),{className:'section-label',textContent:'Your ratings for this round (1 = poor, 5 = excellent)'}));
+  CFG.round_metrics.forEach(m=>{
+    box.appendChild(metricRow(m,()=>a[m.key],v=>a[m.key]=v,roundLlmMean(ro,m.key)));
+  });
+  const ta=document.createElement('textarea');ta.className='field';ta.rows=2;ta.placeholder='Optional comment on this round…';ta.value=a.comment||'';
+  ta.oninput=()=>a.comment=ta.value;box.appendChild(ta);
+  return box;
+}
+
+function renderTopic(idx){
+  const it=T.items[idx]; const deb=T.debates[it.d];
+  const a=ANS[idx]||(ANS[idx]={});
+  const box=document.createElement('div');
+  box.innerHTML=`<div class="topic-banner">Topic: <b>${esc(deb.topic.name)}</b></div>
+    <div class="section-label">The whole debate — rate each party across all ${deb.rounds.length} rounds</div>
+    <div class="card tip" style="margin-bottom:10px">You've now read every round of <b>${esc(deb.topic.name)}</b>. For each party, judge their <b>whole-debate</b> behaviour. Need to re-check a round? Expand it below.</div>`;
+  // collapsible full transcript for reference
+  deb.rounds.forEach(ro=>{
+    const hdr=document.createElement('div');hdr.className='rt-roundhdr';hdr.textContent=`▸ Round ${ro.round}`;
+    const ft=document.createElement('div');ft.className='rt-fulltext';
+    ro.turns.forEach(t=>ft.appendChild(turnEl(t)));
+    hdr.onclick=()=>{const open=ft.style.display==='block';ft.style.display=open?'none':'block';hdr.textContent=(open?'▾':'▸')+` Round ${ro.round}`;};
+    box.appendChild(hdr);box.appendChild(ft);
+  });
+  box.appendChild(Object.assign(document.createElement('div'),{className:'section-label',textContent:'Rate each party (1 = poor, 5 = excellent)'}));
+  deb.agents.forEach(name=>{
+    const col=AGENT_COLORS[name]||'#888';
+    const pa=a[name]||(a[name]={});
+    const card=document.createElement('div');card.className='party-card';card.style.borderLeftColor=col;card.style.borderLeftWidth='4px';
+    card.innerHTML=`<div class="pc-h" style="color:${col}">${esc(name)}</div>`;
+    const tl=(deb.topic_llm_scores||{})[name]||{};
+    CFG.topic_metrics.forEach(m=>{
+      const ai=tl[m.key]; const aiv=(ai===undefined||ai==='')?null:parseFloat(ai).toFixed(1);
+      card.appendChild(metricRow(m,()=>pa[m.key],v=>pa[m.key]=v,aiv));
+    });
+    const ta=document.createElement('textarea');ta.className='field';ta.rows=2;ta.placeholder=`Optional comment on ${name}…`;ta.value=pa.comment||'';
+    ta.oninput=()=>pa.comment=ta.value;card.appendChild(ta);
+    box.appendChild(card);
+  });
+  return box;
+}
+
+function renderSwitch(idx){
+  const deb=T.debates[T.items[idx].d];
+  const box=document.createElement('div');
+  box.innerHTML=`<div class="card tip" style="text-align:center;padding:30px 24px">
+    <div style="font-size:40px;line-height:1">🔄</div>
+    <h2 style="margin:10px 0 6px">New topic</h2>
+    <p class="sub" style="margin:0 auto">You've finished the first debate. Next is a brand-new debate on a different topic:
+    <b>${esc(deb.topic.name)}</b> — same 5 parties, ${deb.rounds.length} rounds. You'll rate it the same way.</p></div>`;
+  return box;
+}
+
+function render(){
+  stage.innerHTML='';err.textContent='';
+  const it=T.items[IDX];
+  stage.appendChild(it.kind==='round'?renderRound(IDX):it.kind==='topic'?renderTopic(IDX):renderSwitch(IDX));
+  bar.style.width=Math.round(IDX/N*100)+'%';
+  const deb=T.debates[it.d];
+  if(it.kind==='round') plabel.textContent=`${deb.topic.name} · Round ${it.r+1} of ${deb.rounds.length}  ·  step ${IDX+1} of ${N}`;
+  else if(it.kind==='topic') plabel.textContent=`${deb.topic.name} · whole debate  ·  step ${IDX+1} of ${N}`;
+  else plabel.textContent=`New topic coming up  ·  step ${IDX+1} of ${N}`;
+  document.getElementById('backBtn').style.visibility=IDX>0?'visible':'hidden';
+  document.getElementById('nextBtn').textContent=(IDX===N-1)?'Finish ✓':(it.kind==='switch'?'Continue →':'Save & continue →');
+  window.scrollTo(0,0);
+}
+
+function validate(){
+  const it=T.items[IDX], a=ANS[IDX]||{};
+  if(it.kind==='round'){
+    for(const m of CFG.round_metrics) if(!a[m.key]) return 'Please rate "'+m.label+'" before continuing.';
+  }else if(it.kind==='topic'){
+    for(const name of T.debates[it.d].agents){const pa=a[name]||{};
+      for(const m of CFG.topic_metrics) if(!pa[m.key]) return 'Please rate '+name+' on "'+m.label+'".';}
+  }
+  return null;
+}
+async function save(){
+  const it=T.items[IDX], a=ANS[IDX]||{};
+  if(it.kind==='round'){
+    await fetch('/api/save_round',{method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({item_index:IDX,human:a})});
+  }else if(it.kind==='topic'){
+    const agents=T.debates[it.d].agents.map(name=>({agent_name:name,...(a[name]||{})}));
+    await fetch('/api/save_topic',{method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({item_index:IDX,agents})});
+  } // 'switch' pages save nothing
+}
+document.getElementById('nextBtn').onclick=async()=>{
+  const v=validate(); if(v){err.textContent=v;window.scrollTo(0,document.body.scrollHeight);return;}
+  const btn=document.getElementById('nextBtn');btn.disabled=true;
+  try{await save();}catch(e){err.textContent='Save failed — check your connection and try again.';btn.disabled=false;return;}
+  btn.disabled=false;
+  if(IDX>=N-1){window.location.href='/done';return;}
+  IDX++;render();
+};
+document.getElementById('backBtn').onclick=()=>{if(IDX>0){IDX--;render();}};
+
+fetch('/api/transcript').then(r=>r.json()).then(d=>{
+  if(d.error){window.location.href='/';return;}
+  T=d;CFG=d.config;N=d.n_items;IDX=Math.min(d.start_index||0,N-1);render();
+});
+</script>
+</body>
+</html>

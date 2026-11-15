@@ -5,10 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Debate Annotation</title>
   <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  {% if blind %}<style>.aichip{display:none !important}</style>{% endif %}
 </head>
 <body>
   <div class="wrap">
-    <div class="brand">AI-Moderated Debate <span class="dot">·</span> Human Evaluation Study</div>
+    <div class="brand">{% if blind %}AI Debate{% else %}AI-Moderated Debate{% endif %} <span class="dot">·</span> Human Evaluation Study</div>
 
     <div class="progress-outer"><div class="progress-inner" id="bar" style="width:0%"></div></div>
     <div class="progress-label" id="plabel">—</div>

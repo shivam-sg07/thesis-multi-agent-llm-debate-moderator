@@ -10,12 +10,13 @@ load_dotenv()
 AI_TOKEN = os.getenv("AI_TOKEN")
 BASE_URL = "https://llm.scads.ai/v1"
 
-# QUALITY CONFIG (restored 2026-08-23, GLM back up): reasoning model for the debater
-# agents + the moderator's text-generation calls. Its hidden reasoning phase can leave
-# `content` empty on a tight budget -- the empty-content retry in guarded_debater_call
-# / ModeratorAgent._chat handles that.
-MODEL_NAME = "zai-org/GLM-5.2-FP8"
-# MODEL_NAME = "google/gemma-4-26B-A4B-it"   # <- fast throwaway-test model (non-reasoning MoE)
+# Switched 2026-08-31: GLM-5.2-FP8 (a reasoning model) began spending its ENTIRE
+# token budget on hidden reasoning and returning EMPTY visible content (~114s for
+# 900 tokens, 0 chars of answer) -> debates hung on "warming up" + 429s. Moved to
+# a non-reasoning instruct model that emits text directly, fast and reliably.
+MODEL_NAME = "meta-llama/Llama-3.3-70B-Instruct"
+# MODEL_NAME = "zai-org/GLM-5.2-FP8"          # <- reasoning model; empty-content trap, avoid
+# MODEL_NAME = "google/gemma-4-26B-A4B-it"    # <- fast throwaway-test model (non-reasoning MoE)
 TEMPERATURE = 0.7
 MAX_NEW_TOKENS = 2500
 

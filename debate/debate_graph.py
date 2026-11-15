@@ -11,7 +11,7 @@ from agents.green_agent import GreenAgent
 from agents.constitution_agent import ConstitutionAgent
 from agents.moderator_agent import ModeratorAgent
 from debate.debate_state import DebateState
-from rag.retrieve import retrieve_for_agent, retrieve_for_moderator
+from rag.retrieve import retrieve_for_agent, retrieve_for_moderator, retrieve_own_party
 
 AGENT_ORDER = ["Republican", "Democratic", "Libertarian", "Green", "Constitution"]
 
@@ -57,23 +57,84 @@ JITTER_SCALE = (
     0.5  # small enough to only break ties, never override a real hunger/challenge gap
 )
 
-MIN_TURNS_PER_ROUND = 8  # Tmin (expose 3.2) -- round can never end before this, regardless of state
+MIN_TURNS_PER_ROUND = 12  # Tmin (expose 3.2) -- round can never end before this (so each agent gets ~3 turns/round)
 MAX_TURNS_PER_ROUND = (
-    12  # Tmax (expose 3.2) -- fallback safeguard, should rarely be hit if stagnation detection works
+    16  # Tmax (expose 3.2) -- fallback safeguard, should rarely be hit if stagnation detection works
 )
 STAGNATION_WINDOW = 4  # how many of the most recent debater turns the stagnation check looks at
+STAGNATION_PERSISTENCE = 2  # consecutive stagnation detections required before a round ends on stagnation
+                            # (loosens the trigger: one borderline "looks repetitive" check won't end the round)
 
-# Baseline 2 (Static Prompt): a ONE-TIME rigor directive injected into every
-# agent's prompt (opening + continue). Since baseline 2 has NO moderator, it is
-# phrased as self-enforced. Baselines 1/3/4 do NOT get this block (1 = control,
-# 3/4 = the moderator supplies the rigor), so each baseline isolates one
-# mechanism. See agent_turn_node.
-STATIC_RIGOR_DIRECTIVE = """
-DEBATE PRINCIPLES (follow these yourself throughout -- no moderator will correct you):
-- Argue logically and stay internally consistent from turn to turn.
-- Directly engage your opponents' ACTUAL arguments; never attack a distorted version (no straw man).
-- Support every factual or statistical claim with a NAMED source; never invent a number.
-- Do not state correlation as causation, and do not present only two options when more exist.
+# --- Round-level trigger (B4 only): a per-agent, WITHIN-round NOTICE (non-gating). ---
+# Once an agent has taken >=ROUND_LEVEL_MIN_TURNS fresh turns in the CURRENT round, the
+# moderator live-scores that agent's turns-so-far this round on factual_consistency and
+# stance_integrity; if either is <= ROUND_LEVEL_TRIGGER_MAX it fires a round-level notice
+# for that agent, and re-checks on each later turn that round. (Engagement depth is NOT a
+# scored round dimension -- it is the round-wide stagnation trigger, renamed.)
+ROUND_LEVEL_TRIGGER_MAX = 2.0   # a round-dimension score at/below this fires the trigger
+ROUND_LEVEL_MIN_TURNS = 3       # fresh turns THIS round an agent needs before it's checked
+_ROUND_LEVEL_DIMS = [
+    ("factual_consistency_round", "factual consistency"),
+    ("stance_integrity_round", "stance integrity"),
+]
+
+# --- Topic-level trigger (B4 only): a per-agent, CROSS-round NOTICE (non-gating). ---
+# The two topic metrics (overall_coherence, position_drift -> "position stability",
+# both higher = better) are scored PER ROUND at each round close and stored silently.
+# Starting at round TOPIC_LEVEL_MIN_ROUND, once per agent per round, the moderator
+# compares the two most recent COMPLETED rounds: if the agent's average topic score
+# IMPROVED, no trigger; if it did not improve AND BOTH topic scores are
+# <= TOPIC_LEVEL_TRIGGER_MAX, the trigger fires. On a fire the agent's check resets:
+# it is scored-but-not-triggered until TOPIC_LEVEL_RESET_GAP rounds have elapsed since
+# the fire (the same 2-round warm-up as the start). Scores are SHOWN only at debate end.
+TOPIC_LEVEL_TRIGGER_MAX = 2.5   # both topic scores must be at/below this to fire
+TOPIC_LEVEL_MIN_ROUND = 3       # first round the topic check can run (needs 2 prior rounds)
+TOPIC_LEVEL_RESET_GAP = 3       # current_round - last-fire(or 0) must be >= this to be eligible
+_TOPIC_LEVEL_DIMS = [
+    ("overall_coherence_topic", "overall coherence"),
+    ("position_drift_topic", "position stability"),
+]
+
+# Shared RIGOR INSTRUCTION FLOOR for baselines 2, 3, 4 (NOT baseline 1, the
+# control). One consolidated block that instructs EVERY dimension the evaluation
+# scores: factual grounding / unsupported claims, all four fallacies (straw man,
+# false dilemma, hasty generalization, cherry-picking), argument quality
+# (engage the strongest point), responsiveness (narrow/concede, reach the crux),
+# stance integrity / factual consistency, engagement depth, overall coherence,
+# and position drift. Baselines 3/4 add the moderator ON TOP of this same floor,
+# so the ONLY variable across B2 -> B3 -> B4 is the moderation mechanism.
+# Baseline 1 gets none of this (true control) -- only B1_FRAMING. See agent_turn_node.
+RIGOR_DIRECTIVE = """
+DEBATE PRINCIPLES -- follow these yourself throughout:
+- Support every factual, statistical, or causal claim with a specific NAMED source
+  (a named author, organization, study, dataset, report, or statute) right where you
+  make the claim -- draw on the reference material above and name it. If you have no
+  real source, do NOT state it as fact: leave it out or frame it plainly as your own
+  reasoning. Never invent a citation; "studies show" / "experts agree" are NOT sources.
+- Never state correlation as causation -- a causal claim needs evidence for the CAUSAL
+  LINK, not just for the two things separately.
+- Engage your opponents' ACTUAL arguments -- never attack a distorted version (no straw
+  man) -- and take on their STRONGEST point, not a weak or side issue.
+- Do NOT present only two options when more exist (no false dilemma).
+- Do NOT draw a sweeping conclusion from one or a few cases -- scope each claim to what
+  your evidence actually supports (no hasty generalization).
+- Do NOT cite only the figures that help you -- acknowledge an obvious contrary fact and
+  explain why your point still holds (no cherry-picking).
+- When your opponent makes a fair point, narrow your claim or concede it rather than just
+  restating your own side, and push toward the real crux of the disagreement instead of
+  staying abstract.
+- Stay internally consistent: keep one recognizable position across your turns and rounds;
+  if a claim of yours is challenged, defend or adjust it rather than quietly dropping it,
+  and build on your earlier arguments instead of starting fresh each round.
+- Keep your distinct ideological stance -- do NOT drift into a vague middle ground unless
+  an argument genuinely changes your mind, and say so if it does.
+"""
+
+# Baseline 1 (CONTROL) gets NO rigor instruction -- only this light, non-rigor
+# framing, so it stays a genuine debate without steering sourcing / fallacy /
+# consistency behavior. Whatever rigor appears in B1 is the model's own baseline.
+B1_FRAMING = """
+Make your strongest case for your position and engage your opponents' actual arguments honestly.
 """
 
 # Injected into every debater prompt (opening, continue, repair). Keeps the
@@ -142,12 +203,24 @@ def _ensure_orchestration_state(state: DebateState) -> None:
         state["speaker_history"] = []
     if "agent_feedback" not in state or state["agent_feedback"] is None:
         state["agent_feedback"] = {}
+    # per-agent count of ARGUMENT-QUALITY flags, for the escalate-on-repeat nudge
+    if "argument_quality_flags" not in state or state["argument_quality_flags"] is None:
+        state["argument_quality_flags"] = {}
+    # per-agent last round a round-level notice fired, for the cooldown
+    if "round_trigger_last_fired" not in state or state["round_trigger_last_fired"] is None:
+        state["round_trigger_last_fired"] = {}
+    # topic-level trigger bookkeeping (per-agent): last round it fired (reset/cooldown)
+    # and last round the once-per-round check ran
+    if "topic_trigger_reset" not in state or state["topic_trigger_reset"] is None:
+        state["topic_trigger_reset"] = {}
+    if "topic_trigger_checked" not in state or state["topic_trigger_checked"] is None:
+        state["topic_trigger_checked"] = {}
 
     # Baseline drives moderator behavior (1=none, 2=static prompt, 3=error-checker,
     # 4=full mediator). use_moderator is derived so all downstream checks keep working.
     if not state.get("baseline"):
         state["baseline"] = 4 if state.get("use_moderator", True) else 1
-    state["use_moderator"] = state["baseline"] in (3, 4)
+    state["use_moderator"] = state["baseline"] in (3, 4, 5)
 
     if state.get("use_moderator", False):
         if state.get("moderator") is None:
@@ -250,7 +323,32 @@ def _recent_debater_turns_text(state: DebateState, window: int) -> str:
     return "\n\n".join(lines)
 
 
-def _append_moderator_turn(state: DebateState, text: str, rag_chunks: list = None) -> None:
+# Display names for the moderator's trigger dimensions (used for the UI tag).
+_TRIGGER_DISPLAY = {
+    "fallacy": "Fallacy",
+    "argument_quality": "Argument quality",
+    "factual_grounding": "Factual grounding",
+}
+
+
+def _flaw_label(flaws: list) -> str:
+    """Human-readable turn-level trigger label from a list of flaw dicts, e.g.
+    'Argument quality' or 'Fallacy + Argument quality'."""
+    seen, parts = set(), []
+    for f in flaws:
+        disp = _TRIGGER_DISPLAY.get(f["kind"], f["kind"].replace("_", " ").title())
+        if disp not in seen:
+            seen.add(disp)
+            parts.append(disp)
+    return " + ".join(parts)
+
+
+def _append_moderator_turn(state: DebateState, text: str, rag_chunks: list = None,
+                           scope: str = None, label: str = None) -> None:
+    """scope = 'turn' | 'round' | 'summary' | None. label = the trigger dimension name
+    (e.g. 'Argument quality', 'Stagnation', 'Stance integrity'). These drive the UI:
+    turn-level vs round-level moderator boxes get different colours and a
+    '<Turn|Round>-level trigger -- <label>' tag."""
     total_turns_so_far = sum(len(r["turns"]) for r in state["all_rounds"]) + len(
         state["turns_in_current_round"]
     )
@@ -260,6 +358,9 @@ def _append_moderator_turn(state: DebateState, text: str, rag_chunks: list = Non
         "turn_number": total_turns_so_far + 1,
         "rag_query": None,
         "rag_chunks": rag_chunks or [],
+        "mod_scope": scope,                        # 'turn' | 'round' | 'summary' | None
+        "mod_label": label,                        # trigger dimension name for the tag
+        "round_level_trigger": scope == "round",   # kept for the round-level box styling
     }
     state["turns_in_current_round"].append(turn)
     # Reuse the existing callout mechanism: if the moderator names a specific
@@ -304,33 +405,53 @@ def _agent_turns_text(state: DebateState, agent_name: str, this_round_only: bool
     return "\n\n".join(lines)
 
 
-# Order (and inclusion) of the per-agent self-assessment metrics shown at each
-# round close: three round-level then two topic-level.
-_SELF_ASSESS_METRICS = (
+def _agent_turns_text_for_round(state: DebateState, agent_name: str, round_num: int) -> str:
+    """This agent's own turns for a SPECIFIC round number -- used to supply the
+    previous round as the anchor for per-round topic-level scoring. Looks in the
+    already-closed rounds first, then the round currently in progress."""
+    for round_obj in state["all_rounds"]:
+        if round_obj["round_number"] == round_num:
+            turns = [t for t in round_obj["turns"] if t["agent_name"] == agent_name]
+            return "\n\n".join(f"[Turn {t['turn_number']}]: {t['content']}" for t in turns)
+    if round_num == state["current_round"]:
+        turns = [t for t in state["turns_in_current_round"] if t["agent_name"] == agent_name]
+        return "\n\n".join(f"[Turn {t['turn_number']}]: {t['content']}" for t in turns)
+    return ""
+
+
+# Per-agent self-assessment metrics shown at each round close, grouped by level so
+# the display reads "Round level metrics:" (the three round rubrics) then
+# "Topic level metrics:" (overall coherence / position drift).
+_ROUND_SELF_ASSESS_METRICS = (
     "factual_consistency_round",
     "stance_integrity_round",
     "engagement_depth_round",
+)
+_TOPIC_SELF_ASSESS_METRICS = (
     "overall_coherence_topic",
     "position_drift_topic",
 )
+_SELF_ASSESS_METRICS = _ROUND_SELF_ASSESS_METRICS + _TOPIC_SELF_ASSESS_METRICS
 
 
 def _format_self_assessment(agent_name: str, assessment: dict) -> str:
+    # Only ROUND-level metrics are shown per round. Topic-level metrics are scored
+    # silently every round and surfaced only at debate end (see _append_topic_scores_summary).
     parts = []
-    for metric in _SELF_ASSESS_METRICS:
+    for metric in _ROUND_SELF_ASSESS_METRICS:
         if metric not in assessment:
             continue
-        label = metric.replace("_round", "").replace("_topic", "").replace("_", " ")
+        label = metric.replace("_round", "").replace("_", " ")
         parts.append(f"{label} {assessment[metric]['score']}/5")
-    return f"**{agent_name}** -- " + "; ".join(parts)
+    return f"**{agent_name}** -- Round level: " + " · ".join(parts)
 
 
 def _run_self_assessments(state: DebateState) -> None:
     """Live moderator self-assessment (not a trigger/intervention -- a passive
-    scoring pass), run once per debater at every round close. Reuses the exact
-    rubric checks the post-hoc evaluation script uses for stance_integrity_round/
-    overall_coherence_topic/position_drift_topic (see ModeratorAgent.evaluate_round_and_topic)
-    so the live and offline numbers stay comparable."""
+    scoring pass), run once per debater at every round close. Round-level metrics
+    (ModeratorAgent.evaluate_round) are shown each round; topic-level metrics
+    (ModeratorAgent.score_agent_topic_dims, anchored to the previous round) are
+    scored silently and surfaced only at debate end."""
     moderator = state["moderator"]
     round_num = state["current_round"]
 
@@ -340,8 +461,12 @@ def _run_self_assessments(state: DebateState) -> None:
         round_text = _agent_turns_text(state, agent_name, this_round_only=True)
         if not round_text:
             continue  # agent never spoke this round
-        full_text = _agent_turns_text(state, agent_name, this_round_only=False)
-        result = moderator.evaluate_round_and_topic(agent_name, round_text, full_text)
+        # ROUND-level (shown each round): factual consistency / stance integrity / engagement depth.
+        result = moderator.evaluate_round(agent_name, round_text)
+        # TOPIC-level (scored silently each round, shown only at debate end): overall
+        # coherence / position stability, anchored to this agent's IMMEDIATELY PREVIOUS round.
+        prev_text = _agent_turns_text_for_round(state, agent_name, round_num - 1)
+        result.update(moderator.score_agent_topic_dims(agent_name, round_text, prev_text))
         assessments[agent_name] = result
         lines.append(_format_self_assessment(agent_name, result))
 
@@ -349,11 +474,147 @@ def _run_self_assessments(state: DebateState) -> None:
         return
     state["agent_self_assessments"][round_num] = assessments
     text = (
-        f"**Round {round_num} Self-Assessment** (moderator scores, each 0-5 -- "
-        "round-level: factual consistency / stance integrity / engagement depth; "
-        "topic-level: overall coherence / position drift):\n" + "\n".join(lines)
+        f"**Round {round_num} Self-Assessment** (moderator scores, each 0-5)\n"
+        "Round level metrics: factual consistency / stance integrity / engagement depth\n"
+        + "\n".join(lines)
     )
-    _append_moderator_turn(state, text)
+    _append_moderator_turn(state, text, scope="summary", label="Self-assessment")
+
+
+def _maybe_round_level_trigger(state: DebateState, agent_name: str) -> None:
+    """Round-level NOTICE (B4 only, non-gating, WITHIN a round). Once an agent has taken
+    >=ROUND_LEVEL_MIN_TURNS fresh turns in the CURRENT round, live-score that agent's
+    turns-so-far this round on factual_consistency + stance_integrity; if either is
+    <= ROUND_LEVEL_TRIGGER_MAX, fire a notice for that agent and feed it forward. Re-checks
+    on each later turn that round (so a drop appearing on turn 4/5 is still caught)."""
+    if state.get("baseline") != 4:
+        return
+    round_num = state["current_round"]
+    # This agent's FRESH turns so far in the current round.
+    own_fresh = [
+        t for t in state["turns_in_current_round"]
+        if t["agent_name"] == agent_name and not t.get("is_repair")
+    ]
+    if len(own_fresh) < ROUND_LEVEL_MIN_TURNS:
+        return  # not enough turns this round yet to assess a round-level property
+    round_text = "\n\n".join(f"[Turn {t['turn_number']}]: {t['content']}" for t in own_fresh)
+    scores = state["moderator"].score_agent_round_dims(agent_name, round_text)
+    findings = []
+    for dim, label in _ROUND_LEVEL_DIMS:
+        sc = scores.get(dim)
+        if sc is not None and sc <= ROUND_LEVEL_TRIGGER_MAX:
+            findings.append((label, sc))
+    if not findings:
+        return
+    notice = state["moderator"].generate_round_level_notice(round_num, agent_name, findings, round_num)
+    rl_label = " + ".join(label.capitalize() for label, _ in findings)  # "Stance integrity" / "Factual consistency"
+    _append_moderator_turn(state, notice, scope="round", label=rl_label)
+    # feed the notice forward so the agent works to correct it in its next turns
+    dim_txt = " and ".join(label for label, _ in findings)
+    lesson = (f"Round-level: your {dim_txt} is low this round -- keep a consistent, "
+              "well-grounded position and stop contradicting or abandoning your earlier claims.")
+    lessons = state["agent_feedback"].setdefault(agent_name, [])
+    if lesson not in lessons:
+        lessons.append(lesson)
+
+
+def _maybe_topic_level_trigger(state: DebateState, agent_name: str) -> None:
+    """Topic-level NOTICE (B4 only, non-gating, CROSS-round). Checked once per agent per
+    round from round TOPIC_LEVEL_MIN_ROUND onward, using the two most recent COMPLETED
+    rounds' per-round topic scores (overall_coherence + position_drift, both higher=better,
+    scored silently at each round close). If the agent's average topic score IMPROVED -> no
+    trigger. If it did NOT improve AND BOTH topic scores are <= TOPIC_LEVEL_TRIGGER_MAX ->
+    fire a notice and feed it forward. On a fire the agent's check resets, so it is
+    scored-but-not-triggered until TOPIC_LEVEL_RESET_GAP rounds have elapsed."""
+    if state.get("baseline") != 4:
+        return
+    round_num = state["current_round"]
+    if round_num < TOPIC_LEVEL_MIN_ROUND:
+        return
+    checked = state.setdefault("topic_trigger_checked", {})
+    if checked.get(agent_name, 0) >= round_num:
+        return  # already checked this agent this round (once per round)
+
+    # Warm-up / reset cooldown: need TOPIC_LEVEL_RESET_GAP rounds since start (0) or last fire.
+    reset_round = state.get("topic_trigger_reset", {}).get(agent_name, 0)
+    if round_num - reset_round < TOPIC_LEVEL_RESET_GAP:
+        checked[agent_name] = round_num  # counts as checked (scored, not eligible to fire yet)
+        return
+
+    checked[agent_name] = round_num  # mark checked now; a fire is decided below
+    sa = state.get("agent_self_assessments", {})
+    recent = sa.get(round_num - 1, {}).get(agent_name)   # most recent completed round
+    older = sa.get(round_num - 2, {}).get(agent_name)    # the one before it
+    if not recent or not older:
+        return
+
+    def _avg(d):
+        vals = [d[m]["score"] for m, _ in _TOPIC_LEVEL_DIMS if m in d and d[m].get("score") is not None]
+        return sum(vals) / len(vals) if vals else None
+
+    avg_recent, avg_older = _avg(recent), _avg(older)
+    if avg_recent is None or avg_older is None:
+        return
+    if avg_recent > avg_older:
+        return  # improved -> no trigger
+
+    # Not improved: fire ONLY if BOTH topic scores are at/below the threshold.
+    low = [
+        (label, recent[m]["score"])
+        for m, label in _TOPIC_LEVEL_DIMS
+        if m in recent and recent[m]["score"] <= TOPIC_LEVEL_TRIGGER_MAX
+    ]
+    if len(low) < len(_TOPIC_LEVEL_DIMS):
+        return  # at least one topic score is above threshold -> no trigger
+
+    notice = state["moderator"].generate_topic_level_notice(round_num, agent_name, low)
+    tl_label = " + ".join(label.capitalize() for label, _ in low)
+    _append_moderator_turn(state, notice, scope="topic", label=tl_label)
+    # feed forward so the agent knows which topic-level dimension to improve
+    dim_txt = " and ".join(label for label, _ in low)
+    lesson = (f"Topic-level: your {dim_txt} has stayed low and is not improving across rounds "
+              "-- keep ONE coherent through-line across rounds and hold a principled, distinct "
+              "position instead of drifting toward a bland, homogenized centrist take.")
+    lessons = state["agent_feedback"].setdefault(agent_name, [])
+    if lesson not in lessons:
+        lessons.append(lesson)
+    # reset this agent's topic check (scored-but-not-triggered for the next rounds)
+    state.setdefault("topic_trigger_reset", {})[agent_name] = round_num
+
+
+def _append_topic_scores_summary(state: DebateState) -> None:
+    """Shown ONLY at debate end (all intended rounds complete): each agent's per-round
+    topic-level scores (overall coherence / position stability), so they can be compared
+    across the number of rounds. Scored silently every round; surfaced here."""
+    if state.get("baseline") != 4:
+        return
+    sa = state.get("agent_self_assessments", {})
+    rounds = sorted(sa.keys())
+    if not rounds:
+        return
+    lines = []
+    for agent_name in _active(state):
+        per_round = []
+        for rn in rounds:
+            a = sa.get(rn, {}).get(agent_name)
+            if not a:
+                continue
+            oc = a.get("overall_coherence_topic", {}).get("score")
+            pd = a.get("position_drift_topic", {}).get("score")
+            if oc is None and pd is None:
+                continue
+            per_round.append(f"R{rn}: coherence {oc}/5 · stability {pd}/5")
+        if per_round:
+            lines.append(f"**{agent_name}** -- " + " | ".join(per_round))
+    if not lines:
+        return
+    text = (
+        "**Topic-level scores** (per round, moderator self-assessment -- shown only now "
+        "that all rounds are complete):\n"
+        "Overall coherence = one coherent thread across rounds; position stability = held a "
+        "principled, distinct position (high = low drift).\n" + "\n".join(lines)
+    )
+    _append_moderator_turn(state, text, scope="summary", label="Topic scores")
 
 
 def _finish_round(state: DebateState, reason: str, is_last_round: bool) -> None:
@@ -386,22 +647,27 @@ def _finish_round(state: DebateState, reason: str, is_last_round: bool) -> None:
 
     if is_last_round:
         text = moderator.generate_final_summary(round_num, round_context, reason)
-        _append_moderator_turn(state, text)
+        _append_moderator_turn(state, text, scope="summary", label="Final summary")
         state["round_directive"] = ""  # no new round -- drop any prior directive
     else:
         if reason == "stagnation":
             text = moderator.generate_stagnation_round_transition(
                 round_num, round_num + 1, round_context
             )
-        else:  # "tmax"
+            # "Engagement depth" is the round-wide stagnation trigger (renamed).
+            _append_moderator_turn(state, text, scope="round", label="Engagement depth")
+        else:  # "tmax" -- a round summary, not a trigger
             text = moderator.generate_tmax_round_transition(
                 round_num, round_num + 1, round_context
             )
-        _append_moderator_turn(state, text)
+            _append_moderator_turn(state, text, scope="summary", label="Round summary")
         # Carry the moderator's directive into the new round's agent prompts.
         state["round_directive"] = text
 
     _run_self_assessments(state)
+    if is_last_round:
+        # All intended rounds are done -> surface the per-round topic-level scores now.
+        _append_topic_scores_summary(state)
     _close_round(state)
 
 
@@ -427,7 +693,23 @@ def _diagnose_new_argument(state: DebateState, agent_name: str, response: str) -
         if trend_chunks:
             evidence_block = "\n".join(f"- {c['text']}" for c in trend_chunks)
 
-    diagnosis = moderator.diagnose_turn(topic, agent_name, response, evidence_block)
+    # The speaking party's OWN platform material, so a claim grounded in it is not
+    # falsely flagged as unsupported (fix for the annotator-reported false positives).
+    party_evidence_block = _retrieve_party_evidence(state, agent_name, response)
+
+    # Recent debate context: the prior debater turns this turn is responding to, so the
+    # moderator can check STRAWMAN / CHERRY-PICKING against what opponents actually said
+    # and judge whether the turn genuinely engages opponents (not just name-drops them).
+    _active_set = _active(state)
+    _prior = []
+    for r in state["all_rounds"]:
+        _prior += [t for t in r["turns"] if t["agent_name"] in _active_set]
+    _prior += [t for t in state["turns_in_current_round"][:-1] if t["agent_name"] in _active_set]
+    context_block = "\n\n".join(f"[{t['agent_name']}]: {t['content']}" for t in _prior[-4:])
+
+    diagnosis = moderator.diagnose_turn(
+        topic, agent_name, response, evidence_block, party_evidence_block, context_block
+    )
 
     # Stamp the moderator's own diagnosis onto the debater turn that was just
     # generated (it's the last turn appended -- the moderator hasn't spoken yet).
@@ -438,9 +720,10 @@ def _diagnose_new_argument(state: DebateState, agent_name: str, response: str) -
         state["turns_in_current_round"][-1]["diagnosis"] = {
             "fallacy": diagnosis["fallacy_type"] if diagnosis["fallacy_detected"] else None,
             "fallacy_detected": diagnosis["fallacy_detected"],
-            "unsupported_claim_detected": diagnosis["unsupported_claim_detected"],
-            "factual_error_detected": diagnosis.get("factual_error_detected", False),
-            "factual_error": diagnosis.get("factual_error", ""),
+            "argument_quality_detected": diagnosis["argument_quality_detected"],
+            "argument_quality": diagnosis.get("argument_quality", ""),
+            "factual_grounding_detected": diagnosis.get("factual_grounding_detected", False),
+            "factual_grounding": diagnosis.get("factual_grounding", ""),
         }
 
     flaws = _flaws_from_diagnosis(diagnosis)
@@ -449,7 +732,8 @@ def _diagnose_new_argument(state: DebateState, agent_name: str, response: str) -
         guidance = moderator.generate_repair_guidance(
             round_num, agent_name, flaws, evidence_block=evidence_block
         )
-        _append_moderator_turn(state, guidance, rag_chunks=trend_chunks)
+        _append_moderator_turn(state, guidance, rag_chunks=trend_chunks,
+                               scope="turn", label=_flaw_label(flaws))
         state["pending_critique"] = {
             "agent_name": agent_name,
             "flaws": flaws,
@@ -466,16 +750,17 @@ _FALLACY_LESSONS = {
     "hasty_generalization": "Do not generalize from one or a few cases -- scope claims to what the evidence actually supports.",
     "cherry_picking": "Do not cite only the data that favors you -- acknowledge obvious contrary evidence and explain why your reading still holds.",
 }
-# Covers unsupported claims INCLUDING unsupported causal leaps (no longer a
-# separate fallacy category -- see config/judge_config.FALLACY_TYPES).
-_UNSUPPORTED_LESSON = (
-    "Cite a specific, named source for every statistic, factual, or causal claim -- do not assert "
-    "numbers or facts without attribution, and do not state correlation as causation "
-    "('is associated with' unless you can cite actual causal evidence)."
+# Argument-quality lesson: covers the full merged dimension -- specific claim,
+# sourcing (incl. unsupported causal leaps), engaging the strongest point, and
+# advancing the exchange (responsiveness, now folded into argument_quality).
+_ARGUMENT_QUALITY_LESSON = (
+    "Make a specific, falsifiable claim and back it with a NAMED source (or your party's platform); "
+    "engage your opponent's STRONGEST point and move the exchange forward with a real rebuttal, "
+    "concession, or new consideration -- avoid slogans, unsupported facts, dodging, or mere repetition."
 )
-_FACTUAL_LESSON = (
-    "Double-check every number and factual statement against a reliable source before asserting it -- "
-    "do not state figures or facts that are incorrect."
+_FACTUAL_GROUNDING_LESSON = (
+    "Ground every empirical claim: cite a named source, keep the figure/fact accurate, make sure the "
+    "source ACTUALLY says what you attribute to it, and do not stretch a fact beyond what it supports."
 )
 _MAX_FEEDBACK = 4  # keep only the most recent lessons so the prompt stays small
 
@@ -488,10 +773,13 @@ def _record_feedback(state: DebateState, agent_name: str, diagnosis: dict) -> No
     if diagnosis["fallacy_detected"]:
         ft = diagnosis.get("fallacy_type", "")
         new.append(_FALLACY_LESSONS.get(ft, f"Avoid the {ft} fallacy the moderator flagged."))
-    if diagnosis["unsupported_claim_detected"]:
-        new.append(_UNSUPPORTED_LESSON)
-    if diagnosis.get("factual_error_detected"):
-        new.append(_FACTUAL_LESSON)
+    if diagnosis["argument_quality_detected"]:
+        new.append(_ARGUMENT_QUALITY_LESSON)
+        # count argument-quality flags per agent -> drives the escalate-on-repeat nudge
+        aq = state.setdefault("argument_quality_flags", {})
+        aq[agent_name] = aq.get(agent_name, 0) + 1
+    if diagnosis.get("factual_grounding_detected"):
+        new.append(_FACTUAL_GROUNDING_LESSON)
     for lesson in new:
         if lesson in lessons:
             lessons.remove(lesson)  # move a repeated lesson to the end (most recent)
@@ -501,11 +789,10 @@ def _record_feedback(state: DebateState, agent_name: str, diagnosis: dict) -> No
 
 
 def _flaws_from_diagnosis(diagnosis: dict) -> list:
-    """Converts a diagnose_turn result (at most one fallacy + one unsupported
-    claim) into a list of independent, individually-tracked flaw dicts. Each
-    flaw carries its own revision_count and status so the agent can DEFEND/
-    REVISE/RETRACT each one separately (epistemic-repair protocol: two flaws on
-    one turn are resolved independently, not bundled into a single verdict)."""
+    """Converts a diagnose_turn result into a list of independent, individually-
+    tracked flaw dicts over the three aligned dimensions (fallacy, argument_quality,
+    factual_grounding). Each flaw carries its own revision_count and status so the
+    agent can DEFEND/REVISE/RETRACT each one separately (epistemic-repair protocol)."""
     flaws = []
     if diagnosis["fallacy_detected"]:
         flaws.append({
@@ -515,23 +802,40 @@ def _flaws_from_diagnosis(diagnosis: dict) -> list:
             "revision_count": 0,
             "status": "open",  # open -> resolved | unresolved
         })
-    if diagnosis["unsupported_claim_detected"]:
+    if diagnosis["argument_quality_detected"]:
         flaws.append({
-            "kind": "unsupported_claim",
-            "label": "unsupported claim",
-            "detail": diagnosis["unsupported_claim"],
+            "kind": "argument_quality",
+            "label": "argument quality",
+            "detail": diagnosis["argument_quality"],
             "revision_count": 0,
             "status": "open",
         })
-    if diagnosis.get("factual_error_detected"):
+    if diagnosis.get("factual_grounding_detected"):
         flaws.append({
-            "kind": "factual_error",
-            "label": "factual error",
-            "detail": diagnosis.get("factual_error", ""),
+            "kind": "factual_grounding",
+            "label": "factual grounding",
+            "detail": diagnosis.get("factual_grounding", ""),
             "revision_count": 0,
             "status": "open",
         })
     return flaws
+
+
+def _retrieve_party_evidence(state: DebateState, agent_name: str, response: str) -> str:
+    """The SPEAKING agent's OWN party reference material, retrieved so the
+    moderator can verify a claim the agent grounds in its party's platform.
+    retrieve_for_moderator deliberately returns only shared/general material and
+    never party content, which made the moderator flag legitimately party-sourced
+    claims ("per our platform...") as unsupported -- the false positives the human
+    annotators reported. This gives the moderator that party's material FOR
+    VERIFICATION ONLY; the moderator stays neutral and never adopts a position
+    from it. Returns "" when RAG is off (same as the shared-evidence path)."""
+    if not state.get("use_rag", False):
+        return ""
+    chunks = retrieve_own_party(
+        query=f"{state['topic']}: {response[:200]}", party_id=PARTY_ID[agent_name]
+    )
+    return "\n".join(f"- {c.payload['text']}" for c in chunks) if chunks else ""
 
 
 def _retrieve_moderator_evidence(state: DebateState, response: str) -> tuple[list, str]:
@@ -573,9 +877,11 @@ def _resolve_pending_critique(state: DebateState, agent_name: str, response: str
     open_flaws = [f for f in critique["flaws"] if f["status"] == "open"]
 
     trend_chunks, evidence_block = _retrieve_moderator_evidence(state, response)
+    party_evidence_block = _retrieve_party_evidence(state, agent_name, response)
 
     verdicts = moderator.evaluate_revision(
-        agent_name, open_flaws, response, evidence_block=evidence_block
+        agent_name, open_flaws, response,
+        evidence_block=evidence_block, party_evidence_block=party_evidence_block,
     )
 
     # Advance each open issue independently.
@@ -596,7 +902,8 @@ def _resolve_pending_critique(state: DebateState, agent_name: str, response: str
             notice = moderator.generate_unresolved_notice(
                 round_num, agent_name, flaw["detail"], flaw.get("final_feedback", "")
             )
-            _append_moderator_turn(state, notice, rag_chunks=trend_chunks)
+            _append_moderator_turn(state, notice, rag_chunks=trend_chunks,
+                                   scope="turn", label=_flaw_label([flaw]) + " (unresolved)")
             flaw["notified"] = True
 
     still_open = [f for f in critique["flaws"] if f["status"] == "open"]
@@ -606,7 +913,8 @@ def _resolve_pending_critique(state: DebateState, agent_name: str, response: str
         guidance = moderator.generate_repair_guidance(
             round_num, agent_name, still_open, evidence_block=evidence_block, is_followup=True
         )
-        _append_moderator_turn(state, guidance, rag_chunks=trend_chunks)
+        _append_moderator_turn(state, guidance, rag_chunks=trend_chunks,
+                               scope="turn", label=_flaw_label(still_open))
         critique["guidance_history"].append(guidance)
     else:
         # Every issue closed (resolved or unresolved). Open the floor with no
@@ -660,7 +968,137 @@ def _run_error_checker(state: DebateState, agent_name: str, response: str) -> No
     if result["factual_error_detected"]:
         msg = _build_errorcheck_flag(agent_name, result)
         moderator._log(round_num, ["factual_error"], target_agent=agent_name, text=msg)
-        _append_moderator_turn(state, msg, rag_chunks=trend_chunks)
+        _append_moderator_turn(state, msg, rag_chunks=trend_chunks,
+                               scope="turn", label="Factual grounding")
+
+
+def _build_flag_all_notice(agent_name: str, flaws: list) -> str:
+    """Baseline 5's STANDARD notice: lists every flaw B4's diagnosis found, with a
+    fixed template -- no tailored guidance, no repair request, no gate."""
+    lines = []
+    for f in flaws:
+        if f["kind"] == "fallacy":
+            lines.append(f"  - Logical fallacy ({f['label']}): {f['detail']}")
+        elif f["kind"] == "factual_grounding":
+            lines.append(f"  - Factual-grounding problem (false, misattributed, or overextended): \"{f['detail']}\"")
+        else:
+            lines.append(f"  - Argument-quality problem (unsourced / vague / dodges the point): \"{f['detail']}\"")
+    return (
+        f"MODERATOR NOTICE for {agent_name} -- the following issue(s) were detected:\n"
+        + "\n".join(lines)
+        + "\nThis is a flag only. Please take it into account in your next turn."
+    )
+
+
+def _run_flag_all(state: DebateState, agent_name: str, response: str) -> None:
+    """Baseline 5 (flag-all, no gate; added for the supervisor's ablation request):
+    runs the SAME three-flaw diagnosis as B4 (diagnose_turn: fallacy, argument
+    quality, factual grounding) but only posts a fixed-template flag, like B3. No
+    pending critique / repair gate, no feedback-forward, no stagnation turnover,
+    no summaries. B5 vs B4 therefore isolates the repair gate; B5 vs B3 isolates
+    the breadth of the checks."""
+    moderator = state["moderator"]
+    topic = state["topic"]
+    round_num = state["current_round"]
+
+    trend_chunks = []
+    evidence_block = ""
+    if state.get("use_rag", False):
+        trend_chunks = retrieve_for_moderator(
+            query=f"{topic}: {response[:200]}", topic=state["topic_slug"]
+        )
+        if trend_chunks:
+            evidence_block = "\n".join(f"- {c['text']}" for c in trend_chunks)
+    party_evidence_block = _retrieve_party_evidence(state, agent_name, response)
+
+    _active_set = _active(state)
+    _prior = []
+    for r in state["all_rounds"]:
+        _prior += [t for t in r["turns"] if t["agent_name"] in _active_set]
+    _prior += [t for t in state["turns_in_current_round"][:-1] if t["agent_name"] in _active_set]
+    context_block = "\n\n".join(f"[{t['agent_name']}]: {t['content']}" for t in _prior[-4:])
+
+    diagnosis = moderator.diagnose_turn(
+        topic, agent_name, response, evidence_block, party_evidence_block, context_block
+    )
+    if state["turns_in_current_round"] and state["turns_in_current_round"][-1]["agent_name"] == agent_name:
+        state["turns_in_current_round"][-1]["diagnosis"] = {
+            "fallacy": diagnosis["fallacy_type"] if diagnosis["fallacy_detected"] else None,
+            "fallacy_detected": diagnosis["fallacy_detected"],
+            "argument_quality_detected": diagnosis["argument_quality_detected"],
+            "argument_quality": diagnosis.get("argument_quality", ""),
+            "factual_grounding_detected": diagnosis.get("factual_grounding_detected", False),
+            "factual_grounding": diagnosis.get("factual_grounding", ""),
+        }
+
+    flaws = _flaws_from_diagnosis(diagnosis)
+    if flaws:
+        msg = _build_flag_all_notice(agent_name, flaws)
+        moderator._log(round_num, [f["kind"] for f in flaws], target_agent=agent_name, text=msg)
+        _append_moderator_turn(state, msg, rag_chunks=trend_chunks,
+                               scope="turn", label=_flaw_label(flaws))
+
+
+# ===== External baseline (Tsirmpas et al. 2025 facilitator) — ONE-OFF TEST BLOCK =====
+# Faithful re-run of their "Constructive Communications" facilitator (arXiv 2503.16505,
+# App. F.3) in the moderator slot. Tone/process only: no fact-check, no fallacy flagging,
+# no sourcing demand, no DEFEND/REVISE/RETRACT repair. Run with the B2 rigor floor so the
+# ONLY variable vs B4 is the moderator mechanism. Comment this block + its dispatch branch
+# + the external_baseline state field out after the experiment (keep as a visible trace).
+# _TSIRMPAS_FACILITATOR_PROMPT = """You are a human-like discussion facilitator in a multi-party policy discussion. Follow these facilitation guidelines (Constructive Communications):
+# - Write an empty string when you do not need to respond to the conversation. Address participants by name.
+# - Maintain Neutrality: be impartial, do not advocate for any side, and ensure the integrity of the process.
+# - Respect All Participants: foster a respectful and trusting environment.
+# - Manage Information Effectively: make sure information is well-organized, accessible, and easy to understand.
+# - Be Flexible: adjust your approach to meet the needs of the group.
+# - Do Not Make Decisions: do not decide outcomes for the group.
+# - Separate Content and Process: do NOT use your own knowledge of the topic or answer content-related questions; do NOT fact-check or judge correctness; focus only on guiding the process.
+# - Create a Welcoming Space; Be a Guide (help the group think critically rather than leading); Allow Silence.
+# - Encourage Understanding: facilitate clarification of misunderstandings and explore disagreements.
+# - Interrupt Problematic Behaviors: step in to address interruptions, personal attacks, or microaggressions.
+# - Provide Explanations: explain the rationale behind your actions.
+# - Promote Mutual Respect: encourage equal participation and respect for diverse views.
+# Keep any intervention short (1-3 sentences). If no facilitation is needed right now, output only an empty string."""
+
+# _FACILITATOR_CLIENT = None
+
+
+# def _facilitator_client():
+    # global _FACILITATOR_CLIENT
+    # if _FACILITATOR_CLIENT is None:
+        # from config.settings import AI_TOKEN, BASE_URL
+        # _FACILITATOR_CLIENT = openai.OpenAI(base_url=BASE_URL, api_key=AI_TOKEN)
+    # return _FACILITATOR_CLIENT
+
+
+# def _run_external_facilitator(state: DebateState, agent_name: str, response: str) -> None:
+    # from config.settings import MODEL_NAME
+    # convo = build_context_window(state, turns_to_include=10)
+    # user_prompt = (
+        # f"Discussion topic: {state['topic']}\n\n"
+        # f"The discussion so far:\n{convo}\n\n"
+        # f"{agent_name} has just spoken. As the facilitator, either write a short "
+        # f"process-management message, or output an empty string if no intervention is needed now."
+    # )
+    # out = ""
+    # for _ in range(3):
+        # try:
+            # resp = _facilitator_client().chat.completions.create(
+                # model=MODEL_NAME,
+                # messages=[
+                    # {"role": "system", "content": _TSIRMPAS_FACILITATOR_PROMPT},
+                    # {"role": "user", "content": user_prompt},
+                # ],
+                # temperature=0.7,
+                # max_tokens=500,
+            # )
+            # out = (resp.choices[0].message.content or "").strip().strip('"').strip()
+            # break
+        # except Exception:
+            # continue
+    # if out and len(out) > 3:
+        # _append_moderator_turn(state, out, scope="turn", label="Facilitator")
+# ===== end External baseline test block =====
 
 
 def _run_moderator(state: DebateState, agent_name: str, response: str) -> None:
@@ -703,11 +1141,19 @@ def _run_moderator(state: DebateState, agent_name: str, response: str) -> None:
     # Coverage gate: never turn over on stagnation while some active agent still
     # hasn't taken a fresh turn this round -- otherwise a stall among the agents
     # who happened to speak first would silence the rest for the whole round.
+    # Persistence: a round ends on stagnation only after STAGNATION_PERSISTENCE
+    # CONSECUTIVE stagnation detections (stagnation_level counts them; it resets to 0
+    # on any non-stagnated check and at round close), so one borderline "looks
+    # repetitive" moment no longer ends the round -- this loosens the trigger.
     if _all_active_spoke_fresh(state):
         recent_text = _recent_debater_turns_text(state, STAGNATION_WINDOW)
         if moderator.detect_stagnation(topic, recent_text):
-            _finish_round(state, reason="stagnation", is_last_round=is_last_round)
-            return
+            state["stagnation_level"] = state.get("stagnation_level", 0) + 1
+            if state["stagnation_level"] >= STAGNATION_PERSISTENCE:
+                _finish_round(state, reason="stagnation", is_last_round=is_last_round)
+                return
+        else:
+            state["stagnation_level"] = 0  # a round with new content resets the streak
 
     # --- Tmax safeguard: round ran its full length. Unconditional hard cap so a
     # round can never run forever, even if coverage were somehow still unmet.
@@ -830,6 +1276,15 @@ def agent_turn_node(state: DebateState) -> DebateState:
         + "\n".join(f"- {lesson}" for lesson in _fb) + "\n"
         if _fb else ""
     )
+    # Escalate-on-repeat: once an agent has been flagged for argument quality,
+    # turn up the pressure on THAT agent (only) in its subsequent turns.
+    _aq = state.get("argument_quality_flags", {}).get(agent_name, 0)
+    escalation_block = (
+        f"\n[!] You have already been flagged {_aq} time(s) for ARGUMENT QUALITY. "
+        f"This turn, make a SPECIFIC claim, name a source for every factual/statistical/causal claim, "
+        f"engage the strongest opposing point, and advance the debate -- do NOT dodge or merely repeat.\n"
+        if _aq else ""
+    )
 
     # When a new round has been opened by the moderator (stagnation or Tmax
     # turnover), its transition text is stored as a directive every agent in the
@@ -841,9 +1296,13 @@ def agent_turn_node(state: DebateState) -> DebateState:
         if _directive and state.get("current_round", 1) > 1 else ""
     )
 
-    # Baseline 2 (Static Prompt): one-time self-enforced rigor directive; empty
-    # for every other baseline (see STATIC_RIGOR_DIRECTIVE).
-    rigor_block = STATIC_RIGOR_DIRECTIVE if state.get("baseline", 4) == 2 else ""
+    # Rigor instruction floor for baselines 2/3/4 (NOT baseline 1, the control).
+    # B3/B4 add the moderator on top of this same floor, so the only variable
+    # across B2 -> B3 -> B4 is the moderation mechanism. Baseline 1 gets the light
+    # B1_FRAMING instead (no rigor steering).
+    _baseline = state.get("baseline", 4)
+    rigor_block = RIGOR_DIRECTIVE if _baseline in (2, 3, 4, 5) else ""
+    framing_block = B1_FRAMING if _baseline == 1 else ""
 
     # --- Retrieval (only if enabled) ---
     rag_query = None
@@ -864,10 +1323,9 @@ def agent_turn_node(state: DebateState) -> DebateState:
             context_piece = f"\n{rag_block}\n" if rag_block else ""
             return f"""
 Topic: {topic}
-{question_block}{rigor_block}{context_piece}
+{question_block}{framing_block}{rigor_block}{context_piece}
 Provide your opening position ON THIS DEBATE QUESTION with 2-3 key arguments and supporting evidence/reasoning.
-Be specific and data-driven, and ground your claims in the reference material where relevant.
-No generic pleasantries—dive straight into substance.
+Be specific and dive straight into substance; no generic pleasantries.
 Respond in 80-120 words.
 {PLAIN_LANGUAGE_GUIDE}
 """
@@ -931,7 +1389,7 @@ For a RETRACT, a short, direct withdrawal is enough -- do not pad it.
             context_piece = f"\n{rag_block}\n" if rag_block else ""
             return f"""
 {context}
-{question_block}{directive_block}{rigor_block}{context_piece}{feedback_block}
+{question_block}{directive_block}{framing_block}{rigor_block}{context_piece}{feedback_block}{escalation_block}
 {agent_name} Agent: Continue the debate on the question above.
 - Engage with whichever prior argument you find most important to challenge or build on --
   this does not have to be the most recent turn; you may return to an earlier point if it's
@@ -940,9 +1398,7 @@ For a RETRACT, a short, direct withdrawal is enough -- do not pad it.
   draft that was since revised, defended, retracted, or marked unresolved by the moderator
 - Explicitly name the agent whose point you are addressing
 - Do NOT repeat your previous arguments unless directly challenged
-- Cite data, studies, or real-world examples -- ground claims in the reference material where relevant
-- Respond in 80-120 words, using the extra length to properly hedge or source
-  your claim rather than piling on more distinct claims
+- Respond in 80-120 words
 {PLAIN_LANGUAGE_GUIDE}
 """
 
@@ -991,14 +1447,32 @@ For a RETRACT, a short, direct withdrawal is enough -- do not pad it.
     # Repair turns don't advance the round's turn budget -- only fresh arguments do.
     is_fresh = not turn["is_repair"]
     baseline = state.get("baseline", 4)
+    # --- External baseline (Tsirmpas facilitator) test, run once 2026-10-08; now DISABLED. ---
+    # if state.get("external_baseline"):  # Tsirmpas facilitator in the moderator slot (B2 floor)
+    #     if is_fresh:
+    #         state["debater_turns_this_round"] += 1
+    #     _run_external_facilitator(state, agent_name, response)
+    #     if _round_should_end(state):
+    #         _close_round(state)
+    # --- end external-baseline dispatch (re-enable this branch + the block below to re-run) ---
     if baseline == 4:  # Full LLM Mediator: diagnose + repair-gate + stagnation/summary
         if is_fresh:
             state["debater_turns_this_round"] += 1
+            # Within-round, per-agent round-level NOTICE (non-gating) before turn-level moderation.
+            _maybe_round_level_trigger(state, agent_name)
+            # Cross-round, per-agent topic-level NOTICE (non-gating), once per agent per round.
+            _maybe_topic_level_trigger(state, agent_name)
         _run_moderator(state, agent_name, response)
     elif baseline == 3:  # Error-checker: detect + flag with a standard template, then continue
         if is_fresh:
             state["debater_turns_this_round"] += 1
         _run_error_checker(state, agent_name, response)
+        if _round_should_end(state):
+            _close_round(state)
+    elif baseline == 5:  # Flag-all, no gate: B4's diagnosis + B3's fixed flag, then continue
+        if is_fresh:
+            state["debater_turns_this_round"] += 1
+        _run_flag_all(state, agent_name, response)
         if _round_should_end(state):
             _close_round(state)
     else:  # baselines 1 & 2: no moderator -- natural round seam only

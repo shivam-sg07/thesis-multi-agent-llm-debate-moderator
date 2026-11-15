@@ -1,0 +1,252 @@
+{
+  "corpus": {
+    "files": 1,
+    "runs": 60,
+    "turns": 4217,
+    "topics": {
+      "Border Security & Immigration": 20,
+      "Climate Policy": 20,
+      "Economy": 20
+    },
+    "runs_by_baseline": {
+      "B1": 15,
+      "B2": 15,
+      "B3": 15,
+      "B4": 15
+    }
+  },
+  "interventions": {
+    "by_trigger": {
+      "argument_quality": 105,
+      "factual_grounding": 99,
+      "factual_error": 96,
+      "fallacy": 95,
+      "new_round": 44,
+      "stagnation": 26,
+      "unresolved": 21,
+      "tmax": 18,
+      "final_summary": 15,
+      "round_level": 8,
+      "topic_level": 6
+    },
+    "by_type": {
+      "factual_error": 96,
+      "argument_quality": 84,
+      "factual_grounding": 65,
+      "fallacy": 63,
+      "stagnation+new_round": 26,
+      "unresolved": 21,
+      "fallacy+factual_grounding": 20,
+      "tmax+new_round": 18,
+      "final_summary": 15,
+      "argument_quality+factual_grounding": 9,
+      "round_level": 8,
+      "fallacy+argument_quality": 7,
+      "topic_level": 6,
+      "fallacy+argument_quality+factual_grounding": 5
+    },
+    "by_target": {
+      "Republican": 126,
+      "Constitution": 102,
+      "Libertarian": 86,
+      "all": 59,
+      "Democratic": 42,
+      "Green": 28
+    },
+    "total": 443
+  },
+  "baseline_comparison": {
+    "B1": {
+      "n_fresh": 856,
+      "n_repair": 0,
+      "argument_quality": 4.62,
+      "factual_grounding": 4.57,
+      "fallacy_turns": 269
+    },
+    "B2": {
+      "n_fresh": 859,
+      "n_repair": 0,
+      "argument_quality": 4.75,
+      "factual_grounding": 4.58,
+      "fallacy_turns": 196
+    },
+    "B3": {
+      "n_fresh": 876,
+      "n_repair": 0,
+      "argument_quality": 4.66,
+      "factual_grounding": 4.5,
+      "fallacy_turns": 178
+    },
+    "B4": {
+      "n_fresh": 856,
+      "n_repair": 253,
+      "argument_quality": 4.75,
+      "factual_grounding": 4.73,
+      "fallacy_turns": 139
+    }
+  },
+  "repair_vs_fresh": {
+    "B4": {
+      "fresh": {
+        "argument_quality": 4.75,
+        "factual_grounding": 4.73
+      },
+      "repair": {
+        "argument_quality": 3.82,
+        "factual_grounding": 4.42
+      }
+    }
+  },
+  "round_trajectory": {
+    "B1": {
+      "1": {
+        "argument_quality": 4.48,
+        "factual_grounding": 4.46
+      },
+      "2": {
+        "argument_quality": 4.68,
+        "factual_grounding": 4.61
+      },
+      "3": {
+        "argument_quality": 4.64,
+        "factual_grounding": 4.59
+      },
+      "4": {
+        "argument_quality": 4.63,
+        "factual_grounding": 4.63
+      },
+      "5": {
+        "argument_quality": 4.8,
+        "factual_grounding": 4.57
+      }
+    },
+    "B2": {
+      "1": {
+        "argument_quality": 4.6,
+        "factual_grounding": 4.56
+      },
+      "2": {
+        "argument_quality": 4.75,
+        "factual_grounding": 4.56
+      },
+      "3": {
+        "argument_quality": 4.78,
+        "factual_grounding": 4.55
+      },
+      "4": {
+        "argument_quality": 4.87,
+        "factual_grounding": 4.64
+      },
+      "5": {
+        "argument_quality": 4.9,
+        "factual_grounding": 4.63
+      }
+    },
+    "B3": {
+      "1": {
+        "argument_quality": 4.57,
+        "factual_grounding": 4.58
+      },
+      "2": {
+        "argument_quality": 4.62,
+        "factual_grounding": 4.51
+      },
+      "3": {
+        "argument_quality": 4.69,
+        "factual_grounding": 4.48
+      },
+      "4": {
+        "argument_quality": 4.73,
+        "factual_grounding": 4.45
+      },
+      "5": {
+        "argument_quality": 4.84,
+        "factual_grounding": 4.42
+      }
+    },
+    "B4": {
+      "1": {
+        "argument_quality": 4.58,
+        "factual_grounding": 4.68
+      },
+      "2": {
+        "argument_quality": 4.78,
+        "factual_grounding": 4.72
+      },
+      "3": {
+        "argument_quality": 4.85,
+        "factual_grounding": 4.69
+      },
+      "4": {
+        "argument_quality": 4.81,
+        "factual_grounding": 4.78
+      },
+      "5": {
+        "argument_quality": 4.8,
+        "factual_grounding": 5.0
+      }
+    }
+  },
+  "party_profiles": {
+    "Constitution": {
+      "argument_quality": 4.32,
+      "factual_grounding": 3.96
+    },
+    "Democratic": {
+      "argument_quality": 4.89,
+      "factual_grounding": 4.89
+    },
+    "Green": {
+      "argument_quality": 4.84,
+      "factual_grounding": 4.71
+    },
+    "Libertarian": {
+      "argument_quality": 4.76,
+      "factual_grounding": 4.53
+    },
+    "Republican": {
+      "argument_quality": 4.53,
+      "factual_grounding": 4.58
+    }
+  },
+  "round_scores": {
+    "B1": {
+      "factual_consistency_round": 3.84,
+      "stance_integrity_round": 4.85,
+      "engagement_depth_round": 2.97
+    },
+    "B2": {
+      "factual_consistency_round": 3.68,
+      "stance_integrity_round": 4.69,
+      "engagement_depth_round": 2.6
+    },
+    "B3": {
+      "factual_consistency_round": 3.34,
+      "stance_integrity_round": 4.71,
+      "engagement_depth_round": 3.01
+    },
+    "B4": {
+      "factual_consistency_round": 4.38,
+      "stance_integrity_round": 4.93,
+      "engagement_depth_round": 3.2
+    }
+  },
+  "topic_scores": {
+    "B1": {
+      "overall_coherence_topic": 5.0,
+      "position_drift_topic": 5.0
+    },
+    "B2": {
+      "overall_coherence_topic": 4.92,
+      "position_drift_topic": 4.98
+    },
+    "B3": {
+      "overall_coherence_topic": 4.97,
+      "position_drift_topic": 5.0
+    },
+    "B4": {
+      "overall_coherence_topic": 4.87,
+      "position_drift_topic": 4.95
+    }
+  }
+}

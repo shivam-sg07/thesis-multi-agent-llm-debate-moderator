@@ -1,0 +1,465 @@
+{
+ "A_length": {
+  "mean_words_fresh": {
+   "B1": 104.256,
+   "B2": 97.668,
+   "B3": 97.076,
+   "B4": 117.826
+  },
+  "mean_words_all_turns": {
+   "B1": 104.256,
+   "B2": 97.668,
+   "B3": 97.076,
+   "B4": 111.399
+  },
+  "spearman_words_vs_score_fresh": {
+   "argument_quality": 0.064,
+   "factual_grounding": 0.32,
+   "fallacy_count": 0.026
+  },
+  "turn_level_with_length": {
+   "argument_quality": {
+    "no_length": {
+     "B2": {
+      "coef": 0.12,
+      "p": 0.142
+     },
+     "B3": {
+      "coef": 0.044,
+      "p": 0.591
+     },
+     "B4": {
+      "coef": 0.14,
+      "p": 0.086
+     }
+    },
+    "with_length": {
+     "B2": {
+      "coef": 0.131,
+      "p": 0.084
+     },
+     "B3": {
+      "coef": 0.057,
+      "p": 0.453
+     },
+     "B4": {
+      "coef": 0.121,
+      "p": 0.112
+     }
+    },
+    "length_coef_per_100_words": {
+     "coef": 0.189,
+     "p": 0.006
+    }
+   },
+   "factual_grounding": {
+    "no_length": {
+     "B2": {
+      "coef": -0.007,
+      "p": 0.942
+     },
+     "B3": {
+      "coef": -0.066,
+      "p": 0.5
+     },
+     "B4": {
+      "coef": 0.126,
+      "p": 0.197
+     }
+    },
+    "with_length": {
+     "B2": {
+      "coef": 0.019,
+      "p": 0.805
+     },
+     "B3": {
+      "coef": -0.035,
+      "p": 0.653
+     },
+     "B4": {
+      "coef": 0.083,
+      "p": 0.288
+     }
+    },
+    "length_coef_per_100_words": {
+     "coef": 0.447,
+     "p": 0.0
+    }
+   },
+   "fallacy_count": {
+    "no_length": {
+     "B2": {
+      "coef": -0.107,
+      "p": 0.082
+     },
+     "B3": {
+      "coef": -0.162,
+      "p": 0.009
+     },
+     "B4": {
+      "coef": -0.208,
+      "p": 0.001
+     }
+    },
+    "with_length": {
+     "B2": {
+      "coef": -0.116,
+      "p": 0.068
+     },
+     "B3": {
+      "coef": -0.174,
+      "p": 0.007
+     },
+     "B4": {
+      "coef": -0.191,
+      "p": 0.003
+     }
+    },
+    "length_coef_per_100_words": {
+     "coef": -0.17,
+     "p": 0.003
+    }
+   }
+  },
+  "fallacy_rate_by_length_bin": {
+   "short": {
+    "B1": 0.348,
+    "B2": 0.178,
+    "B3": 0.212,
+    "B4": 0.112
+   },
+   "mid": {
+    "B1": 0.405,
+    "B2": 0.304,
+    "B3": 0.224,
+    "B4": 0.179
+   },
+   "long": {
+    "B1": 0.41,
+    "B2": 0.323,
+    "B3": 0.296,
+    "B4": 0.214
+   }
+  },
+  "bin_edges_words": [
+   48.0,
+   87.0,
+   116.0,
+   224.0
+  ]
+ },
+ "B_shuffled_baseline": {
+  "study1_turn": {
+   "argument_quality": {
+    "observed_pct": 95.858,
+    "shuffled_mean_pct": 85.95,
+    "shuffled_95pct": [
+     81.065,
+     91.124
+    ],
+    "p": 0.0,
+    "always_5_pct": 91.124,
+    "n": 169
+   },
+   "factual_grounding": {
+    "observed_pct": 95.858,
+    "shuffled_mean_pct": 81.326,
+    "shuffled_95pct": [
+     74.556,
+     88.757
+    ],
+    "p": 0.0,
+    "always_5_pct": 92.308,
+    "n": 169
+   }
+  },
+  "study2": {
+   "factual_consistency": {
+    "observed_pct": 96.154,
+    "shuffled_mean_pct": 96.154,
+    "shuffled_95pct": [
+     96.154,
+     96.154
+    ],
+    "p": 1.0,
+    "always_5_pct": 96.154,
+    "n": 52,
+    "judge_values": [
+     4.5,
+     4.8,
+     5.0
+    ]
+   },
+   "stance_integrity": {
+    "observed_pct": 100.0,
+    "shuffled_mean_pct": 100.0,
+    "shuffled_95pct": [
+     100.0,
+     100.0
+    ],
+    "p": 1.0,
+    "always_5_pct": 100.0,
+    "n": 52,
+    "judge_values": [
+     5.0
+    ]
+   },
+   "engagement_depth": {
+    "observed_pct": 98.077,
+    "shuffled_mean_pct": 61.99,
+    "shuffled_95pct": [
+     48.077,
+     88.462
+    ],
+    "p": 0.002,
+    "always_5_pct": 76.923,
+    "n": 52,
+    "judge_values": [
+     1.0,
+     2.0,
+     3.7,
+     4.3,
+     4.7,
+     5.0
+    ]
+   },
+   "overall_coherence": {
+    "observed_pct": 96.0,
+    "shuffled_mean_pct": 96.0,
+    "shuffled_95pct": [
+     96.0,
+     96.0
+    ],
+    "p": 1.0,
+    "always_5_pct": 96.0,
+    "n": 50,
+    "judge_values": [
+     5.0
+    ]
+   },
+   "position_drift": {
+    "observed_pct": 98.0,
+    "shuffled_mean_pct": 98.0,
+    "shuffled_95pct": [
+     98.0,
+     98.0
+    ],
+    "p": 1.0,
+    "always_5_pct": 98.0,
+    "n": 50,
+    "judge_values": [
+     5.0
+    ]
+   }
+  }
+ },
+ "C_without_cherry_picking": {
+  "share_of_detected_fallacies": {
+   "cherry_picking": 66.594,
+   "false_dilemma": 30.131,
+   "hasty_generalization": 2.402,
+   "strawman": 0.873
+  },
+  "turns_with_cherry_picking_pct": {
+   "B1": 24.533,
+   "B2": 18.743,
+   "B3": 15.753,
+   "B4": 11.799
+  },
+  "fallacies_per_turn": {
+   "B1": {
+    "all": 0.385,
+    "without_cherry_picking": 0.142
+   },
+   "B2": {
+    "all": 0.282,
+    "without_cherry_picking": 0.076
+   },
+   "B3": {
+    "all": 0.221,
+    "without_cherry_picking": 0.078
+   },
+   "B4": {
+    "all": 0.175,
+    "without_cherry_picking": 0.065
+   }
+  },
+  "mwu_debate_level": {
+   "fall|B4_vs_B1": {
+    "delta": -0.667,
+    "p": 0.002
+   },
+   "fall|B4_vs_B2": {
+    "delta": -0.396,
+    "p": 0.068
+   },
+   "fall|B4_vs_B3": {
+    "delta": -0.129,
+    "p": 0.561
+   },
+   "fall_nocp|B4_vs_B1": {
+    "delta": -0.418,
+    "p": 0.052
+   },
+   "fall_nocp|B4_vs_B2": {
+    "delta": -0.102,
+    "p": 0.645
+   },
+   "fall_nocp|B4_vs_B3": {
+    "delta": -0.044,
+    "p": 0.851
+   }
+  },
+  "note": "fall = fallacies per fresh turn, debate mean (as in the thesis); fall_nocp = same with cherry-picking removed"
+ },
+ "E_paired": {
+  "wilcoxon_paired_by_cell": {
+   "fall|B4_vs_B1": {
+    "n_pairs": 15,
+    "median_diff": -0.249,
+    "p": 0.003
+   },
+   "fall|B4_vs_B2": {
+    "n_pairs": 15,
+    "median_diff": -0.125,
+    "p": 0.055
+   },
+   "fall|B4_vs_B3": {
+    "n_pairs": 15,
+    "median_diff": -0.081,
+    "p": 0.389
+   },
+   "fall_nocp|B4_vs_B1": {
+    "n_pairs": 15,
+    "median_diff": -0.078,
+    "p": 0.028
+   },
+   "fall_nocp|B4_vs_B2": {
+    "n_pairs": 15,
+    "median_diff": 0.0,
+    "p": 0.95
+   },
+   "fall_nocp|B4_vs_B3": {
+    "n_pairs": 15,
+    "median_diff": -0.016,
+    "p": 0.551
+   },
+   "aq|B4_vs_B1": {
+    "n_pairs": 15,
+    "median_diff": 0.18,
+    "p": 0.041
+   },
+   "aq|B4_vs_B2": {
+    "n_pairs": 15,
+    "median_diff": 0.0,
+    "p": 0.638
+   },
+   "aq|B4_vs_B3": {
+    "n_pairs": 15,
+    "median_diff": 0.079,
+    "p": 0.359
+   },
+   "fg|B4_vs_B1": {
+    "n_pairs": 15,
+    "median_diff": 0.138,
+    "p": 0.421
+   },
+   "fg|B4_vs_B2": {
+    "n_pairs": 15,
+    "median_diff": 0.22,
+    "p": 0.169
+   },
+   "fg|B4_vs_B3": {
+    "n_pairs": 15,
+    "median_diff": 0.064,
+    "p": 0.121
+   }
+  },
+  "mwu_same_data": {
+   "fall|B4_vs_B1": 0.002,
+   "fall|B4_vs_B2": 0.068,
+   "fall|B4_vs_B3": 0.561,
+   "fall_nocp|B4_vs_B1": 0.052,
+   "fall_nocp|B4_vs_B2": 0.645,
+   "fall_nocp|B4_vs_B3": 0.851,
+   "aq|B4_vs_B1": 0.046,
+   "aq|B4_vs_B2": 0.983,
+   "aq|B4_vs_B3": 0.115,
+   "fg|B4_vs_B1": 0.178,
+   "fg|B4_vs_B2": 0.171,
+   "fg|B4_vs_B3": 0.081
+  },
+  "mixed_model_turn_level": {
+   "fallacy_count": {
+    "B2": {
+     "coef": -0.107,
+     "p": 0.082
+    },
+    "B3": {
+     "coef": -0.162,
+     "p": 0.009
+    },
+    "B4": {
+     "coef": -0.208,
+     "p": 0.001
+    }
+   },
+   "argument_quality": {
+    "B2": {
+     "coef": 0.121,
+     "p": 0.064
+    },
+    "B3": {
+     "coef": 0.044,
+     "p": 0.498
+    },
+    "B4": {
+     "coef": 0.14,
+     "p": 0.032
+    }
+   },
+   "factual_grounding": {
+    "B2": {
+     "coef": -0.007,
+     "p": 0.942
+    },
+    "B3": {
+     "coef": -0.066,
+     "p": 0.498
+    },
+    "B4": {
+     "coef": 0.126,
+     "p": 0.195
+    }
+   }
+  },
+  "note": "cells = topic x replication (run_id mod 100); each cell has one debate per condition. Mixed model: random intercept per debate, topic as fixed effect, fresh turns."
+ },
+ "F_rare_category": {
+  "study1_fallacy": {
+   "n": 164,
+   "human_prevalence_pct": 5.488,
+   "judge_prevalence_pct": 3.659,
+   "agreement_pct": 96.951,
+   "kappa": 0.651,
+   "pabak": 0.939,
+   "gwet_ac1": 0.967,
+   "both_yes": 5,
+   "human_only": 4,
+   "judge_only": 1
+  },
+  "study1_unsupported": {
+   "n": 169,
+   "human_prevalence_pct": 66.864,
+   "judge_prevalence_pct": 86.982,
+   "agreement_pct": 79.882,
+   "kappa": 0.464,
+   "pabak": 0.598,
+   "gwet_ac1": 0.688,
+   "both_yes": 113,
+   "human_only": 0,
+   "judge_only": 34
+  },
+  "blind_study_fallacy_note": "see blind_results.json extra.fallacy_majority_vs_judge (kappa 0.83, 8 of 39 turns flagged by judge)"
+ }
+}
