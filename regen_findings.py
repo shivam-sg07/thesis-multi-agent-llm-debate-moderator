@@ -143,7 +143,7 @@ def main():
     print(f"\nInterventions: {F['interventions']['total']} total | "
           f"triggers={F['interventions']['by_trigger']}")
     print(f"\nWrote {OUT}/findings.json")
-    print("Paste-ready DATA for the site is in that JSON; ask Claude to refresh thesis_findings.html.\n")
+    print("Paste-ready DATA for the site is in that JSON; use it to refresh thesis_findings.html.\n")
 
 
 if __name__ == "__main__":
