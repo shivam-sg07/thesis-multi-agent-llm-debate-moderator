@@ -73,13 +73,13 @@ for ax, key, title, fmt in [
     (axes[0], "fallacy_count", "Fallacies per fresh turn", "{:.3f}"),
     (axes[1], "has_fallacy", "Share of fresh turns with a fallacy", "{:.0%}"),
 ]:
-    pooled = [S["turn_pooled"][b][key] for b in BASE]
     dl = S["turn_debate_level"][key]
-    # CI comes from the debate-level bootstrap, centred on the debate-level mean
+    # bars = debate-level means (the unit of the tests); whiskers = debate-level bootstrap CI
+    means = [dl[b]["mean"] for b in BASE]
     xs = np.arange(4)
-    ax.bar(xs, pooled, width=0.6, color=[COL[b] for b in BASE], edgecolor="white", linewidth=1)
-    errbars(ax, xs, [dl[b]["mean"] for b in BASE], [dl[b]["ci"] for b in BASE])
-    for x, v in zip(xs, pooled):
+    ax.bar(xs, means, width=0.6, color=[COL[b] for b in BASE], edgecolor="white", linewidth=1)
+    errbars(ax, xs, means, [dl[b]["ci"] for b in BASE])
+    for x, v in zip(xs, means):
         ax.text(x, v / 2, fmt.format(v), ha="center", va="center", color="white", fontsize=8, fontweight="bold")
     ax.set_xticks(xs, [b for b in BASE])
     ax.set_title(title, fontsize=9, color=INK, loc="left")

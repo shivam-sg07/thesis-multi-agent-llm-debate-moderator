@@ -11,6 +11,8 @@ These scripts produce the robustness analyses, the extra conditions and the hand
 | `exp_leftright.py` | Left–right positions (Le Mens & Gallego), raters Gemma-4-26B and GLM-5.3 | `results/leftright.json(l)` |
 | `build_blind_study.py`, `analyze_blind.py` | Blind cross-condition study: item sampling and analysis | `results/blind_study/` |
 | `source_check_sample.py`, `analyze_source_check.py`, `citation_specificity.py` | Cited-source sample and hand check | `results/source_check/`, `results/citation_specificity.json` |
+| `analyze_source_check_60.py` | 60-source check (15 per condition): existence and support of cited sources, by condition and agent model | `results/source_check/source_check_results_60.json` |
+| `analyze_fallacy_judges.py` | Fallacy re-scores by Qwen3.8-27B, Gemma-4-26B and DeepSeek-V4.1-Flash: debate-level tests with Holm, agreement with the main judge | `results/fallacy_judges.json` |
 | `ch6_analyses.py`, `analyze_repair_handcheck.py`, `repair_label_audit.py` | Repair hand check (sample and agreement) and repair-label audit | `results/repair_handcheck/`, `results/repair_label_audit.json` |
 | `ch5_analyses.py`, `offline_analyses.py` | Length control, shuffled-judge baseline, cherry-picking, paired tests and mixed models, κ / PABAK, model and moderator splits, power, anchoring, hold-out | `results/ch5_analyses.json`, `results/offline.json` |
 | `eng_checks.py` | Engagement depth without the moderator-only check | `results/eng_checks.json` |

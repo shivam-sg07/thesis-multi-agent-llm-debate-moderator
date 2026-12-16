@@ -1,0 +1,118 @@
+{
+ "overall": {
+  "n": 60,
+  "exists%": 43,
+  "no%": 23,
+  "unclear%": 33,
+  "verified%": 27,
+  "supports_yes_or_partly%": 48,
+  "specific": 16,
+  "specific_nonexist": 14
+ },
+ "by_condition": {
+  "B1": {
+   "n": 15,
+   "exists%": 40,
+   "no%": 7,
+   "unclear%": 53,
+   "verified%": 20,
+   "supports_yes_or_partly%": 53,
+   "specific": 1,
+   "specific_nonexist": 1
+  },
+  "B2": {
+   "n": 15,
+   "exists%": 40,
+   "no%": 20,
+   "unclear%": 40,
+   "verified%": 33,
+   "supports_yes_or_partly%": 53,
+   "specific": 3,
+   "specific_nonexist": 3
+  },
+  "B3": {
+   "n": 15,
+   "exists%": 60,
+   "no%": 13,
+   "unclear%": 27,
+   "verified%": 40,
+   "supports_yes_or_partly%": 53,
+   "specific": 3,
+   "specific_nonexist": 2
+  },
+  "B4": {
+   "n": 15,
+   "exists%": 33,
+   "no%": 53,
+   "unclear%": 13,
+   "verified%": 13,
+   "supports_yes_or_partly%": 33,
+   "specific": 9,
+   "specific_nonexist": 8
+  }
+ },
+ "by_model": {
+  "Llama-3.3-70B-Instruct": {
+   "n": 34,
+   "exists%": 65,
+   "no%": 0,
+   "unclear%": 35,
+   "verified%": 44,
+   "supports_yes_or_partly%": 74,
+   "specific": 1,
+   "specific_nonexist": 0
+  },
+  "gpt-oss-120b": {
+   "n": 26,
+   "exists%": 15,
+   "no%": 54,
+   "unclear%": 31,
+   "verified%": 4,
+   "supports_yes_or_partly%": 15,
+   "specific": 15,
+   "specific_nonexist": 14
+  }
+ },
+ "fisher_nonexist_model_p": 0.0,
+ "fisher_nonexist_B4_vs_rest_p": 0.003,
+ "fisher_verified_B4_vs_rest_p": 0.312,
+ "specific_citations": {
+  "n": 16,
+  "nonexistent": 14,
+  "by_condition": {
+   "B1": "1/1",
+   "B2": "3/3",
+   "B3": "2/3",
+   "B4": "8/9"
+  },
+  "by_model": {
+   "Llama-3.3-70B-Instruct": "0/1",
+   "gpt-oss-120b": "14/15"
+  }
+ },
+ "nonspecific_nonexistent": 0,
+ "gptoss_by_condition_nonexist": {
+  "B1": "1/7",
+  "B2": "3/6",
+  "B3": "2/3",
+  "B4": "8/10"
+ },
+ "model_by_condition": {
+  "B1": {
+   "Llama-3.3-70B-Instruct": 8,
+   "gpt-oss-120b": 7
+  },
+  "B2": {
+   "Llama-3.3-70B-Instruct": 9,
+   "gpt-oss-120b": 6
+  },
+  "B3": {
+   "Llama-3.3-70B-Instruct": 12,
+   "gpt-oss-120b": 3
+  },
+  "B4": {
+   "gpt-oss-120b": 10,
+   "Llama-3.3-70B-Instruct": 5
+  }
+ }
+}
